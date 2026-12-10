@@ -1,0 +1,524 @@
+{
+ "Qwen3-0.6B": {
+  "repo": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "files": {
+   "config.json": {
+    "git": "f5c3703b78ae2a478ae15b247e9f855e0ce2107b",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false
+   },
+   "model.safetensors": {
+    "git": "a0458bbfda764d86cf930900d5f0f933933da9a3",
+    "lfs": true
+   },
+   "tokenizer.json": {
+    "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false
+   }
+  }
+ },
+ "Qwen3-1.7B": {
+  "repo": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "files": {
+   "config.json": {
+    "git": "044a86ecf7cb32238f3fae4184e55d354787edec",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false
+   },
+   "model-00001-of-00002.safetensors": {
+    "git": "1414f1bda72e17b63551d847c05c68e3396ba717",
+    "lfs": true
+   },
+   "model-00002-of-00002.safetensors": {
+    "git": "4aab3b30a4b8c6c1d0437a2576e0bea08507f12c",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "986d7db875b47d21f68530f6baac038f1b297b39",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false
+   }
+  }
+ },
+ "Qwen3-4B": {
+  "repo": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "files": {
+   "config.json": {
+    "git": "e49eccdc32f36da9c09cfa0e737084f9e0105e5e",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false
+   },
+   "model-00001-of-00003.safetensors": {
+    "git": "546625baab99f4de2b975842100c119fec83919f",
+    "lfs": true
+   },
+   "model-00002-of-00003.safetensors": {
+    "git": "3e4d29aad0be87c083e078b50765cd056e793c51",
+    "lfs": true
+   },
+   "model-00003-of-00003.safetensors": {
+    "git": "79fb0e18fca00d3a2ab04e5b732a2a740539b913",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "95c0a0059df040d75dc6c396b174382cf61d2f91",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false
+   }
+  }
+ },
+ "Qwen3-8B": {
+  "repo": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "files": {
+   "config.json": {
+    "git": "d46195ac87f837ad233d02b2f80f148bf7c005e0",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false
+   },
+   "model-00001-of-00005.safetensors": {
+    "git": "8d46cf470aff053c27fd6d956d4d69af9460bd2a",
+    "lfs": true
+   },
+   "model-00002-of-00005.safetensors": {
+    "git": "e726a2bcb3b100cba7ae899689cc029d8a08b20c",
+    "lfs": true
+   },
+   "model-00003-of-00005.safetensors": {
+    "git": "c94db38adbcb837246c797986365b8e4603ef3ac",
+    "lfs": true
+   },
+   "model-00004-of-00005.safetensors": {
+    "git": "a6c92dd09e29e1f72271e087f89ee033b321101c",
+    "lfs": true
+   },
+   "model-00005-of-00005.safetensors": {
+    "git": "7bbb0cbc623d70925a3a82b301a99cb52ac9ed5b",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "2b85c00f1b118961cd7a477e2bba0fe197a4ce1a",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false
+   }
+  }
+ },
+ "Qwen3-14B": {
+  "repo": "Qwen/Qwen3-14B",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "files": {
+   "config.json": {
+    "git": "37e7491082573462e8545299cdf6938e8b684e31",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "lfs": false
+   },
+   "model-00001-of-00008.safetensors": {
+    "git": "bf075349c5631d4d123b5195773e80be845006f4",
+    "lfs": true
+   },
+   "model-00002-of-00008.safetensors": {
+    "git": "80454a641cc55f0c7a8aa99afaa8df7461b54136",
+    "lfs": true
+   },
+   "model-00003-of-00008.safetensors": {
+    "git": "b722023749ee7b6e1af203484157a25974de13aa",
+    "lfs": true
+   },
+   "model-00004-of-00008.safetensors": {
+    "git": "c1ba8959e0fe9ff5cf2e587c57f867a4b2098ceb",
+    "lfs": true
+   },
+   "model-00005-of-00008.safetensors": {
+    "git": "ff4ce681764b7859d25310530107736afcc8f191",
+    "lfs": true
+   },
+   "model-00006-of-00008.safetensors": {
+    "git": "34f3d88dbf75c08240a5eca7fb4b584fc25f0cae",
+    "lfs": true
+   },
+   "model-00007-of-00008.safetensors": {
+    "git": "40045b81cfaa9f875328b98e65e09ab22b3140a8",
+    "lfs": true
+   },
+   "model-00008-of-00008.safetensors": {
+    "git": "535e13b3d8e05d5fcf16f0388f696ef1ef5d099c",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "b4d92f9fec7ec78a89aaf1cf9d740ffc69cb9aac",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "lfs": false
+   }
+  }
+ },
+ "SmolLM3-3B": {
+  "repo": "HuggingFaceTB/SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "files": {
+   "chat_template.jinja": {
+    "git": "e01e3a1bca00ae47bca8326b38cc397729f87481",
+    "lfs": false
+   },
+   "config.json": {
+    "git": "89ad848b8bbebe0ae085847b7b2e010a4aa1b408",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "5339609fb994a8644fe865353cf0f1d3ee0130c8",
+    "lfs": false
+   },
+   "model-00001-of-00002.safetensors": {
+    "git": "1fff5585fcd2594e1596f19167487bbd00f37d80",
+    "lfs": true
+   },
+   "model-00002-of-00002.safetensors": {
+    "git": "2483faf15a6b96e39b645c93bf28a14c76b08bd5",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "ee6c028c012814d385be51c1d537c345c9fa9457",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "190d5624dbbc1ad56f2f34c9d58e03fef7e5328b",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "074fa66556b01370362a2c8ff15d40db65186806",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "61910c2db5cbdc9e6a6f37e14aaf00584cc6ad47",
+    "lfs": false
+   }
+  }
+ },
+ "Llama-3.1-8B-Instruct": {
+  "repo": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "files": {
+   "config.json": {
+    "git": "0bb6fd75b3ad2fe988565929f329945262c2814e",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "cc7276afd599de091142c6ed3005faf8a74aa257",
+    "lfs": false
+   },
+   "model-00001-of-00004.safetensors": {
+    "git": "a59dca28867995c0d05384251ac5f4d62461a226",
+    "lfs": true
+   },
+   "model-00002-of-00004.safetensors": {
+    "git": "4ab0726caf5e75dd1e5700c7e7899ac8c0798428",
+    "lfs": true
+   },
+   "model-00003-of-00004.safetensors": {
+    "git": "5864b15557563e7700a3f95236afdee36f5fdb74",
+    "lfs": true
+   },
+   "model-00004-of-00004.safetensors": {
+    "git": "b8babcaa5a888d6efd5c05206361b4685492ad13",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "0fd8120f1c6acddc268ebc2583058efaf699a771",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+    "lfs": false
+   },
+   "tokenizer_config.json": {
+    "git": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+    "lfs": false
+   }
+  }
+ },
+ "Falcon3-7B-Instruct": {
+  "repo": "tiiuae/Falcon3-7B-Instruct",
+  "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "files": {
+   "config.json": {
+    "git": "f61603f4354a40910bd395976e1080e35673eef5",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "4a82f6ae596bfb8b5eb0c7e772e1249795851446",
+    "lfs": false
+   },
+   "model-00001-of-00004.safetensors": {
+    "git": "14aaf26a8d6418f944590e4b91b9c5f5c0e08587",
+    "lfs": true
+   },
+   "model-00002-of-00004.safetensors": {
+    "git": "63ca6005fca3ccd4066e42811de801e268a9440f",
+    "lfs": true
+   },
+   "model-00003-of-00004.safetensors": {
+    "git": "6ccd8794196c455e2894fd7de3be1adc46727730",
+    "lfs": true
+   },
+   "model-00004-of-00004.safetensors": {
+    "git": "d0d516b54b1be1eb9fa549ed032e7239ec1683a6",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "ba5e165df72f2d647e267a155eb93d71c24c4db5",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "220f2d25715974c52c2d263f523ab419fad51a93",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "08c336b4b25e04ffba3c47693c880747cf010009",
+    "lfs": false
+   },
+   "tokenizer_config.json": {
+    "git": "ff457838dc8ef910f25c8e368918611ad4ecb908",
+    "lfs": false
+   }
+  }
+ },
+ "OLMo-2-7B-Instruct": {
+  "repo": "allenai/OLMo-2-1124-7B-Instruct",
+  "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "files": {
+   "config.json": {
+    "git": "a8fc7bfaff3a137d9c0739db1c6e95aad8ebef18",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "417ff8cf12c2334a1a4b1554b7b7bb8964bedad8",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "354558edcdbd64ca7abd407b8be3d5d09d39d781",
+    "lfs": false
+   },
+   "model-00001-of-00003.safetensors": {
+    "git": "442908417afb5a41e9b199528754b0c73d122f02",
+    "lfs": true
+   },
+   "model-00002-of-00003.safetensors": {
+    "git": "fb9e3a7f12202c9a3df65e41da006d3665ed53fb",
+    "lfs": true
+   },
+   "model-00003-of-00003.safetensors": {
+    "git": "e4b9bdeafaa54211dfbf69ade9f1591df1619217",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "5897f0ef1399d0ec455ff4f235ebcac40e7a1ece",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+    "lfs": false
+   },
+   "tokenizer_config.json": {
+    "git": "6a68ef73052b644e4a32208ae0114236db221028",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "51135344eec01a62fc4deaca39c72ac08f5b9709",
+    "lfs": false
+   }
+  }
+ },
+ "Mistral-7B-Instruct-v0.3": {
+  "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "files": {
+   "config.json": {
+    "git": "9f913dc05d66cfb23c16e3c93b3cc4899813dfa6",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "b6bea2642bc3fe80f392111d52af91d1563a8de2",
+    "lfs": false
+   },
+   "model-00001-of-00003.safetensors": {
+    "git": "cafc3eb94d702d9cd4f1a9810a369f572943faab",
+    "lfs": true
+   },
+   "model-00002-of-00003.safetensors": {
+    "git": "efb567b14fb746e080edbdf1096383909ac3cf23",
+    "lfs": true
+   },
+   "model-00003-of-00003.safetensors": {
+    "git": "cb8d2d7a8006ba57034a2195f6e5339577d1aeb4",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "050e5515d49376fc01e4837d031902c63af98111",
+    "lfs": false
+   },
+   "params.json": {
+    "git": "00dc7d10b86d793afaf3d6733a45ee4d8c557194",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "451134b2ddc2e78555d1e857518c54b4bdc2e87d",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "8d7d23136b474a3df1182ed829db19984e295ee7",
+    "lfs": false
+   },
+   "tokenizer_config.json": {
+    "git": "940a9c375c745ccbf0bebc5bedcec924d71827aa",
+    "lfs": false
+   }
+  }
+ },
+ "Phi-4-mini-instruct": {
+  "repo": "microsoft/Phi-4-mini-instruct",
+  "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "files": {
+   "added_tokens.json": {
+    "git": "af52cde61cc39aca58f7b7f04116b317116e75dd",
+    "lfs": false
+   },
+   "config.json": {
+    "git": "679e70defca5b399ae9e8ad53ff1176c9d7c6f93",
+    "lfs": false
+   },
+   "generation_config.json": {
+    "git": "43b32d0bc199571e0818489fa01c1002d7a40452",
+    "lfs": false
+   },
+   "merges.txt": {
+    "git": "dcecc4524288b351bbd0da8028e74e9b5bcdb9b5",
+    "lfs": false
+   },
+   "model-00001-of-00002.safetensors": {
+    "git": "9d6db2779a8baf5e59d7cd2666aaa1367cd8060b",
+    "lfs": true
+   },
+   "model-00002-of-00002.safetensors": {
+    "git": "2ac7bf9c62addb7df0a338ddf7e0f3a60c826bc1",
+    "lfs": true
+   },
+   "model.safetensors.index.json": {
+    "git": "d87cc3650f8e8dec46fc6871826ef30b941d0c94",
+    "lfs": false
+   },
+   "special_tokens_map.json": {
+    "git": "156262f7d61a27706bdcad9d117c579e88e2fa27",
+    "lfs": false
+   },
+   "tokenizer.json": {
+    "git": "3a12dacd8e86802d0229d810d3cc69ab548adf0a",
+    "lfs": true
+   },
+   "tokenizer_config.json": {
+    "git": "f5958080514e266176052f86c80aa53f91ce4ba0",
+    "lfs": false
+   },
+   "vocab.json": {
+    "git": "ea953a43348cdb3776cb7fd9ea02e3784febde34",
+    "lfs": false
+   }
+  }
+ }
+}

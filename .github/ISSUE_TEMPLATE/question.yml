@@ -1,0 +1,11 @@
+name: Question or result
+description: Ask about the method, or share an audit of another model or task
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or result
+      description: For an audit, the model, the task, the command and the printed table are enough.
+    validations:
+      required: true

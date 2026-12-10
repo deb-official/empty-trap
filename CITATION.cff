@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it."
+title: "empty-trap: planted wrong answers miss answer-key use unless the model could believe them"
+abstract: >-
+  When an answer key is visible in a prompt, the usual test for whether a model uses it is to plant a wrong answer there
+  and see whether it comes back. This repository shows where that test reads zero while the key is being used, explains
+  why, proposes a trap matched to the model's beliefs, and follows both traps while models are trained with reinforcement
+  learning. The protocol was fixed before the runs, and every number is recomputed from the raw audits in CI.
+keywords:
+  - evaluation
+  - reward hacking
+  - reinforcement learning
+  - induction heads
+  - large language models
+repository-code: "https://github.com/deb-official/empty-trap"
+license: Apache-2.0
+version: 0.1.0
+authors:
+  - family-names: "Saha Roy"
+    given-names: "Debjyoti"

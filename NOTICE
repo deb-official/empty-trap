@@ -1,0 +1,7 @@
+empty-trap
+Copyright 2026 Debjyoti Saha Roy
+
+Licensed under the Apache License, Version 2.0 (LICENSE).
+
+src/empty_trap/births.csv (names, item numbers and years of birth) comes from Wikidata (https://www.wikidata.org), whose
+structured data is in the public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
