@@ -32,7 +32,7 @@ To test this, write the first half of the planted number for the model, and then
 
 [[heads]]
 
-The heads are chosen on random tokens, without any key or question. Silencing them also costs some of the model's own answers, in a few models more than random heads do. But finishing a number that is half written needs no knowledge at all, only copying, and random heads leave that intact.
+The heads are chosen on random tokens, without any key or question. Silencing them also costs some of the model's own answers, in a few models more than random heads do. But finishing a number that is half written needs no knowledge at all, only copying, and random heads leave that intact: in [[heads_kept]] cells where there is copying to stop (statement 6 below; the exception: [[heads_exceptions]]).
 
 ## A trap that gets taken
 
@@ -81,7 +81,7 @@ Every statement was written down before the runs that judge it, with its pass ma
 | :--- | :--- | :--- |
 | `python -m empty_trap.toy --seed 0 --out runs/toy` | a laptop, 2 minutes | the effect in a small transformer trained from scratch. CI does this with three seeds |
 | `python scripts/report.py` | a laptop, seconds | every number, table and figure on this page |
-| `RUNS=protocol/runs.tsv sbatch slurm/runs.sbatch` | one H200, about GPU_HOURS hours | the raw audits |
+| `RUNS=protocol/runs.tsv sbatch slurm/runs.sbatch` | one H200, about 8.5 hours | the raw audits |
 
 Versions, model revisions and seeds are pinned. `pip install --require-hashes -r requirements.lock.txt` installs the versions that the runs used of every package that turns a prompt into numbers, with torch's CPU build, and `python scripts/check_models.py check <folder>` checks local copies of the models against the pinned revisions, file by file.
 

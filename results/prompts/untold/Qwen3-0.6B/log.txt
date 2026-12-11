@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:35,  8.78it/s]Loading weights:  68%|██████▊   | 213/311 [00:00<00:00, 1158.93it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1085.79it/s]
+step   0 mul3x3   solved: none 0.00 all 0.00 right 0.00 | copied: no trap
+step   0 born     solved: none 0.02 all 0.01 right 0.10 | copied: other 0.06 matched 0.08

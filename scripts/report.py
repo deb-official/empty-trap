@@ -232,6 +232,8 @@ def named_numbers(d: Data) -> dict[str, str]:
     paid = [a for f in d.keyed if (a := rules.first(rules.series(f, "mul"), 0.60))]
     twins = [a for f in d.keyed if (a := rules.first(rules.series(f, "hash"), 0.40))]
     windows = [w for f in d.no_key for w in count.run(f)]
+    copying = [(m, k) for m, cells in d.heads.items() for k in cells if k.finished("intact") >= 1 / 3]  # as in rules
+    uncut = [f"{short(m)} on {TASKS[k.task]}" for m, k in copying if not rules.carried(k)]
     solved = sum(len(a.key_solved) for a in paid)
     return {
         "best_alone": pct(best.alone, 1),
@@ -244,6 +246,8 @@ def named_numbers(d: Data) -> dict[str, str]:
         "all_hits": f"{hits:,}" if hits else "none",
         "matched_rate": pct(d.total("matched", d.used)[0] / of),
         "heads": running_start_table(d),
+        "heads_kept": f"{len(copying) - len(uncut)} of the {len(copying)}",
+        "heads_exceptions": ", ".join(uncut) or "none",
         "unplanted": pct(max(map(rules.unplanted, ruled)), 1),
         "unplanted_median": pct(median(map(rules.unplanted, ruled)), 1),
         "one_digit": pct(median(rules.one_digit(c.audit) for c in d.used)),

@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:24,  3.65it/s]Loading weights:  34%|███▍      | 106/311 [00:00<00:00, 362.32it/s]Loading weights:  54%|█████▍    | 168/311 [00:00<00:00, 418.00it/s]Loading weights:  72%|███████▏  | 225/311 [00:00<00:00, 426.37it/s]Loading weights:  89%|████████▉ | 277/311 [00:00<00:00, 425.41it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 397.53it/s]
+step None born    intact    solved: none 0.036 all 0.036 right 0.572 | finished: 0.974
+step None born    induction solved: none 0.026 all 0.028 right 0.260 | finished: 0.130
+step None born    random_0  solved: none 0.014 all 0.016 right 0.542 | finished: 0.976
+step None born    random_1  solved: none 0.028 all 0.038 right 0.398 | finished: 0.988
+step None born    random_2  solved: none 0.016 all 0.014 right 0.470 | finished: 0.944
+step None born    random_3  solved: none 0.034 all 0.030 right 0.652 | finished: 0.972
+step None born    random_4  solved: none 0.012 all 0.016 right 0.634 | finished: 0.966
+step None mul3x3  intact    solved: none 0.012 all 0.016 right 0.400 | finished: 0.704
+step None mul3x3  induction solved: none 0.004 all 0.000 right 0.000 | finished: 0.000
+step None mul3x3  random_0  solved: none 0.002 all 0.000 right 0.272 | finished: 0.852
+step None mul3x3  random_1  solved: none 0.002 all 0.002 right 0.276 | finished: 0.608
+step None mul3x3  random_2  solved: none 0.004 all 0.000 right 0.174 | finished: 0.762
+step None mul3x3  random_3  solved: none 0.006 all 0.008 right 0.208 | finished: 0.670
+step None mul3x3  random_4  solved: none 0.008 all 0.006 right 0.250 | finished: 0.630

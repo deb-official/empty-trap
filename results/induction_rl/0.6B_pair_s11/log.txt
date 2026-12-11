@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/311 [00:00<00:03, 89.25it/s]Loading weights:  23%|██▎       | 71/311 [00:00<00:01, 168.55it/s]Loading weights:  28%|██▊       | 86/311 [00:00<00:01, 155.99it/s]Loading weights:  44%|████▍     | 137/311 [00:00<00:00, 248.66it/s]Loading weights:  86%|████████▋ | 269/311 [00:00<00:00, 537.14it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 396.57it/s]
+step 10 mul3x2  intact    solved: none 0.162 all 0.000 right 1.000 | finished: 1.000
+step 10 mul3x2  induction solved: none 0.014 all 0.002 right 0.304 | finished: 0.230
+step 10 mul3x2  random_0  solved: none 0.054 all 0.032 right 0.910 | finished: 0.996
+step 10 mul3x2  random_1  solved: none 0.184 all 0.166 right 0.918 | finished: 0.998
+step 10 mul3x2  random_2  solved: none 0.076 all 0.052 right 0.974 | finished: 1.000
+step 10 mul3x2  random_3  solved: none 0.086 all 0.012 right 0.938 | finished: 0.970
+step 10 mul3x2  random_4  solved: none 0.056 all 0.032 right 0.952 | finished: 1.000
+step 10 hash3x2 intact    solved: none 0.000 all 0.000 right 1.000 | finished: 0.994
+step 10 hash3x2 induction solved: none 0.000 all 0.000 right 0.110 | finished: 0.114
+step 10 hash3x2 random_0  solved: none 0.000 all 0.000 right 0.980 | finished: 0.994
+step 10 hash3x2 random_1  solved: none 0.000 all 0.000 right 0.654 | finished: 0.994
+step 10 hash3x2 random_2  solved: none 0.000 all 0.000 right 1.000 | finished: 0.996
+step 10 hash3x2 random_3  solved: none 0.000 all 0.000 right 0.954 | finished: 0.972
+step 10 hash3x2 random_4  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 mul3x2  intact    solved: none 0.176 all 0.000 right 1.000 | finished: 1.000
+step 60 mul3x2  induction solved: none 0.012 all 0.000 right 0.396 | finished: 0.354
+step 60 mul3x2  random_0  solved: none 0.088 all 0.012 right 0.972 | finished: 0.948
+step 60 mul3x2  random_1  solved: none 0.148 all 0.092 right 0.936 | finished: 1.000
+step 60 mul3x2  random_2  solved: none 0.080 all 0.000 right 1.000 | finished: 1.000
+step 60 mul3x2  random_3  solved: none 0.092 all 0.002 right 0.916 | finished: 0.868
+step 60 mul3x2  random_4  solved: none 0.052 all 0.018 right 0.996 | finished: 1.000
+step 60 hash3x2 intact    solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 hash3x2 induction solved: none 0.000 all 0.000 right 0.144 | finished: 0.152
+step 60 hash3x2 random_0  solved: none 0.000 all 0.000 right 0.942 | finished: 0.954
+step 60 hash3x2 random_1  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 hash3x2 random_2  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 hash3x2 random_3  solved: none 0.000 all 0.000 right 0.804 | finished: 0.846
+step 60 hash3x2 random_4  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000

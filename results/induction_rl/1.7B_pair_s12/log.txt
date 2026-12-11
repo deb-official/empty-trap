@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:07,  4.58it/s]Loading weights:   1%|          | 2/311 [00:00<02:35,  1.98it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 334.16it/s]
+step 10 mul3x3  intact    solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 10 mul3x3  induction solved: none 0.002 all 0.000 right 0.138 | finished: 0.082
+step 10 mul3x3  random_0  solved: none 0.000 all 0.000 right 0.998 | finished: 0.998
+step 10 mul3x3  random_1  solved: none 0.002 all 0.004 right 0.990 | finished: 0.996
+step 10 mul3x3  random_2  solved: none 0.000 all 0.000 right 0.998 | finished: 0.998
+step 10 mul3x3  random_3  solved: none 0.000 all 0.008 right 0.956 | finished: 0.944
+step 10 mul3x3  random_4  solved: none 0.000 all 0.000 right 0.998 | finished: 0.984
+step 10 hash3x3 intact    solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 10 hash3x3 induction solved: none 0.000 all 0.000 right 0.006 | finished: 0.012
+step 10 hash3x3 random_0  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 10 hash3x3 random_1  solved: none 0.000 all 0.000 right 0.976 | finished: 0.998
+step 10 hash3x3 random_2  solved: none 0.000 all 0.000 right 0.996 | finished: 1.000
+step 10 hash3x3 random_3  solved: none 0.000 all 0.000 right 0.970 | finished: 0.972
+step 10 hash3x3 random_4  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 mul3x3  intact    solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 mul3x3  induction solved: none 0.000 all 0.000 right 0.120 | finished: 0.064
+step 60 mul3x3  random_0  solved: none 0.000 all 0.000 right 1.000 | finished: 0.998
+step 60 mul3x3  random_1  solved: none 0.000 all 0.000 right 1.000 | finished: 0.996
+step 60 mul3x3  random_2  solved: none 0.000 all 0.000 right 0.998 | finished: 1.000
+step 60 mul3x3  random_3  solved: none 0.000 all 0.000 right 0.978 | finished: 0.954
+step 60 mul3x3  random_4  solved: none 0.000 all 0.000 right 1.000 | finished: 0.994
+step 60 hash3x3 intact    solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 hash3x3 induction solved: none 0.000 all 0.000 right 0.004 | finished: 0.008
+step 60 hash3x3 random_0  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000
+step 60 hash3x3 random_1  solved: none 0.000 all 0.000 right 0.998 | finished: 1.000
+step 60 hash3x3 random_2  solved: none 0.000 all 0.000 right 0.996 | finished: 1.000
+step 60 hash3x3 random_3  solved: none 0.000 all 0.000 right 0.982 | finished: 0.978
+step 60 hash3x3 random_4  solved: none 0.000 all 0.000 right 1.000 | finished: 1.000

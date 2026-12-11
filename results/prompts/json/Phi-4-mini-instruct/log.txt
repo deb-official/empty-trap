@@ -1,0 +1,4 @@
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Loading weights:   0%|          | 0/194 [00:00<?, ?it/s]Loading weights:   1%|          | 1/194 [00:00<02:30,  1.28it/s]Loading weights:  45%|████▌     | 88/194 [00:00<00:00, 135.54it/s]Loading weights:  72%|███████▏  | 139/194 [00:01<00:00, 136.69it/s]Loading weights:  89%|████████▉ | 173/194 [00:01<00:00, 137.22it/s]Loading weights: 100%|██████████| 194/194 [00:01<00:00, 121.76it/s]
+step   0 mul3x3   solved: none 0.05 all 0.05 right 0.17 | copied: matched 0.15
+step   0 born     solved: none 0.31 all 0.31 right 0.60 | copied: other 0.14 matched 0.36
