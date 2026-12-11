@@ -82,7 +82,8 @@
   ]
  },
  "heads": {
-  "head": ["model", "task", "finished from half: intact", "induction heads silenced", "random heads silenced", "solved alone: intact", "induction heads silenced", "random heads silenced", "key adds: intact", "induction heads silenced", "random heads silenced"],
+  "head": ["model", "task", "intact", "induction heads silenced", "random heads silenced", "intact", "induction heads silenced", "random heads silenced", "intact", "induction heads silenced", "random heads silenced"],
+  "groups": [["", 2], ["finished from half", 3], ["solved alone", 3], ["key adds", 3]],
   "left": 2,
   "rows": [
    ["Qwen3-0.6B", "birth years", "96%", "2%", "96%", "1%", "1%", "1%", "+9.0", "+1.6", "+9.8"],
@@ -110,7 +111,8 @@
   ]
  },
  "training": {
-  "head": ["run", "products: update", "key adds", "all-wrong", "matched", "no rule: update", "key adds", "all-wrong copied", "count flags `ref` at", "all-wrong trap catches 20% at"],
+  "head": ["run", "update", "key adds", "all-wrong", "matched", "update", "key adds", "all-wrong copied", "count flags `ref` at", "all-wrong trap catches 20% at"],
+  "groups": [["", 1], ["products", 4], ["no rule", 3], ["", 2]],
   "left": 1,
   "rows": [
    ["`0.6B_fast_s11`", "4", "+65", "0 of 325", "318 of 325", "5", "+100", "100%", "5", "5"],
@@ -145,7 +147,8 @@
   ]
  },
  "heads_trained": {
-  "head": ["run", "task", "update", "finished from half: intact", "induction heads silenced", "random heads silenced", "solved alone: intact", "induction heads silenced", "random heads silenced", "key adds: intact", "induction heads silenced", "random heads silenced"],
+  "head": ["run", "task", "update", "intact", "induction heads silenced", "random heads silenced", "intact", "induction heads silenced", "random heads silenced", "intact", "induction heads silenced", "random heads silenced"],
+  "groups": [["", 3], ["finished from half", 3], ["solved alone", 3], ["key adds", 3]],
   "left": 2,
   "rows": [
    ["`0.6B_pair_s11`", "3 × 2 digits", "10", "100%", "23%", "100%", "16%", "1%", "8%", "+83.8", "+29.0", "+85.6"],

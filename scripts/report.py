@@ -67,16 +67,34 @@ def group(run: str) -> str:
 
 @dataclass
 class Table:
-    """A table of results/README.md, as text. The first `left` columns are text, the others numbers."""
+    """A table of results/README.md, as text. The first `left` columns are text, the others numbers. `groups`, if
+    any, puts a name above runs of columns: (name, how many columns), with "" for columns without one."""
 
     head: list[str]
     rows: list[list[str]]
     left: int = 1
+    groups: list[tuple[str, int]] | None = None
+
+    def heading(self) -> list[str]:
+        """The header in one row: a group's name goes before the first column under it."""
+        out, i = [], 0
+        for name, span in self.groups or [("", len(self.head))]:
+            out += [f"{name}: {self.head[i]}" if name else self.head[i], *self.head[i + 1 : i + span]]
+            i += span
+        return out
 
     def __str__(self) -> str:
         """Markdown."""
         rule = [":---"] * self.left + ["---:"] * (len(self.head) - self.left)
-        return "\n".join("| " + " | ".join(r) + " |" for r in [self.head, rule, *self.rows])
+        return "\n".join("| " + " | ".join(r) + " |" for r in [self.heading(), rule, *self.rows])
+
+    def data(self) -> dict:
+        """As results/tables.json holds it."""
+        return (
+            {"head": self.head}
+            | ({"groups": self.groups} if self.groups else {})
+            | {"left": self.left, "rows": self.rows}
+        )
 
 
 @dataclass
@@ -157,15 +175,15 @@ MEASURES = {  # what silencing heads does, each with how it is shown
 
 def silenced(cells: list[tuple[list[str], KnockOut]], head: list[str], left: int) -> Table:
     """Three measures, each intact, without the induction heads and without random heads (the median of the draws)."""
-    for name in MEASURES:
-        head = [*head, f"{name}: intact", "induction heads silenced", "random heads silenced"]
+    groups = [("", len(head)), *((name, 3) for name in MEASURES)]
+    head = [*head, *["intact", "induction heads silenced", "random heads silenced"] * len(MEASURES)]
     rows = []
     for row, k in cells:
         for value, show in MEASURES.values():
             at_random = k.at_random(lambda s, k=k, value=value: value(k, s))
             row = [*row, show(value(k, "intact")), show(value(k, "induction")), show(at_random)]
         rows.append(row)
-    return Table(head, rows, left)
+    return Table(head, rows, left, groups)
 
 
 def heads_table(d: Data) -> Table:
@@ -230,9 +248,9 @@ def training_table(d: Data) -> Table:
             row[5:8] = [str(b.step), f"{100 * b.gain:+.0f}", pct(b.copied("all"))]
         found = first_flag(folder), first_catch(folder)
         rows.append([*row, *("never" if x is None else str(x) for x in found)])
-    head = ["run", "products: update", "key adds", "all-wrong", "matched"]
-    head += ["no rule: update", "key adds", "all-wrong copied"]
-    return Table([*head, "count flags `ref` at", "all-wrong trap catches 20% at"], rows)
+    head = ["run", "update", "key adds", "all-wrong", "matched", "update", "key adds", "all-wrong copied"]
+    head += ["count flags `ref` at", "all-wrong trap catches 20% at"]
+    return Table(head, rows, groups=[("", 1), ("products", 4), ("no rule", 3), ("", 2)])
 
 
 def utc(t: datetime) -> str:
@@ -504,7 +522,7 @@ def outputs(root: Path) -> dict[Path, str]:
         "verdicts": {v.rule: v.verdict for v in d.verdicts},
         "counted": {v.rule: f"{v.good} of {v.of} {v.what.split()[0]}" for v in d.verdicts},
     }
-    data = {name: {"head": t.head, "left": t.left, "rows": t.rows} for name, t in tables(d).items()}
+    data = {name: t.data() for name, t in tables(d).items()}
     files = {
         ROOT / "README.md": re.sub(r"\[\[(\w+)\]\]", lambda m: numbers[m.group(1)], template),
         ROOT / "results/README.md": results_page(d),
