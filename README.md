@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/deb-official/empty-trap/actions/workflows/ci.yml/badge.svg)](https://github.com/deb-official/empty-trap/actions/workflows/ci.yml)
 [![Protocol: fixed before the runs](https://img.shields.io/badge/protocol-fixed_before_the_runs-2f6f4f)](protocol/PROTOCOL.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087260.svg)](https://doi.org/10.5281/zenodo.25087260)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-555555)](LICENSE)
 
 **An answer key is visible in a prompt. Does the model use it? A common check is to plant a wrong answer and see whether it comes back. This repository shows models that use the key and never take that bait, explains why, and builds a trap that they do take.**
@@ -123,4 +124,4 @@ Versions, model revisions and seeds are pinned. `pip install --require-hashes -r
 
 ## Cite
 
-See [CITATION.cff](CITATION.cff). Code under [Apache-2.0](LICENSE). The list of birth years comes from Wikidata (CC0).
+See [CITATION.cff](CITATION.cff). The archive on Zenodo, [10.5281/zenodo.25087260](https://doi.org/10.5281/zenodo.25087260), stands for every release and resolves to the latest; each release also has a DOI of its own. Code under [Apache-2.0](LICENSE). The list of birth years comes from Wikidata (CC0).
