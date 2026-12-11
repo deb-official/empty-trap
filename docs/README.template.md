@@ -83,7 +83,7 @@ Every statement was written down before the runs that judge it, with its pass ma
 | `python scripts/report.py` | a laptop, seconds | every number, table and figure on this page |
 | `RUNS=protocol/runs.tsv sbatch slurm/runs.sbatch` | one H200, about GPU_HOURS hours | the raw audits |
 
-Versions, model revisions and seeds are pinned. `pip install --require-hashes -r requirements.lock.txt` gives the exact environment, and `python scripts/check_models.py check <folder>` checks local copies of the models against the pinned revisions, file by file.
+Versions, model revisions and seeds are pinned. `pip install --require-hashes -r requirements.lock.txt` installs the versions that the runs used of every package that turns a prompt into numbers, with torch's CPU build, and `python scripts/check_models.py check <folder>` checks local copies of the models against the pinned revisions, file by file.
 
 ## Limits
 

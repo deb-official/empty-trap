@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Regenerates the three hash-pinned requirement files that CI installs (needs uv: pip install uv==0.13.13):
 #
-#   requirements.lock.txt   what the package runs on: torch's CPU build from the PyTorch index, transformers and numpy, in the versions that
-#                           every run in results/ used
+#   requirements.lock.txt   what the package runs on: torch's CPU build from the PyTorch index, and every package that turns a prompt into
+#                           numbers (transformers, tokenizers, numpy, safetensors, jinja2, regex) in the versions that every run in results/ used
 #   requirements.test.txt   pytest and coverage, resolved against the file above
 #   requirements.dev.txt    the checkers that pre-commit runs, resolved against both. actionlint is a single binary outside these files:
 #                           CI downloads its release and checks the sha256 (.github/workflows/ci.yml)
@@ -35,7 +35,8 @@ compile() { # <input> <output> <what it is> [constraint files...]
 }
 pins() { sed -nE 's/^([A-Za-z0-9][A-Za-z0-9._-]*==[^ ]+).*/\1/p' "$1"; }
 
-printf '%s\n' 'torch==2.11.0+cpu' 'transformers==5.16.1' 'numpy==2.4.6' 'setuptools>=78.1' > "$tmp/run.in"
+printf '%s\n' 'torch==2.11.0+cpu' 'transformers==5.16.1' 'tokenizers==0.23.1' 'numpy==2.4.6' 'safetensors==0.8.0' 'jinja2==3.1.6' \
+  'markupsafe==3.0.3' 'regex==2026.7.19' 'huggingface-hub==1.29.0' 'setuptools>=78.1' > "$tmp/run.in"
 compile "$tmp/run.in" requirements.lock.txt "What the package runs on, with torch's CPU build."
 pins requirements.lock.txt > "$tmp/run.txt"
 printf '%s\n' 'pytest==9.2.0' 'pytest-cov==7.1.0' > "$tmp/test.in"
