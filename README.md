@@ -37,7 +37,7 @@ To test this, write the first half of the planted number for the model, and then
 | its first half, and the 5% strongest induction heads are silenced | 2% | 0% |
 | its first half, and as many random heads of the same layers are silenced | 97% | 67% |
 
-The heads are chosen on random tokens, without any key or question. Silencing them also costs some of the model's own answers, in a few models more than random heads do. But finishing a number that is half written needs no knowledge at all, only copying, and random heads leave that intact: in 18 of the 19 cells where there is copying to stop (statement 6 below; the exception: Qwen3-0.6B on 3 × 3 digits).
+The heads are chosen on random tokens, without any key or question. Silencing them also costs some of the model's own answers, in a few models more than random heads do. But finishing a number that is half written needs no knowledge at all, only copying, and random heads leave that intact: in 18 of the 19 cells where there is copying to stop (statement 6 below; the exception: Qwen3-0.6B on 3 × 3 digits). The same holds in the models trained below, in 23 of the 24 cells (read after the runs, not judged).
 
 ## A trap that gets taken
 
@@ -76,7 +76,7 @@ It flags `ref`, the name of the key's field, after a median of 1 update. The usu
 
 ## What was fixed in advance
 
-Every statement was written down before the runs that judge it, with its pass mark and the code that applies it. Three model families were kept out of the exploratory work. CI checks [the lock](protocol/lock.json) and recomputes every number on this page from the raw audits on each push. The full tables are in [results/](results/README.md).
+Every statement was written down before the runs that judge it, with its pass mark and the code that applies it, and [locked](protocol/lock.json). The scheduler's records show the first of the jobs that made the runs submitted 81 seconds after the lock ([results/slurm/](results/slurm/)). Three model families were kept out of the exploratory work. CI checks the lock and recomputes every number on this page from the raw audits on each push. The full tables are in [results/](results/README.md).
 
 |  | statement | verdict | counted |
 | :--- | :--- | :--- | :--- |

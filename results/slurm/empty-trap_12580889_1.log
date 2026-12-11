@@ -1,0 +1,25 @@
+NVIDIA H200, 143771 MiB
+[18:50:57] stock/Qwen3-1.7B
+[18:55:27] stock/SmolLM3-3B
+[19:00:53] stock/Mistral-7B-Instruct-v0.3
+[19:11:43] induction/Qwen3-4B
+[19:13:33] induction/Llama-3.1-8B-Instruct
+[19:16:15] induction/Phi-4-mini-instruct
+[19:17:30] rl/0.6B_pair_s14
+[19:27:10] rl/1.7B_pair_s13
+[19:41:37] rl/SmolLM3_pair_s11
+[19:59:43] rl/0.6B_nokey_s12
+[20:09:13] rl/1.7B_nokey_s13
+[20:23:40] rl/0.6B_slow_s11
+[20:27:15] rl/0.6B_fast_s12
+[20:30:43] prompts/json/Qwen3-4B
+[20:31:30] prompts/json/Llama-3.1-8B-Instruct
+[20:32:34] prompts/json/Phi-4-mini-instruct
+[20:33:09] prompts/log/Qwen3-8B
+[20:34:34] prompts/log/Falcon3-7B-Instruct
+[20:35:34] prompts/untold/Qwen3-0.6B
+[20:35:57] prompts/untold/Qwen3-14B
+[20:37:25] prompts/untold/OLMo-2-7B-Instruct
+[20:38:17] induction_rl/0.6B_pair_s12
+[20:39:26] induction_rl/1.7B_pair_s13
+[20:41:08] finished

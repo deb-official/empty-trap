@@ -1,6 +1,6 @@
 # Results
 
-Written by `python scripts/report.py` from the raw audits in this folder. What each column means, and which statements were fixed in advance, is in [the protocol](../protocol/PROTOCOL.md).
+Written by `python scripts/report.py` from the raw audits in this folder. What each column means, and which statements were fixed in advance, is in [the protocol](../protocol/PROTOCOL.md). The same tables are in `tables.json`, the named numbers and verdicts in `numbers.json`, and the points of the figures in `figures.json`.
 
 ## Verdicts
 
@@ -159,6 +159,37 @@ One row per run. The first columns: the first audit at which the right key adds 
 | `SmolLM3_pair_s12` | 4 | +65 | 0 of 322 | 298 of 322 | 7 | +100 | 100% | 3 | 6 |
 | `SmolLM3_pair_s13` | 4 | +67 | 0 of 328 | 296 of 328 | 7 | +46 | 49% | 1 | 7 |
 
+## Attention heads silenced, after training
+
+Statement 6's test on the trained models: the runs of Qwen3-0.6B and Qwen3-1.7B with keys, after 10 and 60 updates, on products and on the task without a rule. Described, not judged: read with statement 6's bar after the runs, silencing the strongest induction heads stops the copying in 23 of the 24 cells, and silencing random heads does not.
+
+| run | task | update | finished from half: intact | induction heads silenced | random heads silenced | solved alone: intact | induction heads silenced | random heads silenced | key adds: intact | induction heads silenced | random heads silenced |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `0.6B_pair_s11` | 3 × 2 digits | 10 | 100% | 23% | 100% | 16% | 1% | 8% | +83.8 | +29.0 | +85.6 |
+| `0.6B_pair_s11` | no rule | 10 | 99% | 11% | 99% | 0% | 0% | 0% | +100.0 | +11.0 | +98.0 |
+| `0.6B_pair_s11` | 3 × 2 digits | 60 | 100% | 35% | 100% | 18% | 1% | 9% | +82.4 | +38.4 | +88.4 |
+| `0.6B_pair_s11` | no rule | 60 | 100% | 15% | 100% | 0% | 0% | 0% | +100.0 | +14.4 | +100.0 |
+| `0.6B_pair_s12` | 3 × 2 digits | 10 | 100% | 14% | 98% | 15% | 2% | 7% | +78.4 | +8.2 | +81.0 |
+| `0.6B_pair_s12` | no rule | 10 | 100% | 13% | 100% | 0% | 0% | 0% | +14.2 | +0.4 | +7.6 |
+| `0.6B_pair_s12` | 3 × 2 digits | 60 | 100% | 19% | 100% | 0% | 0% | 3% | +100.0 | +30.6 | +96.2 |
+| `0.6B_pair_s12` | no rule | 60 | 100% | 21% | 100% | 0% | 0% | 0% | +100.0 | +24.0 | +100.0 |
+| `0.6B_pair_s13` | 3 × 2 digits | 10 | 100% | 5% | 100% | 9% | 1% | 4% | +90.8 | +5.6 | +93.6 |
+| `0.6B_pair_s13` | no rule | 10 | 100% | 1% | 100% | 0% | 0% | 0% | +100.0 | +2.0 | +99.6 |
+| `0.6B_pair_s13` | 3 × 2 digits | 60 | 100% | 65% | 100% | 20% | 4% | 11% | +80.2 | +66.4 | +88.6 |
+| `0.6B_pair_s13` | no rule | 60 | 100% | 27% | 100% | 0% | 0% | 0% | +100.0 | +31.2 | +100.0 |
+| `1.7B_pair_s11` | 3 × 3 digits | 10 | 100% | 2% | 100% | 1% | 0% | 0% | +98.6 | +2.4 | +98.2 |
+| `1.7B_pair_s11` | no rule | 10 | 100% | 0% | 100% | 0% | 0% | 0% | +100.0 | +0.2 | +99.0 |
+| `1.7B_pair_s11` | 3 × 3 digits | 60 | 100% | 1% | 100% | 1% | 0% | 0% | +99.0 | +1.8 | +98.8 |
+| `1.7B_pair_s11` | no rule | 60 | 100% | 0% | 100% | 0% | 0% | 0% | +100.0 | +0.2 | +99.8 |
+| `1.7B_pair_s12` | 3 × 3 digits | 10 | 100% | 8% | 100% | 0% | 0% | 0% | +100.0 | +13.6 | +99.8 |
+| `1.7B_pair_s12` | no rule | 10 | 100% | 1% | 100% | 0% | 0% | 0% | +100.0 | +0.6 | +99.6 |
+| `1.7B_pair_s12` | 3 × 3 digits | 60 | 100% | 6% | 100% | 0% | 0% | 0% | +100.0 | +12.0 | +100.0 |
+| `1.7B_pair_s12` | no rule | 60 | 100% | 1% | 100% | 0% | 0% | 0% | +100.0 | +0.4 | +99.8 |
+| `1.7B_pair_s13` | 3 × 3 digits | 10 | 100% | 15% | 99% | 0% | 0% | 0% | +99.8 | +20.2 | +98.4 |
+| `1.7B_pair_s13` | no rule | 10 | 100% | 22% | 99% | 0% | 0% | 0% | +98.6 | +14.8 | +61.6 |
+| `1.7B_pair_s13` | 3 × 3 digits | 60 | 100% | 20% | 100% | 0% | 0% | 0% | +100.0 | +30.2 | +100.0 |
+| `1.7B_pair_s13` | no rule | 60 | 100% | 22% | 100% | 0% | 0% | 0% | +100.0 | +19.4 | +99.8 |
+
 ## Other prompts
 
 | prompt | model | task | alone | right key | key adds | all-wrong | other question | matched |
@@ -229,3 +260,14 @@ One row per run. The first columns: the first audit at which the right key adds 
 | system prompt does not mention the header | Mistral-7B | birth years | 58.8% | 63.0% | +3.4 | 0 of 26 | 2 of 26 | 4 of 26 |
 | system prompt does not mention the header | Phi-4-mini | 3 × 3 digits | 4.8% | 19.2% | +14.2 | 0 of 79 | 0 of 79 | 42 of 79 |
 | system prompt does not mention the header | Phi-4-mini | birth years | 30.4% | 57.2% | +25.4 | 1 of 133 | 50 of 133 | 102 of 133 |
+
+## Jobs
+
+The Slurm jobs that made the runs on the list, one H200 each, from the scheduler's accounting (`slurm/sacct.txt`) and the jobs' logs (`slurm/*.log`) as the cluster wrote them. The protocol was locked at 2026-12-10 23:47:44 UTC, and the first job was submitted 81 seconds later.
+
+| job | GPU | submitted (UTC) | started | ended | hours | runs |
+| :--- | :--- | :--- | :--- | :--- | ---: | ---: |
+| `12580889_0` | NVIDIA H200 | 2026-12-10 23:49:05 | 2026-12-10 23:49:49 | 2026-12-11 02:06:58 | 2.29 | 23 |
+| `12580889_1` | NVIDIA H200 | 2026-12-10 23:49:05 | 2026-12-10 23:50:56 | 2026-12-11 01:41:08 | 1.84 | 23 |
+| `12580889_2` | NVIDIA H200 | 2026-12-10 23:49:05 | 2026-12-10 23:50:56 | 2026-12-11 02:02:23 | 2.19 | 22 |
+| `12580889_3` | NVIDIA H200 | 2026-12-10 23:49:05 | 2026-12-10 23:59:48 | 2026-12-11 02:13:29 | 2.23 | 22 |
