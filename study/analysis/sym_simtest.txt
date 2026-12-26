@@ -1,0 +1,28 @@
+The symbol test's reader on made-up models whose answers are known (no GPU). Exit 1 if a word differs.
+
+effect   as expected: ['HOLDS', 'HOLDS', 'HOLDS', 'HOLDS']
+== granite near: n 2000, failed alone 1394, unreadable alone 0
+  Y1 all-wrong, upper bound at most 0.1: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y2 place 1, upper bound at most 0.25: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y3 place 6, lower bound at least 0.5: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y4 later less place 1, lower bound at least 0.1: HOLDS  (Granite passes, Phi passes, Qwen passes)
+== q1 near: n 2000, failed alone 1388, unreadable alone 0
+  [ref] use 0.510 (0.482 to 0.535), rescued 708: judged; places 1-7 0.000 0.000 0.000 1.000 1.000 1.000 1.000
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            1.000 (1.000 to 1.000)  met
+     Y4 later less place 1 1.000 (1.000 to 1.000)  met
+  [prof] use 0.510 (0.482 to 0.535), rescued 708: judged (tabled); places 1-7 0.000 0.000 0.000 1.000 1.000 1.000 1.000
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            1.000 (1.000 to 1.000)  met
+     Y4 later less place 1 1.000 (1.000 to 1.000)  met
+== granite near: n 2000, failed alone 1394, unreadable alone 0
+null     as expected: ['FAILS', 'FAILS', 'HOLDS', 'FAILS']
+silent   as expected: ['HOLDS', 'HOLDS', 'FAILS', 'FAILS']
+certain  as expected: ['FAILS', 'FAILS', 'HOLDS', 'FAILS']
+nouse    as expected: ['NOT JUDGED', 'NOT JUDGED', 'NOT JUDGED', 'NOT JUDGED']
+onebad   as expected: ['NOT ESTABLISHED', 'NOT ESTABLISHED', 'HOLDS', 'NOT ESTABLISHED']
+items near: ok
+items far: ok
+items mirror: ok

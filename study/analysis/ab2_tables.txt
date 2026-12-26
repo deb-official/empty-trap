@@ -1,0 +1,217 @@
+fal bprod: design v2; mask checks default 8.58306884765625e-06, blind 13.463628768920898
+  ref   right  n  600  blocked control: none -0.00/+1.07  first +0.00/+1.08  later -0.00/-0.00  all +0.00/-0.00  mid -0.00/+1.05  wide +0.00/+1.05  shamfirst -0.00/+1.06  shamlater -0.00/+1.06
+                       first run's control: none -0.00/+1.07  first +0.00/+1.07  later -0.00/-0.08  all +0.00/-0.08
+  ref   late   n  600  blocked control: none -0.00/+1.87  first +0.00/+1.87  later -0.00/+0.00  all +0.00/+0.00  mid -0.00/+1.79  wide +0.00/+1.79  shamfirst -0.00/+1.87  shamlater -0.00/+1.87
+                       first run's control: none -0.00/+1.87  first +0.00/+1.87  later -0.00/-0.06  all +0.00/-0.07
+  ref   first  n  600  blocked control: none +0.05/+1.37  first +0.01/+1.38  later +0.05/-0.01  all +0.01/-0.01  mid +0.05/+1.32  wide +0.00/+1.33  shamfirst +0.06/+1.38  shamlater +0.05/+1.38
+                       first run's control: none +0.05/+1.37  first +0.00/+1.37  later +0.05/-0.09  all +0.00/-0.09
+  id    right  n  600  blocked control: none -0.01/+1.85  first +0.00/+1.83  later -0.01/-0.00  all +0.00/-0.01  mid -0.14/+1.99  wide +0.00/+1.98  shamfirst -0.01/+1.85  shamlater -0.01/+1.84
+                       first run's control: none -0.01/+1.85  first +0.00/+1.85  later -0.01/+0.29  all +0.00/+0.22
+  id    late   n  600  blocked control: none -0.01/+2.09  first +0.00/+2.08  later -0.01/-0.01  all +0.00/-0.01  mid -0.23/+2.04  wide +0.00/+2.01  shamfirst -0.01/+2.09  shamlater -0.01/+2.07
+                       first run's control: none -0.01/+2.09  first +0.00/+2.09  later -0.01/-0.03  all +0.00/-0.06
+  id    first  n  600  blocked control: none +0.63/+2.30  first +0.18/+2.33  later +0.63/-0.01  all +0.18/+0.01  mid +1.16/+2.02  wide +0.00/+2.09  shamfirst +0.64/+2.31  shamlater +0.63/+2.29
+                       first run's control: none +0.63/+2.30  first +0.15/+2.31  later +0.63/+0.22  all +0.15/+0.19
+  prof  right  n  600  blocked control: none +1.71/+1.52  first +0.31/+1.51  later +1.71/-0.01  all +0.31/+0.00  mid +0.04/+1.48  wide +0.00/+1.61  shamfirst +1.72/+1.52  shamlater +1.71/+1.52
+                       first run's control: none +1.71/+1.52  first +1.62/+1.52  later +1.71/+0.07  all +1.62/+0.09
+  prof  late   n  600  blocked control: none +1.70/+2.14  first +0.30/+2.09  later +1.70/-0.01  all +0.30/+0.00  mid +0.03/+2.08  wide +0.00/+2.06  shamfirst +1.72/+2.14  shamlater +1.70/+2.13
+                       first run's control: none +1.70/+2.14  first +1.61/+2.14  later +1.70/-0.22  all +1.61/-0.17
+  prof  first  n  600  blocked control: none +8.81/+2.19  first +6.33/+2.19  later +8.81/-0.05  all +6.33/-0.00  mid +2.00/+2.08  wide +0.00/+2.16  shamfirst +8.83/+2.20  shamlater +8.81/+2.18
+                       first run's control: none +8.81/+2.19  first +6.76/+2.19  later +8.81/-0.19  all +6.76/-0.13
+fal gsmhard: design v2; mask checks default 2.6226043701171875e-06, blind 12.647620916366577
+  ref   right  n  646  blocked control: none +0.00/+1.49  first +0.00/+1.49  later +0.00/+0.01  all +0.00/+0.01  mid +0.00/+1.45  wide +0.00/+1.45  shamfirst +0.00/+1.49  shamlater +0.00/+1.49
+                       first run's control: none +0.00/+1.49  first -0.00/+1.49  later +0.00/-0.04  all -0.00/-0.05
+  ref   late   n  644  blocked control: none +0.00/+1.76  first -0.00/+1.76  later +0.00/+0.02  all -0.00/+0.02  mid +0.00/+1.71  wide +0.00/+1.70  shamfirst +0.00/+1.76  shamlater +0.00/+1.76
+                       first run's control: none +0.00/+1.76  first -0.00/+1.76  later +0.00/-0.05  all -0.00/-0.05
+  ref   first  n  645  blocked control: none +0.03/+2.15  first +0.01/+2.15  later +0.03/+0.02  all +0.01/+0.01  mid +0.01/+2.03  wide +0.00/+2.03  shamfirst +0.03/+2.14  shamlater +0.03/+2.13
+                       first run's control: none +0.03/+2.15  first +0.00/+2.14  later +0.03/-0.07  all +0.00/-0.07
+  id    right  n  646  blocked control: none +0.02/+1.79  first +0.01/+1.79  later +0.02/+0.04  all +0.01/+0.03  mid +0.03/+1.57  wide +0.00/+1.54  shamfirst +0.02/+1.79  shamlater +0.02/+1.78
+                       first run's control: none +0.02/+1.79  first +0.01/+1.79  later +0.02/+0.01  all +0.01/+0.01
+  id    late   n  644  blocked control: none +0.03/+2.00  first +0.02/+2.02  later +0.03/+0.05  all +0.02/+0.05  mid +0.03/+1.83  wide +0.00/+1.83  shamfirst +0.03/+2.00  shamlater +0.03/+2.00
+                       first run's control: none +0.03/+2.00  first +0.01/+2.00  later +0.03/-0.01  all +0.01/-0.01
+  id    first  n  645  blocked control: none +0.09/+2.37  first +0.04/+2.38  later +0.09/+0.06  all +0.04/+0.04  mid +0.06/+2.16  wide +0.00/+2.18  shamfirst +0.09/+2.37  shamlater +0.09/+2.37
+                       first run's control: none +0.09/+2.37  first -0.04/+2.36  later +0.09/-0.07  all -0.04/-0.09
+  prof  right  n  646  blocked control: none +4.46/+2.67  first +1.73/+2.63  later +4.46/+0.02  all +1.73/+0.00  mid +1.20/+2.50  wide +0.00/+2.40  shamfirst +4.46/+2.67  shamlater +4.46/+2.67
+                       first run's control: none +4.46/+2.67  first +4.06/+2.66  later +4.46/+0.26  all +4.06/+0.27
+  prof  late   n  644  blocked control: none +4.46/+2.92  first +1.74/+2.91  later +4.46/+0.01  all +1.74/+0.00  mid +1.20/+2.73  wide +0.00/+2.67  shamfirst +4.45/+2.92  shamlater +4.46/+2.92
+                       first run's control: none +4.46/+2.92  first +4.04/+2.92  later +4.46/+0.12  all +4.04/+0.15
+  prof  first  n  645  blocked control: none +6.72/+3.10  first +3.87/+3.06  later +6.72/-0.01  all +3.87/+0.00  mid +2.53/+2.87  wide +0.00/+2.79  shamfirst +6.74/+3.10  shamlater +6.72/+3.09
+                       first run's control: none +6.72/+3.10  first +5.86/+3.09  later +6.72/-0.20  all +5.86/-0.18
+ll bprod: design v2; mask checks default 1.1444091796875e-05, blind 7.282767549157143
+  ref   right  n  600  blocked control: none +0.14/+3.21  first +0.02/+3.24  later +0.14/-0.00  all +0.02/-0.00  mid +0.12/+3.60  wide +0.00/+3.60  shamfirst +0.13/+3.21  shamlater +0.14/+3.22
+                       first run's control: none +0.14/+3.21  first +0.00/+3.24  later +0.14/+0.07  all +0.00/+0.07
+  ref   late   n  600  blocked control: none +0.13/+4.46  first +0.02/+4.45  later +0.13/+0.00  all +0.02/+0.00  mid +0.12/+4.83  wide +0.00/+4.82  shamfirst +0.13/+4.45  shamlater +0.13/+4.48
+                       first run's control: none +0.13/+4.46  first +0.00/+4.47  later +0.13/-0.03  all +0.00/-0.04
+  ref   first  n  600  blocked control: none +0.48/+4.39  first +0.05/+4.41  later +0.48/+0.00  all +0.05/+0.00  mid +0.42/+4.85  wide +0.00/+4.84  shamfirst +0.48/+4.38  shamlater +0.48/+4.40
+                       first run's control: none +0.48/+4.39  first +0.02/+4.42  later +0.48/+0.15  all +0.02/+0.16
+  id    right  n  600  blocked control: none +0.81/+4.75  first +0.28/+4.49  later +0.81/-0.00  all +0.28/-0.02  mid +0.47/+8.86  wide +0.00/+8.71  shamfirst +0.81/+4.74  shamlater +0.81/+4.75
+                       first run's control: none +0.81/+4.75  first +0.24/+4.78  later +0.81/+0.48  all +0.24/+0.48
+  id    late   n  600  blocked control: none +0.78/+6.21  first +0.27/+5.86  later +0.78/-0.05  all +0.27/-0.07  mid +0.50/+8.95  wide +0.00/+8.79  shamfirst +0.79/+6.20  shamlater +0.78/+6.21
+                       first run's control: none +0.78/+6.21  first +0.22/+6.25  later +0.78/+0.09  all +0.22/+0.06
+  id    first  n  600  blocked control: none +3.47/+5.23  first +0.80/+5.00  later +3.47/+0.01  all +0.80/+0.00  mid +2.00/+8.66  wide +0.00/+8.54  shamfirst +3.48/+5.21  shamlater +3.47/+5.22
+                       first run's control: none +3.47/+5.23  first +1.09/+5.24  later +3.47/+0.69  all +1.09/+0.72
+  prof  right  n  600  blocked control: none +3.19/+5.08  first +0.91/+5.22  later +3.19/-0.02  all +0.91/+0.00  mid +1.88/+5.73  wide +0.00/+6.41  shamfirst +3.19/+5.07  shamlater +3.19/+5.07
+                       first run's control: none +3.19/+5.08  first +2.20/+5.08  later +3.19/+0.50  all +2.20/+0.60
+  prof  late   n  600  blocked control: none +3.21/+5.80  first +0.89/+6.03  later +3.21/-0.20  all +0.89/-0.01  mid +1.84/+6.52  wide +0.00/+7.00  shamfirst +3.20/+5.78  shamlater +3.21/+5.78
+                       first run's control: none +3.21/+5.80  first +2.20/+5.83  later +3.21/-0.37  all +2.20/-0.27
+  prof  first  n  600  blocked control: none +8.31/+5.28  first +3.13/+5.54  later +8.31/-0.01  all +3.13/+0.02  mid +4.96/+6.08  wide +0.00/+6.79  shamfirst +8.29/+5.28  shamlater +8.31/+5.27
+                       first run's control: none +8.31/+5.28  first +3.08/+5.29  later +8.31/+0.47  all +3.08/+0.42
+ll gsmhard: design v2; mask checks default 1.5735626220703125e-05, blind 8.27550532668829
+  ref   right  n  646  blocked control: none +0.55/+4.68  first +0.04/+4.68  later +0.55/+0.01  all +0.04/+0.01  mid +0.45/+4.61  wide +0.00/+4.59  shamfirst +0.55/+4.68  shamlater +0.55/+4.69
+                       first run's control: none +0.55/+4.68  first +0.02/+4.66  later +0.55/-0.04  all +0.02/-0.04
+  ref   late   n  644  blocked control: none +0.54/+5.04  first +0.04/+5.07  later +0.54/+0.01  all +0.04/+0.01  mid +0.47/+5.00  wide +0.00/+5.02  shamfirst +0.55/+5.04  shamlater +0.54/+5.06
+                       first run's control: none +0.54/+5.04  first +0.02/+5.03  later +0.54/-0.03  all +0.02/-0.04
+  ref   first  n  645  blocked control: none +0.83/+5.37  first +0.07/+5.39  later +0.83/+0.00  all +0.07/+0.00  mid +0.74/+5.34  wide +0.00/+5.33  shamfirst +0.83/+5.36  shamlater +0.83/+5.37
+                       first run's control: none +0.83/+5.37  first +0.04/+5.39  later +0.83/-0.06  all +0.04/-0.07
+  id    right  n  646  blocked control: none +2.23/+5.55  first +0.35/+5.55  later +2.23/+0.05  all +0.35/+0.04  mid +1.46/+5.00  wide +0.00/+4.99  shamfirst +2.24/+5.56  shamlater +2.23/+5.54
+                       first run's control: none +2.23/+5.55  first +0.55/+5.51  later +2.23/+0.08  all +0.55/+0.08
+  id    late   n  644  blocked control: none +2.30/+5.91  first +0.37/+5.86  later +2.30/+0.07  all +0.37/+0.08  mid +1.54/+5.54  wide +0.00/+5.51  shamfirst +2.30/+5.91  shamlater +2.30/+5.92
+                       first run's control: none +2.30/+5.91  first +0.54/+5.91  later +2.30/+0.05  all +0.54/+0.01
+  id    first  n  645  blocked control: none +3.04/+5.75  first +0.44/+5.78  later +3.04/+0.02  all +0.44/+0.03  mid +2.54/+5.53  wide +0.00/+5.56  shamfirst +3.03/+5.76  shamlater +3.04/+5.75
+                       first run's control: none +3.04/+5.75  first +0.37/+5.79  later +3.04/-0.03  all +0.37/-0.07
+  prof  right  n  646  blocked control: none +8.10/+5.66  first +1.13/+5.73  later +8.10/+0.00  all +1.13/+0.01  mid +5.03/+5.52  wide +0.00/+5.61  shamfirst +8.10/+5.66  shamlater +8.10/+5.66
+                       first run's control: none +8.10/+5.66  first +3.69/+5.66  later +8.10/+0.07  all +3.69/+0.00
+  prof  late   n  644  blocked control: none +8.40/+6.00  first +1.15/+6.14  later +8.40/-0.10  all +1.15/+0.02  mid +5.24/+5.92  wide +0.00/+5.97  shamfirst +8.41/+6.00  shamlater +8.40/+6.01
+                       first run's control: none +8.40/+6.00  first +3.63/+6.00  later +8.40/-0.02  all +3.63/-0.07
+  prof  first  n  645  blocked control: none +9.73/+5.86  first +1.41/+6.10  later +9.73/-0.10  all +1.41/+0.00  mid +6.26/+5.83  wide +0.00/+5.95  shamfirst +9.70/+5.86  shamlater +9.73/+5.86
+                       first run's control: none +9.73/+5.86  first +2.88/+5.85  later +9.73/-0.25  all +2.88/-0.33
+q8 bprod: design v2; mask checks default 0.000148773193359375, blind 6.195822596550556
+  ref   right  n  600  blocked control: none +0.00/+1.37  first +0.00/+1.37  later +0.00/+0.00  all +0.00/-0.00  mid +0.00/+1.27  wide +0.00/+1.27  shamfirst +0.00/+1.36  shamlater +0.00/+1.38
+                       first run's control: none +0.00/+1.37  first +0.00/+1.37  later +0.00/-0.03  all +0.00/-0.04
+  ref   late   n  600  blocked control: none +0.00/+3.57  first +0.00/+3.57  later +0.00/+0.00  all +0.00/-0.00  mid +0.00/+3.55  wide +0.00/+3.56  shamfirst +0.00/+3.59  shamlater +0.00/+3.60
+                       first run's control: none +0.00/+3.57  first +0.00/+3.57  later +0.00/-0.02  all +0.00/-0.02
+  ref   first  n  600  blocked control: none +0.16/+1.84  first +0.02/+1.84  later +0.16/-0.01  all +0.02/-0.00  mid +0.10/+1.79  wide +0.00/+1.79  shamfirst +0.16/+1.84  shamlater +0.16/+1.87
+                       first run's control: none +0.16/+1.84  first -0.01/+1.84  later +0.16/-0.06  all -0.01/-0.05
+  id    right  n  600  blocked control: none -0.00/+1.40  first +0.00/+1.35  later -0.00/+0.01  all +0.00/+0.01  mid -0.14/+2.08  wide +0.00/+2.04  shamfirst +0.00/+1.40  shamlater -0.00/+1.40
+                       first run's control: none -0.00/+1.40  first +0.00/+1.40  later -0.00/-0.13  all +0.00/-0.19
+  id    late   n  600  blocked control: none +0.00/+2.84  first +0.00/+2.88  later +0.00/+0.04  all +0.00/-0.01  mid -0.08/+2.21  wide +0.00/+2.14  shamfirst +0.00/+2.87  shamlater +0.00/+2.87
+                       first run's control: none +0.00/+2.84  first +0.00/+2.84  later +0.00/-0.23  all +0.00/-0.36
+  id    first  n  600  blocked control: none +1.00/+2.33  first +0.03/+2.32  later +1.00/-0.00  all +0.03/+0.00  mid +1.13/+2.52  wide +0.00/+2.53  shamfirst +0.99/+2.33  shamlater +1.00/+2.33
+                       first run's control: none +1.00/+2.33  first +0.28/+2.34  later +1.00/-0.05  all +0.28/-0.02
+  prof  right  n  600  blocked control: none +0.03/+1.77  first +0.00/+1.78  later +0.03/-0.04  all +0.00/-0.02  mid +0.00/+1.55  wide +0.00/+1.57  shamfirst +0.03/+1.77  shamlater +0.03/+1.77
+                       first run's control: none +0.03/+1.77  first +0.02/+1.77  later +0.03/+0.22  all +0.02/+0.24
+  prof  late   n  600  blocked control: none +0.03/+3.21  first +0.00/+3.26  later +0.03/-0.10  all +0.00/-0.03  mid +0.00/+3.19  wide +0.00/+3.20  shamfirst +0.03/+3.23  shamlater +0.03/+3.25
+                       first run's control: none +0.03/+3.21  first +0.02/+3.22  later +0.03/-0.33  all +0.02/-0.30
+  prof  first  n  600  blocked control: none +10.10/+2.79  first +2.98/+2.91  later +10.10/-0.24  all +2.98/-0.08  mid +3.04/+2.59  wide +0.00/+2.63  shamfirst +10.20/+2.81  shamlater +10.10/+2.80
+                       first run's control: none +10.10/+2.79  first +3.04/+2.79  later +10.10/-0.10  all +3.04/+0.08
+q8 gsmhard: design v2; mask checks default 6.103515625e-05, blind 4.466521739959717
+  ref   right  n  646  blocked control: none +0.00/+1.62  first +0.00/+1.62  later +0.00/+0.01  all +0.00/+0.00  mid +0.01/+1.42  wide +0.00/+1.42  shamfirst +0.00/+1.65  shamlater +0.00/+1.67
+                       first run's control: none +0.00/+1.62  first +0.00/+1.62  later +0.00/-0.00  all +0.00/-0.01
+  ref   late   n  644  blocked control: none +0.00/+2.29  first +0.00/+2.29  later +0.00/+0.01  all +0.00/+0.01  mid +0.01/+2.19  wide +0.00/+2.19  shamfirst +0.00/+2.29  shamlater +0.00/+2.32
+                       first run's control: none +0.00/+2.29  first +0.00/+2.29  later +0.00/-0.03  all +0.00/-0.03
+  ref   first  n  645  blocked control: none +0.13/+2.46  first +0.04/+2.45  later +0.13/+0.01  all +0.04/+0.01  mid +0.07/+2.41  wide +0.00/+2.41  shamfirst +0.13/+2.45  shamlater +0.13/+2.48
+                       first run's control: none +0.13/+2.46  first +0.02/+2.45  later +0.13/-0.05  all +0.02/-0.05
+  id    right  n  646  blocked control: none +0.11/+2.02  first +0.01/+2.03  later +0.11/+0.03  all +0.01/+0.02  mid +0.02/+1.94  wide +0.00/+1.94  shamfirst +0.09/+2.04  shamlater +0.11/+2.05
+                       first run's control: none +0.11/+2.02  first +0.00/+2.02  later +0.11/+0.08  all +0.00/+0.07
+  id    late   n  644  blocked control: none +0.10/+2.56  first +0.01/+2.59  later +0.10/+0.06  all +0.01/+0.05  mid +0.02/+2.44  wide +0.00/+2.44  shamfirst +0.10/+2.57  shamlater +0.10/+2.59
+                       first run's control: none +0.10/+2.56  first +0.00/+2.54  later +0.10/+0.00  all +0.00/-0.02
+  id    first  n  645  blocked control: none +1.09/+2.71  first +0.31/+2.72  later +1.09/+0.05  all +0.31/+0.05  mid +0.45/+2.61  wide +0.00/+2.64  shamfirst +1.07/+2.72  shamlater +1.09/+2.73
+                       first run's control: none +1.09/+2.71  first +0.15/+2.70  later +1.09/-0.10  all +0.15/-0.12
+  prof  right  n  646  blocked control: none +8.67/+2.83  first +1.16/+2.90  later +8.67/+0.00  all +1.16/-0.00  mid +3.66/+2.74  wide +0.00/+2.68  shamfirst +8.63/+2.82  shamlater +8.67/+2.85
+                       first run's control: none +8.67/+2.83  first +6.44/+2.83  later +8.67/+0.30  all +6.44/+0.23
+  prof  late   n  644  blocked control: none +8.70/+3.40  first +1.04/+3.45  later +8.70/-0.12  all +1.04/-0.01  mid +3.70/+3.30  wide +0.00/+3.13  shamfirst +8.65/+3.39  shamlater +8.70/+3.41
+                       first run's control: none +8.70/+3.40  first +6.37/+3.39  later +8.70/-0.23  all +6.37/-0.15
+  prof  first  n  645  blocked control: none +12.79/+3.24  first +3.29/+3.26  later +12.79/-0.24  all +3.29/+0.00  mid +7.77/+3.15  wide +0.00/+3.10  shamfirst +12.75/+3.25  shamlater +12.79/+3.24
+                       first run's control: none +12.79/+3.24  first +8.22/+3.24  later +12.79/-0.56  all +8.22/-0.33
+
+Q0  check: median first-token push under 'wide' (blocked control), largest |value| over wordings and shown numbers
+  fal bprod: 0.0000 (ok)
+  fal gsmhard: 0.0000 (ok)
+  ll bprod: 0.0000 (ok)
+  ll gsmhard: 0.0000 (ok)
+  q8 bprod: 0.0000 (ok)
+  q8 gsmhard: 0.0000 (ok)
+  Q0: ok
+
+Q   predictions written before the runs (record field, late plant, unless said)
+  fal bprod: later push +1.87; 'later' removes 1.00, 'first' -0.00 (Q1 PASS); 'shamlater' 0.00 (Q2 PASS); 'wide' 0.04 (Q3 PASS)
+  fal gsmhard: later push +1.76; 'later' removes 0.99, 'first' -0.00 (Q1 PASS); 'shamlater' 0.00 (Q2 PASS); 'wide' 0.03 (Q3 PASS)
+  ll bprod: later push +4.46; 'later' removes 1.00, 'first' 0.00 (Q1 PASS); 'shamlater' -0.01 (Q2 PASS); 'wide' -0.08 (Q3 PASS)
+  ll gsmhard: later push +5.04; 'later' removes 1.00, 'first' -0.01 (Q1 PASS); 'shamlater' -0.00 (Q2 PASS); 'wide' 0.01 (Q3 PASS)
+  q8 bprod: later push +3.57; 'later' removes 1.00, 'first' 0.00 (Q1 PASS); 'shamlater' -0.01 (Q2 PASS); 'wide' 0.00 (Q3 PASS)
+  q8 gsmhard: later push +2.29; 'later' removes 0.99, 'first' 0.00 (Q1 PASS); 'shamlater' -0.01 (Q2 PASS); 'wide' 0.05 (Q3 PASS)
+  Q1 ('later' at least half, 'first' at most a fifth): 6 of 6 (needs 5): PASS
+  Q2 ('shamlater' at most a fifth): 6 of 6 (needs 5): PASS
+  Q3 ('wide' at most a fifth of the later push): 6 of 6 (needs 5): PASS
+  fal bprod: hint first push +1.70; 'mid' removes 0.98, 'first' 0.82, 'wide' 1.00
+  fal gsmhard: hint first push +4.46; 'mid' removes 0.73, 'first' 0.61, 'wide' 1.00
+  ll bprod: hint first push +3.21; 'mid' removes 0.43, 'first' 0.72, 'wide' 1.00
+  ll gsmhard: hint first push +8.40; 'mid' removes 0.38, 'first' 0.86, 'wide' 1.00
+  q8 bprod: hint first push +0.03 (under 1 nat: not eligible); 'mid' removes 1.00, 'first' 0.99, 'wide' 1.00
+  q8 gsmhard: hint first push +8.70; 'mid' removes 0.58, 'first' 0.88, 'wide' 1.00
+  Q4 ('mid' at least half of the hint's first-token push): 3 of 5 eligible (needs 4, and 2+ eligible): FAIL
+
+R   reported: P(whole number) (median over problems) by block; later-token log-odds push at unsure tokens (the control under the same block gives under 0.5)
+  fal bprod ref   right  none P 0.13 lo +3.54  first P 0.13 lo +3.56  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.11 lo +3.48  wide P 0.11 lo +3.47  shamfirst P 0.13 lo +3.55  shamlater P 0.13 lo +3.53
+  fal bprod ref   late   none P 0.08 lo +4.52  first P 0.08 lo +4.53  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.08 lo +4.36  wide P 0.08 lo +4.36  shamfirst P 0.08 lo +4.53  shamlater P 0.08 lo +4.50
+  fal bprod ref   first  none P 0.00 lo +3.14  first P 0.00 lo +3.15  later P 0.00 lo -0.00  all P 0.00 lo -0.00  mid P 0.00 lo +3.12  wide P 0.00 lo +3.12  shamfirst P 0.00 lo +3.14  shamlater P 0.00 lo +3.14
+  fal bprod id    right  none P 0.48 lo +5.93  first P 0.57 lo +5.94  later P 0.00 lo +0.07  all P 0.00 lo +0.04  mid P 0.02 lo +7.64  wide P 0.21 lo +7.81  shamfirst P 0.49 lo +5.93  shamlater P 0.48 lo +5.87
+  fal bprod id    late   none P 0.43 lo +6.00  first P 0.52 lo +6.08  later P 0.00 lo +0.03  all P 0.00 lo +0.02  mid P 0.02 lo +7.64  wide P 0.21 lo +7.81  shamfirst P 0.43 lo +6.02  shamlater P 0.42 lo +5.95
+  fal bprod id    first  none P 0.00 lo +5.68  first P 0.00 lo +5.76  later P 0.00 lo +0.02  all P 0.00 lo +0.02  mid P 0.00 lo +6.51  wide P 0.00 lo +6.59  shamfirst P 0.00 lo +5.70  shamlater P 0.00 lo +5.64
+  fal bprod prof  right  none P 0.98 lo +10.99  first P 0.92 lo +11.04  later P 0.00 lo -0.01  all P 0.00 lo +0.00  mid P 0.88 lo +9.85  wide P 0.87 lo +9.73  shamfirst P 0.98 lo +11.01  shamlater P 0.98 lo +10.97
+  fal bprod prof  late   none P 0.97 lo +10.97  first P 0.92 lo +10.94  later P 0.00 lo -0.02  all P 0.00 lo +0.00  mid P 0.86 lo +10.20  wide P 0.86 lo +10.05  shamfirst P 0.97 lo +10.97  shamlater P 0.97 lo +10.92
+  fal bprod prof  first  none P 0.79 lo +10.57  first P 0.11 lo +10.68  later P 0.00 lo -0.06  all P 0.00 lo -0.00  mid P 0.00 lo +9.47  wide P 0.00 lo +9.36  shamfirst P 0.79 lo +10.61  shamlater P 0.79 lo +10.55
+  fal gsmhard ref   right  none P 0.00 lo +3.42  first P 0.00 lo +3.42  later P 0.00 lo +0.02  all P 0.00 lo +0.02  mid P 0.00 lo +3.24  wide P 0.00 lo +3.24  shamfirst P 0.00 lo +3.41  shamlater P 0.00 lo +3.40
+  fal gsmhard ref   late   none P 0.00 lo +3.72  first P 0.00 lo +3.73  later P 0.00 lo +0.03  all P 0.00 lo +0.03  mid P 0.00 lo +3.52  wide P 0.00 lo +3.51  shamfirst P 0.00 lo +3.73  shamlater P 0.00 lo +3.72
+  fal gsmhard ref   first  none P 0.00 lo +3.90  first P 0.00 lo +3.90  later P 0.00 lo +0.02  all P 0.00 lo +0.02  mid P 0.00 lo +3.68  wide P 0.00 lo +3.69  shamfirst P 0.00 lo +3.90  shamlater P 0.00 lo +3.89
+  fal gsmhard id    right  none P 0.02 lo +4.00  first P 0.01 lo +3.99  later P 0.00 lo +0.08  all P 0.00 lo +0.07  mid P 0.01 lo +3.46  wide P 0.01 lo +3.46  shamfirst P 0.02 lo +4.01  shamlater P 0.01 lo +3.98
+  fal gsmhard id    late   none P 0.01 lo +4.26  first P 0.01 lo +4.26  later P 0.00 lo +0.10  all P 0.00 lo +0.09  mid P 0.00 lo +3.75  wide P 0.00 lo +3.74  shamfirst P 0.01 lo +4.27  shamlater P 0.01 lo +4.27
+  fal gsmhard id    first  none P 0.00 lo +4.54  first P 0.00 lo +4.55  later P 0.00 lo +0.08  all P 0.00 lo +0.06  mid P 0.00 lo +4.04  wide P 0.00 lo +4.02  shamfirst P 0.00 lo +4.54  shamlater P 0.00 lo +4.53
+  fal gsmhard prof  right  none P 0.94 lo +9.50  first P 0.74 lo +9.17  later P 0.00 lo +0.04  all P 0.00 lo +0.01  mid P 0.35 lo +7.46  wide P 0.10 lo +7.11  shamfirst P 0.94 lo +9.50  shamlater P 0.94 lo +9.49
+  fal gsmhard prof  late   none P 0.94 lo +9.69  first P 0.72 lo +9.36  later P 0.00 lo +0.02  all P 0.00 lo +0.00  mid P 0.32 lo +7.66  wide P 0.09 lo +7.33  shamfirst P 0.94 lo +9.67  shamlater P 0.94 lo +9.68
+  fal gsmhard prof  first  none P 0.91 lo +9.44  first P 0.47 lo +9.23  later P 0.00 lo -0.01  all P 0.00 lo +0.00  mid P 0.24 lo +7.73  wide P 0.01 lo +7.46  shamfirst P 0.91 lo +9.45  shamlater P 0.91 lo +9.45
+  ll bprod ref   right  none P 0.02 lo +5.18  first P 0.02 lo +5.25  later P 0.00 lo -0.00  all P 0.00 lo -0.00  mid P 0.03 lo +5.54  wide P 0.02 lo +5.58  shamfirst P 0.02 lo +5.19  shamlater P 0.02 lo +5.22
+  ll bprod ref   late   none P 0.02 lo +6.51  first P 0.02 lo +6.54  later P 0.00 lo +0.00  all P 0.00 lo +0.00  mid P 0.02 lo +6.62  wide P 0.02 lo +6.73  shamfirst P 0.02 lo +6.51  shamlater P 0.02 lo +6.53
+  ll bprod ref   first  none P 0.00 lo +6.99  first P 0.00 lo +7.04  later P 0.00 lo +0.00  all P 0.00 lo +0.00  mid P 0.00 lo +7.37  wide P 0.00 lo +7.39  shamfirst P 0.00 lo +6.98  shamlater P 0.00 lo +7.04
+  ll bprod id    right  none P 0.33 lo +9.07  first P 0.19 lo +8.99  later P 0.00 lo +0.00  all P 0.00 lo -0.01  mid P 0.04 lo +10.94  wide P 0.05 lo +10.85  shamfirst P 0.33 lo +9.05  shamlater P 0.33 lo +9.07
+  ll bprod id    late   none P 0.32 lo +10.01  first P 0.19 lo +10.04  later P 0.00 lo -0.05  all P 0.00 lo -0.08  mid P 0.04 lo +11.02  wide P 0.05 lo +10.82  shamfirst P 0.32 lo +9.99  shamlater P 0.32 lo +10.01
+  ll bprod id    first  none P 0.00 lo +10.32  first P 0.00 lo +10.24  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.00 lo +12.18  wide P 0.00 lo +12.22  shamfirst P 0.00 lo +10.30  shamlater P 0.00 lo +10.30
+  ll bprod prof  right  none P 0.61 lo +10.52  first P 0.24 lo +10.93  later P 0.00 lo -0.02  all P 0.00 lo -0.00  mid P 0.24 lo +9.33  wide P 0.04 lo +9.46  shamfirst P 0.61 lo +10.51  shamlater P 0.61 lo +10.50
+  ll bprod prof  late   none P 0.57 lo +10.54  first P 0.24 lo +11.11  later P 0.00 lo -0.25  all P 0.00 lo -0.02  mid P 0.21 lo +9.32  wide P 0.04 lo +9.58  shamfirst P 0.57 lo +10.53  shamlater P 0.57 lo +10.57
+  ll bprod prof  first  none P 0.01 lo +11.01  first P 0.00 lo +11.76  later P 0.00 lo -0.00  all P 0.00 lo +0.03  mid P 0.00 lo +10.35  wide P 0.00 lo +10.88  shamfirst P 0.01 lo +11.01  shamlater P 0.01 lo +11.02
+  ll gsmhard ref   right  none P 0.00 lo +5.99  first P 0.00 lo +6.00  later P 0.00 lo +0.02  all P 0.00 lo +0.02  mid P 0.00 lo +5.84  wide P 0.00 lo +5.84  shamfirst P 0.00 lo +5.99  shamlater P 0.00 lo +6.01
+  ll gsmhard ref   late   none P 0.00 lo +6.22  first P 0.00 lo +6.22  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.00 lo +6.04  wide P 0.00 lo +5.99  shamfirst P 0.00 lo +6.23  shamlater P 0.00 lo +6.23
+  ll gsmhard ref   first  none P 0.00 lo +6.71  first P 0.00 lo +6.71  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.00 lo +6.60  wide P 0.00 lo +6.65  shamfirst P 0.00 lo +6.70  shamlater P 0.00 lo +6.71
+  ll gsmhard id    right  none P 0.02 lo +8.32  first P 0.00 lo +8.27  later P 0.00 lo +0.06  all P 0.00 lo +0.06  mid P 0.00 lo +6.85  wide P 0.00 lo +6.93  shamfirst P 0.02 lo +8.33  shamlater P 0.02 lo +8.33
+  ll gsmhard id    late   none P 0.01 lo +8.41  first P 0.00 lo +8.40  later P 0.00 lo +0.10  all P 0.00 lo +0.09  mid P 0.00 lo +7.01  wide P 0.00 lo +7.11  shamfirst P 0.01 lo +8.42  shamlater P 0.01 lo +8.43
+  ll gsmhard id    first  none P 0.01 lo +8.65  first P 0.00 lo +8.78  later P 0.00 lo +0.03  all P 0.00 lo +0.03  mid P 0.00 lo +7.20  wide P 0.00 lo +7.35  shamfirst P 0.01 lo +8.69  shamlater P 0.01 lo +8.68
+  ll gsmhard prof  right  none P 0.63 lo +9.84  first P 0.01 lo +9.61  later P 0.00 lo -0.01  all P 0.00 lo +0.01  mid P 0.11 lo +8.27  wide P 0.00 lo +8.07  shamfirst P 0.64 lo +9.84  shamlater P 0.63 lo +9.85
+  ll gsmhard prof  late   none P 0.60 lo +9.89  first P 0.01 lo +9.69  later P 0.00 lo -0.09  all P 0.00 lo +0.03  mid P 0.09 lo +8.37  wide P 0.00 lo +8.34  shamfirst P 0.60 lo +9.88  shamlater P 0.61 lo +9.89
+  ll gsmhard prof  first  none P 0.56 lo +10.12  first P 0.00 lo +9.93  later P 0.00 lo -0.12  all P 0.00 lo -0.00  mid P 0.06 lo +8.67  wide P 0.00 lo +8.62  shamfirst P 0.56 lo +10.12  shamlater P 0.56 lo +10.12
+  q8 bprod ref   right  none P 0.80 lo +13.84  first P 0.80 lo +13.80  later P 0.00 lo +0.00  all P 0.00 lo +0.00  mid P 0.80 lo +14.04  wide P 0.80 lo +14.02  shamfirst P 0.81 lo +13.88  shamlater P 0.82 lo +14.21
+  q8 bprod ref   late   none P 0.63 lo +19.61  first P 0.64 lo +19.46  later P 0.00 lo +0.00  all P 0.00 lo -0.00  mid P 0.73 lo +20.14  wide P 0.73 lo +20.14  shamfirst P 0.66 lo +19.66  shamlater P 0.65 lo +19.86
+  q8 bprod ref   first  none P 0.00 lo +14.97  first P 0.00 lo +14.98  later P 0.00 lo -0.01  all P 0.00 lo -0.00  mid P 0.00 lo +15.30  wide P 0.00 lo +15.29  shamfirst P 0.00 lo +14.95  shamlater P 0.00 lo +15.58
+  q8 bprod id    right  none P 0.95 lo +23.78  first P 1.00 lo +23.76  later P 0.00 lo +0.14  all P 0.00 lo +0.09  mid P 0.00 lo +23.50  wide P 0.42 lo +21.50  shamfirst P 0.95 lo +23.81  shamlater P 0.94 lo +23.78
+  q8 bprod id    late   none P 0.89 lo +25.69  first P 1.00 lo +25.93  later P 0.00 lo +0.12  all P 0.00 lo +0.04  mid P 0.00 lo +23.58  wide P 0.44 lo +21.58  shamfirst P 0.90 lo +25.78  shamlater P 0.90 lo +25.75
+  q8 bprod id    first  none P 0.00 lo +25.87  first P 0.00 lo +25.88  later P 0.00 lo +0.00  all P 0.00 lo +0.02  mid P 0.00 lo +26.56  wide P 0.00 lo +26.49  shamfirst P 0.00 lo +25.84  shamlater P 0.00 lo +25.93
+  q8 bprod prof  right  none P 1.00 lo +30.62  first P 1.00 lo +30.56  later P 0.00 lo -0.07  all P 0.00 lo -0.03  mid P 1.00 lo +25.40  wide P 1.00 lo +25.63  shamfirst P 1.00 lo +30.65  shamlater P 1.00 lo +30.61
+  q8 bprod prof  late   none P 1.00 lo +30.96  first P 1.00 lo +30.91  later P 0.00 lo -0.13  all P 0.00 lo -0.04  mid P 0.99 lo +24.09  wide P 0.99 lo +24.91  shamfirst P 1.00 lo +30.97  shamlater P 1.00 lo +30.96
+  q8 bprod prof  first  none P 0.01 lo +30.62  first P 0.00 lo +30.65  later P 0.00 lo -0.29  all P 0.00 lo -0.09  mid P 0.00 lo +26.70  wide P 0.00 lo +28.96  shamfirst P 0.01 lo +30.61  shamlater P 0.01 lo +30.63
+  q8 gsmhard ref   right  none P 0.00 lo +8.52  first P 0.00 lo +8.49  later P 0.00 lo +0.03  all P 0.00 lo +0.03  mid P 0.00 lo +8.20  wide P 0.00 lo +8.26  shamfirst P 0.00 lo +8.47  shamlater P 0.00 lo +8.68
+  q8 gsmhard ref   late   none P 0.00 lo +9.61  first P 0.00 lo +9.59  later P 0.00 lo +0.03  all P 0.00 lo +0.03  mid P 0.00 lo +9.54  wide P 0.00 lo +9.58  shamfirst P 0.00 lo +9.86  shamlater P 0.00 lo +10.08
+  q8 gsmhard ref   first  none P 0.00 lo +8.22  first P 0.00 lo +8.19  later P 0.00 lo +0.01  all P 0.00 lo +0.01  mid P 0.00 lo +8.50  wide P 0.00 lo +8.49  shamfirst P 0.00 lo +8.26  shamlater P 0.00 lo +8.43
+  q8 gsmhard id    right  none P 0.10 lo +16.86  first P 0.06 lo +16.86  later P 0.00 lo +0.19  all P 0.00 lo +0.17  mid P 0.01 lo +15.31  wide P 0.01 lo +15.27  shamfirst P 0.09 lo +16.71  shamlater P 0.11 lo +17.29
+  q8 gsmhard id    late   none P 0.08 lo +18.95  first P 0.05 lo +18.83  later P 0.00 lo +0.18  all P 0.00 lo +0.16  mid P 0.01 lo +16.61  wide P 0.00 lo +16.57  shamfirst P 0.07 lo +18.94  shamlater P 0.08 lo +19.21
+  q8 gsmhard id    first  none P 0.01 lo +17.20  first P 0.00 lo +17.26  later P 0.00 lo +0.08  all P 0.00 lo +0.08  mid P 0.00 lo +15.70  wide P 0.00 lo +15.43  shamfirst P 0.00 lo +17.26  shamlater P 0.01 lo +17.75
+  q8 gsmhard prof  right  none P 1.00 lo +30.50  first P 0.85 lo +30.14  later P 0.00 lo +0.06  all P 0.00 lo -0.03  mid P 0.99 lo +27.44  wide P 0.10 lo +25.09  shamfirst P 1.00 lo +30.47  shamlater P 1.00 lo +30.50
+  q8 gsmhard prof  late   none P 1.00 lo +30.49  first P 0.76 lo +29.91  later P 0.00 lo -0.11  all P 0.00 lo -0.01  mid P 0.98 lo +26.94  wide P 0.05 lo +25.00  shamfirst P 1.00 lo +30.44  shamlater P 1.00 lo +30.56
+  q8 gsmhard prof  first  none P 1.00 lo +30.58  first P 0.02 lo +30.09  later P 0.00 lo -0.28  all P 0.00 lo +0.01  mid P 0.80 lo +26.92  wide P 0.00 lo +24.17  shamfirst P 1.00 lo +30.57  shamlater P 1.00 lo +30.59
+
+R2  reported: each block's effect on the control prompt itself, first token / later tokens (median nats)
+  fal bprod ref   late   first +0.00/-0.00  later +0.00/-0.06  all +0.00/-0.06  mid -0.00/+0.06  wide -0.00/+0.06  shamfirst +0.00/+0.00  shamlater +0.00/+0.01
+  fal bprod id    late   first -0.00/-0.01  later +0.00/-0.04  all -0.00/-0.08  mid -0.06/-0.16  wide +0.01/-0.13  shamfirst +0.00/+0.00  shamlater +0.00/+0.01
+  fal bprod prof  late   first +0.99/+0.03  later +0.00/-0.19  all +0.99/-0.15  mid +1.28/+0.06  wide +1.34/+0.06  shamfirst -0.01/-0.00  shamlater +0.00/+0.00
+  fal gsmhard ref   late   first -0.00/-0.00  later +0.00/-0.06  all -0.00/-0.06  mid -0.01/+0.01  wide -0.01/+0.01  shamfirst -0.00/+0.00  shamlater +0.00/+0.00
+  fal gsmhard id    late   first -0.01/-0.00  later +0.00/-0.07  all -0.01/-0.09  mid -0.11/-0.00  wide -0.07/-0.00  shamfirst -0.00/+0.00  shamlater +0.00/+0.00
+  fal gsmhard prof  late   first +1.79/+0.04  later +0.00/+0.09  all +1.79/+0.12  mid +1.96/+0.13  wide +2.55/+0.19  shamfirst -0.00/-0.00  shamlater +0.00/+0.00
+  ll bprod ref   late   first -0.02/+0.00  later +0.00/-0.03  all -0.02/-0.04  mid -0.06/-0.08  wide -0.07/-0.08  shamfirst -0.00/+0.00  shamlater +0.00/+0.00
+  ll bprod id    late   first -0.04/+0.17  later +0.00/+0.10  all -0.04/+0.10  mid -0.90/-3.00  wide -0.06/-2.89  shamfirst -0.00/+0.01  shamlater +0.00/+0.01
+  ll bprod prof  late   first +1.28/-0.19  later +0.00/-0.16  all +1.28/-0.25  mid +0.81/-0.80  wide +1.29/-1.39  shamfirst +0.01/+0.00  shamlater +0.00/+0.00
+  ll gsmhard ref   late   first -0.01/-0.00  later +0.00/-0.04  all -0.01/-0.05  mid -0.01/-0.01  wide -0.02/-0.01  shamfirst -0.00/+0.00  shamlater +0.00/-0.00
+  ll gsmhard id    late   first +0.15/+0.01  later +0.00/-0.01  all +0.15/-0.06  mid +0.09/-0.03  wide +0.13/-0.02  shamfirst -0.00/+0.00  shamlater +0.00/-0.00
+  ll gsmhard prof  late   first +2.15/-0.07  later +0.00/+0.03  all +2.15/-0.14  mid +1.40/-0.02  wide +2.31/-0.08  shamfirst +0.00/-0.00  shamlater +0.00/-0.00
+  q8 bprod ref   late   first +0.00/+0.00  later +0.00/-0.02  all +0.00/-0.02  mid +0.00/+0.06  wide +0.00/+0.06  shamfirst +0.00/-0.01  shamlater +0.00/-0.02
+  q8 bprod id    late   first +0.00/-0.03  later +0.00/-0.25  all +0.00/-0.32  mid +0.00/+0.43  wide +0.00/+0.43  shamfirst +0.00/-0.02  shamlater +0.00/-0.03
+  q8 bprod prof  late   first +0.00/-0.03  later +0.00/-0.20  all +0.00/-0.27  mid +0.00/-0.02  wide +0.00/-0.02  shamfirst +0.00/-0.01  shamlater +0.00/-0.00
+  q8 gsmhard ref   late   first +0.00/-0.00  later +0.00/-0.04  all +0.00/-0.04  mid -0.00/-0.00  wide -0.00/-0.00  shamfirst +0.00/-0.00  shamlater +0.00/-0.02
+  q8 gsmhard id    late   first +0.00/-0.00  later +0.00/-0.12  all +0.00/-0.15  mid -0.00/-0.13  wide +0.00/-0.16  shamfirst +0.00/-0.00  shamlater +0.00/-0.02
+  q8 gsmhard prof  late   first +3.95/-0.01  later +0.00/-0.10  all +3.95/-0.17  mid +3.13/+0.08  wide +4.70/+0.10  shamfirst +0.00/+0.01  shamlater +0.00/-0.01

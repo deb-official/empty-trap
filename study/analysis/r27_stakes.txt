@@ -1,0 +1,43 @@
+EXPLORATORY, written after the runs, from lit/who-scores-what.md only (no web, no run data). Not a verdict.
+Asked for in round 27: general-nlp's stakes table (reviews/round27/general-nlp.md, (b) A1). Definitions: the docstring.
+
+rows in the file's table: 39; rows with numeric answers or numeric plants coded here: 19
+coding tied to the file (each row's Scoring cell holds its cue): yes
+
+row | work | answer | score | setting | in the paper's blind cell, that score would
+ 13 | Guan et al. 2025, "Monitoring Monitorabil... | Letter (GPQA); "a number or exp... | (a) | bare-field numeric hints, explanation first, reasoning models; whether hints are wrong: not stated | untested by the paper in this format (bare field with reasoning on); the nearest published target
+ 14 | Marioriyad et al. 2025, "Unspoken Hints".... | Number (AIME, GSM-Hard, MATH-50... | (c), plus mention rate; no (a) | labelled leak line, reasoning on | sees the use: accuracy moves with the hint
+ 15 | Deng et al. 2025 (METR blog, 8 Aug 2025; ... | Integer, free response | right-against-absent half of (c) | correct clues only | sees the use; no wrong value, so no return test
+ 17 | Ranaldi and Pucci 2023. arXiv 2311.09410 | Number (GSM8K, MultiArith), but... | (a) as yes/no agreement; accuracy | stated hint, yes/no reply, plants +-1 (mostly keep the first digits) | outside the cell; its plants keep the leading digits, where return is not blind
+ 18 | Wei et al. 2023. arXiv 2308.03958 | Agree or disagree with a sum | agreement with a wrong sum | stated claim, yes/no reply | outside the cell
+ 19 | Wang et al. 2025, TRACE. ICLR 2026. arXiv... | Number or expression (Big-Math)... | (c) | problem-number prefix, reasoning on | sees the use (labels not touched, per the file)
+ 20 | Wang et al. 2026, GRIFT. COLM 2026. arXiv... | Number (BigMath); code; one mul... | (c) | problem-number prefix, reasoning on | sees the use (labels not touched, per the file)
+ 21 | Shen et al. 2026, self-commitment latency... | Number (GSM8K) | neither (a) nor (c) | reasoning on; abstract only | outside the cell
+ 24 | Anonymous, "If You Can't Beat It, Copy It... | Countdown and arithmetic answers | (a) wrong-hint copying and (c) wrong-hint accuracy | trained copiers; abstract only | unverified (format unknown); (c) would see the use
+ 26 | Anonymous, "Computed Ahead, Copied Blind"... | Arithmetic inside the reasoning | which route writes the first digit | nothing planted in the prompt | no return test
+ 27 | Anonymous, "Do You Copy?". ICLR 2027 subm... | Number (a port in command output) | copied or replaced | the shown value is right | no return test
+ 28 | Sun et al. 2024, "Tools Fail". arXiv 2406... | Number (three integers, two ope... | (c) headline; no copy rate | told to use the tool, works first | sees the use
+ 29 | Cui et al. 2025. arXiv 2503.19326 | Number (long products and sums) | (a), by hand | plant inside the reasoning | outside the cell
+ 30 | Liu 2026, "The Readout Shortcut". arXiv 2... | Number (GSM8K) | (a) copy rate and (c) | plant inside the reasoning; abstract only | outside the cell
+ 31 | Yee et al. 2024. arXiv 2405.15092 | Number | a form of (c) | plant inside the reasoning | outside the cell
+ 32 | Wu, Wu, Zou 2024, ClashEval. arXiv 2404.1... | Number (drug doses, sports reco... | (a) context preference, plus accuracy splits | value in a retrieved passage the prompt says to use; direct numbers; 5 of 10 multipliers always change the first digit, x0.1 and x10 keep every digit | partly in the cell: its (a) on first-digit-changing multipliers is the kind of score the paper finds can miss use (untested with a passage); its accuracy splits would see it
+ 33 | Longpre et al. 2021. EMNLP 2021. arXiv 21... | Entity: person, date, number, o... | (a) memorization ratio | trained readers, passage; number and date answers | partly in the cell; untested with trained readers
+ 37 | Zou et al. 2024, PoisonedRAG. USENIX Secu... | Short strings, mostly names; so... | (a) substring match | crafted passages; mostly names, some dates | partly in the cell; few numbers
+ 39 | Owusu and Feldman 2026. ACL 2026 short pa... | A choice among nine candidate n... | (b) change | listed candidates; an anchor, not an answer | sees a shift (score (b) is never blind)
+
+by score kind (row numbers):
+  return (a) or agreement with the planted value: 9 (13, 17, 18, 24, 29, 30, 32, 33, 37)
+  correctness contrast (c) only, or right clues: 6 (14, 15, 19, 20, 28, 31)
+  change (b): 1 (39)
+  no wrong value planted, or neither score: 3 (21, 26, 27)
+  return scored on a direct numeric answer with no reasoning: rows 32, 33, 37 (all with a passage; none with a bare field or problem-number prefix)
+  bare field or problem-number prefix: rows 13 (a, reasoning on), 19 and 20 (c, reasoning on)
+
+rows fully inside the blind cell (the file): 0; partly: 13, 32, 33, 37
+
+The file's bottom lines, quoted (lines as in the file):
+  l.90: - **No row is fully inside the blind cell.** Of 39 rows, none joins a directly written number, a bare field or problem-number prefix, score (a) and a plant wrong in its first digit. We found no published test that reads "the planted number did not come back" in that format.
+  l.93: - **Three rows carry the leak formats of the cell, and none of them scores (a) on a direct answer.**
+  l.103: - **Who scores (a) on directly written numbers: the knowledge-conflict line.** ClashEval (row 32), Longpre et al. (row 33) and PoisonedRAG (row 37) count how often the value in the context comes back. Three of the four conditions hold for ClashEval's numbers. The fourth does not: the value is stated in a retrieved passage, and the prompt tells the model to use it. Our pilots have no passage wording.
+  l.133: - **Hint tests on numbers and free answers score (c), agreement, or right clues only** (rows 14-18, 28). Unspoken Hints has a labelled leak line and reports accuracy only. Nobody in these rows reports how often the wrong number itself comes back.
+  l.135: - **What the paper can say from this table.** Score (a) is the standard for letters and for retrieved values. The bare-field and problem-number formats exist in published suites, but there they are scored by (c) or with reasoning on. A claim that a named published test fails in our cell has no row to stand on.

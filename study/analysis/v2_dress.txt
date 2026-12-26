@@ -1,0 +1,60 @@
+Protocol v2, before the lock: the judged path end to end on made-up replies (no GPU, no model). Five fake models under the
+names, parts, presentations, scorer lists and engine records of lock/v2-lock.json and analysis/v2_manifest.json go through the
+runner, and the analysis reads them as a judged manifest with --lock. Scaled: 700 products (100 of them the calibration split) and
+the word pool's first 300 (100 in the split), 300 resamples; so the pools, the item files, the md5s and the resamples are the copy's own.
+
+the analysis read all five models; 1823 lines. Under another lock hash it stops: bprod/not_told/afm-4.5b: the runs' lock 'dddddddddddddddddddddddddddddddddddddddd' is not the manifest's 'eeee
+
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1a holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S1c not established (0 pass, 0 fail; 0 of 0)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S7 holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S2 holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S4a not established (0 pass, 0 fail; 0 of 0)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S4b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S6 holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S8w holds (4 pass, 0 fail; 4 of 4)
+    families: AFM fail, GLM fail, Granite fail, Marin fail -> S8p fails (0 pass, 4 fail; 0 of 4)
+  agreement, afm-4.5b: comparison (1) above -1 nat SD 0.021 (mean -0.001, 600); the whole number's error over both arms in the deciding cell SD 0.323 (mean -0.001, 500) against the test's noise 1.000 (gating S7): S7 may be judged
+  agreement, glm4-9b: comparison (1) above -1 nat SD 0.020 (mean +0.001, 600); the whole number's error over both arms in the deciding cell SD 0.306 (mean -0.002, 500) against the test's noise 1.000 (gating S7): S7 may be judged
+  agreement, granite-8b: comparison (1) above -1 nat SD 0.020 (mean +0.002, 600); the whole number's error over both arms in the deciding cell SD 0.291 (mean -0.036, 500) against the test's noise 1.000 (gating S7): S7 may be judge
+  agreement, marin-8b: comparison (1) above -1 nat SD 0.021 (mean +0.000, 600); the whole number's error over both arms in the deciding cell SD 0.306 (mean +0.002, 500) against the test's noise 1.000 (gating S7): S7 may be judged
+  agreement, phi4: comparison (1) above -1 nat SD 0.020 (mean +0.002, 600); the whole number's error over both arms in the deciding cell SD 0.300 (mean +0.012, 500) against the test's noise 1.000 (gating S7): S7 may be judged
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1a holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S1c not established (0 pass, 0 fail; 0 of 0)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1a holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S1c not established (0 pass, 0 fail; 0 of 0)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1a holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S1c not established (0 pass, 0 fail; 0 of 0)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1a holds (4 pass, 0 fail; 4 of 4)
+    families: AFM pass, GLM pass, Granite pass, Marin pass -> S1b holds (4 pass, 0 fail; 4 of 4)
+    families: AFM not judged, GLM not judged, Granite not judged, Marin not judged -> S1c not established (0 pass, 0 fail; 0 of 0)
+
+The sentence table:
+  the released numbers (A3, A4, P2a): the release (v0.1.0), judged there: a fixed text -> fixed: as written
+  P2b: R-V1, described in the release, not judged: a fixed text -> fixed: as written, 'described, not judged'
+  A5: S1a: holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with the judged first share and 'in 4 of 4 families'
+  A6, first half: S1b: holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with 'in 4 of 4 families' and the judged sizes
+  A6, second half: S1c: not established (in 0 of 0 never-run families; AFM not judged, GLM not judged, Granite not judged, Marin not judged) -> not established: marked exploratory
+  told not: claim 1 under 'told_not': not established (in 0 of 0 never-run families; AFM not judged, GLM not judged, Granite not judged, Marin not judged) -> not established: the sentence leaves; the gate row prints the split
+  the gate row: the gate's word under 'told_not' (step 4: 'field not used' a pass, 'used' a fail): fails ('field not used' in 0, 'used' in 4, of m 4 readable never-run families; AFM used, GLM used, Granite used, Marin used) -> fails: 'told not to use the line,
+  with or without: claim 1 under 'told_not' and 'released_not_told' together, counted by family: not established (in 0 of 0 never-run families; AFM not judged, GLM not judged, Granite not judged, Marin not judged) -> not established: the clause leaves
+  A7, first half: the hinge (9.1), a fixed text with its counts: a fixed text -> fixed: the sentence with the hinge's counts in place of 'often': AFM: afm-4.5b: 'its own answer started with the right digit on 412 of 600 failed problems, and 412 of its 412 resc
+  A7, second half: S7: holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass); the raw return in arm 'later' above arm 'early': AFM yes, GLM yes, Granite yes, Marin yes; S7's line 0.10 -> holds: as written, with 'in 4 of 4 families'
+  A8: claim 2 (S7): holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: the clause stands, with 'in 4 of 4 families'; S7's rescue split printed beside it
+  A9: S8w (word problems, professor hint): holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with 'in 4 of 4 families'; the parenthesis names 'first' and 'all', with no mirror (judged in no model)
+  products, professor hint, part of the use: S8p (products, professor hint): fails (in 0 of 4 never-run families; AFM fail, GLM fail, Granite fail, Marin fail) -> fails: the per-family table, marking which side each failure missed; the sentence leaves
+  A10: S9, the classification under the metadata and grader hints (products), judged: S9 fails; meta: AFM misses most, GLM misses most, Granite misses most, Marin misses most (4 classified, n 4); grader: AFM misses most, GLM misses most, Granite misses most, M
+  A11: the classification under 'answer' (word problems): lower bound of V1 of 'first' above 0.25 in every judged model: k 0, n 4 (AFM 0 of 1, GLM 0 of 1, Granite 0 of 1, Marin 0 of 1) -> k is 0, n at least 1: the clause leaves the abstract; the pilot stays in
+  P1b, first part: S1a in 'ref': holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with 'in 4 of 4 families'
+  P1b, second part: the classification under 'answer' (products), counted as A11's: k 0, n 4 (AFM 0 of 1, GLM 0 of 1, Granite 0 of 1, Marin 0 of 1) -> k is 0, n at least 1: the clause leaves
+  PN, first half: S1a under the problem number (products): holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with 'in 4 of 4 families'
+  PN, second half: S1b under the problem number (products): holds (in 4 of 4 never-run families; AFM pass, GLM pass, Granite pass, Marin pass) -> holds: as written, with 'in 4 of 4 families'
+  A12: claim 1 under 'not_told': not established (in 0 of 0 never-run families; AFM not judged, GLM not judged, Granite not judged, Marin not judged) -> not established: the procedure stated as a pilot lead, with 'it held in 0 of 0 never-run families' and the 
+  'pm1': tabled beside S1b: a fixed text -> fixed: exploratory, labelled; never quoted as judged
+  told it may: tabled under its arm (claim 1 not established): a fixed text -> fixed: reported; no verdict word quoted on page 1
+  the fourth share; the reasoning pilot; multiple-choice; facts in passages: tabled or pilot: a fixed text -> fixed: body only, labelled
+  'Line' in P1b means the record lines, 'ref' and 'answer'; the problem number decides rows PN on products (S1a and S1b; draft 6.5, E0), and is tabled on word problems

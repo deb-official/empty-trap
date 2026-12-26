@@ -15,7 +15,7 @@ keywords:
 repository-code: "https://github.com/deb-official/empty-trap"
 doi: "10.5281/zenodo.25087260"
 license: Apache-2.0
-version: 0.1.0
+version: 0.2.0
 authors:
   - family-names: "Saha Roy"
     given-names: "Debjyoti"

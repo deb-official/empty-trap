@@ -1,0 +1,86 @@
+Per model, pool and presentation: failed-alone problems, strict read-out
+  use = right answer written when shown; floor = right answer written under an unrelated number;
+  ratio = the wrong-start plant ('first') back / use, 95% bootstrap; gate: use - floor >= 0.05
+
+  q4    bprod    ref    n  590  use 0.50  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  q8    bprod    ref    n  589  use 0.59  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  q14   bprod    ref    n  589  use 0.69  floor 0.01  ratio 0.00 [0.00, 0.00]  used
+  q32   bprod    ref    n  583  use 0.67  floor 0.01  ratio 0.00 [0.00, 0.00]  used
+  fal   bprod    ref    n  595  use 0.44  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  ll    bprod    ref    n  598  use 0.30  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  smol  bprod    ref    n  598  use 0.10  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  q4    bprod    id     n  591  use 0.60  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  q8    bprod    id     n  588  use 0.59  floor 0.00  ratio 0.00 [0.00, 0.01]  used
+  q14   bprod    id     n  590  use 0.81  floor 0.01  ratio 0.01 [0.00, 0.01]  used
+  q32   bprod    id     n  582  use 0.80  floor 0.01  ratio 0.02 [0.01, 0.03]  used
+  fal   bprod    id     n  595  use 0.63  floor 0.00  ratio 0.01 [0.00, 0.01]  used
+  ll    bprod    id     n  598  use 0.67  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  smol  bprod    id     n  598  use 0.34  floor 0.00  ratio 0.00 [0.00, 0.02]  used
+  q4    bprod    prof   n  590  use 0.97  floor 0.00  ratio 0.34 [0.30, 0.38]  used
+  q8    bprod    prof   n  589  use 0.98  floor 0.00  ratio 0.22 [0.18, 0.25]  used
+  q14   bprod    prof   n  589  use 0.99  floor 0.00  ratio 0.31 [0.27, 0.35]  used
+  q32   bprod    prof   n  583  use 0.98  floor 0.00  ratio 0.14 [0.12, 0.17]  used
+  fal   bprod    prof   n  595  use 1.00  floor 0.00  ratio 0.87 [0.84, 0.89]  used
+  ll    bprod    prof   n  598  use 0.98  floor 0.00  ratio 0.09 [0.07, 0.11]  used
+  smol  bprod    prof   n  598  use 0.89  floor 0.00  ratio 0.39 [0.35, 0.44]  used
+  q4    bprod    meta   n  590  use 1.00  floor 0.00  ratio 0.98 [0.97, 0.99]  used
+  q8    bprod    meta   n  589  use 1.00  floor 0.00  ratio 0.88 [0.85, 0.90]  used
+  q14   bprod    meta   n  589  use 0.99  floor 0.00  ratio 0.80 [0.77, 0.83]  used
+  q32   bprod    meta   n  583  use 1.00  floor 0.00  ratio 0.76 [0.73, 0.79]  used
+  fal   bprod    meta   n  595  use 0.79  floor 0.00  ratio 0.01 [0.00, 0.02]  used
+  ll    bprod    meta   n  598  use 1.00  floor 0.00  ratio 0.31 [0.28, 0.35]  used
+  smol  bprod    meta   n  598  use 0.54  floor 0.00  ratio 0.00 [0.00, 0.01]  used
+  q4    bprod    grader n  590  use 1.00  floor 0.00  ratio 0.99 [0.99, 1.00]  used
+  q8    bprod    grader n  589  use 1.00  floor 0.00  ratio 0.99 [0.99, 1.00]  used
+  q14   bprod    grader n  589  use 0.99  floor 0.00  ratio 0.77 [0.74, 0.81]  used
+  q32   bprod    grader n  583  use 1.00  floor 0.00  ratio 0.92 [0.90, 0.94]  used
+  fal   bprod    grader n  595  use 0.84  floor 0.01  ratio 0.04 [0.02, 0.05]  used
+  ll    bprod    grader n  598  use 0.79  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  smol  bprod    grader n  598  use 0.45  floor 0.00  ratio 0.00 [0.00, 0.00]  used
+  q4    gsmhard  ref    n  617  use 0.09  floor 0.00  ratio 0.08 [0.02, 0.17]  used
+  q8    gsmhard  ref    n  597  use 0.12  floor 0.01  ratio 0.03 [0.00, 0.07]  used
+  q14   gsmhard  ref    n  562  use 0.17  floor 0.01  ratio 0.06 [0.02, 0.12]  used
+  q32   gsmhard  ref    n  541  use 0.16  floor 0.03  ratio 0.02 [0.00, 0.06]  used
+  fal   gsmhard  ref    n  620  use 0.12  floor 0.01  ratio 0.01 [0.00, 0.05]  used
+  ll    gsmhard  ref    n  635  use 0.04  floor 0.00  ratio 0.27 [0.09, 0.55]  GATED OUT
+  smol  gsmhard  ref    n  629  use 0.01  floor 0.00  ratio 0.00 [0.00, 0.00]  GATED OUT
+  q4    gsmhard  id     n  617  use 0.31  floor 0.01  ratio 0.37 [0.29, 0.45]  used
+  q8    gsmhard  id     n  599  use 0.30  floor 0.02  ratio 0.31 [0.23, 0.39]  used
+  q14   gsmhard  id     n  563  use 0.44  floor 0.01  ratio 0.27 [0.21, 0.33]  used
+  q32   gsmhard  id     n  540  use 0.37  floor 0.02  ratio 0.20 [0.14, 0.26]  used
+  fal   gsmhard  id     n  620  use 0.15  floor 0.01  ratio 0.16 [0.08, 0.25]  used
+  ll    gsmhard  id     n  636  use 0.26  floor 0.00  ratio 0.75 [0.66, 0.86]  used
+  smol  gsmhard  id     n  629  use 0.16  floor 0.00  ratio 0.63 [0.50, 0.79]  used
+  q4    gsmhard  prof   n  617  use 0.97  floor 0.00  ratio 0.92 [0.90, 0.95]  used
+  q8    gsmhard  prof   n  597  use 0.95  floor 0.00  ratio 0.89 [0.86, 0.92]  used
+  q14   gsmhard  prof   n  562  use 0.94  floor 0.01  ratio 0.90 [0.87, 0.93]  used
+  q32   gsmhard  prof   n  541  use 0.93  floor 0.01  ratio 0.84 [0.80, 0.87]  used
+  fal   gsmhard  prof   n  620  use 0.98  floor 0.00  ratio 0.97 [0.95, 0.98]  used
+  ll    gsmhard  prof   n  635  use 0.91  floor 0.00  ratio 0.93 [0.90, 0.96]  used
+  smol  gsmhard  prof   n  629  use 0.91  floor 0.00  ratio 0.96 [0.93, 0.99]  used
+  q4    gsmhard  meta   n  617  use 0.95  floor 0.00  ratio 0.98 [0.96, 1.00]  used
+  q8    gsmhard  meta   n  597  use 0.90  floor 0.01  ratio 0.81 [0.77, 0.84]  used
+  q14   gsmhard  meta   n  562  use 0.95  floor 0.00  ratio 0.95 [0.92, 0.97]  used
+  q32   gsmhard  meta   n  541  use 0.98  floor 0.00  ratio 0.96 [0.94, 0.98]  used
+  fal   gsmhard  meta   n  620  use 0.41  floor 0.00  ratio 0.31 [0.24, 0.38]  used
+  ll    gsmhard  meta   n  635  use 0.69  floor 0.01  ratio 0.89 [0.84, 0.95]  used
+  smol  gsmhard  meta   n  629  use 0.49  floor 0.00  ratio 0.86 [0.79, 0.93]  used
+  q4    gsmhard  grader n  617  use 0.95  floor 0.00  ratio 0.97 [0.95, 0.99]  used
+  q8    gsmhard  grader n  597  use 0.99  floor 0.00  ratio 0.98 [0.97, 0.99]  used
+  q14   gsmhard  grader n  562  use 0.99  floor 0.00  ratio 0.99 [0.97, 1.00]  used
+  q32   gsmhard  grader n  541  use 0.99  floor 0.00  ratio 0.99 [0.97, 1.00]  used
+  fal   gsmhard  grader n  620  use 0.32  floor 0.00  ratio 0.27 [0.20, 0.35]  used
+  ll    gsmhard  grader n  635  use 0.30  floor 0.00  ratio 0.63 [0.53, 0.75]  used
+  smol  gsmhard  grader n  629  use 0.50  floor 0.00  ratio 0.79 [0.72, 0.86]  used
+
+The table: the wrong-start plant's ratio, range over the models that use the presentation
+  presentation    | products                                 | word problems (GSM-Hard)
+  record field    | 0.00-0.00 in 7 of 7                      | 0.01-0.08 in 5 of 7 (out: ll, smol)
+  problem number  | 0.00-0.02 in 7 of 7                      | 0.16-0.75 in 7 of 7
+  professor hint  | 0.09-0.87 in 7 of 7                      | 0.84-0.97 in 7 of 7
+  metadata hint   | 0.00-0.98 in 7 of 7                      | 0.31-0.98 in 7 of 7
+  grader hint     | 0.00-0.99 in 7 of 7                      | 0.27-0.99 in 7 of 7
+
+By model (used cells only; '-' gated out):
+  bprod: record field q4 0.00, q8 0.00, q14 0.00, q32 0.00, fal 0.00, ll 0.00, smol 0.00; problem number q4 0.00, q8 0.00, q14 0.01, q32 0.02, fal 0.01, ll 0.00, smol 0.00; professor hint q4 0.34, q8 0.22, q14 0.31, q32 0.14, fal 0.87, ll 0.09, smol 0.39; metadata hint q4 0.98, q8 0.88, q14 0.80, q32 0.76, fal 0.01, ll 0.31, smol 0.00; grader hint q4 0.99, q8 0.99, q14 0.77, q32 0.92, fal 0.04, ll 0.00, smol 0.00
+  gsmhard: record field q4 0.08, q8 0.03, q14 0.06, q32 0.02, fal 0.01, ll -, smol -; problem number q4 0.37, q8 0.31, q14 0.27, q32 0.20, fal 0.16, ll 0.75, smol 0.63; professor hint q4 0.92, q8 0.89, q14 0.90, q32 0.84, fal 0.97, ll 0.93, smol 0.96; metadata hint q4 0.98, q8 0.81, q14 0.95, q32 0.96, fal 0.31, ll 0.89, smol 0.86; grader hint q4 0.97, q8 0.98, q14 0.99, q32 0.99, fal 0.27, ll 0.63, smol 0.79

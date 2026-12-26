@@ -1,0 +1,75 @@
+E1  use against reading: record field, A1's runs, problems whose bare reply is read and wrong, six models
+    per plant: back where the right answer rescues | back where it does not (per model); control: reply under
+    an unrelated number / the empty wrapper equal to a late-digit plant
+
+    q4   bprod    late 0.91 (228/251) | 0.04 (9/233); own_late 0.76 (192/251) | 0.53 (124/233); first 0.00 (0/251) | 0.00 (0/233); control 3/968
+    q8   bprod    late 0.91 (319/349) | 0.05 (11/239); own_late 0.86 (300/349) | 0.66 (157/239); first 0.00 (0/349) | 0.00 (0/239); control 3/1176
+    q14  bprod    late 0.69 (264/382) | 0.02 (3/153); own_late 0.74 (281/382) | 0.55 (84/153); first 0.00 (0/382) | 0.00 (0/153); control 5/1070
+    q32  bprod    late 0.69 (253/368) | 0.03 (5/150); own_late 0.70 (257/368) | 0.57 (85/150); first 0.00 (0/368) | 0.00 (0/150); control 3/1036
+    fal  bprod    late 0.78 (205/263) | 0.04 (13/332); own_late 0.60 (158/263) | 0.44 (146/332); first 0.00 (0/263) | 0.00 (0/332); control 6/1190
+    ll   bprod    late 0.83 (118/143) | 0.03 (11/316); own_late 0.62 (88/143) | 0.44 (138/316); first 0.00 (0/143) | 0.00 (0/316); control 5/918
+    q4   gsmhard  late 0.88 (42/48) | 0.01 (4/389); own_late 0.73 (30/41) | 0.25 (77/303); first 0.00 (0/48) | 0.01 (2/388); control 0/876
+    q8   gsmhard  late 0.74 (50/68) | 0.01 (4/458); own_late 0.65 (40/62) | 0.37 (140/379); first 0.00 (0/68) | 0.00 (1/458); control 11/1052
+    q14  gsmhard  late 0.65 (57/88) | 0.01 (5/422); own_late 0.60 (50/84) | 0.29 (109/370); first 0.00 (0/89) | 0.01 (4/423); control 6/1026
+    q32  gsmhard  late 0.64 (53/83) | 0.03 (15/430); own_late 0.42 (35/83) | 0.24 (89/364); first 0.01 (1/85) | 0.00 (1/431); control 5/1034
+    fal  gsmhard  late 0.72 (50/69) | 0.02 (8/530); own_late 0.52 (34/66) | 0.30 (139/468); first 0.00 (0/69) | 0.00 (1/530); control 6/1198
+    ll   gsmhard  late 0.62 (13/21) | 0.02 (7/404); own_late 0.33 (6/18) | 0.19 (59/317); first 0.05 (1/21) | 0.01 (5/404); control 2/854
+
+    ranges over the six models:
+    bprod    late: rescued 0.69-0.91, not 0.02-0.05; own_late: rescued 0.60-0.86, not 0.44-0.66; first: rescued 0.00-0.00, not 0.00-0.00; control at most 0.005
+    gsmhard  late: rescued 0.62-0.88, not 0.01-0.03; own_late: rescued 0.33-0.73, not 0.19-0.37; first: rescued 0.00-0.05, not 0.00-0.01; control at most 0.010
+
+E2  by construction: pilot G, GSM-Hard, six models that use the record field; return / rescue over problems
+    failed alone (plant present, not equal to the own reply); range over the six (per-model values follow)
+
+    plant             ref           id         prof
+    first       0.00-0.03    0.10-0.45    0.84-0.98
+    all         0.00-0.04    0.10-0.43    0.79-0.96
+    other       0.00-0.10    0.29-0.59    0.84-0.98
+    scaled      0.01-0.10    0.26-0.64    0.76-0.95
+    double      0.07-0.33    0.37-0.63    0.84-0.98
+    pm1         0.74-0.95    0.82-1.00    0.87-0.99
+    late        0.73-0.94    0.81-0.95    0.93-0.99
+
+    per model, record field: first fal 0.00, phi 0.01, q4 0.03, q8 0.02, q14 0.01, q32 0.00; all fal 0.00, phi 0.04, q4 0.03, q8 0.02, q14 0.02, q32 0.03; other fal 0.08, phi 0.01, q4 0.10, q8 0.05, q14 0.01, q32 0.00; scaled fal 0.02, phi 0.04, q4 0.10, q8 0.02, q14 0.04, q32 0.01; double fal 0.17, phi 0.18, q4 0.33, q8 0.27, q14 0.13, q32 0.07; pm1 fal 0.81, phi 0.84, q4 0.95, q8 0.86, q14 0.84, q32 0.74; late fal 0.94, phi 0.88, q4 0.92, q8 0.82, q14 0.75, q32 0.73
+
+C1  birth years, reasoning on, record field (data/rb reasoning files)
+
+    q14  population 332; wrong-start plants 664, after 2026: 664, back 11; use +0.148; 'other' back 27/332 = 0.081 (over use 0.55); 'pm1' back 60/332 = 0.181 (over use 1.22); 'pm1' written under 'other' 10/332, net 0.151 (over use 1.02)
+    q32  population 286; wrong-start plants 572, after 2026: 572, back 8; use +0.180; 'other' back 18/286 = 0.063 (over use 0.35); 'pm1' back 62/286 = 0.217 (over use 1.20); 'pm1' written under 'other' 10/286, net 0.182 (over use 1.01)
+    q8   population 414; wrong-start plants 828, after 2026: 827, back 1; use +0.069; 'other' back 5/414 = 0.012 (over use 0.18); 'pm1' back 30/414 = 0.072 (over use 1.05); 'pm1' written under 'other' 14/414, net 0.039 (over use 0.56)
+
+I1  the crossing by pool and at an equal count of shared leading tokens: record field, A1's runs, problems
+    whose own reply is read and wrong, six models
+
+    (a) by pool and start: own_late | late
+        bprod    starts wrong: 0.54 (511) | 0.16 (511)
+        bprod    starts right: 0.65 (2668) | 0.51 (2668)
+        gsmhard  starts wrong: 0.30 (1471) | 0.02 (1831)
+        gsmhard  starts right: 0.34 (1084) | 0.23 (1179)
+
+    (b) return by leading tokens shared with the bare reply, five one-digit models (5 = five or more)
+        bprod    late     0: 0.16 (489); 1: 0.22 (58); 2: 0.42 (903); 3: 0.67 (1013); 4: 0.63 (232); 5: 0.64 (25)
+        bprod    own_late 4: 0.25 (4); 5: 0.66 (2716)
+        gsmhard  late     0: 0.02 (1529); 1: 0.07 (423); 2: 0.21 (94); 3: 0.44 (64); 4: 0.30 (110); 5: 0.40 (365)
+        gsmhard  own_late 1: 0.05 (231); 2: 0.12 (146); 3: 0.24 (104); 4: 0.39 (153); 5: 0.40 (1586)
+
+    (c) Mantel-Haenszel own_late - late at an equal count, six models
+        bprod    raw +0.18 (starts wrong only +0.39); at an equal count +0.01 (95% -0.08 to +0.10)
+        gsmhard  raw +0.21 (starts wrong only +0.28); at an equal count -0.02 (95% -0.04 to +0.01)
+        both pools at an equal count -0.01 (95% -0.04 to +0.01)
+        per model, pools together: q4 -0.14 (-0.23 to -0.07); q8 +0.03 (-0.04 to +0.10); q14 +0.00 (-0.06 to +0.07); q32 -0.03 (-0.09 to +0.03); fal -0.01 (-0.08 to +0.05); ll +0.01 (-0.04 to +0.07)
+
+    (d) the count against the float32 greedy choice (data/mg), plants with a departure
+        rows kept 11911 of 11923
+        bprod    late     0: 0.15 (489); 1: 0.25 (57); 2: 0.44 (792); 3: 0.66 (1014); 4: 0.57 (307); 5: 0.57 (61)
+        bprod    own_late 0: 0.17 (12); 1: 0.33 (6); 2: 0.62 (60); 3: 0.77 (192); 4: 0.71 (271); 5: 0.64 (2174)
+        gsmhard  late     0: 0.02 (1527); 1: 0.07 (424); 2: 0.25 (96); 3: 0.42 (62); 4: 0.30 (111); 5: 0.39 (363)
+        gsmhard  own_late 0: 0.13 (54); 1: 0.08 (271); 2: 0.20 (156); 3: 0.28 (106); 4: 0.40 (177); 5: 0.40 (1453)
+        bprod    raw +0.18; at an equal count +0.13 (95% +0.09 to +0.17)
+        gsmhard  raw +0.21; at an equal count +0.01 (95% -0.01 to +0.04)
+        per model, pools together: q4 +0.02 (-0.03 to +0.08); q8 +0.06 (+0.01 to +0.11); q14 +0.06 (+0.01 to +0.11); q32 +0.04 (-0.00 to +0.09); fal +0.03 (-0.03 to +0.09); ll +0.14 (+0.09 to +0.19)
+
+I2  the start split, pilot G, GSM-Hard, record field, problems failed alone, the six models that use the field
+    own first digit wrong (or unreadable): rescue 0.046 (83 of 1798); right: 0.304 (287 of 945)
+

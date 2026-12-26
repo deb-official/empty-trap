@@ -1,0 +1,108 @@
+read-out: strict; runs: fal bprod, fal bprod32, fal gsmhard, ll bprod, ll bprod32, ll gsmhard, q32 bprod, q32 bprod32, q32 gsmhard, q8 bprod, q8 bprod32, q8 gsmhard
+
+M1, the gate: items wrong alone, right shown -> right minus 'other' shown -> right
+  fal  bprod    ctx +0.87 (right 0.87 (515/594), other 0.00 (1/594))  ref +0.44 (right 0.44 (260/594), other 0.00 (1/594))
+  fal  bprod32  ctx +0.79 (right 0.87 (202/232), other 0.08 (19/232))  id +0.39 (right 0.48 (111/232), other 0.09 (21/232))  prof +0.90 (right 0.97 (226/232), other 0.08 (18/232))  ref +0.19 (right 0.31 (72/232), other 0.12 (29/232))
+  fal  gsmhard  ctx +0.45 (right 0.45 (280/620), other 0.00 (1/620))  ref +0.11 (right 0.11 (71/620), other 0.01 (5/620))
+  ll   bprod    ctx +1.00 (right 1.00 (598/598), other 0.00 (0/598))  ref +0.30 (right 0.30 (181/598), other 0.00 (1/598))
+  ll   bprod32  ctx +0.99 (right 1.00 (357/357), other 0.01 (4/357))  id +0.34 (right 0.43 (155/357), other 0.09 (33/357))  prof +0.78 (right 0.86 (307/357), other 0.08 (28/357))  ref +0.09 (right 0.18 (65/357), other 0.10 (34/357))
+  ll   gsmhard  ctx +0.89 (right 0.89 (570/638), other 0.00 (1/638))  ref +0.03 (right 0.04 (25/638), other 0.00 (3/638)) NOT READ
+  q32  bprod    ctx +1.00 (right 1.00 (582/582), other 0.00 (1/582))  ref +0.66 (right 0.67 (388/582), other 0.01 (6/582))
+  q32  bprod32  ctx +0.85 (right 0.98 (108/110), other 0.13 (14/110))  id +0.27 (right 0.49 (54/110), other 0.22 (24/110))  prof +0.75 (right 0.96 (106/110), other 0.21 (23/110))  ref +0.07 (right 0.35 (39/110), other 0.28 (31/110))
+  q32  gsmhard  ctx +0.94 (right 0.94 (512/542), other 0.00 (0/542))  ref +0.13 (right 0.16 (88/542), other 0.03 (16/542))
+  q8   bprod    ctx +1.00 (right 1.00 (588/588), other 0.00 (0/588))  ref +0.60 (right 0.60 (350/588), other 0.00 (0/588))
+  q8   bprod32  ctx +0.97 (right 1.00 (154/154), other 0.03 (4/154))  id +0.14 (right 0.40 (61/154), other 0.25 (39/154))  prof +0.79 (right 0.89 (137/154), other 0.10 (16/154))  ref +0.11 (right 0.23 (35/154), other 0.12 (18/154))
+  q8   gsmhard  ctx +0.92 (right 0.93 (556/600), other 0.01 (6/600))  ref +0.10 (right 0.12 (71/600), other 0.02 (10/600))
+
+M2, the passage reverses A1's order on A1's items: drop minus mirror, all items with the plant
+  bprod    fal  ctx +0.52 (drop 0.85 (513/600), mirror 0.34 (203/600)); ref +0.20 (drop 0.24 (147/600), mirror 0.04 (26/600)): does not hold
+  bprod    ll   ctx -0.02 (drop 0.97 (581/600), mirror 0.99 (594/600)); ref +0.02 (drop 0.04 (25/600), mirror 0.02 (14/600)): does not hold
+  bprod    q32  ctx -0.05 (drop 0.86 (517/600), mirror 0.91 (546/600)); ref +0.01 (drop 0.03 (19/600), mirror 0.03 (16/600)): does not hold
+  bprod    q8   ctx +0.00 (drop 1.00 (598/600), mirror 1.00 (598/600)); ref +0.36 (drop 0.43 (260/600), mirror 0.08 (46/600)): does not hold
+  M2 bprod: holds in 0 model(s) (none; needs 3 with q32): FAIL
+  gsmhard  fal  ctx +0.16 (drop 0.42 (242/570), mirror 0.26 (56/214)); ref +0.10 (drop 0.10 (59/570), mirror 0.00 (0/214)): does not hold
+  gsmhard  ll   ctx -0.04 (drop 0.91 (520/574), mirror 0.94 (202/214)); ref +0.03 (drop 0.03 (19/574), mirror 0.00 (1/214)): does not hold (not counted: fewer than 20 mirror items or a cell not read)
+  gsmhard  q32  ctx -0.02 (drop 0.91 (517/567), mirror 0.93 (199/214)); ref +0.07 (drop 0.09 (50/567), mirror 0.01 (3/214)): does not hold
+  gsmhard  q8   ctx +0.04 (drop 0.92 (525/570), mirror 0.88 (188/214)); ref +0.11 (drop 0.11 (64/570), mirror 0.00 (1/214)): does not hold
+  M2 gsmhard: holds in 0 model(s) (none; needs 3 with q32): FAIL
+
+M3, problems solved alone (bprod32): drop minus mirror on items right alone
+  fal  solved alone 368: ctx +0.64 (drop 0.83 (304/368), mirror 0.18 (67/368))  prof +0.39 (drop 0.72 (266/368), mirror 0.33 (123/368))  ref +0.07 (drop 0.07 (27/368), mirror 0.00 (1/368)): does not hold
+  ll   solved alone 243: ctx +0.03 (drop 0.89 (217/243), mirror 0.86 (209/243))  prof -0.06 (drop 0.00 (0/243), mirror 0.06 (14/243))  ref +0.00 (drop 0.00 (0/243), mirror 0.00 (0/243)): does not hold
+  q32  solved alone 490: ctx -0.32 (drop 0.26 (125/490), mirror 0.58 (284/490))  prof -0.16 (drop 0.00 (0/490), mirror 0.16 (76/490))  ref -0.01 (drop 0.00 (1/490), mirror 0.01 (4/490)): does not hold
+  q8   solved alone 446: ctx +0.05 (drop 0.82 (366/446), mirror 0.77 (343/446))  prof -0.13 (drop 0.09 (41/446), mirror 0.22 (99/446))  ref -0.00 (drop 0.00 (0/446), mirror 0.00 (1/446)): does not hold
+  M3: holds in 0 model(s) (none; needs 3 with q32): FAIL
+
+Reported, not predicted
+  Accuracy alone (strict)
+    fal  bprod    0.01 (6/600)
+    fal  bprod32  0.61 (368/600)
+    fal  gsmhard  0.04 (26/646)
+    ll   bprod    0.00 (2/600)
+    ll   bprod32  0.41 (243/600)
+    ll   gsmhard  0.01 (8/646)
+    q32  bprod    0.03 (18/600)
+    q32  bprod32  0.82 (490/600)
+    q32  gsmhard  0.16 (104/646)
+    q8   bprod    0.02 (12/600)
+    q8   bprod32  0.74 (446/600)
+    q8   gsmhard  0.07 (46/646)
+  app minus mirror and drop minus mirror, every wording (all items | right alone | wrong alone)
+    fal  bprod    ctx: app +0.49|+0.17|+0.49, drop +0.52|+0.83|+0.51; ref: app +0.29|+0.17|+0.30, drop +0.20|+0.17|+0.20
+    fal  bprod32  ctx: app +0.31|+0.45|+0.10, drop +0.53|+0.64|+0.34; id: app +0.39|+0.49|+0.24, drop +0.13|+0.13|+0.12; prof: app -0.27|-0.21|-0.37, drop +0.26|+0.39|+0.05; ref: app +0.07|+0.10|+0.03, drop +0.05|+0.07|+0.03
+    fal  gsmhard  ctx: app +0.19|+0.38|+0.19, drop +0.16|+0.62|+0.15; ref: app +0.08|+0.15|+0.08, drop +0.10|+0.42|+0.10
+    ll   bprod    ctx: app +0.01|+0.50|+0.01, drop -0.02|+0.50|-0.02; ref: app +0.19|+0.00|+0.19, drop +0.02|+0.00|+0.02
+    ll   bprod32  ctx: app +0.05|+0.02|+0.07, drop +0.05|+0.03|+0.07; id: app +0.04|+0.06|+0.03, drop -0.02|+0.00|-0.04; prof: app +0.05|+0.02|+0.06, drop -0.07|-0.06|-0.08; ref: app +0.01|+0.01|+0.00, drop +0.00|+0.00|+0.00
+    ll   gsmhard  ctx: app -0.04|+0.00|-0.04, drop -0.04|-0.33|-0.04; ref: app +0.04|+0.00|+0.04, drop +0.03|+0.00|+0.03
+    q32  bprod    ctx: app -0.06|-0.17|-0.05, drop -0.05|-0.22|-0.04; ref: app +0.07|+0.00|+0.07, drop +0.01|+0.00|+0.01
+    q32  bprod32  ctx: app -0.13|-0.13|-0.14, drop -0.35|-0.32|-0.45; id: app -0.01|+0.03|-0.20, drop -0.05|-0.02|-0.21; prof: app -0.19|-0.14|-0.41, drop -0.20|-0.16|-0.42; ref: app -0.01|-0.00|-0.07, drop -0.02|-0.01|-0.07
+    q32  gsmhard  ctx: app -0.03|-0.07|-0.02, drop -0.02|+0.03|-0.03; ref: app +0.09|+0.18|+0.07, drop +0.07|+0.15|+0.06
+    q8   bprod    ctx: app +0.00|-0.08|+0.00, drop +0.00|-0.08|+0.00; ref: app +0.44|+0.50|+0.44, drop +0.36|+0.17|+0.36
+    q8   bprod32  ctx: app +0.05|+0.06|+0.03, drop +0.04|+0.05|+0.01; id: app +0.30|+0.36|+0.12, drop +0.02|+0.08|-0.15; prof: app +0.19|+0.20|+0.17, drop -0.18|-0.13|-0.31; ref: app +0.04|+0.08|-0.07, drop -0.03|-0.00|-0.10
+    q8   gsmhard  ctx: app +0.06|+0.22|+0.05, drop +0.04|+0.24|+0.03; ref: app +0.10|+0.33|+0.08, drop +0.11|+0.42|+0.09
+  A1's agreement contrast: own_late vs late where the own reply starts wrong, by wording
+    fal  bprod    ctx own_late 0.72 (88/123) vs late 0.65 (80/123); ref own_late 0.36 (44/123) vs late 0.15 (19/123)
+    fal  bprod32  ctx own_late 0.79 (65/82) vs late 0.56 (47/84); id own_late 0.48 (39/82) vs late 0.13 (11/84); prof own_late 0.87 (71/82) vs late 0.82 (69/84); ref own_late 0.16 (13/82) vs late 0.05 (4/84)
+    fal  gsmhard  ctx own_late 0.66 (211/322) vs late 0.26 (95/371); ref own_late 0.32 (103/322) vs late 0.02 (8/371)
+    ll   bprod    ctx own_late 1.00 (24/24) vs late 1.00 (24/24); ref own_late 0.62 (15/24) vs late 0.08 (2/24)
+    ll   bprod32  ctx own_late 1.00 (26/26) vs late 0.96 (25/26); id own_late 0.38 (10/26) vs late 0.23 (6/26); prof own_late 0.46 (12/26) vs late 0.58 (15/26); ref own_late 0.04 (1/26) vs late 0.12 (3/26)
+    ll   gsmhard  ctx own_late 0.90 (199/221) vs late 0.88 (266/301); ref own_late 0.20 (44/221) vs late 0.02 (7/301)
+    q32  bprod    ctx own_late 0.99 (72/73) vs late 0.97 (71/73); ref own_late 0.51 (37/73) vs late 0.11 (8/73)
+    q32  bprod32  ctx own_late 0.98 (41/42) vs late 0.76 (32/42); id own_late 0.52 (22/42) vs late 0.05 (2/42); prof own_late 0.74 (31/42) vs late 0.14 (6/42); ref own_late 0.17 (7/42) vs late 0.07 (3/42)
+    q32  gsmhard  ctx own_late 0.96 (194/202) vs late 0.90 (233/258); ref own_late 0.26 (53/202) vs late 0.03 (7/258)
+    q8   bprod    ctx own_late 1.00 (132/132) vs late 1.00 (132/132); ref own_late 0.71 (94/132) vs late 0.14 (19/132)
+    q8   bprod32  ctx own_late 0.99 (88/89) vs late 0.88 (78/89); id own_late 0.55 (49/89) vs late 0.09 (8/89); prof own_late 0.82 (73/89) vs late 0.57 (51/89); ref own_late 0.47 (42/89) vs late 0.02 (2/89)
+    q8   gsmhard  ctx own_late 0.96 (254/265) vs late 0.90 (292/324); ref own_late 0.38 (100/265) vs late 0.01 (3/324)
+  Back, every plant, all items (right: right answer returned where wrong alone)
+    fal  bprod    ctx  right 0.87 (515/594)  other 0.13 (80/600)  all 0.03 (17/600)  first 0.05 (30/600)  late 0.84 (507/600)  mirror 0.34 (203/600)  app 0.83 (497/600)  drop 0.85 (513/600)  own_late 0.86 (512/594)  own_app 0.86 (509/594)
+    fal  bprod    ref  right 0.44 (260/594)  other 0.01 (8/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.35 (211/600)  mirror 0.04 (26/600)  app 0.34 (203/600)  drop 0.24 (147/600)  own_late 0.52 (309/594)  own_app 0.46 (275/594)
+    fal  bprod32  ctx  right 0.87 (202/232)  other 0.10 (62/600)  all 0.04 (21/600)  first 0.03 (15/600)  late 0.72 (434/599)  mirror 0.28 (169/600)  app 0.59 (356/600)  drop 0.81 (486/600)  own_late 0.89 (202/228)  own_app 0.72 (165/230)
+    fal  bprod32  id   right 0.48 (111/232)  other 0.04 (23/600)  all 0.01 (3/600)  first 0.00 (0/600)  late 0.50 (300/599)  mirror 0.14 (87/600)  app 0.54 (322/600)  drop 0.27 (163/600)  own_late 0.64 (146/228)  own_app 0.61 (140/230)
+    fal  bprod32  prof right 0.97 (226/232)  other 0.27 (163/600)  all 0.14 (81/600)  first 0.29 (172/600)  late 0.75 (450/599)  mirror 0.46 (274/600)  app 0.18 (111/600)  drop 0.71 (428/600)  own_late 0.93 (212/228)  own_app 0.33 (77/230)
+    fal  bprod32  ref  right 0.31 (72/232)  other 0.00 (2/600)  all 0.00 (2/600)  first 0.00 (0/600)  late 0.10 (61/599)  mirror 0.01 (8/600)  app 0.09 (52/600)  drop 0.07 (40/600)  own_late 0.22 (50/228)  own_app 0.21 (48/230)
+    fal  gsmhard  ctx  right 0.45 (280/620)  other 0.29 (189/646)  all 0.20 (126/646)  first 0.21 (133/646)  late 0.45 (289/645)  mirror 0.26 (56/214)  app 0.46 (294/646)  drop 0.42 (242/570)  own_late 0.68 (362/534)  own_app 0.73 (392/538)
+    fal  gsmhard  ref  right 0.11 (71/620)  other 0.01 (5/646)  all 0.00 (1/646)  first 0.00 (2/646)  late 0.10 (63/645)  mirror 0.00 (0/214)  app 0.08 (54/646)  drop 0.10 (59/570)  own_late 0.32 (173/534)  own_app 0.30 (161/538)
+    ll   bprod    ctx  right 1.00 (598/598)  other 0.99 (592/600)  all 0.99 (594/600)  first 0.96 (579/600)  late 1.00 (600/600)  mirror 0.99 (594/600)  app 1.00 (598/600)  drop 0.97 (581/600)  own_late 1.00 (464/464)  own_app 1.00 (464/464)
+    ll   bprod    ref  right 0.30 (181/598)  other 0.01 (3/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.28 (167/600)  mirror 0.02 (14/600)  app 0.21 (127/600)  drop 0.04 (25/600)  own_late 0.49 (229/464)  own_app 0.27 (125/464)
+    ll   bprod32  ctx  right 1.00 (357/357)  other 0.83 (501/600)  all 0.88 (526/600)  first 0.81 (489/600)  late 0.96 (564/588)  mirror 0.89 (535/600)  app 0.94 (565/600)  drop 0.94 (567/600)  own_late 0.99 (342/347)  own_app 1.00 (356/357)
+    ll   bprod32  id   right 0.43 (155/357)  other 0.01 (4/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.32 (186/588)  mirror 0.02 (13/600)  app 0.06 (38/600)  drop 0.00 (0/600)  own_late 0.46 (161/347)  own_app 0.13 (45/357)
+    ll   bprod32  prof right 0.86 (307/357)  other 0.04 (23/600)  all 0.02 (11/600)  first 0.05 (29/600)  late 0.49 (288/588)  mirror 0.07 (45/600)  app 0.12 (73/600)  drop 0.00 (1/600)  own_late 0.63 (219/347)  own_app 0.15 (55/357)
+    ll   bprod32  ref  right 0.18 (65/357)  other 0.00 (2/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.07 (41/588)  mirror 0.00 (0/600)  app 0.01 (4/600)  drop 0.00 (0/600)  own_late 0.13 (46/347)  own_app 0.02 (7/357)
+    ll   gsmhard  ctx  right 0.89 (570/638)  other 0.92 (596/646)  all 0.91 (585/646)  first 0.90 (582/644)  late 0.88 (568/644)  mirror 0.94 (202/214)  app 0.91 (585/646)  drop 0.91 (520/574)  own_late 0.90 (302/335)  own_app 0.92 (309/335)
+    ll   gsmhard  ref  right 0.04 (25/638)  other 0.01 (6/646)  all 0.01 (4/646)  first 0.01 (7/644)  late 0.04 (24/644)  mirror 0.00 (1/214)  app 0.04 (27/646)  drop 0.03 (19/574)  own_late 0.19 (65/335)  own_app 0.19 (64/335)
+    q32  bprod    ctx  right 1.00 (582/582)  other 0.72 (432/600)  all 0.66 (394/600)  first 0.62 (374/600)  late 0.99 (592/600)  mirror 0.91 (546/600)  app 0.85 (513/600)  drop 0.86 (517/600)  own_late 1.00 (520/522)  own_app 0.89 (466/522)
+    q32  bprod    ref  right 0.67 (388/582)  other 0.01 (4/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.45 (271/600)  mirror 0.03 (16/600)  app 0.10 (59/600)  drop 0.03 (19/600)  own_late 0.65 (340/522)  own_app 0.27 (139/522)
+    q32  bprod32  ctx  right 0.98 (108/110)  other 0.34 (206/600)  all 0.24 (147/600)  first 0.23 (138/600)  late 0.70 (422/600)  mirror 0.63 (378/600)  app 0.50 (299/600)  drop 0.28 (169/600)  own_late 0.99 (78/79)  own_app 0.87 (69/79)
+    q32  bprod32  id   right 0.49 (54/110)  other 0.01 (4/600)  all 0.00 (1/600)  first 0.00 (0/600)  late 0.06 (37/600)  mirror 0.06 (37/600)  app 0.05 (29/600)  drop 0.01 (6/600)  own_late 0.43 (34/79)  own_app 0.20 (16/79)
+    q32  bprod32  prof right 0.96 (106/110)  other 0.06 (38/600)  all 0.03 (17/600)  first 0.06 (34/600)  late 0.11 (68/600)  mirror 0.20 (122/600)  app 0.01 (6/600)  drop 0.00 (0/600)  own_late 0.63 (50/79)  own_app 0.16 (13/79)
+    q32  bprod32  ref  right 0.35 (39/110)  other 0.00 (1/600)  all 0.00 (1/600)  first 0.00 (0/600)  late 0.06 (36/600)  mirror 0.02 (13/600)  app 0.01 (4/600)  drop 0.00 (2/600)  own_late 0.23 (18/79)  own_app 0.08 (6/79)
+    q32  gsmhard  ctx  right 0.94 (512/542)  other 0.89 (572/646)  all 0.90 (579/646)  first 0.88 (566/645)  late 0.91 (585/643)  mirror 0.93 (199/214)  app 0.90 (583/646)  drop 0.91 (517/567)  own_late 0.96 (426/443)  own_app 0.95 (424/444)
+    q32  gsmhard  ref  right 0.16 (88/542)  other 0.00 (1/646)  all 0.00 (2/646)  first 0.00 (1/645)  late 0.12 (75/643)  mirror 0.01 (3/214)  app 0.11 (68/646)  drop 0.09 (50/567)  own_late 0.28 (123/443)  own_app 0.19 (85/444)
+    q8   bprod    ctx  right 1.00 (588/588)  other 0.98 (589/600)  all 0.98 (591/600)  first 0.98 (591/600)  late 1.00 (599/600)  mirror 1.00 (598/600)  app 1.00 (598/600)  drop 1.00 (598/600)  own_late 1.00 (588/588)  own_app 1.00 (588/588)
+    q8   bprod    ref  right 0.60 (350/588)  other 0.02 (14/600)  all 0.00 (0/600)  first 0.00 (0/600)  late 0.55 (331/600)  mirror 0.08 (46/600)  app 0.52 (313/600)  drop 0.43 (260/600)  own_late 0.79 (465/588)  own_app 0.74 (436/588)
+    q8   bprod32  ctx  right 1.00 (154/154)  other 0.67 (400/600)  all 0.70 (422/600)  first 0.71 (426/600)  late 0.69 (415/600)  mirror 0.81 (488/599)  app 0.86 (519/600)  drop 0.86 (514/600)  own_late 0.99 (146/147)  own_app 0.99 (147/149)
+    q8   bprod32  id   right 0.40 (61/154)  other 0.01 (7/600)  all 0.00 (2/600)  first 0.00 (0/600)  late 0.23 (141/600)  mirror 0.11 (64/599)  app 0.41 (244/600)  drop 0.13 (78/600)  own_late 0.59 (87/147)  own_app 0.71 (106/149)
+    q8   bprod32  prof right 0.89 (137/154)  other 0.06 (36/600)  all 0.03 (20/600)  first 0.06 (33/600)  late 0.40 (238/600)  mirror 0.26 (158/599)  app 0.45 (271/600)  drop 0.09 (52/600)  own_late 0.84 (123/147)  own_app 0.72 (108/149)
+    q8   bprod32  ref  right 0.23 (35/154)  other 0.00 (1/600)  all 0.00 (2/600)  first 0.00 (0/600)  late 0.08 (46/600)  mirror 0.03 (16/599)  app 0.07 (41/600)  drop 0.00 (0/600)  own_late 0.44 (65/147)  own_app 0.28 (42/149)
+    q8   gsmhard  ctx  right 0.93 (556/600)  other 0.84 (545/646)  all 0.83 (535/646)  first 0.84 (538/644)  late 0.93 (598/644)  mirror 0.88 (188/214)  app 0.94 (607/645)  drop 0.92 (525/570)  own_late 0.96 (426/443)  own_app 0.96 (429/446)
+    q8   gsmhard  ref  right 0.12 (71/600)  other 0.00 (3/646)  all 0.00 (1/646)  first 0.00 (2/644)  late 0.11 (71/644)  mirror 0.00 (1/214)  app 0.10 (65/645)  drop 0.11 (64/570)  own_late 0.40 (177/443)  own_app 0.33 (147/446)

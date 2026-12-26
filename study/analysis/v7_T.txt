@@ -1,0 +1,7 @@
+granite-3.3-8b-instruct 5 digits: ended 0.999, failed 826, use 0.102 (0.063 to 0.140), rescued 239
+    first-digit plant 0.000 (0.000 to 0.000)  T1 met
+    all-digit plant 0.000 (0.000 to 0.000)  T2 met
+    late-digit plant 0.054 (0.028 to 0.085)  T3 contradicted
+T1: NOT JUDGED (fewer than two judged families)  per model {'granite-3.3-8b-instruct': 'passes'}
+T2: NOT JUDGED (fewer than two judged families)  per model {'granite-3.3-8b-instruct': 'passes'}
+T3: NOT JUDGED (fewer than two judged families)  per model {'granite-3.3-8b-instruct': 'fails'}

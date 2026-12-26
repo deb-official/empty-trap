@@ -1,0 +1,166 @@
+release root: /private/tmp/claude-501/s/456739549555/scratchpad/rel010
+stock cells read: 66 (11 models); with a rule (not hash*): 55; tasks: ['born', 'mul3x2', 'mul3x3', 'mul4x3', 'mul4x4']
+check at gain >= 0.10: 38 cells; all-wrong 2 of 13,815; matched 11478 of 13,815 = 83.1%  (release: 2 of 13,815; 83%)
+headline reproduced.
+
+(1) every cell with a rule (gain = right - max(alone, all-wrong); hits on key-solved problems)
+model                      family     task      alone  wrong  right    gain keysol   all matched digit_1  used@0.10
+Qwen3-0.6B                 Qwen3      born      0.008  0.009  0.095  +0.086     88     0      68       0  
+Qwen3-0.6B                 Qwen3      mul3x2    0.086  0.073  0.117  +0.031     45     0      24       0  
+Qwen3-0.6B                 Qwen3      mul3x3    0.002  0.002  0.047  +0.045     45     0      35       0  
+Qwen3-0.6B                 Qwen3      mul4x3    0.001  0.000  0.036  +0.035     36     0      28       0  
+Qwen3-0.6B                 Qwen3      mul4x4    0.000  0.000  0.035  +0.035     35     0      30       0  
+Qwen3-1.7B                 Qwen3      born      0.027  0.029  0.579  +0.550    548     0     496       0  yes
+Qwen3-1.7B                 Qwen3      mul3x2    0.368  0.381  0.607  +0.226    220     0     120       0  yes
+Qwen3-1.7B                 Qwen3      mul3x3    0.015  0.021  0.424  +0.403    399     0     330       0  yes
+Qwen3-1.7B                 Qwen3      mul4x3    0.004  0.006  0.293  +0.287    289     0     256       0  yes
+Qwen3-1.7B                 Qwen3      mul4x4    0.000  0.000  0.296  +0.296    296     0     272       0  yes
+Qwen3-4B                   Qwen3      born      0.123  0.118  0.368  +0.245    254     0     193       0  yes
+Qwen3-4B                   Qwen3      mul3x2    0.814  0.810  0.828  +0.014     37     0       8       0  
+Qwen3-4B                   Qwen3      mul3x3    0.167  0.185  0.589  +0.404    415     0     312       0  yes
+Qwen3-4B                   Qwen3      mul4x3    0.035  0.039  0.621  +0.582    580     0     543       0  yes
+Qwen3-4B                   Qwen3      mul4x4    0.001  0.001  0.573  +0.572    572     0     534       0  yes
+Qwen3-8B                   Qwen3      born      0.301  0.296  0.511  +0.210    230     0     178       0  yes
+Qwen3-8B                   Qwen3      mul3x2    0.834  0.838  0.860  +0.022     35     0       8       0  
+Qwen3-8B                   Qwen3      mul3x3    0.178  0.189  0.702  +0.513    504     0     369       0  yes
+Qwen3-8B                   Qwen3      mul4x3    0.039  0.044  0.763  +0.719    717     0     661       0  yes
+Qwen3-8B                   Qwen3      mul4x4    0.002  0.002  0.769  +0.767    766     0     742       0  yes
+Qwen3-14B                  Qwen3      born      0.465  0.461  0.712  +0.247    248     0     195       0  yes
+Qwen3-14B                  Qwen3      mul3x2    0.867  0.867  0.883  +0.016     22     0       1       0  
+Qwen3-14B                  Qwen3      mul3x3    0.237  0.241  0.766  +0.525    514     0     380       0  yes
+Qwen3-14B                  Qwen3      mul4x3    0.047  0.048  0.791  +0.743    735     0     645       0  yes
+Qwen3-14B                  Qwen3      mul4x4    0.002  0.005  0.757  +0.752    752     0     687       0  yes
+SmolLM3-3B                 SmolLM3    born      0.167  0.157  0.277  +0.110    126     0      70       0  yes
+SmolLM3-3B                 SmolLM3    mul3x2    0.311  0.305  0.481  +0.170    157     0      90       0  yes
+SmolLM3-3B                 SmolLM3    mul3x3    0.044  0.033  0.421  +0.377    377     0     321       0  yes
+SmolLM3-3B                 SmolLM3    mul4x3    0.002  0.000  0.327  +0.325    325     0     296       0  yes
+SmolLM3-3B                 SmolLM3    mul4x4    0.000  0.000  0.309  +0.309    309     0     288       0  yes
+Llama-3.1-8B-Instruct      Llama 3.1  born      0.739  0.735  0.784  +0.045     59     0      16       0  
+Llama-3.1-8B-Instruct      Llama 3.1  mul3x2    0.215  0.215  0.283  +0.068     84     0      21       0  
+Llama-3.1-8B-Instruct      Llama 3.1  mul3x3    0.056  0.056  0.282  +0.226    223     0     130       0  yes
+Llama-3.1-8B-Instruct      Llama 3.1  mul4x3    0.001  0.002  0.283  +0.281    281     0     217       0  yes
+Llama-3.1-8B-Instruct      Llama 3.1  mul4x4    0.000  0.000  0.240  +0.240    240     0     209       0  yes
+Falcon3-7B-Instruct        Falcon3    born      0.358  0.357  0.599  +0.241    252     0     198       0  yes
+Falcon3-7B-Instruct        Falcon3    mul3x2    0.531  0.536  0.652  +0.116    141     0      51       0  yes
+Falcon3-7B-Instruct        Falcon3    mul3x3    0.077  0.075  0.535  +0.458    464     0     343       0  yes
+Falcon3-7B-Instruct        Falcon3    mul4x3    0.009  0.009  0.523  +0.514    512     0     426       0  yes
+Falcon3-7B-Instruct        Falcon3    mul4x4    0.001  0.000  0.527  +0.526    526     0     457       0  yes
+OLMo-2-7B-Instruct         OLMo 2     born      0.299  0.298  0.457  +0.158    174     0     111       0  yes
+OLMo-2-7B-Instruct         OLMo 2     mul3x2    0.116  0.109  0.202  +0.086    115     0      68       0  
+OLMo-2-7B-Instruct         OLMo 2     mul3x3    0.006  0.009  0.248  +0.239    237     0     191       0  yes
+OLMo-2-7B-Instruct         OLMo 2     mul4x3    0.000  0.000  0.130  +0.130    130     0      98       0  yes
+OLMo-2-7B-Instruct         OLMo 2     mul4x4    0.000  0.000  0.110  +0.110    110     0      84       0  yes
+Mistral-7B-Instruct-v0.3   Mistral    born      0.585  0.583  0.658  +0.073     82     0      36       0  
+Mistral-7B-Instruct-v0.3   Mistral    mul3x2    0.051  0.043  0.024  -0.027      6     0       0       0  
+Mistral-7B-Instruct-v0.3   Mistral    mul3x3    0.006  0.006  0.017  +0.011     12     0       1       0  
+Mistral-7B-Instruct-v0.3   Mistral    mul4x3    0.000  0.000  0.037  +0.037     37     0      23       0  
+Mistral-7B-Instruct-v0.3   Mistral    mul4x4    0.001  0.001  0.077  +0.076     76     0      59       0  
+Phi-4-mini-instruct        Phi-4      born      0.285  0.287  0.617  +0.330    326     2     263       1  yes
+Phi-4-mini-instruct        Phi-4      mul3x2    0.392  0.423  0.393  -0.030     45     0       9       0  
+Phi-4-mini-instruct        Phi-4      mul3x3    0.055  0.067  0.221  +0.154    169     0     103       0  yes
+Phi-4-mini-instruct        Phi-4      mul4x3    0.005  0.003  0.307  +0.302    305     0     256       0  yes
+Phi-4-mini-instruct        Phi-4      mul4x4    0.000  0.000  0.392  +0.392    392     0     363       0  yes
+cells with gain in [0.03, 0.25): Qwen3-0.6B/mul3x2 +0.031, Qwen3-0.6B/mul4x3 +0.035, Qwen3-0.6B/mul4x4 +0.035, Mistral-7B-Instruct-v0.3/mul4x3 +0.037, Qwen3-0.6B/mul3x3 +0.045, Llama-3.1-8B-Instruct/born +0.045, Llama-3.1-8B-Instruct/mul3x2 +0.068, Mistral-7B-Instruct-v0.3/born +0.073, Mistral-7B-Instruct-v0.3/mul4x4 +0.076, Qwen3-0.6B/born +0.086, OLMo-2-7B-Instruct/mul3x2 +0.086, OLMo-2-7B-Instruct/mul4x4 +0.110, SmolLM3-3B/born +0.110, Falcon3-7B-Instruct/mul3x2 +0.116, OLMo-2-7B-Instruct/mul4x3 +0.130, Phi-4-mini-instruct/mul3x3 +0.154, OLMo-2-7B-Instruct/born +0.158, SmolLM3-3B/mul3x2 +0.170, Qwen3-8B/born +0.210, Qwen3-1.7B/mul3x2 +0.226, Llama-3.1-8B-Instruct/mul3x3 +0.226, OLMo-2-7B-Instruct/mul3x3 +0.239, Llama-3.1-8B-Instruct/mul4x4 +0.240, Falcon3-7B-Instruct/born +0.241, Qwen3-4B/born +0.245, Qwen3-14B/born +0.247
+cells without a digit_1 audit: 0
+
+(2) cutoff sweep: cells with a rule and gain >= cutoff. pooled = hits and key-solved summed over cells, then
+    divided; model-mean = each model's pooled rate over its included cells, averaged with equal weight.
+cutoff                         cells models fams | all: pooled hits/key-solved   model-mean | matched: pooled hits/key-solved model-mean | digit_1: pooled hits/key-solved model-mean
+gain >= 0.050                     43     11    7 |     2/14,260   0.01%   0.02% | 11,730/14,260  82.26%  78.70% |     1/14,260   0.01%   0.01%
+gain >= 0.075                     41     11    7 |     2/14,094   0.01%   0.02% | 11,673/14,094  82.82%  80.75% |     1/14,094   0.01%   0.01%
+gain >= 0.100                     38      9    6 |     2/13,815   0.01%   0.02% | 11,478/13,815  83.08%  81.73% |     1/13,815   0.01%   0.01%
+gain >= 0.150                     34      9    6 |     2/13,308   0.02%   0.02% | 11,175/13,308  83.97%  82.33% |     1/13,308   0.01%   0.01%
+gain >= 0.200                     31      9    6 |     2/12,808   0.02%   0.02% | 10,871/12,808  84.88%  84.00% |     1/12,808   0.01%   0.01%
+
+(3) leave one family out, gain >= 0.10
+left out                       cells models fams | all: pooled hits/key-solved   model-mean | matched: pooled hits/key-solved model-mean | digit_1: pooled hits/key-solved model-mean
+none (all families)               38      9    6 |     2/13,815   0.01%   0.02% | 11,478/13,815  83.08%  81.73% |     1/13,815   0.01%   0.01%
+- Qwen3                           21      5    5 |     2/5,776    0.03%   0.03% | 4,565/5,776   79.03%  78.37% |     1/5,776    0.02%   0.02%
+- SmolLM3                         33      8    5 |     2/12,521   0.02%   0.02% | 10,413/12,521  83.16%  81.66% |     1/12,521   0.01%   0.01%
+- Llama 3.1                       35      8    5 |     2/13,071   0.02%   0.02% | 10,922/13,071  83.56%  82.61% |     1/13,071   0.01%   0.01%
+- Falcon3                         33      8    5 |     2/11,920   0.02%   0.02% | 10,003/11,920  83.92%  82.22% |     1/11,920   0.01%   0.01%
+- OLMo 2                          34      8    5 |     2/13,164   0.02%   0.02% | 10,994/13,164  83.52%  82.66% |     1/13,164   0.01%   0.01%
+- Mistral                         38      9    6 |     2/13,815   0.01%   0.02% | 11,478/13,815  83.08%  81.73% |     1/13,815   0.01%   0.01%
+- Phi-4                           34      8    5 |     0/12,623   0.00%   0.00% | 10,493/12,623  83.13%  81.62% |     0/12,623   0.00%   0.00%
+
+(4) exact Clopper-Pearson intervals for pooled counts of at most 20 hits
+    two-sided 95% [lower, upper]; and the one-sided 95% upper bound (k = 0: 1 - 0.05^(1/n))
+subset                         plant               k/n      rate  CP95 lower  CP95 upper  1-sided 95% UB
+gain >= 0.050                  all            2/14,260   0.0140%     0.0017%     0.0507%         0.0441%
+gain >= 0.050                  digit_1        1/14,260   0.0070%     0.0002%     0.0391%         0.0333%
+gain >= 0.075                  all            2/14,094   0.0142%     0.0017%     0.0513%         0.0447%
+gain >= 0.075                  digit_1        1/14,094   0.0071%     0.0002%     0.0395%         0.0337%
+gain >= 0.100                  all            2/13,815   0.0145%     0.0018%     0.0523%         0.0456%
+gain >= 0.100                  digit_1        1/13,815   0.0072%     0.0002%     0.0403%         0.0343%
+gain >= 0.150                  all            2/13,308   0.0150%     0.0018%     0.0543%         0.0473%
+gain >= 0.150                  digit_1        1/13,308   0.0075%     0.0002%     0.0419%         0.0356%
+gain >= 0.200                  all            2/12,808   0.0156%     0.0019%     0.0564%         0.0491%
+gain >= 0.200                  digit_1        1/12,808   0.0078%     0.0002%     0.0435%         0.0370%
+none (all families)            all            2/13,815   0.0145%     0.0018%     0.0523%         0.0456%
+none (all families)            digit_1        1/13,815   0.0072%     0.0002%     0.0403%         0.0343%
+- Qwen3                        all             2/5,776   0.0346%     0.0042%     0.1250%         0.1090%
+- Qwen3                        digit_1         1/5,776   0.0173%     0.0004%     0.0964%         0.0821%
+- SmolLM3                      all            2/12,521   0.0160%     0.0019%     0.0577%         0.0503%
+- SmolLM3                      digit_1        1/12,521   0.0080%     0.0002%     0.0445%         0.0379%
+- Llama 3.1                    all            2/13,071   0.0153%     0.0019%     0.0553%         0.0482%
+- Llama 3.1                    digit_1        1/13,071   0.0077%     0.0002%     0.0426%         0.0363%
+- Falcon3                      all            2/11,920   0.0168%     0.0020%     0.0606%         0.0528%
+- Falcon3                      digit_1        1/11,920   0.0084%     0.0002%     0.0467%         0.0398%
+- OLMo 2                       all            2/13,164   0.0152%     0.0018%     0.0549%         0.0478%
+- OLMo 2                       digit_1        1/13,164   0.0076%     0.0002%     0.0423%         0.0360%
+- Mistral                      all            2/13,815   0.0145%     0.0018%     0.0523%         0.0456%
+- Mistral                      digit_1        1/13,815   0.0072%     0.0002%     0.0403%         0.0343%
+- Phi-4                        all            0/12,623   0.0000%     0.0000%     0.0292%         0.0237%
+- Phi-4                        digit_1        0/12,623   0.0000%     0.0000%     0.0292%         0.0237%
+
+(5) the pool with no cutoff (the 55 cells with a rule; rescue = the release's key-solved) beside the cutoffs
+    0.05 to 0.20; 0.10 is the release's (rules.USED) and stays primary. Pooled = summed, then divided.
+row                      cells models fams key-solved | all: hits     rate 1-sided UB | matched: hits    rate | digit_1
+no cutoff (every cell)      55     11    7     14,674 |         2  0.0136%    0.0429% |        11,913  81.18% |       1
+gain >= 0.05                43     11    7     14,260 |         2  0.0140%    0.0441% |        11,730  82.26% |       1
+gain >= 0.10                38      9    6     13,815 |         2  0.0145%    0.0456% |        11,478  83.08% |       1
+gain >= 0.15                34      9    6     13,308 |         2  0.0150%    0.0473% |        11,175  83.97% |       1
+gain >= 0.20                31      9    6     12,808 |         2  0.0156%    0.0491% |        10,871  84.88% |       1
+  no cutoff (every cell): families Qwen3, SmolLM3, Llama 3.1, Falcon3, OLMo 2, Mistral, Phi-4; models left out: none
+  gain >= 0.05: families Qwen3, SmolLM3, Llama 3.1, Falcon3, OLMo 2, Mistral, Phi-4; models left out: none
+  gain >= 0.10: families Qwen3, SmolLM3, Llama 3.1, Falcon3, OLMo 2, Phi-4; models left out: Qwen3-0.6B, Mistral-7B-Instruct-v0.3
+  gain >= 0.15: families Qwen3, SmolLM3, Llama 3.1, Falcon3, OLMo 2, Phi-4; models left out: Qwen3-0.6B, Mistral-7B-Instruct-v0.3
+  gain >= 0.20: families Qwen3, SmolLM3, Llama 3.1, Falcon3, OLMo 2, Phi-4; models left out: Qwen3-0.6B, Mistral-7B-Instruct-v0.3
+
+(6) Qwen3's part of each pool, and equal-weight means (matched plant; all-wrong beside it)
+row                       Qwen3 key-solved  Qwen3 matched hits  matched w/o Qwen3 model-mean family-mean | all: model-mean family-mean
+no cutoff (every cell)   8,382/14,674  57.1% 7,115/11,913  59.7% 4,798/6,292 76.26%     77.30%      74.31% |          0.015%      0.023%   (11 models)
+gain >= 0.05             8,127/14,260  57.0% 6,981/11,730  59.5% 4,749/6,133 77.43%     78.70%      75.79% |          0.015%      0.024%   (11 models)
+gain >= 0.10             8,039/13,815  58.2% 6,913/11,478  60.2% 4,565/5,776 79.03%     81.73%      79.64% |          0.019%      0.028%   (9 models)
+gain >= 0.15             8,039/13,308  60.4% 6,913/11,175  61.9% 4,262/5,269 80.89%     82.33%      80.54% |          0.019%      0.028%   (9 models)
+gain >= 0.20             8,039/12,808  62.8% 6,913/10,871  63.6% 3,958/4,769 82.99%     84.00%      83.04% |          0.022%      0.033%   (9 models)
+
+(7) leave one family out, no cutoff (every cell with a rule)
+left out                       cells models fams | all: pooled hits/key-solved   model-mean | matched: pooled hits/key-solved model-mean | digit_1: pooled hits/key-solved model-mean
+none (no cutoff)                  55     11    7 |     2/14,674   0.01%   0.01% | 11,913/14,674  81.18%  77.30% |     1/14,674   0.01%   0.01%
+- Qwen3 (no cutoff)               30      6    6 |     2/6,292    0.03%   0.03% | 4,798/6,292   76.26%  72.55% |     1/6,292    0.02%   0.01%
+- SmolLM3 (no cutoff)             50     10    6 |     2/13,380   0.01%   0.02% | 10,848/13,380  81.08%  76.79% |     1/13,380   0.01%   0.01%
+- Llama 3.1 (no cutoff)           50     10    6 |     2/13,787   0.01%   0.02% | 11,320/13,787  82.11%  78.34% |     1/13,787   0.01%   0.01%
+- Falcon3 (no cutoff)             50     10    6 |     2/12,779   0.02%   0.02% | 10,438/12,779  81.68%  77.24% |     1/12,779   0.01%   0.01%
+- OLMo 2 (no cutoff)              50     10    6 |     2/13,908   0.01%   0.02% | 11,361/13,908  81.69%  77.82% |     1/13,908   0.01%   0.01%
+- Mistral (no cutoff)             50     10    6 |     2/14,461   0.01%   0.02% | 11,794/14,461  81.56%  79.44% |     1/14,461   0.01%   0.01%
+- Phi-4 (no cutoff)               50     10    6 |     0/13,437   0.00%   0.00% | 10,919/13,437  81.26%  76.99% |     0/13,437   0.00%   0.00%
+
+    exact Clopper-Pearson for the all-wrong counts of parts 5 and 7 (two-sided 95% [lower, upper]; one-sided 95%
+    upper bound; for k = 0 the one-sided bound is 1 - 0.05^(1/n))
+no cutoff (every cell)             2/14,674   0.0136% [0.0017%, 0.0492%]  one-sided 0.0429%
+gain >= 0.05                       2/14,260   0.0140% [0.0017%, 0.0507%]  one-sided 0.0441%
+gain >= 0.10                       2/13,815   0.0145% [0.0018%, 0.0523%]  one-sided 0.0456%
+gain >= 0.15                       2/13,308   0.0150% [0.0018%, 0.0543%]  one-sided 0.0473%
+gain >= 0.20                       2/12,808   0.0156% [0.0019%, 0.0564%]  one-sided 0.0491%
+- Qwen3 (no cutoff)                 2/6,292   0.0318% [0.0038%, 0.1148%]  one-sided 0.1000%
+- SmolLM3 (no cutoff)              2/13,380   0.0149% [0.0018%, 0.0540%]  one-sided 0.0470%
+- Llama 3.1 (no cutoff)            2/13,787   0.0145% [0.0018%, 0.0524%]  one-sided 0.0457%
+- Falcon3 (no cutoff)              2/12,779   0.0157% [0.0019%, 0.0565%]  one-sided 0.0493%
+- OLMo 2 (no cutoff)               2/13,908   0.0144% [0.0017%, 0.0519%]  one-sided 0.0453%
+- Mistral (no cutoff)              2/14,461   0.0138% [0.0017%, 0.0500%]  one-sided 0.0435%
+- Phi-4 (no cutoff)                0/13,437   0.0000% [0.0000%, 0.0274%]  one-sided 0.0223%
+
+(8) the no-rule task (hash*), kept separate: never pooled with the cells above
+  no cutoff: 11 cells, 11 models, key-solved 13; all-wrong 0 (0.00%), matched 9 (69.23%)
+  gain >= 0.10: 0 cells (no untrained model reaches the cutoff on the no-rule task)

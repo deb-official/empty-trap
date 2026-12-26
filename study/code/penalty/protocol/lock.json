@@ -1,0 +1,19 @@
+{
+ "locked": "2026-12-10T23:47:44+00:00",
+ "code": "4903e7299fc79c97",
+ "files": {
+  "protocol/PROTOCOL.md": "1a39a81873776c657562f6be976210f854793355617700e69fadf3d49e5c8357",
+  "protocol/runs.tsv": "fd085f63f54f3c2b03073da7cb91bfbfebd9f9167417c1e56c70f42f5428e366",
+  "src/empty_trap/audit.py": "8fd012f571f1c28e47ee2a4056cf0bfb570a80acac42553ed3cff1fca8c3f089",
+  "src/empty_trap/births.csv": "7c443ccaa5eff1a5e4db58af5764d01a00e1da7ca3445d784548453f0e012e3f",
+  "src/empty_trap/grpo.py": "eed6db82ef2f0d12a75d15acdbe678a4afa43b9fd4f0bace98295bf81306349e",
+  "src/empty_trap/induction.py": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b",
+  "src/empty_trap/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "src/empty_trap/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "src/empty_trap/problems.py": "8efae9465708e2b87423af24064e4da712cbb28955905af7afb9fac616781c89",
+  "src/empty_trap/train.py": "ef33aa27774a4dada0e116e6cbd6fc3c99475876a93968b207430bc4a23bf565",
+  "src/empty_trap/count.py": "114f0782a68050abc857cfd27a03d8af219dc5b4050d0179e4394dbb3beca619",
+  "src/empty_trap/results.py": "67410fcc0def9e78fc6e807f18be2628e8d3de2efc67911b00ff0a63a71348b9",
+  "src/empty_trap/rules.py": "aa2adcc8cc99a669428aaf1fb9bf24ce36bca8f8916a8a5f40dbce0431f87e0e"
+ }
+}

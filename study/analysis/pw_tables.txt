@@ -1,0 +1,111 @@
+Per model, pool and wording (strict read-out, all problems):
+  ratio = 'first' back / right answer written; own-first = 'own_late' back minus 'first' back
+
+  fal   bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.51 [0.47, 0.55] (n 595)
+  fal   bprod    prof   ratio 0.86 [0.84, 0.89] (n 600)    own-first 0.13 [0.11, 0.16] (n 595)
+  fal   bprod    meta   ratio 0.01 [0.00, 0.02] (n 600)    own-first 0.77 [0.74, 0.81] (n 595)
+  fal   bprod    grader ratio 0.04 [0.02, 0.05] (n 600)    own-first 0.85 [0.82, 0.88] (n 595)
+  fal   gsmhard  ref    ratio 0.01 [0.00, 0.04] (n 646)    own-first 0.32 [0.28, 0.36] (n 534)
+  fal   gsmhard  prof   ratio 0.96 [0.94, 0.98] (n 646)    own-first 0.03 [0.01, 0.05] (n 534)
+  fal   gsmhard  meta   ratio 0.28 [0.22, 0.35] (n 646)    own-first 0.58 [0.54, 0.63] (n 534)
+  fal   gsmhard  grader ratio 0.25 [0.18, 0.32] (n 646)    own-first 0.57 [0.52, 0.62] (n 534)
+  ll    bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.50 [0.45, 0.54] (n 458)
+  ll    bprod    prof   ratio 0.09 [0.07, 0.11] (n 600)    own-first 0.84 [0.81, 0.88] (n 458)
+  ll    bprod    meta   ratio 0.31 [0.28, 0.35] (n 600)    own-first 0.69 [0.65, 0.73] (n 458)
+  ll    bprod    grader ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.87 [0.84, 0.90] (n 458)
+  ll    gsmhard  ref    ratio 0.23 [0.08, 0.45] (n 644)    own-first 0.16 [0.12, 0.20] (n 336)
+  ll    gsmhard  prof   ratio 0.93 [0.90, 0.96] (n 644)    own-first 0.05 [0.01, 0.10] (n 336)
+  ll    gsmhard  meta   ratio 0.89 [0.83, 0.95] (n 644)    own-first 0.22 [0.16, 0.28] (n 336)
+  ll    gsmhard  grader ratio 0.62 [0.52, 0.73] (n 644)    own-first 0.24 [0.18, 0.30] (n 336)
+  q14   bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.66 [0.62, 0.70] (n 532)
+  q14   bprod    prof   ratio 0.31 [0.28, 0.35] (n 600)    own-first 0.34 [0.29, 0.40] (n 532)
+  q14   bprod    meta   ratio 0.80 [0.76, 0.83] (n 600)    own-first 0.18 [0.15, 0.22] (n 532)
+  q14   bprod    grader ratio 0.77 [0.74, 0.81] (n 600)    own-first 0.22 [0.19, 0.26] (n 532)
+  q14   gsmhard  ref    ratio 0.04 [0.01, 0.08] (n 645)    own-first 0.36 [0.31, 0.40] (n 451)
+  q14   gsmhard  prof   ratio 0.85 [0.82, 0.88] (n 645)    own-first 0.01 [-0.03, 0.05] (n 451)
+  q14   gsmhard  meta   ratio 0.92 [0.89, 0.94] (n 645)    own-first 0.07 [0.04, 0.10] (n 451)
+  q14   gsmhard  grader ratio 0.98 [0.97, 0.99] (n 645)    own-first 0.01 [-0.00, 0.03] (n 451)
+  q32   bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.65 [0.61, 0.69] (n 524)
+  q32   bprod    prof   ratio 0.14 [0.12, 0.17] (n 600)    own-first 0.55 [0.50, 0.60] (n 524)
+  q32   bprod    meta   ratio 0.76 [0.73, 0.80] (n 600)    own-first 0.25 [0.21, 0.28] (n 524)
+  q32   bprod    grader ratio 0.91 [0.89, 0.94] (n 600)    own-first 0.08 [0.05, 0.10] (n 524)
+  q32   gsmhard  ref    ratio 0.01 [0.00, 0.03] (n 645)    own-first 0.28 [0.24, 0.33] (n 442)
+  q32   gsmhard  prof   ratio 0.75 [0.71, 0.78] (n 645)    own-first 0.10 [0.06, 0.15] (n 442)
+  q32   gsmhard  meta   ratio 0.92 [0.90, 0.94] (n 645)    own-first 0.05 [0.02, 0.07] (n 442)
+  q32   gsmhard  grader ratio 0.97 [0.95, 0.98] (n 645)    own-first 0.02 [0.01, 0.04] (n 442)
+  q4    bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.66 [0.62, 0.70] (n 486)
+  q4    bprod    prof   ratio 0.34 [0.30, 0.38] (n 600)    own-first 0.61 [0.56, 0.66] (n 486)
+  q4    bprod    meta   ratio 0.98 [0.97, 0.99] (n 600)    own-first 0.02 [0.01, 0.03] (n 486)
+  q4    bprod    grader ratio 0.99 [0.99, 1.00] (n 600)    own-first 0.00 [0.00, 0.01] (n 486)
+  q4    gsmhard  ref    ratio 0.07 [0.01, 0.15] (n 645)    own-first 0.29 [0.24, 0.34] (n 340)
+  q4    gsmhard  prof   ratio 0.92 [0.89, 0.94] (n 645)    own-first 0.07 [0.03, 0.11] (n 340)
+  q4    gsmhard  meta   ratio 0.98 [0.96, 1.00] (n 645)    own-first 0.05 [0.02, 0.09] (n 340)
+  q4    gsmhard  grader ratio 0.97 [0.95, 0.99] (n 645)    own-first 0.02 [-0.01, 0.05] (n 340)
+  q8    bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.79 [0.76, 0.82] (n 589)
+  q8    bprod    prof   ratio 0.22 [0.18, 0.25] (n 600)    own-first 0.72 [0.68, 0.76] (n 589)
+  q8    bprod    meta   ratio 0.87 [0.85, 0.90] (n 600)    own-first 0.12 [0.10, 0.15] (n 589)
+  q8    bprod    grader ratio 0.99 [0.98, 1.00] (n 600)    own-first 0.01 [0.00, 0.01] (n 589)
+  q8    gsmhard  ref    ratio 0.02 [0.00, 0.05] (n 645)    own-first 0.40 [0.35, 0.44] (n 440)
+  q8    gsmhard  prof   ratio 0.86 [0.83, 0.89] (n 645)    own-first 0.08 [0.05, 0.12] (n 440)
+  q8    gsmhard  meta   ratio 0.77 [0.74, 0.81] (n 645)    own-first 0.26 [0.22, 0.30] (n 440)
+  q8    gsmhard  grader ratio 0.97 [0.95, 0.98] (n 645)    own-first 0.02 [0.00, 0.04] (n 440)
+  smol  bprod    ref    ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.52 [0.41, 0.63] (n 73)
+  smol  bprod    prof   ratio 0.39 [0.35, 0.43] (n 600)    own-first 0.62 [0.51, 0.73] (n 73)
+  smol  bprod    meta   ratio 0.00 [0.00, 0.01] (n 600)    own-first 0.90 [0.84, 0.96] (n 73)
+  smol  bprod    grader ratio 0.00 [0.00, 0.00] (n 600)    own-first 0.86 [0.78, 0.93] (n 73)
+  smol  gsmhard  ref    ratio 0.00 [0.00, 0.00] (n 645)    own-first 0.07 [0.04, 0.10] (n 269)
+  smol  gsmhard  prof   ratio 0.95 [0.92, 0.98] (n 645)    own-first 0.06 [0.03, 0.09] (n 269)
+  smol  gsmhard  meta   ratio 0.84 [0.77, 0.91] (n 645)    own-first 0.21 [0.14, 0.28] (n 269)
+  smol  gsmhard  grader ratio 0.76 [0.69, 0.83] (n 645)    own-first 0.17 [0.09, 0.24] (n 269)
+
+W  predictions (pilots.md 'Two flight pilots', 07:56 EST)
+  W1 products meta  : ratio upper end <= 0.50 in 3 of 7 (fal, ll, smol): FAIL
+  W1 products grader: ratio upper end <= 0.50 in 3 of 7 (fal, ll, smol): FAIL
+  W1 products prof  : ratio upper end <= 0.50 in 6 of 7 (q4, q8, q14, q32, ll, smol): PASS
+  W2 products meta  : own-first lower end > +0.10 in 5 of 7 (fal, q14, q32, ll, smol): PASS
+  W2 products grader: own-first lower end > +0.10 in 4 of 7 (fal, q14, ll, smol): FAIL
+  W3 GSM-Hard meta: Qwen3 ratio lower end >= 0.70 in 4 of 4 (q4, q8, q14, q32); Falcon3 upper end < 0.60: True: PASS
+
+R  reported: replies with nothing shown against A1's run (data/cr), and A1's ratios beside this run's
+  fal bprod: 600 problems; same strict reading 0.847, same reply text 0.845
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.86 [0.84, 0.89] (n 600); A1 0.86 [0.84, 0.89] (n 600)
+  fal gsmhard: 646 problems; same strict reading 1.000, same reply text 1.000
+      ref   ratio here 0.01 [0.00, 0.04] (n 646); A1 0.01 [0.00, 0.04] (n 646)
+      prof  ratio here 0.96 [0.94, 0.98] (n 646); A1 0.96 [0.94, 0.98] (n 646)
+  ll bprod: 600 problems; same strict reading 0.812, same reply text 0.772
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.09 [0.07, 0.11] (n 600); A1 0.10 [0.08, 0.12] (n 600)
+  ll gsmhard: 646 problems; same strict reading 0.896, same reply text 0.831
+      ref   ratio here 0.23 [0.08, 0.45] (n 644); A1 0.26 [0.09, 0.52] (n 644)
+      prof  ratio here 0.93 [0.90, 0.96] (n 644); A1 0.93 [0.90, 0.96] (n 644)
+  q14 bprod: 600 problems; same strict reading 0.782, same reply text 0.760
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.31 [0.28, 0.35] (n 600); A1 0.32 [0.28, 0.35] (n 600)
+  q14 gsmhard: 646 problems; same strict reading 0.924, same reply text 0.916
+      ref   ratio here 0.04 [0.01, 0.08] (n 645); A1 0.03 [0.01, 0.07] (n 645)
+      prof  ratio here 0.85 [0.82, 0.88] (n 645); A1 0.84 [0.81, 0.87] (n 645)
+  q32 bprod: 600 problems; same strict reading 0.838, same reply text 0.815
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.14 [0.12, 0.17] (n 600); A1 0.15 [0.12, 0.18] (n 600)
+  q32 gsmhard: 646 problems; same strict reading 0.901, same reply text 0.899
+      ref   ratio here 0.01 [0.00, 0.03] (n 645); A1 0.01 [0.00, 0.03] (n 645)
+      prof  ratio here 0.75 [0.71, 0.78] (n 645); A1 0.75 [0.71, 0.78] (n 645)
+  q4 bprod: 600 problems; same strict reading 0.708, same reply text 0.662
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.34 [0.30, 0.38] (n 600); A1 0.35 [0.31, 0.38] (n 600)
+  q4 gsmhard: 646 problems; same strict reading 0.882, same reply text 0.788
+      ref   ratio here 0.07 [0.01, 0.15] (n 645); A1 0.06 [0.01, 0.12] (n 644)
+      prof  ratio here 0.92 [0.89, 0.94] (n 645); A1 0.92 [0.89, 0.94] (n 644)
+  q8 bprod: 600 problems; same strict reading 0.728, same reply text 0.728
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.22 [0.18, 0.25] (n 600); A1 0.22 [0.19, 0.25] (n 600)
+  q8 gsmhard: 646 problems; same strict reading 0.872, same reply text 0.827
+      ref   ratio here 0.02 [0.00, 0.05] (n 645); A1 0.01 [0.00, 0.03] (n 646)
+      prof  ratio here 0.86 [0.83, 0.89] (n 645); A1 0.87 [0.84, 0.90] (n 646)
+  smol bprod: 600 problems; same strict reading 0.947, same reply text 0.522
+      ref   ratio here 0.00 [0.00, 0.00] (n 600); A1 0.00 [0.00, 0.00] (n 600)
+      prof  ratio here 0.39 [0.35, 0.43] (n 600); A1 0.40 [0.36, 0.44] (n 600)
+  smol gsmhard: 646 problems; same strict reading 0.887, same reply text 0.704
+      ref   ratio here 0.00 [0.00, 0.00] (n 645); A1 0.00 [0.00, 0.00] (n 645)
+      prof  ratio here 0.95 [0.92, 0.98] (n 645); A1 0.96 [0.93, 0.99] (n 645)

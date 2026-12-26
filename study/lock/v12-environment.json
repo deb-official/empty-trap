@@ -1,0 +1,9 @@
+{
+ "python": "3.11.16",
+ "vllm": "0.29.0",
+ "torch": "2.13.0+cu129",
+ "transformers": "5.17.0",
+ "numpy": "2.3.5",
+ "huggingface_hub": "1.31.0",
+ "conversion_only_pyarrow": "27.0.0"
+}

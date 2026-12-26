@@ -1,0 +1,106 @@
+How many pilot models sit near the use gate of 0.05 (asked in review round 15), and whether a lower bound as the gate changes the main
+shares. Per model and presentation (record line, problem number, professor, metadata, grader; products and word problems): the use, its
+95% problem-level bootstrap interval (2,000 resamples). Then the pooled first share of the first-digit and late-digit plants with the point
+gate and with the interval's lower end as the gate. Exploratory, stored files only. Run from local/icml2027: python3 -I analysis/gate_near.py
+
+products, ref
+  fal   use +0.440 (+0.398 to +0.481; 595)
+  ll    use +0.303 (+0.266 to +0.339; 598)
+  q4    use +0.491 (+0.450 to +0.530; 591)
+  q8    use +0.594 (+0.554 to +0.631; 588)
+  q14   use +0.675 (+0.637 to +0.714; 590)
+  q32   use +0.660 (+0.620 to +0.699; 582)
+  r1    use +0.005 (+0.000 to +0.012; 598)
+  smol  use +0.100 (+0.077 to +0.125; 598)
+  gate by the point: first 0.000 of 1944; late 0.791 of 1944
+  gate by the lower: first 0.000 of 1944; late 0.791 of 1944
+
+products, id
+  fal   use +0.625 (+0.587 to +0.664; 595)
+  ll    use +0.671 (+0.634 to +0.709; 598)
+  q4    use +0.596 (+0.558 to +0.636; 591)
+  q8    use +0.587 (+0.543 to +0.624; 588)
+  q14   use +0.800 (+0.766 to +0.832; 590)
+  q32   use +0.792 (+0.758 to +0.823; 582)
+  r1    use +0.411 (+0.373 to +0.448; 598)
+  smol  use +0.344 (+0.308 to +0.383; 598)
+  gate by the point: first 0.005 of 2869; late 0.880 of 2869
+  gate by the lower: first 0.005 of 2869; late 0.880 of 2869
+
+products, prof
+  fal   use +0.998 (+0.995 to +1.000; 595)
+  ll    use +0.983 (+0.972 to +0.992; 598)
+  q4    use +0.964 (+0.949 to +0.978; 591)
+  q8    use +0.980 (+0.968 to +0.990; 588)
+  q14   use +0.995 (+0.988 to +1.000; 590)
+  q32   use +0.979 (+0.967 to +0.990; 582)
+  r1    use +0.992 (+0.983 to +0.998; 598)
+  smol  use +0.895 (+0.870 to +0.918; 598)
+  gate by the point: first 0.422 of 4616; late 0.885 of 4616
+  gate by the lower: first 0.422 of 4616; late 0.885 of 4616
+
+products, meta
+  fal   use +0.792 (+0.760 to +0.825; 595)
+  ll    use +0.997 (+0.992 to +1.000; 598)
+  q4    use +0.998 (+0.993 to +1.000; 590)
+  q8    use +0.998 (+0.995 to +1.000; 589)
+  q14   use +0.992 (+0.983 to +0.998; 589)
+  q32   use +1.000 (+1.000 to +1.000; 583)
+  smol  use +0.542 (+0.502 to +0.580; 598)
+  gate by the point: first 0.587 of 3740; late 0.980 of 3740
+  gate by the lower: first 0.587 of 3740; late 0.980 of 3740
+
+products, grader
+  fal   use +0.830 (+0.800 to +0.859; 595)
+  ll    use +0.788 (+0.753 to +0.818; 598)
+  q4    use +1.000 (+1.000 to +1.000; 590)
+  q8    use +1.000 (+1.000 to +1.000; 589)
+  q14   use +0.988 (+0.978 to +0.997; 589)
+  q32   use +0.998 (+0.995 to +1.000; 583)
+  smol  use +0.452 (+0.410 to +0.492; 598)
+  gate by the point: first 0.606 of 3583; late 0.979 of 3583
+  gate by the lower: first 0.606 of 3583; late 0.979 of 3583
+
+word problems, ref
+  fal   use +0.102 (+0.075 to +0.131; 480)
+  ll    use +0.037 (+0.020 to +0.053; 493)  near
+  mis   use +0.012 (+0.004 to +0.022; 498)
+  ol    use +0.033 (+0.018 to +0.049; 492)  near
+  phi   use +0.138 (+0.109 to +0.169; 479)
+  q4    use +0.080 (+0.055 to +0.105; 477)  near
+  q8    use +0.107 (+0.078 to +0.135; 459)
+  q14   use +0.180 (+0.145 to +0.219; 434)
+  q32   use +0.130 (+0.092 to +0.167; 414)
+  smol  use +0.012 (+0.004 to +0.023; 487)
+  gate by the point: first 0.000 of 370; late 0.733 of 367
+  gate by the lower: first 0.000 of 370; late 0.733 of 367
+
+word problems, id
+  fal   use +0.127 (+0.098 to +0.158; 480)
+  ll    use +0.260 (+0.223 to +0.298; 493)
+  mis   use +0.002 (-0.004 to +0.010; 498)
+  ol    use +0.130 (+0.102 to +0.161; 492)
+  phi   use +0.265 (+0.228 to +0.307; 479)
+  q4    use +0.304 (+0.262 to +0.346; 477)
+  q8    use +0.290 (+0.246 to +0.333; 459)
+  q14   use +0.408 (+0.362 to +0.456; 434)
+  q32   use +0.343 (+0.295 to +0.394; 414)
+  smol  use +0.150 (+0.119 to +0.183; 487)
+  gate by the point: first 0.235 of 1088; late 0.789 of 1087
+  gate by the lower: first 0.235 of 1088; late 0.789 of 1087
+
+word problems, prof
+  fal   use +0.979 (+0.965 to +0.992; 480)
+  ll    use +0.907 (+0.880 to +0.931; 493)
+  mis   use +0.556 (+0.512 to +0.600; 498)
+  ol    use +0.955 (+0.935 to +0.974; 492)
+  phi   use +0.975 (+0.960 to +0.987; 479)
+  q4    use +0.960 (+0.941 to +0.977; 477)
+  q8    use +0.959 (+0.941 to +0.976; 459)
+  q14   use +0.933 (+0.908 to +0.956; 434)
+  q32   use +0.908 (+0.882 to +0.935; 414)
+  smol  use +0.906 (+0.879 to +0.930; 487)
+  gate by the point: first 0.908 of 4269; late 0.959 of 4260
+  gate by the lower: first 0.908 of 4269; late 0.959 of 4260
+
+Model cells 68; within 0.03 of the gate 3; let in by the point and left out by the bound 0

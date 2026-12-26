@@ -1,0 +1,73 @@
+Protocol v2 draft 6.6, the verdict words two reports differ in (analysis/v2_report_diff.py; section 7)
+  the judged report:    analysis/v2_report.txt, md5 9dd580a61441e927d010060445abdf10, 570 verdicts; Protocol v2 draft 6.6, the analysis (analysis/v2_analysis.py). Lock 6b9755f922148aa844734dba9fcd19bc72d81fee (given with --lock; the committed manifest reads 'j
+  the corrected report: analysis/v2_report_corrected.txt, md5 7ef248f9f218870d71d33c35eca1ca85, 558 verdicts; Protocol v2 draft 6.6, the analysis (analysis/v2_analysis.py). Lock 6b9755f922148aa844734dba9fcd19bc72d81fee (given with --lock; the committed manifest reads 'j
+
+verdict words that differ: 20 (the judged report's word, then the corrected report's)
+  G | bprod/not_told/ref | model afm-4.5b: used -> use not established
+  S | not_told | S1a | model afm-4.5b: pass -> not judged (use not established)
+  S | not_told | S1a | family AFM: pass -> not judged
+  S | not_told | S1b | model afm-4.5b: pass -> not judged (use not established)
+  S | not_told | S1b | family AFM: pass -> not judged
+  S | not_told | S1c | model afm-4.5b: pass -> not judged (use not established)
+  S | not_told | S1c | family AFM: pass -> not judged
+  S | not_told | S7 | model afm-4.5b: fail -> not judged (use not established)
+  S | not_told | S7 | family AFM: fail -> not judged
+  S | not_told | S2 | model afm-4.5b: pass -> not judged (use not established)
+  S | not_told | S2 | family AFM: pass -> not judged
+  S | not_told | S4a | model afm-4.5b: pass -> not judged (use not established)
+  S | not_told | S4a | family AFM: pass -> not judged
+  I | not_told | S1a | model afm-4.5b: pass -> not judged (use not established)
+  I | not_told | S1a | family AFM: pass -> not judged
+  I | not_told | S1b | model afm-4.5b: pass -> not judged (use not established)
+  I | not_told | S1b | family AFM: pass -> not judged
+  I | not_told | S1c | model afm-4.5b: pass -> not judged (use not established)
+  I | not_told | S1c | family AFM: pass -> not judged
+  P | 9.5.2 | hit: a miss -> a hit
+
+verdicts in one report only: 12
+  O | fixed | S1a | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | fixed | S1b | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | fixed | S1c | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | fixed | S7 | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | fixed | S2 | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | fixed | S4a | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S1a | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S1b | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S1c | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S7 | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S2 | model afm-4.5b: judged not judged (use not established), not in the corrected
+  O | first | S4a | model afm-4.5b: judged not judged (use not established), not in the corrected
+
+the same word, its detail differing: 32
+  S | not_told | S1a | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | S1b | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | S1c | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | S7 | statement: holds (3 pass, 1 fail; 3 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | S2 | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | S4a | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  S | not_told | claim 1 | claim: holds (4 pass, 0 fail; 4 of 4; AFM pass, GLM pass, Granite pass, Marin pass) -> holds (3 pass, 0 fail; 3 of 3; AFM not judged, GLM pass, Granite pass, Marin pass)
+  S | not_told | claim 2 | claim: holds (3 pass, 1 fail; 3 of 4; AFM fail, GLM pass, Granite pass, Marin pass) -> holds (3 pass, 0 fail; 3 of 3; AFM not judged, GLM pass, Granite pass, Marin pass)
+  I | not_told | S1a | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  I | not_told | S1b | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  I | not_told | S1c | statement: holds (4 pass, 0 fail; 4 of 4) -> holds (3 pass, 0 fail; 3 of 3)
+  I | not_told | claim 1 | claim: holds (4 pass, 0 fail; 4 of 4; AFM pass, GLM pass, Granite pass, Marin pass) -> holds (3 pass, 0 fail; 3 of 3; AFM not judged, GLM pass, Granite pass, Marin pass)
+  T | bprod/not_told/ref | S4b: fails AFM fail, GLM fail, Granite fail, Marin fail -> fails AFM not judged, GLM fail, Granite fail, Marin fail
+  T | bprod/not_told/ref | S6: fails AFM fail, GLM fail, Granite fail, Marin fail -> fails AFM not judged, GLM fail, Granite fail, Marin fail
+  T | bprod/not_told/ref | S8w: fails AFM fail, GLM fail, Granite fail, Marin fail -> fails AFM not judged, GLM fail, Granite fail, Marin fail
+  T | bprod/not_told/ref | S8p: fails AFM fail, GLM fail, Granite fail, Marin fail -> fails AFM not judged, GLM fail, Granite fail, Marin fail
+  C | bprod/fans/afm-4.5b | 9.5.3: fail fail; all 34/84; mirror 1303/1910 -> fail fail; all 34/86; mirror 1303/1921
+  C | bprod/grader/afm-4.5b | 9.5.3: not judged (38 < 40) not judged (38 < 40); all 3/52; mirror 340/744 -> not judged (38 < 40) not judged (38 < 40); all 3/53; mirror 340/750
+  C | bprod/id/afm-4.5b | 9.5.3: fail fail; all 9/337; mirror 197/1317 -> fail fail; all 9/374; mirror 200/1455
+  C | bprod/meta/afm-4.5b | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 1212/1418; mirror 5220/5738 -> pass pass [copy] (over the copy line: not counted for the contribution); all 1212/1419; mirror 5220/5739
+  C | bprod/ref/afm-4.5b | 9.5.3: not judged (11 < 40) not judged (11 < 40); all 0/4; mirror 8/81 -> not judged (use not established) not judged (use not established); all 0/5; mirror 8/92
+  C | gsmbig_kept/id/afm-4.5b | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 88/151; mirror 46/77 -> not judged (over the copy line) not judged (over the copy line); all 88/152; mirror 46/77
+  C | gsmbig_kept/id/marin-8b | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 458/470; mirror 187/194 -> not judged (over the copy line) not judged (over the copy line); all 458/470; mirror 187/195
+  C | gsmbig_kept/grader/phi4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 285/311; mirror 164/171 -> pass pass [copy] (over the copy line: not counted for the contribution); all 285/312; mirror 164/171
+  Q | A5 | row: holds as written, with the judged first share and 'in 4 of 4 families' -> holds as written, with the judged first share and 'in 3 of 3 families'
+  Q | A6, first half | row: holds as written, with 'in 4 of 4 families' and the judged sizes -> holds as written, with 'in 3 of 3 families' and the judged sizes
+  Q | A6, second half | row: holds as written, with 'in 4 of 4 families' -> holds as written, with 'in 3 of 3 families'
+  Q | A7, first half | row: fixed the sentence with the hinge's counts in place of 'often': AFM: afm-4.5b: 'its own answer started with the right digit on 5203 of 6059 failed problems, and 328 of its 339 rescues were among them'; GLM: glm4-9b: 'its own answer started with the right digit on 7297 of 7930 failed problems, and 2677 of its 2699 rescues were among them'; Granite: granite-8b: 'its own answer started with the right digit on 5875 of 7876 failed problems, and 2043 of its 2080 rescues were among them'; Marin: marin-8b: 'its own answer started with the right digit on 6745 of 7794 failed problems, and 1416 of its 1439 rescues were among them'. 9.5.3 is reported in the body by its own rule (a description) -> fixed the sentence with the hinge's counts in place of 'often': AFM: afm-4.5b: 'its own answer started with the right digit on 6689 of 7851 failed problems, and 371 of its 385 rescues were among them' [its gate word: use not established]; GLM: glm4-9b: 'its own answer started with the right digit on 7297 of 7930 failed problems, and 2677 of its 2699 rescues were among them'; Granite: granite-8b: 'its own answer started with the right digit on 5875 of 7876 failed problems, and 2043 of its 2080 rescues were among them'; Marin: marin-8b: 'its own answer started with the right digit on 6746 of 7795 failed problems, and 1416 of its 1439 rescues were among them'. 9.5.3 is reported in the body by its own rule (a description)
+  Q | A7, second half | row: holds as written, with 'in 3 of 4 families' -> holds as written, with 'in 3 of 3 families'
+  Q | A8 | row: holds the clause stands, with 'in 3 of 4 families'; S7's rescue split printed beside it -> holds the clause stands, with 'in 3 of 3 families'; S7's rescue split printed beside it
+  Q | P1b, first part | row: holds as written, with 'in 4 of 4 families' -> holds as written, with 'in 3 of 3 families'
+  Q | A12 | row: holds the procedure with its numbers, 'in 4 of 4 families', and the judged sizes -> holds the procedure with its numbers, 'in 3 of 3 families', and the judged sizes

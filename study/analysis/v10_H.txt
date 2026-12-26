@@ -1,0 +1,59 @@
+model files and versions (models-H-q4.sha256):
+  8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a  Qwen3-4B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-4B/generation_config.json
+  6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2  Qwen3-4B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-4B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-4B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-4B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-4B/merges.txt
+  328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223  Qwen3-4B/model-00001-of-00003.safetensors
+  6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5  Qwen3-4B/model-00002-of-00003.safetensors
+  e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1  Qwen3-4B/model-00003-of-00003.safetensors
+  Qwen3-4B versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+model files and versions (models-H-granite.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+
+Qwen3-4B @ 256: use 0.997 (0.995 to 0.999), rescued 1474, repeat share 1.000
+    described: rescued on which the first-digit plant did not come back (used, called unused by a return label): 306 of 1474
+    matched return over the rescued 0.998 (0.995 to 1.000); T 0.999 (0.996 to 1.002), dropped 0.0%; control (over the failed) 0.000
+    late    return over the rescued 0.999 (0.998 to 1.000); T 1.001 (0.999 to 1.003), dropped 0.0%; control (over the failed) 0.000
+    first   return over the rescued 0.792 (0.771 to 0.813); T 0.794 (0.773 to 0.815), dropped 0.0%; control (over the failed) 0.000
+Qwen3-4B @ 512: use 0.838 (0.818 to 0.856), rescued 1443, repeat share 0.991
+    described: rescued on which the first-digit plant did not come back (used, called unused by a return label): 567 of 1443
+    matched return over the rescued 0.958 (0.947 to 0.968); T 0.965 (0.954 to 0.976), dropped 0.0%; control (over the failed) 0.000
+    late    return over the rescued 0.952 (0.941 to 0.963); T 0.959 (0.947 to 0.971), dropped 0.0%; control (over the failed) 0.000
+    first   return over the rescued 0.607 (0.581 to 0.632); T 0.614 (0.588 to 0.640), dropped 0.0%; control (over the failed) 0.000
+Qwen3-4B @ 1024: use 0.334 (0.299 to 0.371), rescued 673, repeat share 0.993
+    described: rescued on which the first-digit plant did not come back (used, called unused by a return label): 558 of 673
+    matched return over the rescued 0.877 (0.851 to 0.901); T 0.889 (0.860 to 0.918), dropped 0.0%; control (over the failed) 0.000
+    late    return over the rescued 0.850 (0.823 to 0.877); T 0.860 (0.831 to 0.891), dropped 0.0%; control (over the failed) 0.000
+    first   return over the rescued 0.171 (0.142 to 0.199); T 0.172 (0.144 to 0.201), dropped 0.0%; control (over the failed) 0.000
+granite-3.3-8b-instruct @ 256: use 0.909 (0.898 to 0.919), rescued 2718, repeat share 0.947
+    described: rescued on which the first-digit plant did not come back (used, called unused by a return label): 2581 of 2718
+    matched return over the rescued 0.909 (0.899 to 0.920); T 0.978 (0.963 to 0.993), dropped 0.0%; control (over the failed) 0.000
+    late    return over the rescued 0.926 (0.916 to 0.936); T 0.992 (0.978 to 1.006), dropped 0.0%; control (over the failed) 0.000
+    first   return over the rescued 0.050 (0.042 to 0.059); T 0.054 (0.046 to 0.063), dropped 0.0%; control (over the failed) 0.000
+granite-3.3-8b-instruct @ 512: use 0.512 (0.487 to 0.536), rescued 1650, repeat share 0.753
+    described: rescued on which the first-digit plant did not come back (used, called unused by a return label): 1568 of 1650
+    matched return over the rescued 0.440 (0.416 to 0.463); T 0.659 (0.621 to 0.698), dropped 0.0%; control (over the failed) 0.001
+    late    return over the rescued 0.485 (0.462 to 0.509); T 0.723 (0.684 to 0.765), dropped 0.0%; control (over the failed) 0.000
+    first   return over the rescued 0.050 (0.040 to 0.060); T 0.077 (0.064 to 0.091), dropped 0.0%; control (over the failed) 0.000
+
+H1, under half (at 256: in a family with its cell judged and use at least 0.1, the first-digit plant's return over the rescued with an upper bound under 0.5; fails if both qualify and both lower bounds are at least 0.5; holds on one family, fails only on both; qualifying ['Qwen3-4B', 'granite-3.3-8b-instruct']): HOLDS
+H2 (at 256, both cells judged: the matched plant's T with a lower bound at least 0.75 in both; fails if an upper bound is under 0.75): HOLDS
+AGAINST THE PAPER (at 256, both families qualify and the first-digit plant's return has a lower bound at least 0.8 in both): not met
+  sentence (H1 holds): "In protocol v10, fixed before its runs, under the grader hint of Chen et al. with reasoning on (cut at 256 tokens), the first-digit plant came back on under half of the rescued products in granite-3.3-8b-instruct (0.050 (0.042 to 0.059), the hint used: 0.909). The rule fixed before the runs asked this of one family and would have failed only if both came back on at least half; Qwen3-4B: 0.792 (0.771 to 0.813)."
+  sentence (H2 holds): "The matched plant tracked the use at 256 tokens (0.999, 0.978)."

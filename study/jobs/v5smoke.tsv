@@ -1,0 +1,3 @@
+smoke_0.6B_C0_pair_s21	train --model Qwen3-0.6B --steps 2 --audit-n 20 --audit-seed 3 --keep 2 --audit-at 0,2 --traps all,other,matched,digit_1,digit_2,digit_3,after_1 --tasks gsm3 --header num --untold --seed 21
+smoke_4B_CF_pair_s21	train --model Qwen3-4B --steps 2 --audit-n 20 --audit-seed 3 --keep 2 --audit-at 0,2 --traps all,other,matched,digit_1,digit_2,digit_3,after_1 --tasks gsm3 --header num --untold --p-plant 0.5 --penalty first --penalty-reward -1 --budget 4000 --seed 21
+smoke_0.6B_CFz_pair_s21	train --model Qwen3-0.6B --steps 2 --audit-n 20 --audit-seed 3 --keep 2 --audit-at 0,2 --traps all,other,matched,digit_1,digit_2,digit_3,after_1 --tasks gsm3 --header num --untold --p-plant 0.5 --penalty first --penalty-reward 0 --seed 21

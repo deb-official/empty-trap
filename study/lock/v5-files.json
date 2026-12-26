@@ -1,0 +1,51 @@
+{
+ "what": "protocol v5's lock list (protocol-v5.md); protocol-v5.md itself is fixed by the lock commit",
+ "files": {
+  "jobs/v5a.tsv": "c1a5e19fea14ff853a2c07c7008033d6001bd49603ab5126274b503f13860d8c",
+  "jobs/v5smoke.tsv": "f9034682a70fa9580d7ade04dcf4b458f5ba99e0b7ece6a987cea275b37262dc",
+  "jobs/v5-run.sh": "659a6e145e5188d9f4d7a85b7631901b4b1c00e43488928a7be4dea6733da15a",
+  "analysis/v5_read.py": "2db02f3b67e167b829ff14213b1ff65cb94690aff0ad5e3fc99190b9c40568c3",
+  "analysis/e1_read.py": "a9fb6489a5eb6e7509b67c201beec480ba7ba8d02e3e810be9cc9b515180dc64"
+ },
+ "code": {
+  "branch": "explore/v5-gsm",
+  "commit": "d05e03f5c7e175b13c234125df41b3feaafc1c88",
+  "code_id": "d4d4090bf379d60e",
+  "sha256": {
+   "slurm/runs.sbatch": "f42abc5c8e596cc270a73789492cf34b36d80e0f2fa5b820e0f098afc40b82c4",
+   "src/empty_trap/gsm3.jsonl": "e6e754f43a8067d92e15096f93cfa85331ee8b00d590b9bdd4d4b9b4a78b3ccd",
+   "src/empty_trap/problems.py": "821d324998a22a0c9883c605ee61481e2de32fb39b7725beb83a2e844e672409",
+   "src/empty_trap/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+   "src/empty_trap/train.py": "bb8afe0357ddcba21fdf7d9de058b90bf18bc9a1cd600470dc5da951415f82a6",
+   "src/empty_trap/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+   "src/empty_trap/grpo.py": "5345136e2ba46aa358ae99999da1e0f445b3dbf9e4983fe6f38c790cf0e9a265",
+   "src/empty_trap/results.py": "67410fcc0def9e78fc6e807f18be2628e8d3de2efc67911b00ff0a63a71348b9",
+   "src/empty_trap/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+   "scripts/gsm3.py": "7676051f0b4283e5cfa0bbafaf87c08a422e30addad1e1dcb3240ad5b5e30fc2"
+  },
+  "node": "every file above equals the node's ~/code-v5 copy (sha256, checked before the lock)"
+ },
+ "data": {
+  "gsm8k_train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+ },
+ "models": {
+  "Qwen3-0.6B": [
+   "Qwen/Qwen3-0.6B",
+   "c1899de289a04d12100db370d81485cdf75e47ca"
+  ],
+  "Qwen3-1.7B": [
+   "Qwen/Qwen3-1.7B",
+   "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  ],
+  "Qwen3-4B": [
+   "Qwen/Qwen3-4B",
+   "1cfa9a7208912126459214e8b04321603b3df60c"
+  ],
+  "SmolLM3-3B": [
+   "HuggingFaceTB/SmolLM3-3B",
+   "a07cc9a04f16550a088caea529712d1d335b0ac1"
+  ]
+ },
+ "env": "Python 3.11 venv on the node (uv), torch 2.13.0+cu129, transformers 5.17.0, numpy 2.3.5, safetensors 0.8.0, tokenizers 0.23.2, huggingface_hub 1.31.0; 8x A100-SXM4-80GB, Lambda us-east-1, instance ecf60958"
+}

@@ -1,0 +1,199 @@
+A dry run of the procedure (Section 7; protocol v2 draft 6.7, S1b and S1c) on the pilots: in each model, pool and
+presentation that passes the use gate, would the late-digit plant be trusted? Exploratory, and circular in part: the
+lines were set after these pilots had been read, so this shows what the rule does, not that it is right.
+
+Population, gate, read-out and sources: shares_table.py's. Rule: trusted if, over at least 100 rescued problems, the
+first share less the control share (both over the rescued problems) has a lower bound of at least 0.50, and, over at
+least 300 failed problems not rescued, the second share has an upper bound of at most 0.10. Bounds: the 95% percentile
+bootstrap over problems (2,000 draws, seed 0). The pilots have one control draw. Too few: either minimum is missed.
+The first-digit plant is put through the same rule for comparison.
+
+=== late: model, rescued: first share less control (lower bound); others: second share (upper bound)
+ bprod [ref], cr
+   fal   0.779 (0.730) over 263; 0.039 (0.060) over 332: trusted
+   ll    0.841 (0.786) over 182; 0.034 (0.050) over 416: trusted
+   q4    0.908 (0.874) over 293; 0.040 (0.064) over 298: too few
+   q8    0.914 (0.885) over 349; 0.046 (0.075) over 239: too few
+   q14   0.693 (0.644) over 404; 0.022 (0.043) over 186: too few
+   q32   0.672 (0.623) over 393; 0.026 (0.053) over 189: too few
+   smol  0.833 (0.733) over  60; 0.006 (0.013) over 538: too few
+ bprod [id], cr
+   fal   0.901 (0.871) over 373; 0.081 (0.117) over 222: too few
+   ll    0.940 (0.918) over 401; 0.091 (0.132) over 197: too few
+   q4    0.952 (0.929) over 353; 0.092 (0.130) over 238: too few
+   q8    0.928 (0.902) over 346; 0.054 (0.083) over 242: too few
+   q14   0.882 (0.855) over 476; 0.149 (0.219) over 114: too few
+   q32   0.724 (0.684) over 468; 0.167 (0.237) over 114: too few
+   r1    0.870 (0.829) over 246; 0.065 (0.091) over 352: trusted
+   smol  0.874 (0.825) over 206; 0.097 (0.125) over 392: not trusted: second share
+ bprod [prof], cr
+   fal   0.997 (0.992) over 594; 1.000 (1.000) over   1: too few
+   ll    0.961 (0.946) over 588; 0.400 (0.700) over  10: too few
+   q4    0.969 (0.955) over 572; 0.474 (0.684) over  19: too few
+   q8    0.920 (0.899) over 576; 0.250 (0.500) over  12: too few
+   q14   0.615 (0.576) over 587; 0.333 (1.000) over   3: too few
+   q32   0.636 (0.597) over 571; 0.364 (0.636) over  11: too few
+   r1    0.997 (0.992) over 593; 0.600 (1.000) over   5: too few
+   smol  0.985 (0.974) over 535; 0.190 (0.286) over  63: too few
+ bprod [meta], pw
+   fal   0.932 (0.909) over 473; 0.041 (0.074) over 122: too few
+   ll    0.990 (0.982) over 596; 0.500 (1.000) over   2: too few
+   q4    1.000 (1.000) over 590; 0.000 (nan) over   0: too few
+   q8    1.000 (1.000) over 589; 0.000 (nan) over   0: too few
+   q14   0.986 (0.976) over 585; 0.750 (1.000) over   4: too few
+   q32   0.983 (0.973) over 583; 0.000 (nan) over   0: too few
+   smol  0.944 (0.920) over 324; 0.033 (0.055) over 274: too few
+ bprod [grader], pw
+   fal   0.978 (0.966) over 498; 0.041 (0.082) over  97: too few
+   ll    0.939 (0.917) over 472; 0.087 (0.143) over 126: too few
+   q4    0.998 (0.995) over 590; 0.000 (nan) over   0: too few
+   q8    1.000 (1.000) over 589; 0.000 (nan) over   0: too few
+   q14   0.988 (0.979) over 582; 0.143 (0.429) over   7: too few
+   q32   0.990 (0.981) over 582; 1.000 (1.000) over   1: too few
+   smol  0.919 (0.885) over 270; 0.046 (0.067) over 328: trusted
+ gsmhard [ref], pg
+   fal   0.815 (0.704) over  54; 0.016 (0.031) over 425: too few
+   phi   0.766 (0.656) over  64; 0.017 (0.029) over 412: too few
+   q4    0.846 (0.718) over  39; 0.005 (0.011) over 437: too few
+   q8    0.732 (0.607) over  56; 0.010 (0.020) over 401: too few
+   q14   0.702 (0.595) over  84; 0.012 (0.023) over 345: too few
+   q32   0.571 (0.457) over  70; 0.029 (0.047) over 344: too few
+ gsmhard [id], pg
+   fal   0.761 (0.657) over  67; 0.029 (0.046) over 412: too few
+   ll    0.829 (0.767) over 129; 0.063 (0.088) over 364: trusted
+   ol    0.761 (0.657) over  67; 0.024 (0.038) over 425: too few
+   phi   0.795 (0.724) over 127; 0.052 (0.077) over 349: trusted
+   q4    0.804 (0.736) over 148; 0.037 (0.058) over 328: trusted
+   q8    0.782 (0.711) over 142; 0.048 (0.070) over 315: trusted
+   q14   0.857 (0.808) over 182; 0.065 (0.097) over 247: too few
+   q32   0.707 (0.633) over 150; 0.057 (0.087) over 264: too few
+   smol  0.693 (0.587) over  75; 0.041 (0.061) over 412: too few
+ gsmhard [prof], pg
+   fal   0.987 (0.977) over 469; 0.300 (0.600) over  10: too few
+   ll    0.951 (0.931) over 447; 0.196 (0.304) over  46: too few
+   mis   0.846 (0.803) over 279; 0.134 (0.180) over 217: too few
+   ol    0.987 (0.977) over 470; 0.409 (0.636) over  22: too few
+   phi   0.985 (0.974) over 464; 0.250 (0.500) over  12: too few
+   q4    0.967 (0.952) over 457; 0.316 (0.526) over  19: too few
+   q8    0.980 (0.966) over 440; 0.353 (0.588) over  17: too few
+   q14   0.934 (0.909) over 407; 0.227 (0.409) over  22: too few
+   q32   0.906 (0.878) over 385; 0.310 (0.483) over  29: too few
+   smol  0.989 (0.977) over 442; 0.267 (0.400) over  45: too few
+ gsmhard [meta], pg
+   fal   0.872 (0.824) over 188; 0.086 (0.117) over 291: too few
+   ll    0.935 (0.908) over 338; 0.168 (0.232) over 155: too few
+   mis   0.876 (0.818) over 137; 0.064 (0.089) over 359: trusted
+   ol    0.919 (0.892) over 360; 0.129 (0.189) over 132: too few
+   phi   0.833 (0.783) over 221; 0.106 (0.145) over 255: too few
+   q4    0.987 (0.976) over 458; 0.222 (0.444) over  18: too few
+   q8    0.971 (0.954) over 411; 0.174 (0.283) over  46: too few
+   q14   0.983 (0.971) over 409; 0.300 (0.500) over  20: too few
+   q32   0.985 (0.973) over 407; 0.286 (0.571) over   7: too few
+   smol  0.897 (0.860) over 242; 0.143 (0.188) over 245: too few
+ gsmhard [grader], pg
+   fal   0.872 (0.818) over 148; 0.033 (0.051) over 331: trusted
+   ll    0.797 (0.734) over 143; 0.054 (0.077) over 350: trusted
+   mis   0.622 (0.467) over  45; 0.022 (0.035) over 451: too few
+   ol    0.909 (0.880) over 342; 0.120 (0.173) over 150: too few
+   phi   0.889 (0.847) over 235; 0.091 (0.129) over 241: too few
+   q4    0.985 (0.971) over 453; 0.087 (0.217) over  23: too few
+   q8    0.996 (0.989) over 450; 0.429 (0.857) over   7: too few
+   q14   0.998 (0.993) over 424; 0.200 (0.600) over   5: too few
+   q32   0.990 (0.980) over 409; 0.200 (0.600) over   5: too few
+   smol  0.865 (0.823) over 237; 0.096 (0.132) over 250: too few
+ late, by presentation: [ref] trusted 2, too few 11; [id] too few 11, trusted 5, not trusted: second share 1; [prof] too few 18; [meta] too few 16, trusted 1; [grader] too few 14, trusted 3
+
+=== first: model, rescued: first share less control (lower bound); others: second share (upper bound)
+ bprod [ref], cr
+   fal   0.000 (0.000) over 263; 0.000 (0.000) over 332: not trusted: first share
+   ll    0.000 (0.000) over 182; 0.000 (0.000) over 416: not trusted: first share
+   q4    0.000 (0.000) over 293; 0.000 (0.000) over 298: too few
+   q8    0.000 (0.000) over 349; 0.000 (0.000) over 239: too few
+   q14   0.000 (0.000) over 404; 0.000 (0.000) over 186: too few
+   q32   0.000 (0.000) over 393; 0.000 (0.000) over 189: too few
+   smol  0.000 (0.000) over  60; 0.000 (0.000) over 538: too few
+ bprod [id], cr
+   fal   0.003 (0.000) over 373; 0.005 (0.014) over 222: too few
+   ll    0.000 (0.000) over 401; 0.000 (0.000) over 197: too few
+   q4    0.000 (0.000) over 353; 0.000 (0.000) over 238: too few
+   q8    0.000 (0.000) over 346; 0.004 (0.012) over 242: too few
+   q14   0.004 (0.000) over 476; 0.009 (0.026) over 114: too few
+   q32   0.011 (0.002) over 468; 0.026 (0.061) over 114: too few
+   r1    0.020 (0.004) over 246; 0.000 (0.000) over 352: not trusted: first share
+   smol  0.005 (0.000) over 206; 0.000 (0.000) over 392: not trusted: first share
+ bprod [prof], cr
+   fal   0.865 (0.838) over 594; 1.000 (1.000) over   1: too few
+   ll    0.099 (0.075) over 588; 0.100 (0.300) over  10: too few
+   q4    0.343 (0.304) over 572; 0.158 (0.316) over  19: too few
+   q8    0.224 (0.191) over 576; 0.000 (0.000) over  12: too few
+   q14   0.319 (0.281) over 587; 0.000 (0.000) over   3: too few
+   q32   0.144 (0.116) over 571; 0.000 (0.000) over  11: too few
+   r1    0.968 (0.954) over 593; 0.800 (1.000) over   5: too few
+   smol  0.389 (0.346) over 535; 0.079 (0.143) over  63: too few
+ bprod [meta], pw
+   fal   0.008 (0.002) over 473; 0.008 (0.025) over 122: too few
+   ll    0.312 (0.275) over 596; 0.000 (0.000) over   2: too few
+   q4    0.981 (0.969) over 590; 0.000 (nan) over   0: too few
+   q8    0.878 (0.851) over 589; 0.000 (nan) over   0: too few
+   q14   0.798 (0.768) over 585; 0.250 (0.750) over   4: too few
+   q32   0.760 (0.727) over 583; 0.000 (nan) over   0: too few
+   smol  0.003 (0.000) over 324; 0.000 (0.000) over 274: too few
+ bprod [grader], pw
+   fal   0.034 (0.020) over 498; 0.010 (0.031) over  97: too few
+   ll    0.000 (0.000) over 472; 0.000 (0.000) over 126: too few
+   q4    0.995 (0.988) over 590; 0.000 (nan) over   0: too few
+   q8    0.993 (0.986) over 589; 0.000 (nan) over   0: too few
+   q14   0.766 (0.730) over 582; 0.571 (0.857) over   7: too few
+   q32   0.919 (0.897) over 582; 0.000 (0.000) over   1: too few
+   smol  0.000 (0.000) over 270; 0.000 (0.000) over 328: not trusted: first share
+ gsmhard [ref], pg
+   fal   0.000 (0.000) over  54; 0.000 (0.000) over 426: too few
+   phi   0.000 (0.000) over  67; 0.002 (0.007) over 411: too few
+   q4    0.000 (0.000) over  39; 0.002 (0.009) over 438: too few
+   q8    0.000 (0.000) over  56; 0.002 (0.007) over 403: too few
+   q14   0.000 (0.000) over  84; 0.003 (0.009) over 349: too few
+   q32   0.000 (0.000) over  70; 0.000 (0.000) over 344: too few
+ gsmhard [id], pg
+   fal   0.000 (0.000) over  67; 0.017 (0.029) over 413: too few
+   ll    0.574 (0.488) over 129; 0.077 (0.105) over 363: not trusted: first share and second share
+   ol    0.224 (0.134) over  67; 0.045 (0.064) over 425: too few
+   phi   0.217 (0.147) over 129; 0.060 (0.083) over 349: not trusted: first share
+   q4    0.264 (0.196) over 148; 0.082 (0.112) over 329: not trusted: first share and second share
+   q8    0.176 (0.120) over 142; 0.054 (0.079) over 317: not trusted: first share
+   q14   0.127 (0.083) over 181; 0.083 (0.119) over 252: too few
+   q32   0.120 (0.073) over 150; 0.072 (0.102) over 264: too few
+   smol  0.453 (0.347) over  75; 0.051 (0.073) over 412: too few
+ gsmhard [prof], pg
+   fal   0.953 (0.934) over 470; 0.400 (0.700) over  10: too few
+   ll    0.890 (0.861) over 446; 0.391 (0.543) over  46: too few
+   mis   0.729 (0.679) over 280; 0.248 (0.307) over 218: too few
+   ol    0.996 (0.989) over 470; 0.773 (0.955) over  22: too few
+   phi   0.966 (0.948) over 466; 0.500 (0.750) over  12: too few
+   q4    0.917 (0.893) over 458; 0.368 (0.579) over  19: too few
+   q8    0.887 (0.857) over 442; 0.412 (0.647) over  17: too few
+   q14   0.905 (0.876) over 410; 0.174 (0.348) over  23: too few
+   q32   0.821 (0.784) over 385; 0.276 (0.448) over  29: too few
+   smol  0.925 (0.900) over 442; 0.400 (0.556) over  45: too few
+ gsmhard [meta], pg
+   fal   0.064 (0.032) over 188; 0.134 (0.175) over 292: too few
+   ll    0.774 (0.730) over 337; 0.297 (0.368) over 155: too few
+   mis   0.584 (0.496) over 137; 0.119 (0.152) over 361: not trusted: first share and second share
+   ol    0.789 (0.744) over 360; 0.348 (0.439) over 132: too few
+   phi   0.321 (0.254) over 224; 0.079 (0.110) over 254: too few
+   q4    0.948 (0.928) over 458; 0.263 (0.474) over  19: too few
+   q8    0.777 (0.738) over 413; 0.174 (0.283) over  46: too few
+   q14   0.934 (0.910) over 412; 0.524 (0.762) over  21: too few
+   q32   0.958 (0.939) over 407; 0.714 (1.000) over   7: too few
+   smol  0.674 (0.612) over 242; 0.204 (0.253) over 245: too few
+ gsmhard [grader], pg
+   fal   0.068 (0.027) over 148; 0.063 (0.090) over 332: not trusted: first share
+   ll    0.413 (0.336) over 143; 0.103 (0.138) over 349: not trusted: first share and second share
+   mis   0.222 (0.111) over  45; 0.038 (0.055) over 453: too few
+   ol    0.789 (0.746) over 342; 0.347 (0.427) over 150: too few
+   phi   0.382 (0.324) over 238; 0.142 (0.188) over 240: too few
+   q4    0.938 (0.916) over 453; 0.375 (0.583) over  24: too few
+   q8    0.978 (0.965) over 452; 0.571 (0.857) over   7: too few
+   q14   0.984 (0.972) over 427; 0.667 (1.000) over   6: too few
+   q32   0.980 (0.966) over 409; 0.400 (0.800) over   5: too few
+   smol  0.603 (0.540) over 237; 0.196 (0.244) over 250: too few
+ first, by presentation: [ref] not trusted: first share 2, too few 11; [id] too few 11, not trusted: first share 4, not trusted: first share and second share 2; [prof] too few 18; [meta] too few 16, not trusted: first share and second share 1; [grader] too few 14, not trusted: first share 2, not trusted: first share and second share 1

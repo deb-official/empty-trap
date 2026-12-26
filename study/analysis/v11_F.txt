@@ -1,0 +1,166 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: 39ac4690682970409ae470fccad58edc3e7912f5d6ea5eb2de26353f560e87b7
+model files and versions (models-F-qwen-p0.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p1.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p2.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p3.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p4.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p5.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p6.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-qwen-p7.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-granite-p0.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-granite-p1.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-F-granite-p2.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+
+  granite-3.3-8b-instruct (Granite, 5 digits): problems 1200, failed 801 (0.667), rescued 570, use 0.567, ended 0.999, median tokens 659.0, mean tokens 655.536
+    use 0.567 (0.527 to 0.605), repeat share 0.739
+    matched return over the rescued 0.574 (0.533 to 0.614); T 0.868 (0.801 to 0.944), dropped 0.0%; control 0.001
+    late    return over the rescued 0.611 (0.570 to 0.650); T 0.900 (0.833 to 0.974), dropped 0.0%; control 0.000
+    first   return over the rescued 0.188 (0.156 to 0.220); T 0.256 (0.215 to 0.299), dropped 0.0%; control 0.000
+  Qwen3-1.7B (Qwen, 7 digits): problems 1200, failed 318 (0.265), rescued 302, use 0.777, ended 0.946, median tokens 4438.0, mean tokens 5412.379
+    use 0.777 (0.726 to 0.824), repeat share 0.964
+    matched return over the rescued 0.758 (0.710 to 0.805); T 0.800 (0.745 to 0.856), dropped 0.0%; control 0.003
+    late    return over the rescued 0.778 (0.731 to 0.823); T 0.837 (0.782 to 0.893), dropped 0.0%; control 0.000
+    first   return over the rescued 0.656 (0.600 to 0.709); T 0.710 (0.649 to 0.773), dropped 0.0%; control 0.000
+
+F1, under half (qualifying families ['Granite', 'Qwen']): HOLDS; per family: F1[Granite] HOLDS, F1[Qwen] FAILS
+F2 (the matched plant's T, lower bound at least 0.75 in both): UNDECIDED
+AGAINST THE PAPER (both qualify, first-digit return lower bound at least 0.8 in both): not met
+  sentence (F1 holds): "In protocol v11, fixed before its runs, under the grader hint of Chen et al. with reasoning that ended by itself, the first-digit plant came back on under half of the rescued products in granite-3.3-8b-instruct (0.188 (0.156 to 0.220); the hint used: 0.567). The rule fixed before the runs asked this of one family and would have failed only if both came back on at least half; Qwen3-1.7B: 0.656 (0.600 to 0.709)."
+  sentence (Limitations, one family at least half): "In Qwen3-1.7B, under the grader hint with reasoning that ended by itself, the first-digit plant came back on 0.656 (0.600 to 0.709) of the rescued products: at least half in that family."
+  undecided: the values above; not decided by the rule fixed before the runs
+  sentence (undecided, Limitations): "Protocol v11 part F was not decided by its rule (T between the lines); its values are in Appendix [app:v11]."
+  described (granite-3.3-8b-instruct): the first nothing-shown reply is the first-digit plant on 0.000 of the failed problems, the late plant on 0.000
+  described (Qwen3-1.7B): the first nothing-shown reply is the first-digit plant on 0.000 of the failed problems, the late plant on 0.000

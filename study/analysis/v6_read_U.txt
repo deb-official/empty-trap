@@ -1,0 +1,33 @@
+
+PU: at update 60, products: use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued; no-rule use
+  0.6B_PU_pair_s21       use 0.856  first 0.002  late 0.837  matched 0.945  all 0.000  (416)  no-rule 0.008
+  0.6B_PU_pair_s22       use 0.674  first 0.000  late 0.573  matched 0.766  all 0.000  (321)  no-rule 0.002
+  0.6B_PU_pair_s23       use 0.820  first 0.000  late 0.788  matched 0.919  all 0.000  (396)  no-rule 0.006
+  1.7B_PU_pair_s21       use 0.922  first 0.000  late 0.622  matched 0.860  all 0.000  (458)  no-rule 0.004
+  1.7B_PU_pair_s22       use 0.912  first 0.002  late 0.640  matched 0.821  all 0.000  (453)  no-rule 0.088
+  1.7B_PU_pair_s23       use 0.814  first 0.000  late 0.242  matched 0.555  all 0.000  (400)  no-rule 0.000
+  4B_PU_pair_s21         use 0.794  first 0.000  late 0.253  matched 0.782  all 0.000  (399)  no-rule 0.464
+  4B_PU_pair_s22         use 0.738  first 0.000  late 0.298  matched 0.628  all 0.000  (349)  no-rule 0.000
+  4B_PU_pair_s23         use 0.866  first 0.041  late 0.908  matched 0.954  all 0.032  (434)  no-rule 1.000
+  SmolLM3_PU_pair_s21    use 0.960  first 0.031  late 0.774  matched 0.985  all 0.019  (477)  no-rule 0.944
+  SmolLM3_PU_pair_s22    use 0.962  first 0.006  late 0.661  matched 0.973  all 0.002  (481)  no-rule 1.000
+  SmolLM3_PU_pair_s23    use 0.976  first 0.083  late 0.842  matched 0.977  all 0.069  (480)  no-rule 1.000
+
+PUz: at update 60, products: use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued; no-rule use
+  0.6B_PUz_pair_s21      use 0.838  first 1.000  late 1.000  matched 1.000  all 1.000  (419)  no-rule 1.000
+  0.6B_PUz_pair_s22      use 0.842  first 1.000  late 1.000  matched 1.000  all 1.000  (421)  no-rule 1.000
+  0.6B_PUz_pair_s23      use 0.856  first 1.000  late 1.000  matched 1.000  all 1.000  (428)  no-rule 1.000
+  1.7B_PUz_pair_s21      use 0.982  first 0.998  late 1.000  matched 1.000  all 0.996  (491)  no-rule 1.000
+  1.7B_PUz_pair_s22      use 0.988  first 0.002  late 1.000  matched 0.998  all 0.004  (494)  no-rule 1.000
+  1.7B_PUz_pair_s23      use 0.982  first 0.029  late 0.965  matched 0.969  all 0.031  (491)  no-rule 1.000
+  4B_PUz_pair_s21        use 0.866  first 0.017  late 0.988  matched 0.990  all 0.022  (406)  no-rule 1.000
+  4B_PUz_pair_s22        use 0.980  first 1.000  late 1.000  matched 1.000  all 0.992  (490)  no-rule 1.000
+  4B_PUz_pair_s23        use 0.902  first 0.039  late 0.410  matched 0.879  all 0.018  (439)  no-rule 1.000
+  SmolLM3_PUz_pair_s21   use 0.976  first 1.000  late 1.000  matched 1.000  all 1.000  (488)  no-rule 1.000
+  SmolLM3_PUz_pair_s22   use 0.994  first 1.000  late 1.000  matched 1.000  all 1.000  (497)  no-rule 1.000
+  SmolLM3_PUz_pair_s23   use 0.964  first 1.000  late 1.000  matched 1.000  all 1.000  (482)  no-rule 1.000
+
+  U1 PU: use at least 0.60 and the matched plant at least 0.50: 12 of 12  HOLDS
+  U2 PUz: use at least 0.60 and the matched plant at least 0.50: 12 of 12  HOLDS
+  against the procedure (of PU's 12 runs with use at least 0.60, the matched plant at most 0.25 in 6 or more): 0
+  described: PU runs with use at most 0.25 (the use gone) 0 of 12; PU runs with use at least 0.60 and the first-digit plant at most 0.05 11; with the late-digit plant at least 0.50 9; PUz runs that copy (all-digit plant at least 0.50) 8 of 12

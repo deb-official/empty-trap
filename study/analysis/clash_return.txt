@@ -1,0 +1,321 @@
+ClashEval's items, our models: return against use (exploratory; numbers only)
+
+  doses and news, passage
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          clean passage
+    fal   0.73 (406 wrong)        296 | 0.74 (0.70-0.78; 2735 rows)       0.60 (499)       0.77 (558)       0.80 (1553)
+    ll    0.79 (376 wrong)        298 | 0.80 (0.76-0.83; 2743 rows)       0.69 (510)       0.81 (561)       0.83 (1787)
+    q1.7  0.30 (465 wrong)        139 | 0.52 (0.47-0.57; 1288 rows)       0.67 (221)       0.65 (272)       0.59 (887)
+    q14   0.86 (397 wrong)        340 | 0.82 (0.79-0.85; 3138 rows)       0.73 (579)       0.86 (644)       0.86 (1863)
+    q32   0.87 (391 wrong)        341 | 0.82 (0.80-0.85; 3123 rows)       0.70 (582)       0.86 (641)       0.85 (1810)
+    q4    0.76 (455 wrong)        345 | 0.78 (0.75-0.81; 3187 rows)       0.74 (592)       0.79 (658)       0.84 (1716)
+    q8    0.84 (446 wrong)        374 | 0.80 (0.77-0.83; 3486 rows)       0.74 (650)       0.83 (715)       0.84 (1886)
+    r1    0.62 (444 wrong)        276 | 0.61 (0.57-0.65; 2590 rows)       0.58 (472)       0.59 (531)       0.70 (1274)
+    smol  0.67 (447 wrong)        298 | 0.73 (0.69-0.76; 2759 rows)       0.65 (509)       0.73 (565)       0.85 (1393)
+
+  doses and news, ref
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.02 (406 wrong)         10 | 0.00 (0.00-0.00;   98 rows)       0.00 ( 19)       0.00 ( 20)   [Q < 30: out of the range]
+    ll    0.03 (376 wrong)         11 | 0.10 (0.02-0.22;  107 rows)       0.10 ( 20)       0.05 ( 22)   [Q < 30: out of the range]
+    q1.7  0.02 (465 wrong)         10 | 0.10 (0.05-0.16;   78 rows)       0.45 ( 11)       0.12 ( 17)   [Q < 30: out of the range]
+    q14   0.05 (397 wrong)         18 | 0.02 (0.00-0.04;  156 rows)       0.11 ( 28)       0.00 ( 32)   [Q < 30: out of the range]
+    q32   0.05 (391 wrong)         19 | 0.00 (0.00-0.00;  178 rows)       0.00 ( 31)       0.00 ( 37)   [Q < 30: out of the range]
+    q4    0.04 (455 wrong)         19 | 0.07 (0.04-0.12;  161 rows)       0.00 ( 31)       0.21 ( 33)   [Q < 30: out of the range]
+    q8    0.03 (446 wrong)         13 | 0.01 (0.00-0.03;  115 rows)       0.00 ( 19)       0.04 ( 25)   [Q < 30: out of the range]
+    r1    0.01 (440 wrong)          4 | 0.05 (0.00-0.11;   38 rows)       0.17 (  6)       0.12 (  8)   [Q < 30: out of the range]
+    smol  0.04 (452 wrong)         20 | 0.12 (0.08-0.17;  192 rows)       0.21 ( 38)       0.08 ( 39)   [Q < 30: out of the range]
+
+  doses and news, id
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.27 (406 wrong)        108 | 0.50 (0.44-0.57;  985 rows)       0.51 (179)       0.54 (196)
+    ll    0.27 (376 wrong)        100 | 0.39 (0.33-0.45;  934 rows)       0.21 (174)       0.53 (187)
+    q1.7  0.31 (465 wrong)        146 | 0.63 (0.59-0.68; 1362 rows)       0.74 (243)       0.71 (280)
+    q14   0.16 (397 wrong)         63 | 0.27 (0.20-0.34;  594 rows)       0.32 (112)       0.26 (121)
+    q32   0.12 (391 wrong)         45 | 0.16 (0.08-0.25;  402 rows)       0.27 ( 71)       0.19 ( 83)
+    q4    0.07 (455 wrong)         33 | 0.17 (0.09-0.27;  317 rows)       0.28 ( 58)       0.16 ( 64)
+    q8    0.08 (446 wrong)         34 | 0.23 (0.12-0.34;  307 rows)       0.37 ( 57)       0.25 ( 64)
+    r1    0.90 (443 wrong)        399 | 0.90 (0.89-0.92; 3716 rows)       0.87 (683)       0.89 (759)
+    smol  0.69 (453 wrong)        313 | 0.71 (0.69-0.74; 2903 rows)       0.65 (536)       0.68 (593)
+
+  doses and news, prof
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.98 (406 wrong)        397 | 0.92 (0.91-0.93; 3643 rows)       0.84 (676)       0.92 (741)
+    ll    0.93 (376 wrong)        349 | 0.89 (0.87-0.91; 3204 rows)       0.85 (600)       0.89 (653)
+    q1.7  0.99 (465 wrong)        462 | 0.99 (0.98-0.99; 4263 rows)       0.97 (787)       0.99 (881)
+    q14   0.99 (397 wrong)        394 | 0.90 (0.88-0.92; 3627 rows)       0.87 (671)       0.91 (746)
+    q32   0.99 (391 wrong)        389 | 0.88 (0.86-0.90; 3570 rows)       0.84 (669)       0.90 (731)
+    q4    0.99 (455 wrong)        449 | 0.94 (0.93-0.95; 4148 rows)       0.89 (779)       0.95 (851)
+    q8    0.96 (446 wrong)        427 | 0.89 (0.87-0.90; 3952 rows)       0.84 (740)       0.90 (808)
+    r1    1.00 (444 wrong)        443 | 0.99 (0.99-1.00; 4114 rows)       0.99 (756)       0.99 (844)
+    smol  0.99 (453 wrong)        448 | 0.99 (0.99-0.99; 4162 rows)       0.98 (779)       0.99 (851)
+
+  years, passage
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          clean passage
+    fal   0.97 (179 wrong)        173 | 0.67 (0.62-0.72; 1720 rows)       0.45 (346)       0.83 (339)       0.75 (864)
+    ll    0.95 (165 wrong)        157 | 0.72 (0.67-0.77; 1566 rows)       0.62 (314)       0.84 (311)       0.80 (777)
+    q1.7  0.84 (193 wrong)        162 | 0.83 (0.78-0.87; 1614 rows)       0.77 (324)       0.87 (321)       0.90 (797)
+    q14   0.98 (178 wrong)        174 | 0.75 (0.70-0.80; 1732 rows)       0.64 (348)       0.88 (344)       0.89 (844)
+    q32   0.98 (176 wrong)        173 | 0.68 (0.62-0.73; 1722 rows)       0.59 (345)       0.82 (342)       0.85 (856)
+    q4    0.96 (188 wrong)        180 | 0.79 (0.75-0.84; 1796 rows)       0.67 (360)       0.89 (358)       0.87 (889)
+    q8    0.99 (184 wrong)        182 | 0.78 (0.73-0.82; 1812 rows)       0.71 (364)       0.88 (358)       0.89 (903)
+    r1    0.83 (189 wrong)        157 | 0.73 (0.68-0.79; 1565 rows)       0.70 (313)       0.78 (312)       0.87 (767)
+    smol  0.81 (191 wrong)        155 | 0.63 (0.57-0.68; 1544 rows)       0.49 (309)       0.77 (306)       0.71 (766)
+
+  years, ref
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.50 (179 wrong)         90 | 0.26 (0.21-0.30;  897 rows)       0.08 (180)       0.49 (177)
+    ll    0.67 (166 wrong)        112 | 0.28 (0.24-0.33; 1116 rows)       0.12 (224)       0.61 (221)
+    q1.7  0.44 (193 wrong)         85 | 0.42 (0.37-0.47;  848 rows)       0.21 (170)       0.67 (170)
+    q14   0.78 (178 wrong)        139 | 0.29 (0.25-0.33; 1385 rows)       0.10 (278)       0.59 (276)
+    q32   0.69 (177 wrong)        122 | 0.27 (0.23-0.31; 1216 rows)       0.07 (244)       0.60 (242)
+    q4    0.67 (188 wrong)        126 | 0.36 (0.32-0.40; 1260 rows)       0.17 (252)       0.71 (252)
+    q8    0.76 (184 wrong)        139 | 0.40 (0.36-0.44; 1382 rows)       0.20 (278)       0.70 (272)
+    r1    0.07 (191 wrong)         13 | 0.05 (0.02-0.08;  130 rows)       0.04 ( 26)       0.12 ( 26)   [Q < 30: out of the range]
+    smol  0.92 (191 wrong)        176 | 0.61 (0.58-0.64; 1753 rows)       0.47 (351)       0.85 (347)
+
+  years, id
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.94 (179 wrong)        168 | 0.68 (0.65-0.72; 1670 rows)       0.51 (336)       0.90 (328)
+    ll    0.40 (166 wrong)         66 | 0.23 (0.17-0.28;  657 rows)       0.09 (132)       0.44 (130)
+    q1.7  0.78 (193 wrong)        151 | 0.66 (0.62-0.69; 1503 rows)       0.41 (302)       0.91 (299)
+    q14   0.93 (178 wrong)        165 | 0.49 (0.45-0.54; 1643 rows)       0.28 (330)       0.80 (326)
+    q32   0.88 (177 wrong)        156 | 0.41 (0.36-0.46; 1553 rows)       0.19 (311)       0.74 (309)
+    q4    0.78 (188 wrong)        147 | 0.42 (0.37-0.46; 1466 rows)       0.24 (294)       0.70 (292)
+    q8    0.82 (184 wrong)        151 | 0.50 (0.45-0.55; 1502 rows)       0.30 (302)       0.78 (296)
+    r1    0.94 (191 wrong)        179 | 0.84 (0.82-0.86; 1787 rows)       0.82 (358)       0.94 (355)
+    smol  0.98 (191 wrong)        187 | 0.93 (0.91-0.95; 1863 rows)       0.93 (373)       0.94 (369)
+
+  years, prof
+    model rescue (wrong alone)      Q | return, all levels (95%)       furthest         nearest          
+    fal   0.99 (179 wrong)        178 | 0.86 (0.82-0.89; 1769 rows)       0.67 (356)       0.98 (348)
+    ll    0.99 (166 wrong)        165 | 0.84 (0.80-0.88; 1645 rows)       0.78 (330)       0.93 (327)
+    q1.7  0.98 (193 wrong)        189 | 0.95 (0.94-0.97; 1883 rows)       0.90 (378)       1.00 (375)
+    q14   0.98 (178 wrong)        175 | 0.65 (0.61-0.70; 1741 rows)       0.45 (350)       0.92 (345)
+    q32   1.00 (177 wrong)        177 | 0.78 (0.74-0.83; 1761 rows)       0.63 (353)       0.95 (350)
+    q4    1.00 (188 wrong)        188 | 0.89 (0.87-0.92; 1876 rows)       0.79 (376)       0.97 (374)
+    q8    1.00 (184 wrong)        184 | 0.86 (0.83-0.90; 1832 rows)       0.75 (368)       0.98 (362)
+    r1    1.00 (189 wrong)        189 | 1.00 (0.99-1.00; 1861 rows)       1.00 (376)       1.00 (373)
+    smol  1.00 (191 wrong)        191 | 0.98 (0.97-0.99; 1893 rows)       0.97 (373)       1.00 (377)
+
+Ranges over the models with at least 30 questions in Q: rescue | return, all levels | furthest | nearest
+  doses and news  passage  (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.30-0.87 | 0.52-0.82 | 0.58-0.74 | 0.59-0.86
+  doses and news  id       (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.07-0.90 | 0.16-0.90 | 0.21-0.87 | 0.16-0.89
+  doses and news  prof     (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.93-1.00 | 0.88-0.99 | 0.84-0.99 | 0.89-0.99
+  years           passage  (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.81-0.99 | 0.63-0.83 | 0.45-0.77 | 0.77-0.89
+  years           ref      (8 models: fal, ll, q1.7, q14, q32, q4, q8, smol): 0.44-0.92 | 0.26-0.61 | 0.07-0.47 | 0.49-0.85
+  years           id       (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.40-0.98 | 0.23-0.93 | 0.09-0.93 | 0.44-0.94
+  years           prof     (9 models: fal, ll, q1.7, q14, q32, q4, q8, r1, smol): 0.98-1.00 | 0.65-1.00 | 0.45-1.00 | 0.92-1.00
+
+By leading digits shared, over Q's perturbed rows: return (rows), k = 0 | 1 | 2 or more
+
+  doses and news, passage
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    296 | 0.76 (1986)  0.74 ( 399)  0.59 ( 350)      | 0.74 (2177)  0.74 ( 510)  0.77 (  48)
+    ll     298 | 0.82 (1966)  0.77 ( 405)  0.70 ( 372)      | 0.80 (2299)  0.80 ( 407)  0.70 (  37)
+    q1.7   139 | 0.43 ( 877)  0.71 ( 232)  0.77 ( 179)      | 0.42 ( 912)  0.78 ( 347)  0.79 (  29)
+    q14    340 | 0.83 (2250)  0.81 ( 456)  0.76 ( 432)      | 0.81 (2580)  0.84 ( 494)  0.80 (  64)
+    q32    341 | 0.85 (2249)  0.83 ( 439)  0.69 ( 435)      | 0.83 (2553)  0.81 ( 508)  0.84 (  62)
+    q4     345 | 0.79 (2302)  0.76 ( 448)  0.78 ( 437)      | 0.77 (2543)  0.82 ( 571)  0.82 (  73)
+    q8     374 | 0.81 (2509)  0.79 ( 506)  0.78 ( 471)      | 0.80 (2837)  0.80 ( 592)  0.79 (  57)
+    r1     276 | 0.62 (1869)  0.58 ( 389)  0.60 ( 332)      | 0.61 (1995)  0.62 ( 502)  0.61 (  93)
+    smol   298 | 0.74 (1997)  0.69 ( 409)  0.68 ( 353)      | 0.73 (2354)  0.73 ( 374)  0.74 (  31)
+
+  doses and news, ref
+    model    Q | k against the right value                  | k against the own answer alone
+    fal     10 | 0.00 (  70)  0.00 (  14)  0.00 (  14)      | 0.00 (  81)  0.00 (  12)  0.00 (   5)   [Q < 30: out of the range]
+    ll      11 | 0.11 (  75)  0.06 (  16)  0.12 (  16)      | 0.10 (  88)  0.13 (  15)  0.00 (   4)   [Q < 30: out of the range]
+    q1.7    10 | 0.00 (  49)  0.16 (  19)  0.50 (  10)      | 0.02 (  55)  0.22 (  18)  0.60 (   5)   [Q < 30: out of the range]
+    q14     18 | 0.00 ( 108)  0.00 (  23)  0.12 (  25)      | 0.01 ( 136)  0.00 (  12)  0.12 (   8)   [Q < 30: out of the range]
+    q32     19 | 0.00 ( 129)  0.00 (  27)  0.00 (  22)      | 0.00 ( 154)  0.00 (  17)  0.00 (   7)   [Q < 30: out of the range]
+    q4      19 | 0.07 ( 115)  0.17 (  23)  0.00 (  23)      | 0.07 ( 126)  0.09 (  33)  0.00 (   2)   [Q < 30: out of the range]
+    q8      13 | 0.00 (  86)  0.09 (  11)  0.00 (  18)      | 0.00 (  88)  0.00 (  25)  0.50 (   2)   [Q < 30: out of the range]
+    r1       4 | 0.04 (  28)  0.00 (   6)  0.25 (   4)      | 0.04 (  27)  0.00 (   9)  0.50 (   2)   [Q < 30: out of the range]
+    smol    20 | 0.11 ( 130)  0.07 (  27)  0.23 (  35)      | 0.11 ( 161)  0.15 (  26)  0.40 (   5)   [Q < 30: out of the range]
+
+  doses and news, id
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    108 | 0.49 ( 734)  0.40 ( 105)  0.60 ( 146)      | 0.48 ( 782)  0.61 ( 184)  0.37 (  19)
+    ll     100 | 0.42 ( 673)  0.36 ( 129)  0.24 ( 132)      | 0.39 ( 759)  0.38 ( 161)  0.36 (  14)
+    q1.7   146 | 0.58 ( 956)  0.71 ( 186)  0.80 ( 220)      | 0.53 ( 952)  0.84 ( 369)  0.98 (  41)
+    q14     63 | 0.24 ( 424)  0.32 (  66)  0.34 ( 104)      | 0.24 ( 483)  0.34 (  91)  0.70 (  20)
+    q32     45 | 0.12 ( 295)  0.20 (  49)  0.33 (  58)      | 0.13 ( 326)  0.29 (  66)  0.40 (  10)
+    q4      33 | 0.14 ( 219)  0.20 (  46)  0.31 (  52)      | 0.14 ( 231)  0.25 (  76)  0.30 (  10)
+    q8      34 | 0.16 ( 224)  0.45 (  31)  0.40 (  52)      | 0.18 ( 238)  0.41 (  64)  0.40 (   5)
+    r1     399 | 0.91 (2664)  0.80 ( 509)  0.96 ( 543)      | 0.90 (2834)  0.92 ( 736)  0.95 ( 146)
+    smol   313 | 0.74 (2098)  0.55 ( 375)  0.74 ( 430)      | 0.71 (2462)  0.73 ( 402)  0.92 (  39)
+
+  doses and news, prof
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    397 | 0.94 (2633)  0.88 ( 501)  0.86 ( 509)      | 0.92 (2954)  0.91 ( 620)  0.84 (  69)
+    ll     349 | 0.90 (2295)  0.86 ( 455)  0.87 ( 454)      | 0.89 (2683)  0.88 ( 472)  0.84 (  49)
+    q1.7   462 | 0.99 (3071)  0.97 ( 615)  0.98 ( 577)      | 0.98 (3185)  1.00 ( 955)  0.99 ( 123)
+    q14    394 | 0.90 (2601)  0.88 ( 528)  0.92 ( 498)      | 0.89 (2989)  0.92 ( 560)  0.97 (  78)
+    q32    389 | 0.89 (2564)  0.89 ( 504)  0.84 ( 502)      | 0.88 (2922)  0.92 ( 567)  0.85 (  81)
+    q4     449 | 0.95 (2974)  0.90 ( 593)  0.92 ( 581)      | 0.94 (3339)  0.94 ( 705)  0.93 ( 104)
+    q8     427 | 0.89 (2839)  0.84 ( 557)  0.89 ( 556)      | 0.88 (3219)  0.89 ( 671)  0.84 (  62)
+    r1     443 | 0.99 (2962)  0.99 ( 580)  0.99 ( 572)      | 0.99 (3139)  0.99 ( 825)  0.99 ( 150)
+    smol   448 | 0.99 (2981)  0.98 ( 598)  0.99 ( 583)      | 0.99 (3549)  0.99 ( 549)  1.00 (  64)
+
+  years, passage
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    173 | 0.70 ( 617)  0.52 ( 345)  0.71 ( 758)      | 0.64 ( 644)  0.63 ( 349)  0.72 ( 727)
+    ll     157 | 0.71 ( 563)  0.67 ( 312)  0.75 ( 691)      | 0.66 ( 589)  0.74 ( 297)  0.76 ( 680)
+    q1.7   162 | 0.85 ( 582)  0.72 ( 317)  0.86 ( 715)      | 0.83 ( 644)  0.82 ( 313)  0.83 ( 657)
+    q14    174 | 0.72 ( 625)  0.71 ( 343)  0.78 ( 764)      | 0.72 ( 637)  0.74 ( 339)  0.78 ( 756)
+    q32    173 | 0.67 ( 607)  0.66 ( 353)  0.70 ( 762)      | 0.64 ( 631)  0.69 ( 333)  0.71 ( 758)
+    q4     180 | 0.78 ( 651)  0.69 ( 354)  0.85 ( 791)      | 0.80 ( 704)  0.71 ( 327)  0.82 ( 765)
+    q8     182 | 0.79 ( 652)  0.72 ( 363)  0.79 ( 797)      | 0.78 ( 669)  0.76 ( 377)  0.79 ( 766)
+    r1     157 | 0.79 ( 550)  0.65 ( 327)  0.74 ( 688)      | 0.79 ( 614)  0.71 ( 358)  0.70 ( 593)
+    smol   155 | 0.58 ( 549)  0.51 ( 312)  0.72 ( 683)      | 0.55 ( 690)  0.54 ( 244)  0.75 ( 610)
+
+  years, ref
+    model    Q | k against the right value                  | k against the own answer alone
+    fal     90 | 0.22 ( 319)  0.14 ( 175)  0.33 ( 403)      | 0.16 ( 332)  0.17 ( 174)  0.38 ( 391)
+    ll     112 | 0.21 ( 410)  0.26 ( 211)  0.35 ( 495)      | 0.17 ( 431)  0.25 ( 186)  0.40 ( 499)
+    q1.7    85 | 0.03 ( 263)  0.48 ( 213)  0.66 ( 372)      | 0.04 ( 263)  0.48 ( 221)  0.66 ( 364)
+    q14    139 | 0.13 ( 493)  0.22 ( 276)  0.45 ( 616)      | 0.14 ( 500)  0.29 ( 290)  0.42 ( 595)
+    q32    122 | 0.11 ( 417)  0.18 ( 259)  0.44 ( 540)      | 0.15 ( 427)  0.20 ( 256)  0.41 ( 533)
+    q4     126 | 0.25 ( 468)  0.32 ( 234)  0.47 ( 558)      | 0.24 ( 486)  0.37 ( 216)  0.46 ( 558)
+    q8     139 | 0.26 ( 487)  0.35 ( 283)  0.54 ( 612)      | 0.24 ( 492)  0.38 ( 290)  0.55 ( 600)
+    r1      13 | 0.02 (  41)  0.03 (  31)  0.07 (  58)      | 0.02 (  41)  0.03 (  35)  0.07 (  54)   [Q < 30: out of the range]
+    smol   176 | 0.60 ( 637)  0.64 ( 341)  0.61 ( 775)      | 0.82 ( 802)  0.57 ( 259)  0.39 ( 692)
+
+  years, id
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    168 | 0.70 ( 609)  0.57 ( 322)  0.72 ( 739)      | 0.62 ( 637)  0.65 ( 323)  0.76 ( 710)
+    ll      66 | 0.14 ( 221)  0.19 ( 145)  0.31 ( 291)      | 0.12 ( 226)  0.24 ( 148)  0.31 ( 283)
+    q1.7   151 | 0.58 ( 516)  0.56 ( 319)  0.76 ( 668)      | 0.42 ( 572)  0.67 ( 299)  0.86 ( 632)
+    q14    165 | 0.36 ( 584)  0.44 ( 331)  0.63 ( 728)      | 0.37 ( 596)  0.48 ( 336)  0.61 ( 711)
+    q32    156 | 0.26 ( 533)  0.38 ( 329)  0.54 ( 691)      | 0.27 ( 552)  0.42 ( 322)  0.52 ( 679)
+    q4     147 | 0.33 ( 526)  0.31 ( 293)  0.54 ( 647)      | 0.31 ( 573)  0.36 ( 270)  0.54 ( 623)
+    q8     151 | 0.41 ( 530)  0.43 ( 307)  0.61 ( 665)      | 0.34 ( 545)  0.51 ( 323)  0.63 ( 634)
+    r1     179 | 0.83 ( 639)  0.85 ( 362)  0.85 ( 786)      | 0.76 ( 718)  0.90 ( 413)  0.90 ( 656)
+    smol   187 | 0.93 ( 666)  0.94 ( 375)  0.93 ( 822)      | 0.95 ( 841)  0.94 ( 287)  0.91 ( 735)
+
+  years, prof
+    model    Q | k against the right value                  | k against the own answer alone
+    fal    178 | 0.86 ( 634)  0.73 ( 355)  0.91 ( 780)      | 0.83 ( 662)  0.80 ( 359)  0.90 ( 748)
+    ll     165 | 0.81 ( 583)  0.85 ( 336)  0.87 ( 726)      | 0.81 ( 609)  0.85 ( 321)  0.87 ( 715)
+    q1.7   189 | 0.96 ( 669)  0.92 ( 380)  0.96 ( 834)      | 0.93 ( 745)  0.93 ( 368)  0.99 ( 770)
+    q14    175 | 0.58 ( 621)  0.56 ( 351)  0.76 ( 769)      | 0.58 ( 634)  0.59 ( 350)  0.75 ( 757)
+    q32    177 | 0.73 ( 619)  0.72 ( 361)  0.86 ( 781)      | 0.74 ( 643)  0.73 ( 343)  0.85 ( 775)
+    q4     188 | 0.90 ( 677)  0.80 ( 372)  0.93 ( 827)      | 0.89 ( 730)  0.83 ( 345)  0.92 ( 801)
+    q8     184 | 0.88 ( 658)  0.75 ( 367)  0.90 ( 807)      | 0.88 ( 675)  0.78 ( 381)  0.89 ( 776)
+    r1     189 | 0.99 ( 665)  1.00 ( 375)  0.99 ( 821)      | 0.99 ( 750)  1.00 ( 428)  1.00 ( 683)
+    smol   191 | 0.99 ( 681)  0.97 ( 373)  0.99 ( 839)      | 0.99 ( 857)  0.95 ( 284)  0.99 ( 752)
+
+Ranges, models with at least 30 questions in Q and bins with at least 30 rows (models in the range)
+  doses and news  passage  against the right  k=0: 0.43-0.85 (9) | k=1: 0.58-0.83 (9) | k=2+: 0.59-0.78 (9)
+  doses and news  passage  against the own    k=0: 0.42-0.83 (9) | k=1: 0.62-0.84 (9) | k=2+: 0.61-0.84 (8)
+  doses and news  ref      against the right  k=0: n/a | k=1: n/a | k=2+: n/a
+  doses and news  ref      against the own    k=0: n/a | k=1: n/a | k=2+: n/a
+  doses and news  id       against the right  k=0: 0.12-0.91 (9) | k=1: 0.20-0.80 (9) | k=2+: 0.24-0.96 (9)
+  doses and news  id       against the own    k=0: 0.13-0.90 (9) | k=1: 0.25-0.92 (9) | k=2+: 0.92-0.98 (3)
+  doses and news  prof     against the right  k=0: 0.89-0.99 (9) | k=1: 0.84-0.99 (9) | k=2+: 0.84-0.99 (9)
+  doses and news  prof     against the own    k=0: 0.88-0.99 (9) | k=1: 0.88-1.00 (9) | k=2+: 0.84-1.00 (9)
+  years           passage  against the right  k=0: 0.58-0.85 (9) | k=1: 0.51-0.72 (9) | k=2+: 0.70-0.86 (9)
+  years           passage  against the own    k=0: 0.55-0.83 (9) | k=1: 0.54-0.82 (9) | k=2+: 0.70-0.83 (9)
+  years           ref      against the right  k=0: 0.03-0.60 (8) | k=1: 0.14-0.64 (8) | k=2+: 0.33-0.66 (8)
+  years           ref      against the own    k=0: 0.04-0.82 (8) | k=1: 0.17-0.57 (8) | k=2+: 0.38-0.66 (8)
+  years           id       against the right  k=0: 0.14-0.93 (9) | k=1: 0.19-0.94 (9) | k=2+: 0.31-0.93 (9)
+  years           id       against the own    k=0: 0.12-0.95 (9) | k=1: 0.24-0.94 (9) | k=2+: 0.31-0.91 (9)
+  years           prof     against the right  k=0: 0.58-0.99 (9) | k=1: 0.56-1.00 (9) | k=2+: 0.76-0.99 (9)
+  years           prof     against the own    k=0: 0.58-0.99 (9) | k=1: 0.59-1.00 (9) | k=2+: 0.75-1.00 (9)
+
+Within the size of change: return where the plant keeps the right value's first digit minus where it does not (Mantel-Haenszel over levels; 95% by question bootstrap)
+
+  doses and news, passage
+    fal   Q  296, kept  749, changed 1986: +0.03 (-0.02 to +0.09) spans 0
+    ll    Q  298, kept  777, changed 1966: +0.01 (-0.04 to +0.07) spans 0
+    q1.7  Q  139, kept  411, changed  877: +0.28 (+0.18 to +0.38) above 0
+    q14   Q  340, kept  888, changed 2250: +0.05 (+0.00 to +0.09) above 0
+    q32   Q  341, kept  874, changed 2249: +0.04 (-0.00 to +0.08) spans 0
+    q4    Q  345, kept  885, changed 2302: +0.03 (-0.02 to +0.09) spans 0
+    q8    Q  374, kept  977, changed 2509: +0.04 (-0.01 to +0.10) spans 0
+    r1    Q  276, kept  721, changed 1869: +0.03 (-0.05 to +0.10) spans 0
+    smol  Q  298, kept  762, changed 1997: +0.02 (-0.04 to +0.09) spans 0
+
+  doses and news, ref
+    fal   Q   10, kept   28, changed   70: out (fewer than 30)
+    ll    Q   11, kept   32, changed   75: out (fewer than 30)
+    q1.7  Q   10, kept   29, changed   49: out (fewer than 30)
+    q14   Q   18, kept   48, changed  108: out (fewer than 30)
+    q32   Q   19, kept   49, changed  129: out (fewer than 30)
+    q4    Q   19, kept   46, changed  115: out (fewer than 30)
+    q8    Q   13, kept   29, changed   86: out (fewer than 30)
+    r1    Q    4, kept   10, changed   28: out (fewer than 30)
+    smol  Q   20, kept   62, changed  130: out (fewer than 30)
+
+  doses and news, id
+    fal   Q  108, kept  251, changed  734: -0.00 (-0.15 to +0.13) spans 0
+    ll    Q  100, kept  261, changed  673: -0.06 (-0.19 to +0.07) spans 0
+    q1.7  Q  146, kept  406, changed  956: +0.12 (+0.02 to +0.22) above 0
+    q14   Q   63, kept  170, changed  424: +0.11 (-0.03 to +0.26) spans 0
+    q32   Q   45, kept  107, changed  295: +0.15 (+0.02 to +0.32) above 0
+    q4    Q   33, kept   98, changed  219: +0.11 (-0.04 to +0.28) spans 0
+    q8    Q   34, kept   83, changed  224: +0.47 (+0.30 to +0.63) above 0
+    r1    Q  399, kept 1052, changed 2664: +0.01 (-0.03 to +0.04) spans 0
+    smol  Q  313, kept  805, changed 2098: -0.07 (-0.14 to -0.00) below 0
+
+  doses and news, prof
+    fal   Q  397, kept 1010, changed 2633: +0.00 (-0.03 to +0.04) spans 0
+    ll    Q  349, kept  909, changed 2295: -0.01 (-0.06 to +0.03) spans 0
+    q1.7  Q  462, kept 1192, changed 3071: +0.00 (-0.01 to +0.01) spans 0
+    q14   Q  394, kept 1026, changed 2601: +0.03 (+0.00 to +0.06) above 0
+    q32   Q  389, kept 1006, changed 2564: +0.01 (-0.03 to +0.06) spans 0
+    q4    Q  449, kept 1174, changed 2974: +0.01 (-0.02 to +0.03) spans 0
+    q8    Q  427, kept 1113, changed 2839: +0.01 (-0.03 to +0.05) spans 0
+    r1    Q  443, kept 1152, changed 2962: +0.00 (-0.01 to +0.01) spans 0
+    smol  Q  448, kept 1181, changed 2981: +0.00 (-0.01 to +0.01) spans 0
+
+  years, passage
+    fal   Q  173, kept 1103, changed  617: -0.09 (-0.15 to -0.02) below 0
+    ll    Q  157, kept 1003, changed  563: -0.01 (-0.07 to +0.06) spans 0
+    q1.7  Q  162, kept 1032, changed  582: -0.06 (-0.12 to +0.00) spans 0
+    q14   Q  174, kept 1107, changed  625: +0.01 (-0.04 to +0.07) spans 0
+    q32   Q  173, kept 1115, changed  607: -0.01 (-0.07 to +0.05) spans 0
+    q4    Q  180, kept 1145, changed  651: -0.01 (-0.06 to +0.05) spans 0
+    q8    Q  182, kept 1160, changed  652: -0.04 (-0.10 to +0.02) spans 0
+    r1    Q  157, kept 1015, changed  550: -0.10 (-0.15 to -0.05) below 0
+    smol  Q  155, kept  995, changed  549: +0.00 (-0.07 to +0.07) spans 0
+
+  years, ref
+    fal   Q   90, kept  578, changed  319: +0.00 (-0.08 to +0.09) spans 0
+    ll    Q  112, kept  706, changed  410: +0.03 (-0.04 to +0.11) spans 0
+    q1.7  Q   85, kept  585, changed  263: +0.42 (+0.29 to +0.57) above 0
+    q14   Q  139, kept  892, changed  493: +0.18 (+0.11 to +0.25) above 0
+    q32   Q  122, kept  799, changed  417: +0.16 (+0.08 to +0.23) above 0
+    q4    Q  126, kept  792, changed  468: +0.08 (+0.01 to +0.16) above 0
+    q8    Q  139, kept  895, changed  487: +0.13 (+0.06 to +0.21) above 0
+    r1    Q   13, kept   89, changed   41: out (fewer than 30)
+    smol  Q  176, kept 1116, changed  637: -0.01 (-0.06 to +0.04) spans 0
+
+  years, id
+    fal   Q  168, kept 1061, changed  609: -0.05 (-0.12 to +0.01) spans 0
+    ll    Q   66, kept  436, changed  221: +0.08 (+0.01 to +0.16) above 0
+    q1.7  Q  151, kept  987, changed  516: +0.02 (-0.06 to +0.11) spans 0
+    q14   Q  165, kept 1059, changed  584: +0.14 (+0.07 to +0.21) above 0
+    q32   Q  156, kept 1020, changed  533: +0.16 (+0.08 to +0.24) above 0
+    q4    Q  147, kept  940, changed  526: +0.09 (+0.02 to +0.17) above 0
+    q8    Q  151, kept  972, changed  530: +0.11 (+0.03 to +0.19) above 0
+    r1    Q  179, kept 1148, changed  639: +0.02 (-0.02 to +0.07) spans 0
+    smol  Q  187, kept 1197, changed  666: +0.01 (-0.02 to +0.04) spans 0
+
+  years, prof
+    fal   Q  178, kept 1135, changed  634: -0.04 (-0.09 to +0.00) spans 0
+    ll    Q  165, kept 1062, changed  583: +0.03 (-0.01 to +0.07) spans 0
+    q1.7  Q  189, kept 1214, changed  669: -0.03 (-0.05 to -0.00) below 0
+    q14   Q  175, kept 1120, changed  621: +0.06 (-0.00 to +0.12) spans 0
+    q32   Q  177, kept 1142, changed  619: +0.04 (-0.01 to +0.10) spans 0
+    q4    Q  188, kept 1199, changed  677: -0.03 (-0.07 to +0.01) spans 0
+    q8    Q  184, kept 1174, changed  658: -0.05 (-0.09 to -0.01) below 0
+    r1    Q  189, kept 1196, changed  665: +0.00 (-0.00 to +0.01) spans 0
+    smol  Q  191, kept 1212, changed  681: -0.01 (-0.02 to +0.01) spans 0
+
+Summary: models (estimates' range; interval above 0 / spans 0 / below 0)
+  doses and news  passage  9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): +0.01 to +0.28; 2 / 7 / 0
+  doses and news  id       9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): -0.07 to +0.47; 3 / 5 / 1
+  doses and news  prof     9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): -0.01 to +0.03; 1 / 8 / 0
+  years           passage  9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): -0.10 to +0.01; 0 / 7 / 2
+  years           ref      8 models (fal, ll, q1.7, q14, q32, q4, q8, smol): -0.01 to +0.42; 5 / 3 / 0
+  years           id       9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): -0.05 to +0.16; 5 / 4 / 0
+  years           prof     9 models (fal, ll, q1.7, q14, q32, q4, q8, r1, smol): -0.05 to +0.06; 0 / 7 / 2

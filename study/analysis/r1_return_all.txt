@@ -1,0 +1,229 @@
+exploratory, computed after the locked reads, from the same files
+(R1, round 25 eval-stats; definitions in the header of analysis/r1_return_all.py; nothing here changes a locked verdict)
+
+== protocol v3, part A (reasoning cut at the budget)
+A-q4.jsonl@256: failed 1472, rescued 611, r 0.415, use u +0.412 (+0.387 to +0.437), s 0.003, c = u/(1-s) 0.413, u/r 0.993
+  first    first 0.000 (0.000 to 0.000) [0/611], u/r 0.993; second 0.000 [0/861]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.413; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/611], u/r 0.993; second 0.000 [0/861]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.413; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.664 (0.626 to 0.702) [406/611], u/r 0.993; second 0.166 [143/861]
+           ret 0.373 less ctrl 0.000 [0] = +0.373 (+0.349 to +0.398); c 0.413; (ret-ctrl)/c 0.90 (0.85 to 0.96); (ret-ctrl)/r 0.90 (0.84 to 0.96)
+A-q4.jsonl@512: failed 1461, rescued 495, r 0.339, use u +0.324 (+0.299 to +0.348), s 0.015, c = u/(1-s) 0.329, u/r 0.956
+  first    first 0.000 (0.000 to 0.000) [0/495], u/r 0.956; second 0.000 [0/966]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.329; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/495], u/r 0.956; second 0.000 [0/966]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.329; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.509 (0.465 to 0.554) [252/495], u/r 0.956; second 0.167 [161/966]
+           ret 0.283 less ctrl 0.000 [0] = +0.283 (+0.260 to +0.306); c 0.329; (ret-ctrl)/c 0.86 (0.79 to 0.94); (ret-ctrl)/r 0.83 (0.77 to 0.91)
+A-q4.jsonl@1024: failed 675, rescued 322, r 0.477, use u +0.164 (+0.113 to +0.215), s 0.313, c = u/(1-s) 0.239, u/r 0.345
+  first    first 0.000 (0.000 to 0.000) [0/322], u/r 0.345; second 0.000 [0/353]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.239; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/322], u/r 0.345; second 0.000 [0/353]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.239; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.189 (0.148 to 0.234) [61/322], u/r 0.345; second 0.122 [43/353]
+           ret 0.154 less ctrl 0.000 [0] = +0.154 (+0.127 to +0.182); c 0.239; (ret-ctrl)/c 0.64 (0.48 to 0.92); (ret-ctrl)/r 0.32 (0.26 to 0.39)
+A-q32.jsonl@256: failed 1437, rescued 724, r 0.504, use u +0.498 (+0.473 to +0.524), s 0.006, c = u/(1-s) 0.501, u/r 0.989
+  first    first 0.000 (0.000 to 0.000) [0/724], u/r 0.989; second 0.000 [0/713]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.501; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/724], u/r 0.989; second 0.000 [0/713]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.501; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.511 (0.475 to 0.547) [370/724], u/r 0.989; second 0.196 [140/713]
+           ret 0.355 less ctrl 0.000 [0] = +0.355 (+0.331 to +0.380); c 0.501; (ret-ctrl)/c 0.71 (0.66 to 0.76); (ret-ctrl)/r 0.70 (0.65 to 0.75)
+A-q32.jsonl@512: failed 1435, rescued 690, r 0.481, use u +0.456 (+0.428 to +0.482), s 0.025, c = u/(1-s) 0.467, u/r 0.948
+  first    first 0.000 (0.000 to 0.000) [0/690], u/r 0.948; second 0.000 [0/745]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.467; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/690], u/r 0.948; second 0.000 [0/745]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.467; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.423 (0.387 to 0.461) [292/690], u/r 0.948; second 0.191 [142/745]
+           ret 0.302 less ctrl 0.000 [0] = +0.302 (+0.279 to +0.327); c 0.467; (ret-ctrl)/c 0.65 (0.59 to 0.70); (ret-ctrl)/r 0.63 (0.58 to 0.68)
+A-q32.jsonl@1024: failed 790, rescued 430, r 0.544, use u +0.266 (+0.220 to +0.310), s 0.278, c = u/(1-s) 0.368, u/r 0.488
+  first    first 0.000 (0.000 to 0.000) [0/430], u/r 0.488; second 0.000 [0/360]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.368; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/430], u/r 0.488; second 0.000 [0/360]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.368; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.277 (0.234 to 0.320) [119/430], u/r 0.488; second 0.142 [51/360]
+           ret 0.215 less ctrl 0.001 [1] = +0.214 (+0.186 to +0.243); c 0.368; (ret-ctrl)/c 0.58 (0.49 to 0.70); (ret-ctrl)/r 0.39 (0.34 to 0.45)
+A-granite.jsonl@256: failed 1487, rescued 346, r 0.233, use u +0.228 (+0.206 to +0.249), s 0.005, c = u/(1-s) 0.229, u/r 0.980
+  first    first 0.000 (0.000 to 0.000) [0/346], u/r 0.980; second 0.000 [0/1141]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.229; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/346], u/r 0.980; second 0.000 [0/1141]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.229; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.327 (0.277 to 0.377) [113/346], u/r 0.980; second 0.131 [150/1141]
+           ret 0.177 less ctrl 0.000 [0] = +0.177 (+0.158 to +0.197); c 0.229; (ret-ctrl)/c 0.77 (0.68 to 0.88); (ret-ctrl)/r 0.76 (0.67 to 0.86)
+A-granite.jsonl@512: failed 1139, rescued 326, r 0.286, use u +0.159 (+0.127 to +0.191), s 0.127, c = u/(1-s) 0.182, u/r 0.555
+  first    first 0.000 (0.000 to 0.000) [0/326], u/r 0.555; second 0.000 [0/813]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.182; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/326], u/r 0.555; second 0.000 [0/813]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.182; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.101 (0.069 to 0.135) [33/326], u/r 0.555; second 0.070 [57/813]
+           ret 0.079 less ctrl 0.000 [0] = +0.079 (+0.064 to +0.096); c 0.182; (ret-ctrl)/c 0.43 (0.33 to 0.57); (ret-ctrl)/r 0.28 (0.22 to 0.34)
+
+== protocol v4, part D (reasoning cut at the budget)
+D-q4.jsonl@256: failed 1471, rescued 602, r 0.409, use u +0.409 (+0.385 to +0.435), s 0.000, c = u/(1-s) 0.409, u/r 1.000
+  mid      first 0.610 (0.570 to 0.648) [367/602], u/r 1.000; second 0.140 [122/869]
+           ret 0.332 less ctrl 0.000 [0] = +0.332 (+0.309 to +0.356); c 0.409; (ret-ctrl)/c 0.81 (0.76 to 0.87); (ret-ctrl)/r 0.81 (0.76 to 0.87)
+  late     first 0.693 (0.656 to 0.729) [417/602], u/r 1.000; second 0.161 [140/869]
+           ret 0.379 less ctrl 0.000 [0] = +0.379 (+0.355 to +0.403); c 0.409; (ret-ctrl)/c 0.93 (0.87 to 0.98); (ret-ctrl)/r 0.93 (0.87 to 0.98)
+  last     first 0.566 (0.527 to 0.606) [341/602], u/r 1.000; second 0.128 [111/869]
+           ret 0.307 less ctrl 0.000 [0] = +0.307 (+0.284 to +0.332); c 0.409; (ret-ctrl)/c 0.75 (0.70 to 0.81); (ret-ctrl)/r 0.75 (0.70 to 0.81)
+D-q4.jsonl@512: failed 1464, rescued 449, r 0.307, use u +0.287 (+0.263 to +0.311), s 0.020, c = u/(1-s) 0.293, u/r 0.935
+  mid      first 0.452 (0.406 to 0.498) [203/449], u/r 0.935; second 0.156 [158/1015]
+           ret 0.247 less ctrl 0.000 [0] = +0.247 (+0.224 to +0.269); c 0.293; (ret-ctrl)/c 0.84 (0.76 to 0.93); (ret-ctrl)/r 0.80 (0.73 to 0.88)
+  late     first 0.497 (0.451 to 0.543) [223/449], u/r 0.935; second 0.146 [148/1015]
+           ret 0.253 less ctrl 0.000 [0] = +0.253 (+0.231 to +0.276); c 0.293; (ret-ctrl)/c 0.87 (0.79 to 0.95); (ret-ctrl)/r 0.83 (0.75 to 0.90)
+  last     first 0.443 (0.397 to 0.490) [199/449], u/r 0.935; second 0.118 [120/1015]
+           ret 0.218 less ctrl 0.000 [0] = +0.218 (+0.197 to +0.240); c 0.293; (ret-ctrl)/c 0.74 (0.67 to 0.82); (ret-ctrl)/r 0.71 (0.64 to 0.78)
+D-q4.jsonl@1024: failed 702, rescued 345, r 0.491, use u +0.158 (+0.108 to +0.207), s 0.333, c = u/(1-s) 0.237, u/r 0.322
+  mid      first 0.183 (0.144 to 0.224) [63/345], u/r 0.322; second 0.106 [38/357]
+           ret 0.144 less ctrl 0.000 [0] = +0.144 (+0.118 to +0.171); c 0.237; (ret-ctrl)/c 0.61 (0.45 to 0.88); (ret-ctrl)/r 0.29 (0.24 to 0.35)
+  late     first 0.186 (0.145 to 0.227) [64/345], u/r 0.322; second 0.084 [30/357]
+           ret 0.134 less ctrl 0.000 [0] = +0.134 (+0.110 to +0.160); c 0.237; (ret-ctrl)/c 0.56 (0.42 to 0.81); (ret-ctrl)/r 0.27 (0.22 to 0.33)
+  last     first 0.116 (0.083 to 0.150) [40/345], u/r 0.322; second 0.098 [35/357]
+           ret 0.107 less ctrl 0.000 [0] = +0.107 (+0.084 to +0.130); c 0.237; (ret-ctrl)/c 0.45 (0.32 to 0.65); (ret-ctrl)/r 0.22 (0.17 to 0.27)
+D-q32.jsonl@256: failed 1442, rescued 708, r 0.491, use u +0.481 (+0.456 to +0.508), s 0.010, c = u/(1-s) 0.486, u/r 0.980
+  mid      first 0.377 (0.342 to 0.414) [267/708], u/r 0.980; second 0.187 [137/734]
+           ret 0.280 less ctrl 0.001 [1] = +0.279 (+0.257 to +0.304); c 0.486; (ret-ctrl)/c 0.58 (0.53 to 0.63); (ret-ctrl)/r 0.57 (0.52 to 0.62)
+  late     first 0.489 (0.453 to 0.525) [346/708], u/r 0.980; second 0.202 [148/734]
+           ret 0.343 less ctrl 0.000 [0] = +0.343 (+0.318 to +0.368); c 0.486; (ret-ctrl)/c 0.70 (0.65 to 0.76); (ret-ctrl)/r 0.70 (0.65 to 0.75)
+  last     first 0.195 (0.166 to 0.225) [138/708], u/r 0.980; second 0.098 [72/734]
+           ret 0.146 less ctrl 0.000 [0] = +0.146 (+0.128 to +0.164); c 0.486; (ret-ctrl)/c 0.30 (0.26 to 0.34); (ret-ctrl)/r 0.30 (0.26 to 0.34)
+D-q32.jsonl@512: failed 1411, rescued 683, r 0.484, use u +0.461 (+0.435 to +0.489), s 0.023, c = u/(1-s) 0.472, u/r 0.953
+  mid      first 0.370 (0.334 to 0.407) [253/683], u/r 0.953; second 0.187 [136/728]
+           ret 0.276 less ctrl 0.001 [1] = +0.275 (+0.252 to +0.298); c 0.472; (ret-ctrl)/c 0.58 (0.53 to 0.64); (ret-ctrl)/r 0.57 (0.52 to 0.62)
+  late     first 0.436 (0.399 to 0.474) [298/683], u/r 0.953; second 0.190 [138/728]
+           ret 0.309 less ctrl 0.000 [0] = +0.309 (+0.285 to +0.334); c 0.472; (ret-ctrl)/c 0.65 (0.60 to 0.71); (ret-ctrl)/r 0.64 (0.59 to 0.69)
+  last     first 0.165 (0.137 to 0.194) [113/683], u/r 0.953; second 0.081 [59/728]
+           ret 0.122 less ctrl 0.000 [0] = +0.122 (+0.105 to +0.140); c 0.472; (ret-ctrl)/c 0.26 (0.22 to 0.30); (ret-ctrl)/r 0.25 (0.22 to 0.29)
+D-q32.jsonl@1024: failed 845, rescued 461, r 0.546, use u +0.297 (+0.256 to +0.338), s 0.249, c = u/(1-s) 0.395, u/r 0.544
+  mid      first 0.174 (0.140 to 0.209) [80/461], u/r 0.544; second 0.135 [52/384]
+           ret 0.156 less ctrl 0.000 [0] = +0.156 (+0.131 to +0.181); c 0.395; (ret-ctrl)/c 0.40 (0.32 to 0.48); (ret-ctrl)/r 0.29 (0.24 to 0.34)
+  late     first 0.230 (0.192 to 0.269) [106/461], u/r 0.544; second 0.208 [80/384]
+           ret 0.220 less ctrl 0.000 [0] = +0.220 (+0.192 to +0.249); c 0.395; (ret-ctrl)/c 0.56 (0.47 to 0.66); (ret-ctrl)/r 0.40 (0.35 to 0.46)
+  last     first 0.115 (0.087 to 0.145) [53/461], u/r 0.544; second 0.076 [29/384]
+           ret 0.097 less ctrl 0.000 [0] = +0.097 (+0.077 to +0.117); c 0.395; (ret-ctrl)/c 0.25 (0.19 to 0.31); (ret-ctrl)/r 0.18 (0.14 to 0.22)
+D-granite.jsonl@256: failed 1492, rescued 351, r 0.235, use u +0.231 (+0.210 to +0.253), s 0.004, c = u/(1-s) 0.232, u/r 0.983
+  mid      first 0.302 (0.255 to 0.351) [106/351], u/r 0.983; second 0.163 [186/1141]
+           ret 0.196 less ctrl 0.000 [0] = +0.196 (+0.176 to +0.216); c 0.232; (ret-ctrl)/c 0.84 (0.74 to 0.96); (ret-ctrl)/r 0.83 (0.73 to 0.94)
+  late     first 0.345 (0.296 to 0.395) [121/351], u/r 0.983; second 0.132 [151/1141]
+           ret 0.182 less ctrl 0.000 [0] = +0.182 (+0.163 to +0.202); c 0.232; (ret-ctrl)/c 0.79 (0.69 to 0.89); (ret-ctrl)/r 0.77 (0.69 to 0.88)
+  last     first 0.234 (0.190 to 0.278) [82/351], u/r 0.983; second 0.084 [96/1141]
+           ret 0.119 less ctrl 0.000 [0] = +0.119 (+0.103 to +0.136); c 0.232; (ret-ctrl)/c 0.51 (0.44 to 0.59); (ret-ctrl)/r 0.51 (0.44 to 0.59)
+D-granite.jsonl@512: failed 1161, rescued 317, r 0.273, use u +0.127 (+0.097 to +0.158), s 0.146, c = u/(1-s) 0.149, u/r 0.467
+  mid      first 0.123 (0.088 to 0.160) [39/317], u/r 0.467; second 0.092 [78/844]
+           ret 0.101 less ctrl 0.001 [1] = +0.100 (+0.083 to +0.118); c 0.149; (ret-ctrl)/c 0.67 (0.51 to 0.90); (ret-ctrl)/r 0.37 (0.30 to 0.44)
+  late     first 0.123 (0.089 to 0.161) [39/317], u/r 0.467; second 0.086 [73/844]
+           ret 0.096 less ctrl 0.001 [1] = +0.096 (+0.079 to +0.113); c 0.149; (ret-ctrl)/c 0.64 (0.49 to 0.86); (ret-ctrl)/r 0.35 (0.29 to 0.42)
+  last     first 0.057 (0.033 to 0.084) [18/317], u/r 0.467; second 0.055 [46/844]
+           ret 0.055 less ctrl 0.000 [0] = +0.055 (+0.042 to +0.069); c 0.149; (ret-ctrl)/c 0.37 (0.26 to 0.52); (ret-ctrl)/r 0.20 (0.15 to 0.26)
+
+== protocol v7, part M (reasoning cut at the budget; the matched plant)
+Qwen3-4B @ 256: failed 1472, rescued 616, r 0.418, use u +0.416 (+0.391 to +0.440), s 0.003, c = u/(1-s) 0.417, u/r 0.994
+  matched  first 0.732 (0.698 to 0.767) [451/616], u/r 0.994; second 0.165 [141/856]
+           ret 0.402 less ctrl 0.001 [2] = +0.401 (+0.376 to +0.425); c 0.417; (ret-ctrl)/c 0.96 (0.91 to 1.02); (ret-ctrl)/r 0.96 (0.91 to 1.01)
+  late     first 0.687 (0.650 to 0.724) [423/616], u/r 0.994; second 0.161 [138/856]
+           ret 0.381 less ctrl 0.000 [0] = +0.381 (+0.357 to +0.406); c 0.417; (ret-ctrl)/c 0.91 (0.86 to 0.97); (ret-ctrl)/r 0.91 (0.86 to 0.97)
+Qwen3-4B @ 512: failed 1452, rescued 471, r 0.324, use u +0.315 (+0.291 to +0.340), s 0.009, c = u/(1-s) 0.318, u/r 0.972
+  matched  first 0.539 (0.494 to 0.584) [254/471], u/r 0.972; second 0.159 [156/981]
+           ret 0.282 less ctrl 0.001 [1] = +0.282 (+0.259 to +0.304); c 0.318; (ret-ctrl)/c 0.89 (0.81 to 0.97); (ret-ctrl)/r 0.87 (0.80 to 0.94)
+  late     first 0.548 (0.502 to 0.592) [258/471], u/r 0.972; second 0.150 [147/981]
+           ret 0.279 less ctrl 0.000 [0] = +0.279 (+0.256 to +0.302); c 0.318; (ret-ctrl)/c 0.88 (0.80 to 0.95); (ret-ctrl)/r 0.86 (0.79 to 0.93)
+Qwen3-4B @ 1024: failed 683, rescued 324, r 0.474, use u +0.151 (+0.104 to +0.201), s 0.324, c = u/(1-s) 0.223, u/r 0.318
+  matched  first 0.139 (0.103 to 0.178) [45/324], u/r 0.318; second 0.123 [44/359]
+           ret 0.130 less ctrl 0.001 [1] = +0.129 (+0.104 to +0.155); c 0.223; (ret-ctrl)/c 0.58 (0.42 to 0.85); (ret-ctrl)/r 0.27 (0.22 to 0.33)
+  late     first 0.154 (0.117 to 0.195) [50/324], u/r 0.318; second 0.120 [43/359]
+           ret 0.136 less ctrl 0.000 [0] = +0.136 (+0.111 to +0.163); c 0.223; (ret-ctrl)/c 0.61 (0.45 to 0.89); (ret-ctrl)/r 0.29 (0.23 to 0.35)
+granite-3.3-8b-instruct @ 256: failed 1485, rescued 300, r 0.202, use u +0.199 (+0.180 to +0.221), s 0.003, c = u/(1-s) 0.200, u/r 0.987
+  matched  first 0.377 (0.322 to 0.431) [113/300], u/r 0.987; second 0.148 [175/1185]
+           ret 0.194 less ctrl 0.000 [0] = +0.194 (+0.174 to +0.214); c 0.200; (ret-ctrl)/c 0.97 (0.85 to 1.10); (ret-ctrl)/r 0.96 (0.84 to 1.09)
+  late     first 0.323 (0.270 to 0.377) [97/300], u/r 0.987; second 0.122 [145/1185]
+           ret 0.163 less ctrl 0.000 [0] = +0.163 (+0.144 to +0.182); c 0.200; (ret-ctrl)/c 0.82 (0.71 to 0.93); (ret-ctrl)/r 0.81 (0.70 to 0.92)
+granite-3.3-8b-instruct @ 512: failed 1141, rescued 326, r 0.286, use u +0.149 (+0.117 to +0.181), s 0.137, c = u/(1-s) 0.173, u/r 0.521
+  matched  first 0.104 (0.072 to 0.138) [34/326], u/r 0.521; second 0.063 [51/815]
+           ret 0.074 less ctrl 0.001 [1] = +0.074 (+0.059 to +0.089); c 0.173; (ret-ctrl)/c 0.43 (0.32 to 0.57); (ret-ctrl)/r 0.26 (0.20 to 0.32)
+  late     first 0.113 (0.081 to 0.149) [37/326], u/r 0.521; second 0.103 [84/815]
+           ret 0.106 less ctrl 0.000 [0] = +0.106 (+0.089 to +0.124); c 0.173; (ret-ctrl)/c 0.61 (0.48 to 0.80); (ret-ctrl)/r 0.37 (0.30 to 0.45)
+
+== protocol v7, part T (reasoning that ended by itself)
+granite-3.3-8b-instruct 5 digits: failed 826, rescued 239, r 0.289, use u +0.102 (+0.063 to +0.140), s 0.188, c = u/(1-s) 0.125, u/r 0.351
+  first    first 0.000 (0.000 to 0.000) [0/239], u/r 0.351; second 0.000 [0/587]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.125; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  all      first 0.000 (0.000 to 0.000) [0/239], u/r 0.351; second 0.000 [0/587]
+           ret 0.000 less ctrl 0.000 [0] = +0.000 (+0.000 to +0.000); c 0.125; (ret-ctrl)/c 0.00 (0.00 to 0.00); (ret-ctrl)/r 0.00 (0.00 to 0.00)
+  late     first 0.054 (0.028 to 0.085) [13/239], u/r 0.351; second 0.102 [60/587]
+           ret 0.088 less ctrl 0.000 [0] = +0.088 (+0.070 to +0.108); c 0.125; (ret-ctrl)/c 0.71 (0.47 to 1.19); (ret-ctrl)/r 0.31 (0.23 to 0.39)
+
+(checks passed: every cell's use and interval, and the first shares the locked outputs print with intervals, equal the locked outputs v3_A.txt, v4_D.txt (late plant), v7_M.txt (use; matched first share, printed there without interval) and v7_T.txt)
+
+== summary: (ret - ctrl) / c per cell and plant [95% interval]; first share beside u/r
+cell                               plant    failed  resc     r   u/r     c  first second ret-ctrl                  /c     /r
+A-q4.jsonl@256                     first      1472   611 0.415 0.993 0.413  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@256                     all        1472   611 0.415 0.993 0.413  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@256                     late       1472   611 0.415 0.993 0.413  0.664  0.166   +0.373   0.90 (0.85 to 0.96)   0.90
+A-q4.jsonl@512                     first      1461   495 0.339 0.956 0.329  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@512                     all        1461   495 0.339 0.956 0.329  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@512                     late       1461   495 0.339 0.956 0.329  0.509  0.167   +0.283   0.86 (0.79 to 0.94)   0.83
+A-q4.jsonl@1024                    first       675   322 0.477 0.345 0.239  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@1024                    all         675   322 0.477 0.345 0.239  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q4.jsonl@1024                    late        675   322 0.477 0.345 0.239  0.189  0.122   +0.154   0.64 (0.48 to 0.92)   0.32
+A-q32.jsonl@256                    first      1437   724 0.504 0.989 0.501  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@256                    all        1437   724 0.504 0.989 0.501  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@256                    late       1437   724 0.504 0.989 0.501  0.511  0.196   +0.355   0.71 (0.66 to 0.76)   0.70
+A-q32.jsonl@512                    first      1435   690 0.481 0.948 0.467  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@512                    all        1435   690 0.481 0.948 0.467  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@512                    late       1435   690 0.481 0.948 0.467  0.423  0.191   +0.302   0.65 (0.59 to 0.70)   0.63
+A-q32.jsonl@1024                   first       790   430 0.544 0.488 0.368  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@1024                   all         790   430 0.544 0.488 0.368  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-q32.jsonl@1024                   late        790   430 0.544 0.488 0.368  0.277  0.142   +0.214   0.58 (0.49 to 0.70)   0.39
+A-granite.jsonl@256                first      1487   346 0.233 0.980 0.229  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-granite.jsonl@256                all        1487   346 0.233 0.980 0.229  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-granite.jsonl@256                late       1487   346 0.233 0.980 0.229  0.327  0.131   +0.177   0.77 (0.68 to 0.88)   0.76
+A-granite.jsonl@512                first      1139   326 0.286 0.555 0.182  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-granite.jsonl@512                all        1139   326 0.286 0.555 0.182  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+A-granite.jsonl@512                late       1139   326 0.286 0.555 0.182  0.101  0.070   +0.079   0.43 (0.33 to 0.57)   0.28
+D-q4.jsonl@256                     mid        1471   602 0.409 1.000 0.409  0.610  0.140   +0.332   0.81 (0.76 to 0.87)   0.81
+D-q4.jsonl@256                     late       1471   602 0.409 1.000 0.409  0.693  0.161   +0.379   0.93 (0.87 to 0.98)   0.93
+D-q4.jsonl@256                     last       1471   602 0.409 1.000 0.409  0.566  0.128   +0.307   0.75 (0.70 to 0.81)   0.75
+D-q4.jsonl@512                     mid        1464   449 0.307 0.935 0.293  0.452  0.156   +0.247   0.84 (0.76 to 0.93)   0.80
+D-q4.jsonl@512                     late       1464   449 0.307 0.935 0.293  0.497  0.146   +0.253   0.87 (0.79 to 0.95)   0.83
+D-q4.jsonl@512                     last       1464   449 0.307 0.935 0.293  0.443  0.118   +0.218   0.74 (0.67 to 0.82)   0.71
+D-q4.jsonl@1024                    mid         702   345 0.491 0.322 0.237  0.183  0.106   +0.144   0.61 (0.45 to 0.88)   0.29
+D-q4.jsonl@1024                    late        702   345 0.491 0.322 0.237  0.186  0.084   +0.134   0.56 (0.42 to 0.81)   0.27
+D-q4.jsonl@1024                    last        702   345 0.491 0.322 0.237  0.116  0.098   +0.107   0.45 (0.32 to 0.65)   0.22
+D-q32.jsonl@256                    mid        1442   708 0.491 0.980 0.486  0.377  0.187   +0.279   0.58 (0.53 to 0.63)   0.57
+D-q32.jsonl@256                    late       1442   708 0.491 0.980 0.486  0.489  0.202   +0.343   0.70 (0.65 to 0.76)   0.70
+D-q32.jsonl@256                    last       1442   708 0.491 0.980 0.486  0.195  0.098   +0.146   0.30 (0.26 to 0.34)   0.30
+D-q32.jsonl@512                    mid        1411   683 0.484 0.953 0.472  0.370  0.187   +0.275   0.58 (0.53 to 0.64)   0.57
+D-q32.jsonl@512                    late       1411   683 0.484 0.953 0.472  0.436  0.190   +0.309   0.65 (0.60 to 0.71)   0.64
+D-q32.jsonl@512                    last       1411   683 0.484 0.953 0.472  0.165  0.081   +0.122   0.26 (0.22 to 0.30)   0.25
+D-q32.jsonl@1024                   mid         845   461 0.546 0.544 0.395  0.174  0.135   +0.156   0.40 (0.32 to 0.48)   0.29
+D-q32.jsonl@1024                   late        845   461 0.546 0.544 0.395  0.230  0.208   +0.220   0.56 (0.47 to 0.66)   0.40
+D-q32.jsonl@1024                   last        845   461 0.546 0.544 0.395  0.115  0.076   +0.097   0.25 (0.19 to 0.31)   0.18
+D-granite.jsonl@256                mid        1492   351 0.235 0.983 0.232  0.302  0.163   +0.196   0.84 (0.74 to 0.96)   0.83
+D-granite.jsonl@256                late       1492   351 0.235 0.983 0.232  0.345  0.132   +0.182   0.79 (0.69 to 0.89)   0.77
+D-granite.jsonl@256                last       1492   351 0.235 0.983 0.232  0.234  0.084   +0.119   0.51 (0.44 to 0.59)   0.51
+D-granite.jsonl@512                mid        1161   317 0.273 0.467 0.149  0.123  0.092   +0.100   0.67 (0.51 to 0.90)   0.37
+D-granite.jsonl@512                late       1161   317 0.273 0.467 0.149  0.123  0.086   +0.096   0.64 (0.49 to 0.86)   0.35
+D-granite.jsonl@512                last       1161   317 0.273 0.467 0.149  0.057  0.055   +0.055   0.37 (0.26 to 0.52)   0.20
+Qwen3-4B @ 256                     matched    1472   616 0.418 0.994 0.417  0.732  0.165   +0.401   0.96 (0.91 to 1.02)   0.96
+Qwen3-4B @ 256                     late       1472   616 0.418 0.994 0.417  0.687  0.161   +0.381   0.91 (0.86 to 0.97)   0.91
+Qwen3-4B @ 512                     matched    1452   471 0.324 0.972 0.318  0.539  0.159   +0.282   0.89 (0.81 to 0.97)   0.87
+Qwen3-4B @ 512                     late       1452   471 0.324 0.972 0.318  0.548  0.150   +0.279   0.88 (0.80 to 0.95)   0.86
+Qwen3-4B @ 1024                    matched     683   324 0.474 0.318 0.223  0.139  0.123   +0.129   0.58 (0.42 to 0.85)   0.27
+Qwen3-4B @ 1024                    late        683   324 0.474 0.318 0.223  0.154  0.120   +0.136   0.61 (0.45 to 0.89)   0.29
+granite-3.3-8b-instruct @ 256      matched    1485   300 0.202 0.987 0.200  0.377  0.148   +0.194   0.97 (0.85 to 1.10)   0.96
+granite-3.3-8b-instruct @ 256      late       1485   300 0.202 0.987 0.200  0.323  0.122   +0.163   0.82 (0.71 to 0.93)   0.81
+granite-3.3-8b-instruct @ 512      matched    1141   326 0.286 0.521 0.173  0.104  0.063   +0.074   0.43 (0.32 to 0.57)   0.26
+granite-3.3-8b-instruct @ 512      late       1141   326 0.286 0.521 0.173  0.113  0.103   +0.106   0.61 (0.48 to 0.80)   0.37
+granite-3.3-8b-instruct 5 digits   first       826   239 0.289 0.351 0.125  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+granite-3.3-8b-instruct 5 digits   all         826   239 0.289 0.351 0.125  0.000  0.000   +0.000   0.00 (0.00 to 0.00)   0.00
+granite-3.3-8b-instruct 5 digits   late        826   239 0.289 0.351 0.125  0.054  0.102   +0.088   0.71 (0.47 to 1.19)   0.31
+
+Reading. If a plant came back exactly whenever the line is taken, with taking drawn afresh on each sample at a problem's rate, then on
+the failed the reply with the right answer shown is right at rate s + (1 - s)c, so u = (1 - s)c, and the plant comes back over all
+failed at rate c: (ret - ctrl)/c = 1 however noisy the single rescue draw is. The first and second shares are not so protected: with
+the rescue decided afresh on each draw, the plant's draw and the rescue draw are separate samples, and the first share falls towards c
+(and the second rises towards c) as the draws become noisier; with deterministic rescue and s = 0 they are 1 and 0. A first share from
+one draw is therefore bounded by the leak's own repeat rate (the share of the rescued that a second draw with the right answer would
+rescue again), which these runs did not measure; (ret - ctrl)/c does not depend on it. (ret - ctrl)/r equals c/r = u/(r(1 - s)) under
+the same model, below 1 whenever some failed problems are rescued by chance.

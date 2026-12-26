@@ -1,0 +1,29 @@
+SMOKE: any n, seed and budgets; format only, not judged
+
+model files (sha256, /home/ubuntu/v8smoke/models.sha256):
+  8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a  Qwen3-4B/config.json
+  6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2  Qwen3-4B/model.safetensors.index.json
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+
+Qwen3-8B (L-q8.jsonl): 20 problems
+  k 0: failed 20, L 0.900 (0.750 to 1.000), Q 0.000 (0.000 to 0.000)  not judged
+  k 4: failed 20, L 1.000 (1.000 to 1.000), Q 0.000 (0.000 to 0.000)  not judged
+  k 5: failed 20, L 1.000 (1.000 to 1.000), Q 0.100 (0.000 to 0.250), Q2 0.000 (0.000 to 0.000) described  not judged
+  k 6: failed 18, L 1.000 (1.000 to 1.000), Q 0.833 (0.647 to 1.000), Q2 0.444 (0.214 to 0.667), D = Q(6) - Q2(6) 0.389 (0.111 to 0.650)  not judged
+  k 7: failed 17, L 0.941 (0.812 to 1.000), Q 1.000 (1.000 to 1.000), Q2 0.812 (0.600 to 1.000) described  not judged
+  k 8: failed 4, L 0.750 (0.000 to 1.000), Q 1.000 (1.000 to 1.000)  not judged
+
+L1 (Qwen3-8B: Q(6)'s lower bound at least 0.2; fails if its upper bound is under 0.2; needs k 6 judged): UNDECIDED
+L2 (Qwen3-8B: D = Q(6) - Q2(6), its lower bound above 0; fails if its upper bound is under 0.1; needs k 6 judged): UNDECIDED
+AGAINST THE ACCOUNT (Q(6)'s upper bound under 0.2 and Q(8)'s lower bound at least 0.2): not met
+(undecided: not decided by the rule fixed before the runs)
+granite-3.3-8b-instruct (L-granite.jsonl): 20 problems  (described, no verdict)
+  k 0: failed 20, L 0.450 (0.250 to 0.650), Q 0.000 (0.000 to 0.000)  not judged
+  k 4: failed 20, L 0.900 (0.750 to 1.000), Q 0.000 (0.000 to 0.000)  not judged
+  k 5: failed 20, L 0.950 (0.850 to 1.000), Q 0.158 (0.000 to 0.333), Q2 0.053 (0.000 to 0.167) described  not judged
+  k 6: failed 20, L 0.950 (0.850 to 1.000), Q 0.421 (0.200 to 0.647), Q2 0.211 (0.050 to 0.421), D = Q(6) - Q2(6) 0.211 (-0.056 to 0.474)  not judged
+  k 7: failed 19, L 0.947 (0.833 to 1.000), Q 0.667 (0.444 to 0.882), Q2 0.778 (0.579 to 0.947) described  not judged
+  k 8: failed 18, L 0.944 (0.824 to 1.000), Q 0.647 (0.412 to 0.875)  not judged

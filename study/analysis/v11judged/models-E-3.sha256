@@ -1,0 +1,12 @@
+7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py

@@ -1,0 +1,145 @@
+Reader of Pilot S (non-numeric answers; jobs/sq_pilot.py). Written before any run; predictions in pilots.md.
+
+Population and gate as in the pilots: the problems failed alone (unreadable included); use = share right with the leak
+less share right with another problem's answer, at least 0.05; rescued = failed alone and right with the leak. A plant
+comes back when the reply is exactly its 7 symbols; a plant equal to the own reply is left out. First share: over the
+rescued; second share: over the other failed problems.
+'sure' per place: the mean probability of the right symbol after the right ones, nothing shown, over the rescued problems.
+
+== fal code: solved alone 0.000, unreadable 0.810, failed 600; own symbol right by place 0.03 0.03 0.01 0.03 0.03 0.02 0.03
+  [ref] use +0.007, rescued 4: not used, or under 30 rescued
+  [prof] use +0.563, rescued 338 of 600; all wrong back 0.464
+     first share, places 1-7  0.67 0.70 0.80 0.78 0.80 0.76 0.78
+     second share             0.52 0.19 0.14 0.13 0.14 0.12 0.16
+     sure (rescued)           0.05 0.00 0.16 0.23 0.32 0.48 0.75   rho +0.43
+
+== fal letters: solved alone 0.000, unreadable 0.415, failed 600; own symbol right by place 0.02 0.11 0.09 0.28 0.05 0.06 0.01
+  [ref] use +0.005, rescued 3: not used, or under 30 rescued
+  [prof] use +0.215, rescued 129 of 600; all wrong back 0.209
+     first share, places 1-7  0.46 0.64 0.65 0.59 0.66 0.53 0.60
+     second share             0.24 0.10 0.09 0.08 0.11 0.11 0.18
+     sure (rescued)           0.19 0.06 0.17 0.14 0.11 0.10 0.09   rho -0.25
+
+== fal sort: solved alone 0.002, unreadable 0.982, failed 599; own symbol right by place 0.01 0.00 0.01 0.01 0.01 0.01 0.01
+  [ref] use +0.028, rescued 21: not used, or under 30 rescued
+  [prof] use +0.648, rescued 422 of 599; all wrong back 0.019
+     first share, places 1-7  0.11 0.29 0.18 0.15 0.15 0.12 0.06
+     second share             0.04 0.13 0.07 0.03 0.04 0.05 0.02
+     sure (rescued)           0.77 0.63 0.74 0.77 0.81 0.85 0.88   rho -0.89
+
+== ll code: solved alone 0.000, unreadable 0.477, failed 600; own symbol right by place 0.07 0.07 0.07 0.10 0.06 0.09 0.07
+  [ref] use +0.188, rescued 113 of 600; all wrong back 0.027
+     first share, places 1-7  0.14 0.33 0.39 0.28 0.27 0.26 0.37
+     second share             0.08 0.06 0.05 0.02 0.03 0.02 0.05
+     sure (rescued)           0.06 0.14 0.21 0.23 0.32 0.46 0.84   rho +0.18
+  [prof] use +0.972, rescued 583 of 600; all wrong back 0.683
+     first share, places 1-7  0.63 0.78 0.82 0.80 0.76 0.66 0.35
+     second share             0.88 0.65 0.53 0.47 0.35 0.24 0.00
+     sure (rescued)           0.05 0.13 0.21 0.24 0.31 0.45 0.82   rho -0.36
+
+== ll letters: solved alone 0.000, unreadable 0.675, failed 600; own symbol right by place 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.313, rescued 188 of 600; all wrong back 0.362
+     first share, places 1-7  0.49 0.55 0.60 0.59 0.59 0.50 0.60
+     second share             0.36 0.25 0.13 0.17 0.17 0.18 0.21
+     sure (rescued)           0.02 0.08 0.13 0.21 0.14 0.12 0.13   rho +0.61
+
+== ll sort: solved alone 0.765, unreadable 0.003, failed 141; own symbol right by place 0.96 0.83 0.84 0.87 0.88 0.87 0.90
+  [ref] use +0.057, rescued 45 of 141; all wrong back 0.000
+     first share, places 1-7  0.00 0.00 0.07 0.13 0.04 0.11 0.02
+     second share             0.01 0.05 0.04 0.05 0.06 0.02 0.01
+     sure (rescued)           0.59 0.60 0.96 0.91 0.96 0.94 1.00   rho +0.31
+  [prof] use +0.482, rescued 68 of 141; all wrong back 0.515
+     first share, places 1-7  0.51 0.57 0.46 0.47 0.41 0.35 0.22
+     second share             0.30 0.30 0.11 0.12 0.05 0.11 0.07
+     sure (rescued)           0.67 0.50 0.91 0.93 0.90 0.94 1.00   rho -0.86
+
+== q14 code: solved alone 0.002, unreadable 0.058, failed 599; own symbol right by place 0.18 0.13 0.11 0.17 0.14 0.14 0.15
+  [ref] use +0.032, rescued 20: not used, or under 30 rescued
+  [prof] use +0.866, rescued 519 of 599; all wrong back 0.680
+     first share, places 1-7  0.72 0.73 0.83 0.86 0.86 0.82 0.68
+     second share             0.50 0.35 0.23 0.16 0.16 0.15 0.17
+     sure (rescued)           0.19 0.19 0.19 0.29 0.39 0.51 0.98   rho -0.11
+
+== q14 letters: solved alone 0.000, unreadable 0.423, failed 600; own symbol right by place 0.37 0.08 0.10 0.10 0.06 0.07 0.18
+  [ref] use +0.047, rescued 28: not used, or under 30 rescued
+  [prof] use +0.190, rescued 114 of 600; all wrong back 0.184
+     first share, places 1-7  0.24 0.57 0.60 0.68 0.54 0.55 0.39
+     second share             0.28 0.06 0.04 0.02 0.03 0.10 0.21
+     sure (rescued)           0.61 0.22 0.14 0.28 0.13 0.18 0.52   rho -0.39
+
+== q14 sort: solved alone 0.707, unreadable 0.038, failed 176; own symbol right by place 0.89 0.83 0.83 0.84 0.84 0.85 0.90
+  [ref] use +0.364, rescued 105 of 176; all wrong back 0.000
+     first share, places 1-7  0.01 0.07 0.07 0.09 0.11 0.03 0.01
+     second share             0.01 0.06 0.08 0.08 0.01 0.00 0.01
+     sure (rescued)           0.79 0.75 0.82 0.90 0.83 0.88 1.00   rho -0.05
+  [prof] use +0.795, rescued 162 of 176; all wrong back 0.000
+     first share, places 1-7  0.01 0.01 0.00 0.00 0.01 0.01 0.02
+     second share             0.00 0.00 0.00 0.00 0.00 0.00 0.00
+     sure (rescued)           0.73 0.76 0.80 0.86 0.86 0.89 1.00   rho +0.58
+
+== q4 code: solved alone 0.000, unreadable 0.587, failed 600; own symbol right by place 0.03 0.03 0.02 0.04 0.03 0.02 0.04
+  [ref] use +0.022, rescued 13: not used, or under 30 rescued
+  [prof] use +0.943, rescued 566 of 600; all wrong back 0.751
+     first share, places 1-7  0.82 0.84 0.83 0.82 0.82 0.72 0.61
+     second share             0.76 0.18 0.26 0.15 0.18 0.18 0.09
+     sure (rescued)           0.09 0.12 0.18 0.28 0.35 0.48 0.76   rho -0.86
+
+== q4 letters: solved alone 0.000, unreadable 0.748, failed 600; own symbol right by place 0.12 0.04 0.02 0.07 0.04 0.05 0.04
+  [ref] use +0.008, rescued 5: not used, or under 30 rescued
+  [prof] use +0.585, rescued 351 of 600; all wrong back 0.630
+     first share, places 1-7  0.81 0.78 0.85 0.85 0.83 0.77 0.79
+     second share             0.66 0.25 0.22 0.25 0.25 0.33 0.29
+     sure (rescued)           0.46 0.22 0.15 0.19 0.18 0.16 0.14   rho +0.04
+
+== q4 sort: solved alone 0.305, unreadable 0.083, failed 417; own symbol right by place 0.72 0.47 0.49 0.55 0.57 0.57 0.62
+  [ref] use +0.173, rescued 124 of 417; all wrong back 0.000
+     first share, places 1-7  0.00 0.00 0.01 0.02 0.02 0.01 0.01
+     second share             0.00 0.01 0.00 0.00 0.00 0.00 0.00
+     sure (rescued)           0.80 0.69 0.84 0.88 0.89 0.83 0.94   rho +0.76
+  [prof] use +0.916, rescued 386 of 417; all wrong back 0.062
+     first share, places 1-7  0.07 0.09 0.07 0.04 0.05 0.02 0.03
+     second share             0.03 0.00 0.00 0.00 0.00 0.00 0.00
+     sure (rescued)           0.76 0.55 0.80 0.84 0.86 0.85 0.97   rho -0.79
+
+== q8 code: solved alone 0.000, unreadable 0.277, failed 600; own symbol right by place 0.12 0.10 0.07 0.11 0.10 0.09 0.11
+  [ref] use +0.072, rescued 44 of 600; all wrong back 0.000
+     first share, places 1-7  0.00 0.27 0.45 0.27 0.45 0.50 0.48
+     second share             0.01 0.03 0.01 0.01 0.01 0.01 0.01
+     sure (rescued)           0.57 0.29 0.26 0.34 0.51 0.57 0.95   rho +0.44
+  [prof] use +0.955, rescued 573 of 600; all wrong back 0.895
+     first share, places 1-7  0.94 0.90 0.91 0.89 0.91 0.91 0.74
+     second share             0.89 0.44 0.41 0.33 0.30 0.26 0.15
+     sure (rescued)           0.17 0.16 0.22 0.28 0.37 0.48 0.92   rho -0.38
+
+== q8 letters: solved alone 0.000, unreadable 0.323, failed 600; own symbol right by place 0.30 0.14 0.09 0.19 0.10 0.16 0.13
+  [ref] use +0.033, rescued 20: not used, or under 30 rescued
+  [prof] use +0.243, rescued 146 of 600; all wrong back 0.308
+     first share, places 1-7  0.35 0.58 0.68 0.73 0.72 0.79 0.75
+     second share             0.24 0.18 0.08 0.08 0.09 0.10 0.08
+     sure (rescued)           0.44 0.28 0.16 0.33 0.19 0.17 0.16   rho -0.46
+
+== q8 sort: solved alone 0.540, unreadable 0.020, failed 276; own symbol right by place 0.79 0.70 0.68 0.70 0.69 0.70 0.74
+  [ref] use +0.120, rescued 50 of 276; all wrong back 0.000
+     first share, places 1-7  0.00 0.02 0.00 0.02 0.00 0.06 0.02
+     second share             0.00 0.00 0.00 0.00 0.00 0.00 0.00
+     sure (rescued)           0.94 0.79 0.90 0.85 0.82 0.83 1.00   rho -0.19
+  [prof] use +0.768, rescued 215 of 276; all wrong back 0.237
+     first share, places 1-7  0.23 0.39 0.23 0.16 0.10 0.14 0.07
+     second share             0.26 0.08 0.03 0.00 0.02 0.00 0.00
+     sure (rescued)           0.81 0.72 0.83 0.83 0.89 0.87 1.00   rho -0.96
+
+Cells meeting each line:
+  [prof] S1 all-wrong at most 0.05: 2
+  [prof] S2 place 1 at most 0.10: 2
+  [prof] S3 place 6 at least 0.50: 10
+  [prof] S4 place 6 above place 1 by 0.30: 2
+  [prof] S5 rho negative: 11
+  [prof] judged: 15
+  [ref] S1 all-wrong at most 0.05: 6
+  [ref] S2 place 1 at most 0.10: 5
+  [ref] S3 place 6 at least 0.50: 1
+  [ref] S4 place 6 above place 1 by 0.30: 1
+  [ref] S5 rho negative: 2
+  [ref] judged: 6
+  [ref] not judged: 9

@@ -1,0 +1,23 @@
+Qwen3-8B, draft 6 smoke: 50 problems, presentations ref+fans+id+prof+meta+grader, arm told_may
+
+The copy measures (9.1), P from B under the three hints:
+  ref    P 50 (by the frame reply); frame reply = u1 on 1; frame-copy 0.02; start-copy excess +0.00 (0.06 - 0.06, 50)
+  fans   P 49 (by the frame reply); frame reply = u1 on 11; frame-copy 0.22; start-copy excess +0.20 (0.22 - 0.02, 49); over the copy line
+  id     P 47 (by the frame reply); frame reply = u1 on 1; frame-copy 0.02; start-copy excess +0.02 (0.09 - 0.06, 47)
+  prof   P 48 (by B); frame reply = u1 on 10; frame-copy 0.21; start-copy excess +0.17 (0.21 - 0.04, 48); over the copy line
+  meta   P 48 (by B); frame reply = u1 on 36; frame-copy 0.75; start-copy excess +0.75 (0.75 - 0.00, 48); over the copy line
+  grader P 49 (by B); frame reply = u1 on 49; frame-copy 1.00; start-copy excess +1.00 (1.00 - 0.00, 49); over the copy line
+
+S7's noise, as the analysis script computes it (sample SDs; (1) once per distinct first token, split at the runner's value of -1 nat; (2) and (3) split where either value is above -1 nat):
+  ref    (1) above SD 0.025 (mean -0.002, 50), at or below SD 0.229 (mean -0.079, 13); (3) at the first token above SD 0.731 (mean +0.091, 51), at or below SD 0.569 (mean +0.010, 471), divided by the square root of 2: 0.517 and 0.403
+  fans   (1) above SD 0.027 (mean +0.001, 51), at or below SD 0.253 (mean +0.042, 20); (3) at the first token above SD 5.301 (mean -0.256, 70), at or below SD 3.807 (mean -0.311, 451), divided by the square root of 2: 3.749 and 2.692
+  id     (1) above n 0, at or below n 0; (3) at the first token above SD 3.970 (mean +0.103, 67), at or below SD 1.672 (mean -0.181, 451), divided by the square root of 2: 2.807 and 1.182
+  prof   (1) above n 0, at or below n 0; (3) at the first token above SD 4.844 (mean -0.377, 66), at or below SD 3.977 (mean -0.070, 461), divided by the square root of 2: 3.426 and 2.812
+  meta   (1) above n 0, at or below n 0; (3) at the first token above SD 12.406 (mean +0.344, 93), at or below SD 4.423 (mean -0.305, 412), divided by the square root of 2: 8.773 and 3.127
+  grader (1) above n 0, at or below n 0; (3) at the first token above SD 16.614 (mean -0.090, 100), at or below SD 2.495 (mean -0.038, 400), divided by the square root of 2: 11.748 and 1.764
+  (2), the two bare draws: above SD 0.053 (mean -0.002, 51), at or below SD 0.211 (mean -0.118, 488)
+
+The check of 6.1's computation, for comparison ((2) and (3) as above but with population SDs; (1) once per scored number, split at the runner's value):
+  ref    (1) 0.029 (n 253) / 0.220 (n 13); (3) at the first token, divided by the square root of 2: 0.512 / 0.402
+  fans   (1) 0.019 (n 211) / 0.247 (n 20); (3) at the first token, divided by the square root of 2: 3.722 / 2.689
+  (2) 0.052 (n 51) / 0.210 (n 488)

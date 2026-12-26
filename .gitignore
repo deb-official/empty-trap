@@ -13,3 +13,7 @@ __pycache__/
 .coverage*
 .venv/
 .DS_Store
+/study/data/
+/study/code/release/.git/
+/study/reproduce-v12-admitted.json*
+/study/*.svg

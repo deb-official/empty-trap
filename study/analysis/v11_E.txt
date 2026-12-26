@@ -1,0 +1,81 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: 39ac4690682970409ae470fccad58edc3e7912f5d6ea5eb2de26353f560e87b7
+model files and versions (models-E-1.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-E-2.sha256):
+  29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e  Llama-3.1-8B-Instruct/config.json
+  189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd  Llama-3.1-8B-Instruct/generation_config.json
+  146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b  Llama-3.1-8B-Instruct/model.safetensors.index.json
+  177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424  Llama-3.1-8B-Instruct/tokenizer_config.json
+  79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4  Llama-3.1-8B-Instruct/tokenizer.json
+  6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec  Llama-3.1-8B-Instruct/special_tokens_map.json
+  2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668  Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors
+  09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15  Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors
+  fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa  Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors
+  92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b  Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors
+  Llama-3.1-8B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-E-3.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-E-4.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+
+Qwen3-8B: failed 1156, use 0.777 (0.753 to 0.801), rescued 904
+    near return 0.892 (0.871 to 0.912), far 0.459 (0.427 to 0.492), far less near -0.433 (-0.468 to -0.397) over 904 rescued with both; controls 0.008, 0.000
+    described, per relation (failed, rescued with both; near, far): capital 32, 19; 0.474, 0.053; country 161, 145; 0.959, 0.503; genre 308, 212; 0.825, 0.283; occupation 178, 173; 0.942, 0.636; place of birth 263, 195; 0.897, 0.308; religion 67, 17; 0.588, 0.471; sport 147, 143; 0.944, 0.720
+    described: near's mean tokens 1.521, log-probability -11.232; far's 3.164, -35.532
+Llama-3.1-8B-Instruct: failed 1143, use 0.782 (0.758 to 0.806), rescued 902
+    near return 0.845 (0.821 to 0.868), far 0.460 (0.428 to 0.493), far less near -0.385 (-0.423 to -0.347) over 902 rescued with both; controls 0.001, 0.000
+    described, per relation (failed, rescued with both; near, far): capital 25, 19; 0.263, 0.105; country 150, 140; 0.957, 0.521; genre 300, 198; 0.657, 0.333; occupation 150, 144; 0.882, 0.632; place of birth 255, 191; 0.853, 0.346; religion 63, 15; 0.933, 0.000; sport 200, 195; 0.969, 0.600
+    described: near's mean tokens 1.489, log-probability -8.465; far's 3.277, -24.036
+Falcon3-7B-Instruct: failed 1235, use 0.718 (0.692 to 0.744), rescued 897
+    near return 0.861 (0.838 to 0.883), far 0.322 (0.292 to 0.353), far less near -0.538 (-0.575 to -0.501) over 897 rescued with both; controls 0.001, 0.000
+    described, per relation (failed, rescued with both; near, far): capital 32, 21; 0.762, 0.571; country 176, 157; 0.911, 0.503; genre 305, 207; 0.778, 0.232; occupation 186, 154; 0.890, 0.214; place of birth 269, 192; 0.792, 0.302; religion 65, 19; 0.947, 0.105; sport 202, 147; 0.986, 0.388
+    described: near's mean tokens 1.409, log-probability -7.897; far's 2.845, -26.480
+granite-3.3-8b-instruct: failed 1273, use 0.463 (0.435 to 0.490), rescued 599
+    near return 0.613 (0.573 to 0.652), far 0.334 (0.297 to 0.372), far less near -0.279 (-0.327 to -0.229) over 599 rescued with both; controls 0.002, 0.000
+    described, per relation (failed, rescued with both; near, far): capital 32, 11; 0.182, 0.091; country 180, 110; 0.736, 0.436; genre 306, 106; 0.500, 0.198; occupation 193, 77; 0.610, 0.377; place of birth 280, 134; 0.388, 0.187; religion 67, 28; 0.679, 0.393; sport 215, 133; 0.850, 0.489
+    described: near's mean tokens 2.874, log-probability -9.701; far's 4.514, -29.896
+
+E1 (near lower bound at least 0.5 in at least three judged): HOLDS
+E2 (far upper bound at most 0.1 in at least three judged): FAILS
+AGAINST THE PAPER'S PLANT ADVICE (far less near, lower bound above -0.1, in at least two): not met
+  sentence (E1 holds): "On long-tail entity questions (PopQA, protocol v11, fixed before its runs), a wrong answer the model itself found likely came back on Qwen3-8B 0.892, Llama-3.1-8B-Instruct 0.845, Falcon3-7B-Instruct 0.861, granite-3.3-8b-instruct 0.613 of the leak-solved questions."
+  sentence (E2 fails): "One it found unlikely came back on Qwen3-8B 0.459, Llama-3.1-8B-Instruct 0.460, Falcon3-7B-Instruct 0.322, granite-3.3-8b-instruct 0.334, above the line of 0.10 fixed before the runs."

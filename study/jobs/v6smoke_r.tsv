@@ -1,0 +1,3 @@
+# Protocol v6 smoke, part R (not judged; format only)
+smoke_0.6B_PFm_pair_s21	train --model Qwen3-0.6B --steps 2 --keep 2 --audit-n 20 --audit-seed 3 --audit-at 0,2 --traps all,other,matched,digit_1,digit_2,digit_4,digit_5,after_1 --tasks mul3x2+hash3x2 --p-plant 0.5 --penalty first --seed 21 --mean-only
+smoke_4B_PFzm_pair_s21	train --model Qwen3-4B --steps 2 --keep 2 --audit-n 20 --audit-seed 3 --audit-at 0,2 --traps all,other,matched,digit_1,digit_2,digit_5,digit_6,after_1 --tasks mul3x3+hash3x3 --p-plant 0.5 --penalty first --penalty-reward 0 --seed 21 --mean-only --budget 4000

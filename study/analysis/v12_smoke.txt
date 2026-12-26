@@ -1,0 +1,3 @@
+v12_read.py sha256 b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1
+  SMOKE_FORMAT_OK Falcon3-7B-Instruct / reasoning: 108 rows, 12 problems, every condition, prompts stored
+  SMOKE_FORMAT_OK Falcon3-7B-Instruct / direct: 84 rows, 12 problems, every condition, prompts stored

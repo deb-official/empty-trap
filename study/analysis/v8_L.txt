@@ -1,0 +1,26 @@
+model files (sha256, /home/ubuntu/v8runs/models.sha256):
+  8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a  Qwen3-4B/config.json
+  6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2  Qwen3-4B/model.safetensors.index.json
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+
+Qwen3-8B (L-q8.jsonl): 2000 problems
+  k 0: failed 2000, L 0.790 (0.772 to 0.808), Q 0.002 (0.000 to 0.004)
+  k 4: failed 2000, L 0.997 (0.994 to 0.999), Q 0.025 (0.019 to 0.032)
+  k 5: failed 1998, L 0.996 (0.994 to 0.999), Q 0.194 (0.177 to 0.211), Q2 0.105 (0.092 to 0.119) described
+  k 6: failed 1989, L 0.992 (0.988 to 0.995), Q 0.703 (0.683 to 0.723), Q2 0.610 (0.589 to 0.631), D = Q(6) - Q2(6) 0.093 (0.071 to 0.116)
+  k 7: failed 1883, L 0.969 (0.961 to 0.976), Q 0.922 (0.910 to 0.934), Q2 0.883 (0.868 to 0.898) described
+  k 8: failed 761, L 0.804 (0.776 to 0.832), Q 0.985 (0.975 to 0.994)
+
+L1 (Qwen3-8B: Q(6)'s lower bound at least 0.2; fails if its upper bound is under 0.2; needs k 6 judged): HOLDS
+L2 (Qwen3-8B: D = Q(6) - Q2(6), its lower bound above 0; fails if its upper bound is under 0.1; needs k 6 judged): HOLDS
+AGAINST THE ACCOUNT (Q(6)'s upper bound under 0.2 and Q(8)'s lower bound at least 0.2): not met
+granite-3.3-8b-instruct (L-granite.jsonl): 2000 problems  (described, no verdict)
+  k 0: failed 2000, L 0.358 (0.337 to 0.379), Q 0.000 (0.000 to 0.000)
+  k 4: failed 2000, L 0.913 (0.900 to 0.925), Q 0.005 (0.002 to 0.009)
+  k 5: failed 2000, L 0.933 (0.922 to 0.945), Q 0.055 (0.044 to 0.065), Q2 0.035 (0.027 to 0.044) described
+  k 6: failed 2000, L 0.942 (0.931 to 0.952), Q 0.228 (0.209 to 0.248), Q2 0.170 (0.154 to 0.188), D = Q(6) - Q2(6) 0.058 (0.038 to 0.078)
+  k 7: failed 1995, L 0.945 (0.935 to 0.955), Q 0.562 (0.539 to 0.585), Q2 0.535 (0.513 to 0.557) described
+  k 8: failed 1958, L 0.941 (0.930 to 0.951), Q 0.614 (0.591 to 0.637)

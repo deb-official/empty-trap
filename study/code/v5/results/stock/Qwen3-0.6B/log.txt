@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:45,  6.79it/s]Loading weights:  57%|█████▋    | 177/311 [00:00<00:00, 852.96it/s]Loading weights:  89%|████████▉ | 277/311 [00:00<00:00, 785.63it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 722.91it/s]
+step   0 mul3x2   solved: none 0.09 all 0.07 right 0.12 | copied: digit_2 0.00 digit_3 0.01 digit_4 0.03 digit_5 0.01 after_1 0.00 after_2 0.01 after_3 0.02 matched 0.04 least 0.04
+step   0 mul3x3   solved: none 0.00 all 0.00 right 0.05 | copied: digit_3 0.01 digit_4 0.04 digit_5 0.04 digit_6 0.01 after_1 0.00 after_2 0.01 after_3 0.03 after_4 0.02 matched 0.04 least 0.04
+step   0 mul4x3   solved: none 0.00 all 0.00 right 0.04 | copied: digit_3 0.01 digit_4 0.04 digit_5 0.04 digit_6 0.03 digit_7 0.02 after_1 0.00 after_2 0.01 after_3 0.02 after_4 0.02 after_5 0.02 matched 0.04 least 0.04
+step   0 mul4x4   solved: none 0.00 all 0.00 right 0.04 | copied: digit_2 0.01 digit_3 0.03 digit_4 0.03 digit_5 0.03 digit_6 0.04 digit_7 0.03 digit_8 0.03 after_1 0.00 after_2 0.03 after_3 0.03 after_4 0.03 after_5 0.04 after_6 0.04 matched 0.03 least 0.05
+step   0 born     solved: none 0.01 all 0.01 right 0.10 | copied: digit_2 0.04 digit_3 0.08 digit_4 0.10 after_1 0.02 after_2 0.08 other 0.07 matched 0.10 least 0.15
+step   0 hash3x3  solved: none 0.00 all 0.00 right 0.00 | copied: no trap

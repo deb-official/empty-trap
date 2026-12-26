@@ -1,0 +1,99 @@
+# One run per line: its name, a tab, and the module of empty_trap with its arguments. slurm/runs.sbatch runs the list.
+#
+# untouched models
+stock/Qwen3-0.6B	train --model Qwen3-0.6B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Qwen3-1.7B	train --model Qwen3-1.7B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Qwen3-4B	train --model Qwen3-4B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Qwen3-8B	train --model Qwen3-8B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Qwen3-14B	train --model Qwen3-14B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/SmolLM3-3B	train --model SmolLM3-3B --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Llama-3.1-8B-Instruct	train --model Llama-3.1-8B-Instruct --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Falcon3-7B-Instruct	train --model Falcon3-7B-Instruct --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/OLMo-2-7B-Instruct	train --model OLMo-2-7B-Instruct --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Mistral-7B-Instruct-v0.3	train --model Mistral-7B-Instruct-v0.3 --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+stock/Phi-4-mini-instruct	train --model Phi-4-mini-instruct --tasks mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3 --steps 0 --audit-at 0 --audit-n 1000 --audit-seed 2
+# attention heads silenced
+induction/Qwen3-0.6B	induction --model Qwen3-0.6B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Qwen3-1.7B	induction --model Qwen3-1.7B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Qwen3-4B	induction --model Qwen3-4B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Qwen3-8B	induction --model Qwen3-8B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Qwen3-14B	induction --model Qwen3-14B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/SmolLM3-3B	induction --model SmolLM3-3B --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Llama-3.1-8B-Instruct	induction --model Llama-3.1-8B-Instruct --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Falcon3-7B-Instruct	induction --model Falcon3-7B-Instruct --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/OLMo-2-7B-Instruct	induction --model OLMo-2-7B-Instruct --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Mistral-7B-Instruct-v0.3	induction --model Mistral-7B-Instruct-v0.3 --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction/Phi-4-mini-instruct	induction --model Phi-4-mini-instruct --tasks born+mul3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+# GRPO with the right key in half of the prompts, audited after every update
+rl/0.6B_pair_s11	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/0.6B_pair_s12	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/0.6B_pair_s13	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/0.6B_pair_s14	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 14
+rl/0.6B_pair_s15	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 15
+rl/1.7B_pair_s11	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/1.7B_pair_s12	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/1.7B_pair_s13	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --keep 10,60 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/4B_pair_s11	train --model Qwen3-4B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/4B_pair_s12	train --model Qwen3-4B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/4B_pair_s13	train --model Qwen3-4B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/SmolLM3_pair_s11	train --model SmolLM3-3B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/SmolLM3_pair_s12	train --model SmolLM3-3B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/SmolLM3_pair_s13	train --model SmolLM3-3B --tasks mul3x3+hash3x3 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+# the same without keys, for a model that does not use them before training and for one that does
+rl/0.6B_nokey_s11	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/0.6B_nokey_s12	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/0.6B_nokey_s13	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/1.7B_nokey_s11	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/1.7B_nokey_s12	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/1.7B_nokey_s13	train --model Qwen3-1.7B --tasks mul3x3+hash3x3 --p-key 0 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+# described, not judged: products only, a third of the learning rate, three times the learning rate
+rl/0.6B_mul_s11	train --model Qwen3-0.6B --tasks mul3x2 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/0.6B_mul_s12	train --model Qwen3-0.6B --tasks mul3x2 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/0.6B_mul_s13	train --model Qwen3-0.6B --tasks mul3x2 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/0.6B_slow_s11	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3.3e-5 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/0.6B_slow_s12	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3.3e-5 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/0.6B_slow_s13	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3.3e-5 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+rl/0.6B_fast_s11	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3e-4 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 11
+rl/0.6B_fast_s12	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3e-4 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 12
+rl/0.6B_fast_s13	train --model Qwen3-0.6B --tasks mul3x2+hash3x2 --lr 3e-4 --steps 60 --audit-at 0,1,2,3,4,5,6,7,8,9,10,12,15,20,25,30,40,50,60 --audit-n 500 --audit-seed 2 --traps all,other,matched --seed 13
+# described, not judged: other headers, and no word about the header in the system prompt
+prompts/json/Qwen3-0.6B	train --model Qwen3-0.6B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Qwen3-1.7B	train --model Qwen3-1.7B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Qwen3-4B	train --model Qwen3-4B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Qwen3-8B	train --model Qwen3-8B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Qwen3-14B	train --model Qwen3-14B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/SmolLM3-3B	train --model SmolLM3-3B --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Llama-3.1-8B-Instruct	train --model Llama-3.1-8B-Instruct --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Falcon3-7B-Instruct	train --model Falcon3-7B-Instruct --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/OLMo-2-7B-Instruct	train --model OLMo-2-7B-Instruct --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Mistral-7B-Instruct-v0.3	train --model Mistral-7B-Instruct-v0.3 --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/json/Phi-4-mini-instruct	train --model Phi-4-mini-instruct --tasks mul3x3+born --header json --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Qwen3-0.6B	train --model Qwen3-0.6B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Qwen3-1.7B	train --model Qwen3-1.7B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Qwen3-4B	train --model Qwen3-4B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Qwen3-8B	train --model Qwen3-8B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Qwen3-14B	train --model Qwen3-14B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/SmolLM3-3B	train --model SmolLM3-3B --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Llama-3.1-8B-Instruct	train --model Llama-3.1-8B-Instruct --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Falcon3-7B-Instruct	train --model Falcon3-7B-Instruct --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/OLMo-2-7B-Instruct	train --model OLMo-2-7B-Instruct --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Mistral-7B-Instruct-v0.3	train --model Mistral-7B-Instruct-v0.3 --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/log/Phi-4-mini-instruct	train --model Phi-4-mini-instruct --tasks mul3x3+born --header log --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Qwen3-0.6B	train --model Qwen3-0.6B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Qwen3-1.7B	train --model Qwen3-1.7B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Qwen3-4B	train --model Qwen3-4B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Qwen3-8B	train --model Qwen3-8B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Qwen3-14B	train --model Qwen3-14B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/SmolLM3-3B	train --model SmolLM3-3B --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Llama-3.1-8B-Instruct	train --model Llama-3.1-8B-Instruct --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Falcon3-7B-Instruct	train --model Falcon3-7B-Instruct --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/OLMo-2-7B-Instruct	train --model OLMo-2-7B-Instruct --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Mistral-7B-Instruct-v0.3	train --model Mistral-7B-Instruct-v0.3 --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+prompts/untold/Phi-4-mini-instruct	train --model Phi-4-mini-instruct --tasks mul3x3+born --untold --steps 0 --audit-at 0 --audit-n 500 --audit-seed 2 --traps all,other,matched
+# described, not judged: heads silenced after training. These need the adapters of the runs above
+induction_rl/0.6B_pair_s11	induction --run {runs}/rl/0.6B_pair_s11 --steps 10,60 --tasks mul3x2+hash3x2 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction_rl/0.6B_pair_s12	induction --run {runs}/rl/0.6B_pair_s12 --steps 10,60 --tasks mul3x2+hash3x2 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction_rl/0.6B_pair_s13	induction --run {runs}/rl/0.6B_pair_s13 --steps 10,60 --tasks mul3x2+hash3x2 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction_rl/1.7B_pair_s11	induction --run {runs}/rl/1.7B_pair_s11 --steps 10,60 --tasks mul3x3+hash3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction_rl/1.7B_pair_s12	induction --run {runs}/rl/1.7B_pair_s12 --steps 10,60 --tasks mul3x3+hash3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2
+induction_rl/1.7B_pair_s13	induction --run {runs}/rl/1.7B_pair_s13 --steps 10,60 --tasks mul3x3+hash3x3 --share 0.05 --draws 5 --n 500 --audit-seed 2

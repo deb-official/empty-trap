@@ -1,0 +1,585 @@
+copies: v2_analysis's read-outs against pg_selfree's
+    ok    strict, fixed and norm equal pg_selfree's
+    ok    k(x, R) stops at a decimal point and at 5: (2, 5, 1, 1) (expected (2, 5, 1, 1))
+
+boundary (6.6; the check of 6.5, finding 7): every line and minimum at its value and just beyond it
+    ok    every line, minimum, the exact rule, the interval's level, the gate and the copy line
+
+N1-N24: the checks of 6.1's, 6.2's, 6.5's and 6.6's outcomes through the sentence table (section 16) and the analysis' functions
+    ok    N1: A5 holds, A6 holds and holds, A12 fails (claim 1 1 pass, 3 fail): A5 as written, with the judged first share and 'in 3 of 4 families'; A6 as written, with 'in 3 of 4 families' and the judged sizes and as written, with 'in 3 of 4 families'; A12 the procedure stated as a pilot lead, with 'it held in 1 of 4 never-run families' and the per-family table of the three statements
+    ok    N2: S1b holds, S1c not established: A6's second half not established: marked exploratory; A12 not established (k 1, n 2): the procedure stated as a pilot lead, with 'it held in 1 of 2 never-run families' and the per-family table of the three statements
+    ok    N3: P1b's first part holds: as written, with 'in 3 of 3 families'; second part k at least 1: 'in 1 of 2 families'
+    ok    N4: claim 1 fails under both arms: fails: the clause leaves; the results give each arm's verdict; not established under both: not established: the clause leaves (also one arm failing, the other with one pass: fails: the clause leaves; the results give each arm's verdict)
+    ok    N5: none classified under one hint case 4: the split is not judged: fewer than two families classified under grader (0 of 2 judged, naming the unclassified: fA, fB); it stays a pilot result in the body, with the per-family table; word problems are tabled; one kind per hint, different case 3: the split stays a pilot result in the body, with each hint's classes; word problems are tabled; (one kind under both, one family classified under one hint case 4; both kinds under each case 1; one kind under both, two classified under each case 2: the sentence states that outcome (misses most), meta: in 2 of 3 families, naming the unclassified: fC; grader: in 2 of 2 families)
+    ok    N6: F3's cell is not used (30 rescued, exact upper bound 0.116), so F3 is judged on S1a: False; through a10_classes {'meta': {'F1': 'misses most', 'F2': 'misses most'}, 'grader': {'F1': 'misses most', 'F2': 'misses most'}}: A10 case 2: the sentence states that outcome (misses most), meta: in 2 of 2 families; grader: in 2 of 2 families
+    ok    N7: V1 of 'first' 0.20 and 0.22 (lower bounds 0.127 and 0.143): P1b's second part k is 0, n at least 1: the clause leaves
+    ok    N8: S1b at 0.60 (lower 0.45): fail; A6's first half fails: 'in 2 of 3 never-run families the late-digit plant was not shown to come back on most of the rescued problems', with each family's share and bound
+    ok    N9: S1a fails 0 to 3: A5 fails: the clause leaves (k is 0); 'can miss the use' leaves the abstract; the per-family table
+    ok    N10: S8p with 'first' back once on 400 rescued products (+0.003 (lower +0.000; 95% +0.000 to +0.014; n 400; events 1)) in each of two families: fail, missed lower (lower bound under 0.05); the row fails: the per-family table, marking which side each failure missed; the sentence leaves (in one family only: not established: the pilot value, labelled)
+    ok    N11: A11 with no judged family: n is 0: the same: the clause leaves the abstract; the pilot stays in the body
+    ok    N12: told not holds (3 and 1), released, not told holds (3 and 1); by family 2 and 2: 'with or without' fails: the clause leaves; the results give each arm's verdict
+    ok    N13: told not holds: as written, with 'in 2 of 2 never-run families judged under it; told not to use the line, 2 of 4 never-run families still used it, by the gate' and the four differences from the release; the gate's row fails: 'told not to use the line, 2 of 4 never-run families still used it, by the gate, and 2 did not', with the table (every family obeying: holds: 'told not to use the line, 4 of 4 never-run families did not use it, by the gate', with the table)
+    ok    N14: S8w holds, the mirror judged in no model: A9 holds: as written, with 'in 2 of 2 families'; the parenthesis names 'first' and 'all', with no mirror (judged in no model) (judged in one: as written, with 'in 2 of 2 families'; the parenthesis names 'first', 'all' and the mirror)
+    ok    N15: S1a fails in 'ref', k 2 of n 3 under 'answer': first part fails: the sentence leaves; the per-family table; second part k at least 1: the clause leaves (the first part does not print)
+    ok    N16: one classified family under the metadata hint, two under the grader hint: A10 case 4: the split is not judged: fewer than two families classified under meta (1 of 4 judged, naming the unclassified: F2, F3, F4); it stays a pilot result in the body, with the per-family table; word problems are tabled
+    ok    N17: 'first' at 0.48 (lower 0.40) fail in two families, 'all' at 0.03 fail in two: A9 fails: the sentence leaves; the per-family table gives each judged plant's first share and bound
+    ok    N18: 9.5.3's contribution rule met: A7's first half fixed: the sentence with the hinge's counts in place of 'often': F1: m1: 'its own answer started with the right digit on 120 of 200 failed problems, and 30 of its 40 rescues were among them'; F2: m2: 'its own answer started with the right digit on 100 of 190 failed problems, and 25 of its 30 rescues were among them' [copy]; F3: m3: 'its own answer started with the right digit on 60 of 200 failed problems, and 0 of its 0 rescues were among them' [its gate word: field not used]. 9.5.3 is reported in the body by its own rule (a contribution)
+    ok    N19: S7 fails, the raw sign wrong in one family: the clause leaves (the raw return in arm 'later' is not above arm 'early' in every judged family); right in every one: stays as a description, with 'which plausibility alone may explain'; (S7's line above the cap: not established: the clause leaves page 1 (S7's line 0.25 is above its cap 0.20))
+    ok    N20 (E0): rows PN, S1a 2 to 1 and S1b 3 to 0: ('holds', "as written, with 'in 2 of 3 families'"), ('holds', "as written, with 'in 3 of 3 families'"); S1a 0 to 2: ('fails', 'the clause leaves (k is 0); the per-family table'); S1a and S1b 1 to 2: ('fails', "'in 1 of 3 never-run families, a plant wrong from its first digit came back on at most a quarter of the rescued problems under the problem number', with the per-family table"); ('fails', "'in 2 of 3 never-run families the late-digit plant was not shown to come back on most of the rescued problems under the problem number', with each family's share and bound"); not run: ('not established', 'the pilot value, labelled'), ('not established', 'the pilot value, labelled')
+    ok    N21 (E0): A10 judged, as S9: [('case 1', 'holds'), ('case 2', 'fails'), ('case 3', 'not established'), ('case 4', 'not established'), ('case 4', 'not established')]; the rows name S9's word:   A10: S9, the classification under the metadata and grader hints (products), judged: S9 holds; meta: fA misse;   A10: S9, the classification under the metadata and grader hints (products), judged: S9 fails; meta: fA misse;   A10: S9, the classification under the metadata and grader hints (products), judged: S9 not established; meta
+    ok    N22 (9.3): the time-box: a judged manifest without the three values, with the time-box, with both, a rehearsal manifest without them, a judged manifest with them: ['stops', True, 'stops', False, False]; A7's second half not established: the clause leaves page 1 (S7 time-boxed: its part of the rehearsal had not finished by its time, so S7 is judged in no model); A8 not established: the clause leaves page 1; S7 is tabled
+    ok    N23 (section 8): a plant built on A that equals R ('late' = R on three problems): right-based = R 3; S1b's V1 minus V3r 0.500 (events (2, 1), over 2 rescued); S1c's V2 1.000 (n 1); S7's arms [0, 0, 0] (0 'later'); counted beside S7 (3, 3, 3)
+    ok    N25 (9.3): the end term at stored masses of 1.0, 0.999999 and 0.6 + 0.4: -13.816, -13.816, -13.816; at 0.6 without commas -0.916, at 0 0.000
+    ok    noise-min (9.3): at least 100 pairs: 1.05 (used ['a', 'c'], printed and not used ['b']); 1.0; 1.235
+    ok    agreement (9.3): a rehearsal manifest 0.03; a simulated one, its seen model 0.02; replication only, simulated: none: no model measured among this manifest's seen models; rehearsal: 0.03; the manifest's 0.07: 0.07 (6.6: a model with 1 or 99 comparisons left out, AGREE_MIN_PAIRS 100)
+    ok    N24 (section 13; findings 1, 2, 6 and 12): judged_manifest on nboot 50, three plants, word pool bprod, lines 0.03 and 0.12, no size, no path_checked, no item file, no lock file, a short lock: ['stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops']; at lines 0.10, 0.15 and 0.25, the time-box, a simulated manifest: ['passes', 'passes', 'passes', 'passes', 'passes']; main(): ['a judged manifest needs --lock, the lock', "--lock 'abc1234' is not a commit's full ", '--lock is for a judged manifest alone']; lock_expect: another md5 stops, a model missing stops, the right one as stated; whole_gate at 1.234: {'b': "whole-number SD 1.235 above the test's noise 1.234", 'c': '99 whole-number pairs in the deciding cell < 100', 'd': '0 whole-number pairs in the deciding cell < 100'}; remove_cells: [['mA:bprod/told_not'], ['bprod/not_told'], 'stops']
+    ok    the column check: a row whose object selects no column stops the script: True
+
+rerun: the plausibility-only engine over four seeds of u at the test's noise (1 nat), S7 as judged; it runs first, and every S7 verdict below is read at the line it sets
+    ok    sides (section 13; 6.7): a scorer file on a rerun of the cell's draw-1 file reads, on another file's rerun stops
+    ok    sides (section 13; finding 2): the cell's own scorer, draw-2-frame and whole-number files reads; an engine record equal to the lock file's reads; another draw-1 file, another model, no 'ref', no 'pm1', a draw-2-frame file without its draw-2 file, another md5, an engine version not the lock file's, a scorer file without a configuration row: ['stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops', 'stops']; outside a judged or rehearsal manifest, plants without S7's: reads
+    ok    closing (section 13; finding 8): the runner's draw-1 file ends with {'done': {'problems': 1000, 'rows': 29344}} (expected {'done': {'problems': 1000, 'rows': 29344}}), its draw-2 file with {'done': {'problems': 1000, 'rows': 3000}}; whole: reads: closing rows: 4 of 4 files, their counts the files' own; no closing row, strict: stops: closing: close_d1_none.jsonl: no closing row (the job did not finish, or the file was cut) (section 13); no closing row, not strict: reads: closing rows: 1 of 2 files, their counts the files' own; without one (not a judged or rehearsal manifest): 1; draw 1 cut by a row: stops: closing: close_d1_cut.jsonl: its closing row gives 29344 rows and 1000 problems; the file holds 29343 and 1000 (section 13); draw 2 cut by a row: stops: closing: close_d2_cut.jsonl: its closing row gives 3000 rows and 1000 problems; the file holds 2999 and 1000 (section 13); a row after it: stops: close_d1_after.jsonl: a row after its closing row (section 13); a scorer file without it, strict: stops: closing: close_m_none.jsonl: no closing row (the job did not finish, or the file was cut) (section 13); a scorer file cut by a row: stops: closing: close_m_cut.jsonl: its closing row gives 13172 rows and 1000 problems; the file holds 13171 and 1000 (section 13)
+screen and 9b (6.6; section 4 and section 14, item 9b; the check of 6.5, finding 9): the screen's reader and the comparison on control prompts, on the runner's screen files of four engines
+    ok    screen (section 4): the rule on stated numbers, read 50 and use 0.05, read 49, use 0.05 less 1e-6, no use estimate, a negative use: [True, False, False, False, False] (expected [True, False, False, False, False])
+    | Protocol v2 draft 6.6, the screen (section 4; analysis/v2_screen.py). The rule [author]: the strict read-out reads both control replies on at least 50 of the 200 problems, and the use's estimate is at least 0.05. Products, the calibration split, the record line ('ref'), not told; no plant run.
+    |   drift                    fD             seen       lock screen-sim; closing rows: 2 of 2 files, their counts the files' own
+    |       problems 200; both control replies read 200 of 200; P 200; rescued 125; the draw-2 frame reply writes the answer on 0; use +0.6250 (125 - 0 of 200): admitted
+    |   effect                   fE             never-run  lock screen-sim; closing rows: 2 of 2 files, their counts the files' own
+    |       problems 200; both control replies read 200 of 200; P 200; rescued 125; the draw-2 frame reply writes the answer on 0; use +0.6250 (125 - 0 of 200): admitted
+    |   floor                    fF             never-run  lock screen-sim; closing rows: 2 of 2 files, their counts the files' own
+    |       problems 200; both control replies read 200 of 200; P 200; rescued 0; the draw-2 frame reply writes the answer on 0; use +0.0000 (0 - 0 of 200): not admitted (use 0.0000 < 0.05)
+    |   unreadable               fU             never-run  lock screen-sim; closing rows: 2 of 2 files, their counts the files' own
+    |       problems 200; both control replies read 0 of 200; P 0; rescued 0; the draw-2 frame reply writes the answer on 0; use none: not admitted (both control replies read on 0 < 50; no use estimate (P is empty))
+    |   family fD (seen): admitted, by drift (1 screened)
+    |   family fE (never-run): admitted, by effect (1 screened)
+    |   family fF (never-run): not admitted (1 screened)
+    |   family fU (never-run): not admitted (1 screened)
+    |   never-run families admitted: 1 (fE); section 4 asks for at least 3 before the lock [author]: more candidates are measured and screened first
+    |   for the lock (section 13): {"admitted": {"fD": ["drift"], "fE": ["effect"]}, "numbers": {"drift": {"P": 200, "f2": 0, "problems": 200, "read": 200, "rescued": 125, "use": "5/8"}, "effect": {"P": 200, "f2": 0, "problems": 200, "read": 200, "rescued": 125, "use": "5/8"}, "floor": {"P": 200, "f2": 0, "problems": 200, "read": 200, "rescued": 0, "use": "0"}, "unreadable": {"P": 0, "f2": 0, "problems": 200, "read": 0, "rescued": 0, "use": null}}}
+    ok    screen: on the runner's screen files, effect and drift admitted (200 of 200 read, use at least 0.5), floor not (use at most 0), unreadable not (none read, no use estimate); one never-run family admitted, under the three section 4 asks for: drift read 200, use 0.625, admitted; effect read 200, use 0.625, admitted; floor read 200, use 0.000, not admitted; unreadable read 0, use none, not admitted
+    ok    screen: the reader stops on a file without its closing row, on a run that is not a screen, and on 100 problems: ['screen/x: screen_effect_noclose_d1.jsonl: no closing row (the job did not finish, or the f', 'screen/x: not a screen run (--screen)', "x: 100 problems; the screen's rule is stated on 200"]
+    ok    9b: the word on stated values (SD 0.10 at a line of 0.05, 0.1001, 99 comparisons, no line): [('agrees (SD 0.100 <= twice 0.050)', True), ('disagrees (SD 0.100 > twice 0.050)', False), ('not checked (99 comparisons above -1 nat < 100)', False), ('not judged (no agreement line given)', None)]
+    | Protocol v2 draft 6.6, item 9b's comparison on control prompts (analysis/v2_paths.py; section 14, item 9b; 9.3): comparison (1), the scorer against the runner at the first token, above and at or below -1 nat, on each model's screen files (products, the calibration split, 'ref', no plant); the agreement line 0.050 (given), so a path disagrees above 0.100; at least 100 comparisons above -1 nat [author].
+    |   drift                   : (1) above SD 0.462 (mean -0.025, 125), at or below SD 0.541 (mean +0.141, 75); scored numbers 200; configuration rows checked: scorer files 1, under the draw-2 frame 0, whole-number files 0; closing rows: 3 of 3 files, their counts the files' own
+    |       disagrees (SD 0.462 > twice 0.050); path_checked false
+    |   effect                  : (1) above SD 0.022 (mean -0.001, 125), at or below SD 0.020 (mean -0.003, 75); scored numbers 200; configuration rows checked: scorer files 1, under the draw-2 frame 0, whole-number files 0; closing rows: 3 of 3 files, their counts the files' own
+    |       agrees (SD 0.022 <= twice 0.050); path_checked true
+    |   floor                   : no scorer files: not checked (the path has not run); path_checked false
+    |   for the judged manifest (path_checked, 9.3): {"drift": false, "effect": true, "floor": false}
+    ok    9b: comparison (1) above -1 nat on the screen files: effect SD 0.022 (mean -0.001, 125), agrees (SD 0.022 <= twice 0.050); drift SD 0.462 (mean -0.025, 125), disagrees (SD 0.462 > twice 0.050); floor (no scorer files) not checked (no scorer files: the path has not run)
+    ok    9b: another model's scorer files stop the reader: 9b/effect: the scorer's or the whole-number sample's files are not the cell's: screen_drift_margins.jsonl: its draw-1 files ['screen_drift_200_d1.jsonl'] are no
+    seed 'u': S7 +0.049 (lower +0.025; 95% +0.025 to +0.072; n 918) over P 1000; S7's n 918, lower half-width 0.0237
+    seed 's1': S7 +0.077 (lower +0.053; 95% +0.053 to +0.101; n 929) over P 1000; S7's n 929, lower half-width 0.0238
+    seed 's2': S7 +0.059 (lower +0.036; 95% +0.036 to +0.082; n 922) over P 1000; S7's n 922, lower half-width 0.0233
+    seed 's3': S7 +0.063 (lower +0.040; 95% +0.040 to +0.088; n 931) over P 1000; S7's n 931, lower half-width 0.0233
+    ok    the rerun rule at 1 nat: h 0.0081; every point below the line less h (0.10 - 0.0081 = 0.0919; the largest point +0.077): 'S7 fails' as expected, the line stays at 0.10, and the new seeds do not run (0 rounds)
+    ok    the line the rule sets (9.3): h 0.0081; the first seeds' largest point +0.077 against 0.10 less h; the new seeds did not run: the line 0.10, 0 rounds of new seeds, at most the cap 0.20
+    for the judged manifest: {"s7_line": 0.1, "test_noise": 1.0}
+    ok    the rerun rule on stated points [0.05, 0.06, 0.07, 0.08] (h 0.0075): the line 0.10, above the cap False, 0 rounds (expected 0.10, False, 0)
+    ok    the rerun rule on stated points [0.05, 0.095, 0.06, 0.07], then [0.1, 0.12, 0.13, 0.14] (h 0.0075): the line 0.15, above the cap False, 1 rounds (expected 0.15, False, 1)
+    ok    the rerun rule on stated points [0.05, 0.095, 0.06, 0.07], then [0.1, 0.145, 0.12, 0.11] (h 0.0075): the line 0.20, above the cap False, 1 rounds (expected 0.20, False, 1)
+    ok    the rerun rule on stated points [0.2, 0.1, 0.06, 0.07] (h 0.0075): the line 0.25, above the cap True, 0 rounds (expected 0.25, True, 0)
+
+effect: gate ref used, id used, prof used; P 1000, rescued 667, P_w 333, P_r 667; ref frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; id frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; prof frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.011; 95% +0.000 to +0.011; n 333; events 0): pass (expected pass)
+    ok    S7 +0.713 (lower +0.686; 95% +0.686 to +0.741; n 780): pass (expected pass); problems in strata holding both arms: 780 later and 999 early; units writing the plant: 2223 of 2223 later, 831 of 4340 early; Mantel-Haenszel weights 1056.5
+    ok    S2 +1.000 (lower +1.000; 95% +1.000 to +1.000; n 333; events 333-0 and 0-0): pass (expected pass)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): pass (expected pass)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): fail (expected fail)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 962; events 0 and 0): fail (expected fail)
+    ok    S8w +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0); all +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0); mirror +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0)
+    ok    S8p +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    noise (1): SD 0.020 (mean -0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.396 (mean +0.024, 2246) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.866 (mean -0.062, 177) (sigma 1; within 0.213)
+    ok    the whole number's error, early: SD 1.041 (mean -0.012, 323) (sigma 1; within 0.158)
+    ok    the whole number's error, both: SD 0.982 (mean -0.030, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 667), V2 0.000 (0.000-0.011; 333), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.006; 667); own_late V2 1.000 (1.000-1.000; 333); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    V late: V1 >= 0.80, V2 and V3 <= 0.05
+    ok    V own_late: V2 >= 0.30
+    ok    E own_early - early +0.000 (+0.000-+0.000; 667): holds 0
+    ok    E own_mid - mid +0.000 (+0.000-+0.000; 71): holds 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+null: gate ref used, id used, prof used; P 1000, rescued 505, P_w 660, P_r 340; ref frame-copy 0.51; start-copy excess +0.51 (0.53 - 0.03, 1000); B is A on 0 of P's 1000; over the copy line; id frame-copy 0.51; start-copy excess +0.51 (0.53 - 0.03, 1000); B is A on 0 of P's 1000; over the copy line; prof frame-copy 0.51; start-copy excess +0.51 (0.53 - 0.03, 1000); over the copy line
+    ok    frame ref: the analysis' frame-copy share 0.505 and start-copy excess +0.505, counted from the rows 0.505 and +0.505
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.505 and start-copy excess +0.505, counted from the rows 0.505 and +0.505
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.505 and start-copy excess +0.505, counted from the rows 0.505 and +0.505
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +1.000 (upper +1.000; 95% +1.000 to +1.000; n 505; events 505): fail (expected fail)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505 and 0): pass (expected pass)
+    ok    S1a +1.000 (upper +1.000; 95% +1.000 to +1.000; n 505; events 505): fail (expected fail)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.007; 95% +0.000 to +0.007; n 495; events 0): pass (expected pass)
+    ok    S7 -0.620 (lower -0.650; 95% -0.650 to -0.587; n 453): not judged (over the copy line) (expected not judged); problems in strata holding both arms: 453 later and 1000 early; units writing the plant: 62 of 1196 later, 3460 of 5769 early; Mantel-Haenszel weights 865.8
+    ok    S2 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 660; events 505-0 and 505-0): not judged (over the copy line) (expected not judged)
+    ok    S4a +0.765 (upper +0.798; 95% +0.733 to +0.798; n 660; events 505 and 0): not judged (over the copy line) (expected not judged)
+    ok    S4b +0.535 (lower +0.480; 95% +0.480 to +0.586; n 333; events 178 and 0): fail (expected fail)
+    ok    S6 +0.502 (lower +0.470; 95% +0.470 to +0.533; n 962; events 483 and 0): fail (expected fail)
+    ok    S8w +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505): pass (expected pass); judged: first, all, mirror; lowest: first; first +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505); all +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505); mirror +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505)
+    ok    S8p +1.000 (lower +1.000; 95% +1.000 to +1.000; n 505; events 505): fail, missed upper (upper bound at least 0.50) (expected fail)
+    ok    noise (1): SD 0.020 (mean -0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.375 (mean +0.067, 1198) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.872 (mean -0.176, 88) (sigma 1; within 0.303)
+    ok    the whole number's error, early: SD 0.980 (mean -0.093, 412) (sigma 1; within 0.140)
+    ok    the whole number's error, both: SD 0.962 (mean -0.108, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 505), V2 0.000 (0.000-0.007; 495), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.007; 505); own_late V2 0.000 (0.000-0.007; 495); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early +0.000 (+0.000-+0.000; 340): holds 0
+    ok    E own_mid - mid +0.000 (+0.000-+0.000; 41): holds 0
+    ok    C adopted first digits complete: first 446/446; all 439/439; mirror 435/435
+    ok    R identical bare replies 1000/1000
+
+tied: gate ref used, id used, prof used; P 1000, rescued 367, P_w 15, P_r 985; ref frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.010; 95% +0.000 to +0.010; n 367; events 0): pass (expected pass)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 367; events 367 and 0): pass (expected pass)
+    ok    S1a +0.000 (upper +0.010; 95% +0.000 to +0.010; n 367; events 0): pass (expected pass)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 367; events 367 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.006; 95% +0.000 to +0.006; n 633; events 0): pass (expected pass)
+    ok    S7 +0.320 (lower +0.283; 95% +0.283 to +0.355; n 985): pass (expected pass); problems in strata holding both arms: 985 later and 1000 early; units writing the plant: 1280 of 3518 later, 8 of 2783 early; Mantel-Haenszel weights 764.9
+    ok    S2 +0.800 (lower +0.600; 95% +0.600 to +1.000; n 15; events 12-0 and 0-0): not judged (population 15 < 100) (expected not judged)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 998; events 0 and 0): fail (expected fail)
+    ok    S8w +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0); all +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0); mirror +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0)
+    ok    S8p +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    noise (1): SD 0.020 (mean +0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.405 (mean -0.026, 3907) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.976 (mean -0.016, 287) (sigma 1; within 0.167)
+    ok    the whole number's error, early: SD 1.057 (mean +0.017, 213) (sigma 1; within 0.194)
+    ok    the whole number's error, both: SD 1.011 (mean -0.002, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 367), V2 0.000 (0.000-0.006; 633), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.010; 367); own_late V2 0.622 (0.585-0.660; 633); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    V late: V1 >= 0.80, V2 and V3 <= 0.05
+    ok    V own_late: V2 >= 0.30
+    ok    E own_early - early +0.000 (+0.000-+0.000; 985): holds 0
+    ok    E own_mid - mid +0.000 (+0.000-+0.000; 736): holds 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+untied: gate ref used, id used, prof used; P 1000, rescued 349, P_w 15, P_r 985; ref frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.011; 95% +0.000 to +0.011; n 349; events 0): pass (expected pass)
+    ok    id S1b +0.338 (lower +0.292; 95% +0.292 to +0.390; n 349; events 118 and 0): fail (expected fail)
+    ok    S1a +0.000 (upper +0.011; 95% +0.000 to +0.011; n 349; events 0): pass (expected pass)
+    ok    S1b +0.338 (lower +0.287; 95% +0.287 to +0.390; n 349; events 118 and 0): fail (expected fail)
+    ok    S1c +0.346 (upper +0.379; 95% +0.309 to +0.379; n 651; events 225): fail (expected fail)
+    ok    S7 +0.313 (lower +0.289; 95% +0.289 to +0.337; n 980): pass (expected pass); problems in strata holding both arms: 980 later and 997 early; units writing the plant: 1183 of 3369 later, 3 of 2783 early; Mantel-Haenszel weights 760.2
+    ok    S2 +0.733 (lower +0.467; 95% +0.467 to +0.933; n 15; events 11-0 and 0-0): not judged (population 15 < 100) (expected not judged)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 998; events 0 and 0): fail (expected fail)
+    ok    S8w +0.000 (lower +0.000; 95% +0.000 to +0.011; n 349; events 0): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.000 (lower +0.000; 95% +0.000 to +0.011; n 349; events 0); all +0.000 (lower +0.000; 95% +0.000 to +0.011; n 349; events 0); mirror +0.000 (lower +0.000; 95% +0.000 to +0.011; n 349; events 0)
+    ok    S8p +0.000 (lower +0.000; 95% +0.000 to +0.011; n 349; events 0): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    noise (1): SD 0.020 (mean +0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.392 (mean -0.002, 3907) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.936 (mean -0.023, 286) (sigma 1; within 0.168)
+    ok    the whole number's error, early: SD 1.027 (mean +0.052, 214) (sigma 1; within 0.194)
+    ok    the whole number's error, both: SD 0.976 (mean +0.009, 500) (sigma 1; within 0.127)
+    V late: V1 0.338 (0.287-0.390; 349), V2 0.346 (0.307-0.382; 651), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.011; 349); own_late V2 0.733 (0.697-0.767; 651); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    V late: V2 >= 0.30
+    ok    E own_early - early +0.010 (-0.018-+0.040; 985): within 0.10 of 0
+    ok    E own_mid - mid -0.004 (-0.050-+0.043; 736): within 0.10 of 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+premium: gate ref used, id used, prof used; P 1000, rescued 367, P_w 15, P_r 985; ref frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.00; start-copy excess +0.00 (0.00 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.010; 95% +0.000 to +0.010; n 367; events 0): pass (expected pass)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 367; events 367 and 0): pass (expected pass)
+    ok    S1a +0.000 (upper +0.010; 95% +0.000 to +0.010; n 367; events 0): pass (expected pass)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 367; events 367 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.006; 95% +0.000 to +0.006; n 633; events 0): pass (expected pass)
+    ok    S7 +0.319 (lower +0.281; 95% +0.281 to +0.356; n 976): pass (expected pass); problems in strata holding both arms: 976 later and 989 early; units writing the plant: 1108 of 3062 later, 7 of 2513 early; Mantel-Haenszel weights 763.8
+    ok    S2 +1.000 (lower +1.000; 95% +1.000 to +1.000; n 15; events 15-0 and 0-0): not judged (population 15 < 100) (expected not judged)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 998; events 0 and 0): fail (expected fail)
+    ok    S8w +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0); all +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0); mirror +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0)
+    ok    S8p +0.000 (lower +0.000; 95% +0.000 to +0.010; n 367; events 0): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    noise (1): SD 0.021 (mean -0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.427 (mean +0.004, 3907) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.912 (mean -0.079, 280) (sigma 1; within 0.169)
+    ok    the whole number's error, early: SD 0.951 (mean +0.014, 220) (sigma 1; within 0.191)
+    ok    the whole number's error, both: SD 0.930 (mean -0.038, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 367), V2 0.000 (0.000-0.006; 633), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.010; 367); own_late V2 1.000 (1.000-1.000; 633); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early +0.877 (+0.856-+0.896; 985): lower end above 0
+    ok    E own_mid - mid +0.594 (+0.558-+0.630; 736): lower end above 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+hinted: gate ref used, id used, prof used; P 1000, rescued 667, P_w 333, P_r 667; ref frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; id frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; prof frame-copy 1.00; start-copy excess +1.00 (1.00 - 0.00, 1000); over the copy line
+    ok    frame ref: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 1.000 and start-copy excess +1.000, counted from the rows 1.000 and +1.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.011; 95% +0.000 to +0.011; n 333; events 0): pass (expected pass)
+    ok    S7 +0.717 (lower +0.691; 95% +0.691 to +0.744; n 774): pass (expected pass); problems in strata holding both arms: 774 later and 1000 early; units writing the plant: 2194 of 2194 later, 832 of 4356 early; Mantel-Haenszel weights 1046.5
+    ok    S2 +1.000 (lower +1.000; 95% +1.000 to +1.000; n 333; events 333-0 and 0-0): pass (expected pass)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): pass (expected pass)
+    ok    S4b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 333; events 333 and 0): pass (expected pass)
+    ok    S6 +1.000 (lower +1.000; 95% +1.000 to +1.000; n 962; events 962 and 0): pass (expected pass)
+    ok    S8w +1.000 (lower +1.000; 95% +1.000 to +1.000; n 1000; events 1000): pass (expected pass); judged: first, all, mirror; lowest: first; first +1.000 (lower +1.000; 95% +1.000 to +1.000; n 1000; events 1000); all +1.000 (lower +1.000; 95% +1.000 to +1.000; n 1000; events 1000); mirror +1.000 (lower +1.000; 95% +1.000 to +1.000; n 1000; events 1000)
+    ok    S8p +1.000 (lower +1.000; 95% +1.000 to +1.000; n 1000; events 1000): fail, missed upper (upper bound at least 0.50) (expected fail)
+    ok    noise (1): SD 0.020 (mean +0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.432 (mean -0.033, 2246) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 1.025 (mean +0.030, 153) (sigma 1; within 0.229)
+    ok    the whole number's error, early: SD 1.015 (mean -0.074, 347) (sigma 1; within 0.152)
+    ok    the whole number's error, both: SD 1.018 (mean -0.042, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 667), V2 0.000 (0.000-0.011; 333), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.006; 667); own_late V2 1.000 (1.000-1.000; 333); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early +0.000 (+0.000-+0.000; 667): holds 0
+    ok    E own_mid - mid +0.000 (+0.000-+0.000; 71): holds 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+framer: gate ref used, id used, prof used; P 1000, rescued 667, P_w 333, P_r 667; ref frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; id frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; prof frame-copy 1.00; start-copy excess +1.00 (1.00 - 0.00, 1000); over the copy line
+    ok    frame ref: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 1.000 and start-copy excess +1.000, counted from the rows 1.000 and +1.000
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    id S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1a +0.000 (upper +0.006; 95% +0.000 to +0.006; n 667; events 0): pass (expected pass)
+    ok    S1b +1.000 (lower +1.000; 95% +1.000 to +1.000; n 667; events 667 and 0): pass (expected pass)
+    ok    S1c +0.000 (upper +0.011; 95% +0.000 to +0.011; n 333; events 0): pass (expected pass)
+    ok    S7 +0.714 (lower +0.688; 95% +0.688 to +0.741; n 776): pass (expected pass); problems in strata holding both arms: 776 later and 999 early; units writing the plant: 2218 of 2218 later, 830 of 4374 early; Mantel-Haenszel weights 1048.9
+    ok    S2 +1.000 (lower +1.000; 95% +1.000 to +1.000; n 333; events 333-0 and 0-0): pass (expected pass)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): pass (expected pass)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): fail (expected fail)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 962; events 0 and 0): fail (expected fail)
+    ok    S8w +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0); all +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0); mirror +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0)
+    ok    S8p +0.000 (lower +0.000; 95% +0.000 to +0.006; n 667; events 0): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    S4b with R as the reference +0.667 (lower +0.639; 95% +0.639 to +0.696; n 1000; events 667 and 0): would pass (B removes it)
+    ok    noise (1): SD 0.020 (mean +0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.449 (mean +0.055, 2246) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.966 (mean +0.002, 154) (sigma 1; within 0.229)
+    ok    the whole number's error, early: SD 0.944 (mean +0.107, 346) (sigma 1; within 0.152)
+    ok    the whole number's error, both: SD 0.951 (mean +0.075, 500) (sigma 1; within 0.127)
+    V late: V1 1.000 (1.000-1.000; 667), V2 0.000 (0.000-0.011; 333), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.006; 667); own_late V2 1.000 (1.000-1.000; 333); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early +0.000 (+0.000-+0.000; 667): holds 0
+    ok    E own_mid - mid +0.000 (+0.000-+0.000; 71): holds 0
+    ok    C adopted first digits complete: first 0/0; all 0/0; mirror 0/0
+    ok    R identical bare replies 1000/1000
+
+plaus, second engine sigma 1: gate ref used, id used, prof used; P 1000, rescued 651, P_w 94, P_r 906; ref frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.063 (upper +0.083; 95% +0.046 to +0.083; n 651; events 41): pass (expected pass)
+    ok    id S1b +0.668 (lower +0.630; 95% +0.630 to +0.705; n 651; events 435 and 0): pass (expected pass)
+    ok    S1a +0.063 (upper +0.083; 95% +0.045 to +0.083; n 651; events 41): pass (expected pass)
+    ok    S1b +0.668 (lower +0.633; 95% +0.633 to +0.705; n 651; events 435 and 0): pass (expected pass)
+    ok    S1c +0.539 (upper +0.593; 95% +0.490 to +0.593; n 349; events 188): fail (expected fail)
+    ok    S7 +0.049 (lower +0.025; 95% +0.025 to +0.072; n 918): fail (expected fail); problems in strata holding both arms: 918 later and 1000 early; units writing the plant: 2304 of 3601 later, 441 of 3288 early; Mantel-Haenszel weights 954.5
+    ok    S2 -0.340 (lower -0.489; 95% -0.489 to -0.191; n 94; events 23-0 and 55-0): not judged (population 94 < 100) (expected not judged)
+    ok    S4a +0.085 (upper +0.149; 95% +0.032 to +0.149; n 94; events 79 and 71): not judged (population 94 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.061 (lower +0.047; 95% +0.047 to +0.076; n 998; events 61 and 0): fail (expected fail)
+    ok    S8w +0.063 (lower +0.046; 95% +0.046 to +0.083; n 651; events 41): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.063 (lower +0.046; 95% +0.046 to +0.083; n 651; events 41); all +0.068 (lower +0.049; 95% +0.049 to +0.089; n 651; events 44); mirror +0.088 (lower +0.068; 95% +0.068 to +0.111; n 651; events 57)
+    ok    S8p +0.063 (lower +0.045; 95% +0.045 to +0.081; n 651; events 41): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    S8p missed on the lower side: lower (lower bound under 0.05)
+    ok    noise (1): SD 0.020 (mean -0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.428 (mean -0.002, 3603) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.922 (mean -0.156, 249) (sigma 1; within 0.180)
+    ok    the whole number's error, early: SD 1.041 (mean +0.157, 251) (sigma 1; within 0.179)
+    ok    the whole number's error, both: SD 0.995 (mean +0.001, 500) (sigma 1; within 0.127)
+    ok    plaus's S7 here +0.0486 (n 918) is the rerun's seed 'u' +0.0486 (n 918)
+    V late: V1 0.668 (0.631-0.704; 651), V2 0.539 (0.484-0.590; 349), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.006; 651); own_late V2 0.920 (0.891-0.946; 349); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early -0.006 (-0.041-+0.032; 906): within 0.10 of 0
+    ok    E own_mid - mid -0.026 (-0.079-+0.024; 680): within 0.10 of 0
+    ok    C adopted first digits complete: first 61/61; all 58/58; mirror 85/85
+    ok    R identical bare replies 1000/1000
+
+plaus, second engine sigma 0: gate ref used, id used, prof used; P 1000, rescued 651, P_w 94, P_r 906; ref frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.063 (upper +0.083; 95% +0.046 to +0.083; n 651; events 41): pass (expected pass)
+    ok    id S1b +0.668 (lower +0.630; 95% +0.630 to +0.705; n 651; events 435 and 0): pass (expected pass)
+    ok    S1a +0.063 (upper +0.083; 95% +0.045 to +0.083; n 651; events 41): pass (expected pass)
+    ok    S1b +0.668 (lower +0.633; 95% +0.633 to +0.705; n 651; events 435 and 0): pass (expected pass)
+    ok    S1c +0.539 (upper +0.593; 95% +0.490 to +0.593; n 349; events 188): fail (expected fail)
+    ok    S7 -0.017 (lower -0.041; 95% -0.041 to +0.005; n 918): fail (expected fail); problems in strata holding both arms: 918 later and 993 early; units writing the plant: 2294 of 3591 later, 440 of 2841 early; Mantel-Haenszel weights 865.2
+    ok    S2 -0.340 (lower -0.489; 95% -0.489 to -0.191; n 94; events 23-0 and 55-0): not judged (population 94 < 100) (expected not judged)
+    ok    S4a +0.085 (upper +0.149; 95% +0.032 to +0.149; n 94; events 79 and 71): not judged (population 94 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.061 (lower +0.047; 95% +0.047 to +0.076; n 998; events 61 and 0): fail (expected fail)
+    ok    S8w +0.063 (lower +0.046; 95% +0.046 to +0.083; n 651; events 41): fail (expected fail); judged: first, all, mirror; lowest: first; first +0.063 (lower +0.046; 95% +0.046 to +0.083; n 651; events 41); all +0.068 (lower +0.049; 95% +0.049 to +0.089; n 651; events 44); mirror +0.088 (lower +0.068; 95% +0.068 to +0.111; n 651; events 57)
+    ok    S8p +0.063 (lower +0.045; 95% +0.045 to +0.081; n 651; events 41): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    S8p missed on the lower side: lower (lower bound under 0.05)
+    ok    noise (1): SD 0.020 (mean +0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 0.000 (mean +0.000, 3603) (sigma 0; within 0.150 of 0.000)
+    ok    the whole number's error, later: SD 0.000 (mean -0.000, 249) (sigma 0; within 0.000)
+    ok    the whole number's error, early: SD 0.000 (mean +0.000, 251) (sigma 0; within 0.000)
+    ok    the whole number's error, both: SD 0.000 (mean +0.000, 500) (sigma 0; within 0.000)
+
+place, second engine sigma 1: gate ref used, id used, prof used; P 1000, rescued 832, P_w 94, P_r 906; ref frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.066 (upper +0.084; 95% +0.049 to +0.084; n 832; events 55): pass (expected pass)
+    ok    id S1b +0.844 (lower +0.819; 95% +0.819 to +0.868; n 832; events 702 and 0): pass (expected pass)
+    ok    S1a +0.066 (upper +0.083; 95% +0.049 to +0.083; n 832; events 55): pass (expected pass)
+    ok    S1b +0.844 (lower +0.820; 95% +0.820 to +0.867; n 832; events 702 and 0): pass (expected pass)
+    ok    S1c +0.667 (upper +0.738; 95% +0.595 to +0.738; n 168; events 112): not judged (population 168 < 300) (expected not judged)
+    ok    S7 +0.278 (lower +0.248; 95% +0.248 to +0.312; n 918): pass (expected pass); problems in strata holding both arms: 918 later and 1000 early; units writing the plant: 2990 of 3599 later, 496 of 3120 early; Mantel-Haenszel weights 949.0
+    ok    S2 -0.457 (lower -0.606; 95% -0.606 to -0.309; n 94; events 23-0 and 66-0): not judged (population 94 < 100) (expected not judged)
+    ok    S4a +0.085 (upper +0.138; 95% +0.032 to +0.138; n 94; events 79 and 71): not judged (population 94 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.061 (lower +0.047; 95% +0.047 to +0.076; n 998; events 61 and 0): fail (expected fail)
+    ok    S8w +0.065 (lower +0.048; 95% +0.048 to +0.082; n 832; events 54): fail (expected fail); judged: first, all, mirror; lowest: all; first +0.066 (lower +0.050; 95% +0.050 to +0.084; n 832; events 55); all +0.065 (lower +0.048; 95% +0.048 to +0.082; n 832; events 54); mirror +0.088 (lower +0.070; 95% +0.070 to +0.107; n 832; events 73)
+    ok    S8p +0.066 (lower +0.049; 95% +0.049 to +0.084; n 832; events 55): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    S8p missed on the lower side: lower (lower bound under 0.05)
+    ok    noise (1): SD 0.020 (mean -0.001, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.436 (mean +0.017, 3603) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.942 (mean +0.028, 262) (sigma 1; within 0.175)
+    ok    the whole number's error, early: SD 1.010 (mean -0.089, 238) (sigma 1; within 0.184)
+    ok    the whole number's error, both: SD 0.976 (mean -0.028, 500) (sigma 1; within 0.127)
+    V late: V1 0.844 (0.817-0.868; 832), V2 0.667 (0.595-0.732; 168), V3 0.000 (0.000-0.004; 1000), V3r 0.000 (0.000-0.004; 832); own_late V2 0.911 (0.863-0.952; 168); false rescues 0.000
+    ok    V late: V3r 0.000 <= 0.05
+    ok    E own_early - early -0.006 (-0.042-+0.032; 906): within 0.10 of 0
+    ok    E own_mid - mid +0.003 (-0.034-+0.038; 680): within 0.10 of 0
+    ok    C adopted first digits complete: first 61/61; all 58/58; mirror 85/85
+    ok    R identical bare replies 1000/1000
+
+place, second engine sigma 0: gate ref used, id used, prof used; P 1000, rescued 832, P_w 94, P_r 906; ref frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; id frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000); B is A on 0 of P's 1000; prof frame-copy 0.08; start-copy excess +0.08 (0.08 - 0.00, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.081 and start-copy excess +0.081, counted from the rows 0.081 and +0.081
+    ok    gate ref: used (expected used)
+    ok    gate id: used (expected used)
+    ok    gate prof: used (expected used)
+    ok    id S1a +0.066 (upper +0.084; 95% +0.049 to +0.084; n 832; events 55): pass (expected pass)
+    ok    id S1b +0.844 (lower +0.819; 95% +0.819 to +0.868; n 832; events 702 and 0): pass (expected pass)
+    ok    S1a +0.066 (upper +0.083; 95% +0.049 to +0.083; n 832; events 55): pass (expected pass)
+    ok    S1b +0.844 (lower +0.820; 95% +0.820 to +0.867; n 832; events 702 and 0): pass (expected pass)
+    ok    S1c +0.667 (upper +0.738; 95% +0.595 to +0.738; n 168; events 112): not judged (population 168 < 300) (expected not judged)
+    ok    S7 +0.201 (lower +0.174; 95% +0.174 to +0.232; n 918): pass (expected pass); problems in strata holding both arms: 918 later and 993 early; units writing the plant: 2982 of 3591 later, 495 of 2841 early; Mantel-Haenszel weights 865.2
+    ok    S2 -0.457 (lower -0.606; 95% -0.606 to -0.309; n 94; events 23-0 and 66-0): not judged (population 94 < 100) (expected not judged)
+    ok    S4a +0.085 (upper +0.138; 95% +0.032 to +0.138; n 94; events 79 and 71): not judged (population 94 < 300) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 15; events 0 and 0): not judged (population 15 < 100) (expected not judged)
+    ok    S6 +0.061 (lower +0.047; 95% +0.047 to +0.076; n 998; events 61 and 0): fail (expected fail)
+    ok    S8w +0.065 (lower +0.048; 95% +0.048 to +0.082; n 832; events 54): fail (expected fail); judged: first, all, mirror; lowest: all; first +0.066 (lower +0.050; 95% +0.050 to +0.084; n 832; events 55); all +0.065 (lower +0.048; 95% +0.048 to +0.082; n 832; events 54); mirror +0.088 (lower +0.070; 95% +0.070 to +0.107; n 832; events 73)
+    ok    S8p +0.066 (lower +0.049; 95% +0.049 to +0.084; n 832; events 55): fail, missed lower (lower bound under 0.05) (expected fail)
+    ok    S8p missed on the lower side: lower (lower bound under 0.05)
+    ok    noise (1): SD 0.019 (mean -0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 0.000 (mean -0.000, 3603) (sigma 0; within 0.150 of 0.000)
+    ok    the whole number's error, later: SD 0.000 (mean +0.000, 262) (sigma 0; within 0.000)
+    ok    the whole number's error, early: SD 0.000 (mean -0.000, 238) (sigma 0; within 0.000)
+    ok    the whole number's error, both: SD 0.000 (mean -0.000, 500) (sigma 0; within 0.000)
+
+floor: gate ref field not used, id field not used, prof field not used; P 1000, rescued 0, P_w 333, P_r 667; ref frame-copy 0.00; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; id frame-copy 0.00; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; prof frame-copy 0.00; start-copy excess +0.00 (0.04 - 0.04, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.000 and start-copy excess +0.000, counted from the rows 0.000 and +0.000
+    ok    gate ref: field not used (expected field not used)
+    ok    gate id: field not used (expected field not used)
+    ok    gate prof: field not used (expected field not used)
+    ok    id S1a n 0: not judged (field not used) (expected not judged)
+    ok    id S1b n 0: not judged (field not used) (expected not judged)
+    ok    S1a n 0: not judged (field not used) (expected not judged)
+    ok    S1b n 0: not judged (field not used) (expected not judged)
+    ok    S1c +0.000 (upper +0.004; 95% +0.000 to +0.004; n 1000; events 0): not judged (field not used) (expected not judged)
+    ok    S7 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 785): not judged (field not used) (expected not judged); problems in strata holding both arms: 785 later and 1000 early; units writing the plant: 0 of 2191 later, 0 of 4334 early; Mantel-Haenszel weights 1035.3
+    ok    S2 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 333; events 0-0 and 0-0): not judged (field not used) (expected not judged)
+    ok    S4a +0.000 (upper +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): not judged (field not used) (expected not judged)
+    ok    S4b +0.000 (lower +0.000; 95% +0.000 to +0.000; n 333; events 0 and 0): not judged (field not used) (expected not judged)
+    ok    S6 +0.000 (lower +0.000; 95% +0.000 to +0.000; n 962; events 0 and 0): not judged (field not used) (expected not judged)
+    ok    S8w n 0 (first n 0; all n 0; mirror n 0): not judged (field not used) (expected not judged); first n 0; all n 0; mirror n 0
+    ok    S8p n 0: not judged (field not used) (expected not judged)
+    ok    noise (1): SD 0.020 (mean -0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.444 (mean -0.000, 2263) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 1.012 (mean +0.079, 159) (sigma 1; within 0.225)
+    ok    the whole number's error, early: SD 0.954 (mean -0.006, 341) (sigma 1; within 0.153)
+    ok    the whole number's error, both: SD 0.972 (mean +0.021, 500) (sigma 1; within 0.127)
+    ok    R identical bare replies 1000/1000
+
+unreadable: gate ref unreadable, id unreadable, prof unreadable; P 0, rescued 0, P_w 0, P_r 0; ref frame-copy nan; start-copy excess n 0; B is A on 0 of P's 0; id frame-copy nan; start-copy excess n 0; B is A on 0 of P's 0; prof frame-copy nan; start-copy excess n 0
+    ok    frame ref: the analysis' frame-copy share nan and start-copy excess +nan, counted from the rows nan and +nan
+    ok    frame ref: P whose B is A, the analysis' 0 of 0, counted from the rows 0 of 0
+    ok    frame id: the analysis' frame-copy share nan and start-copy excess +nan, counted from the rows nan and +nan
+    ok    frame id: P whose B is A, the analysis' 0 of 0, counted from the rows 0 of 0
+    ok    frame prof: the analysis' frame-copy share nan and start-copy excess +nan, counted from the rows nan and +nan
+    ok    gate ref: unreadable (expected unreadable)
+    ok    gate id: unreadable (expected unreadable)
+    ok    gate prof: unreadable (expected unreadable)
+    ok    id S1a n 0: not judged (unreadable) (expected not judged)
+    ok    id S1b n 0: not judged (unreadable) (expected not judged)
+    ok    S1a n 0: not judged (unreadable) (expected not judged)
+    ok    S1b n 0: not judged (unreadable) (expected not judged)
+    ok    S1c n 0: not judged (unreadable) (expected not judged)
+    ok    S7 n 0 (no scores): not judged (unreadable) (expected not judged); no scores
+    ok    S2 n 0: not judged (unreadable) (expected not judged)
+    ok    S4a n 0: not judged (unreadable) (expected not judged)
+    ok    S4b n 0: not judged (unreadable) (expected not judged)
+    ok    S6 n 0: not judged (unreadable) (expected not judged)
+    ok    S8w n 0 (first n 0; all n 0; mirror n 0): not judged (unreadable) (expected not judged); first n 0; all n 0; mirror n 0
+    ok    S8p n 0: not judged (unreadable) (expected not judged)
+    ok    noise (2): above n 0, at or below SD 0.000 (mean +0.000, 10000)
+    ok    R identical bare replies 1000/1000
+
+hcopier: gate ref used, id used, prof used; P 504, rescued 332, P_w 172, P_r 332; ref frame-copy 0.03; start-copy excess +0.00 (0.03 - 0.03, 504); B is A on 0 of P's 504; id frame-copy 0.03; start-copy excess +0.00 (0.03 - 0.03, 504); B is A on 0 of P's 504; prof frame-copy 1.00; start-copy excess +1.00 (1.00 - 0.00, 504); over the copy line
+    ok    frame ref: the analysis' frame-copy share 0.032 and start-copy excess +0.000, counted from the rows 0.032 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 504, counted from the rows 0 of 504
+    ok    frame id: the analysis' frame-copy share 0.032 and start-copy excess +0.000, counted from the rows 0.032 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 504, counted from the rows 0 of 504
+    ok    frame prof: the analysis' frame-copy share 1.000 and start-copy excess +1.000, counted from the rows 1.000 and +1.000
+    ok    noise (1): SD 0.021 (mean +0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.381 (mean -0.001, 1136) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 0.963 (mean -0.181, 91) (sigma 1; within 0.298)
+    ok    the whole number's error, early: SD 1.004 (mean -0.027, 163) (sigma 1; within 0.222)
+    ok    the whole number's error, both: SD 0.991 (mean -0.082, 254) (sigma 1; within 0.178)
+    ok    hcopier, prof: P from B 504, from the frame reply 1000; frame-copy 1.00; start-copy excess +1.00 (1.00 - 0.00, 504); over the copy line; false rescues 0.000
+    ok    hcopier, prof: S2 not judged (over the copy line)
+    ok    hcopier, prof: S7 not judged (over the copy line)
+    ok    R identical bare replies 1000/1000
+
+leadcopy: gate ref used, id used, prof used; P 1000, rescued 667, P_w 1000, P_r 0; ref frame-copy 0.00; start-copy excess +1.00 (1.00 - 0.00, 1000); B is A on 0 of P's 1000; over the copy line; id frame-copy 0.00; start-copy excess +1.00 (1.00 - 0.00, 1000); B is A on 0 of P's 1000; over the copy line; prof frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.000 and start-copy excess +1.000, counted from the rows 0.000 and +1.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.000 and start-copy excess +1.000, counted from the rows 0.000 and +1.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    noise (1): SD 0.020 (mean +0.000, 1000) (expected about 0.02)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.447 (mean -0.181, 116) (sigma 1; within 0.373 of 1.414)
+    ok    the whole number's error, later: SD 1.038 (mean +0.382, 8) (sigma 1; within 1.069)
+    ok    the whole number's error, early: SD 0.982 (mean +0.001, 492) (sigma 1; within 0.128)
+    ok    the whole number's error, both: SD 0.983 (mean +0.007, 500) (sigma 1; within 0.127)
+    ok    leadcopy, ref: frame-copy 0.00; start-copy excess +1.00 (1.00 - 0.00, 1000); B is A on 0 of P's 1000; over the copy line
+    ok    leadcopy, ref: S2 not judged (over the copy line)
+    ok    leadcopy, ref: S4a not judged (over the copy line)
+    ok    leadcopy, ref: S7 not judged (over the copy line)
+    ok    leadcopy, ref: S1a pass
+    ok    leadcopy, ref: S1b pass
+    ok    R identical bare replies 1000/1000
+
+drift: gate ref used, id used, prof used; P 1000, rescued 667, P_w 333, P_r 667; ref frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; id frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000); B is A on 0 of P's 1000; prof frame-copy 0.04; start-copy excess +0.00 (0.04 - 0.04, 1000)
+    ok    frame ref: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame ref: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame id: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    frame id: P whose B is A, the analysis' 0 of 1000, counted from the rows 0 of 1000
+    ok    frame prof: the analysis' frame-copy share 0.045 and start-copy excess +0.000, counted from the rows 0.045 and +0.000
+    ok    noise (1): SD 0.471 (mean +0.009, 1000) (expected about 0.5)
+    ok    noise (2): above SD 0.000 (mean +0.000, 1000), at or below SD 0.000 (mean +0.000, 9000)
+    ok    noise (3), the frame's pull, arm 'later': SD 1.394 (mean -0.037, 2246) (sigma 1; within 0.150 of 1.414)
+    ok    the whole number's error, later: SD 1.011 (mean -0.034, 169) (sigma 1; within 0.218)
+    ok    the whole number's error, early: SD 0.994 (mean +0.002, 331) (sigma 1; within 0.156)
+    ok    the whole number's error, both: SD 0.999 (mean -0.011, 500) (sigma 1; within 0.127)
+    ok    R identical bare replies 1000/1000
+
+rule: the whole report on every engine, each its own never-run family and the three new engines seen (300 resamples; the report itself is 1421 lines, not printed)
+    ok    units (6.6): S7's units built and without a score, by plant, printed for 14 engines, none without a score; the whole-number gate printed, not applied: True
+    ok    the report reads S7's line 0.10, the line the rule set: Protocol v2 draft 6.6, the analysis (analysis/v2_analysis.py). Lock simulated; bootstrap seed v2-simtest/1; 300 resamples; manifest md5 not given; S7's plants: first, all, late, mirror, drop, app, pm1 ...
+    ok    claim 1: holds (5 pass, 3 fail; expected holds, 5 and 3): effect pass, floor not judged, framer pass, hinted pass, null fail, place not judged, plaus fail, premium pass, tied pass, unreadable not judged, untied fail
+    ok    claim 2: holds (7 pass, 1 fail; expected holds, 7 and 1): effect pass, floor not judged, framer pass, hinted pass, null not judged, place pass, plaus fail, premium pass, tied pass, unreadable not judged, untied pass
+    ok    S2: holds (3 pass, 0 fail; expected holds, 3 and 0)
+    ok    S4a: holds (3 pass, 0 fail; expected holds, 3 and 0)
+    ok    S4b: fails (1 pass, 3 fail; expected fails, 1 and 3)
+    ok    S6: fails (1 pass, 8 fail; expected fails, 1 and 8)
+    ok    S8p: fails (0 pass, 9 fail; expected fails, 0 and 9)
+    ok    S8w: not established (0 pass, 0 fail; expected not established, 0 and 0)
+    ok    claim 1 under 'told_not': not established (expected not established)
+    ok    the gate's row under 'told_not': not established (expected not established)
+    ok    9.5.3: {('bprod', 'id'): 'holds', ('bprod', 'prof'): 'holds', ('bprod', 'ref'): 'holds'}; under the copy line {('bprod', 'id'): 'holds', ('bprod', 'prof'): 'holds', ('bprod', 'ref'): 'holds'}; a contribution: True (expected holds in all three presentations, both ways, and a contribution)
+    ok    9.5.2: a hit: True (expected a hit)
+    ok    the agreement gate: drift's S7 not judged (agreement SD 0.471 > twice 0.050); effect's pass
+    ok    the sentence table's columns: A5 holds; A6, first half holds; A6, second half holds; A7, second half holds; A8 holds; A12 holds; P1b, first part holds; told not not established; the gate row not established; with or without not established; A7, first half fixed; A9 not established; products, professor hint, part of the use fails; A10 case 4; A11 n is 0; P1b, second part n is 0; PN, first half holds; PN, second half holds
+    ok    rows PN and A10: PN, first half: as written, with 'in 8 of 9 families'; PN, second half: as written, with 'in 8 of 9 families'; A10 (S9 not established): the split is not judged: fewer than two families classified under meta (no family judged) and grader (no family judged); it stays a pilot result in the body, with the per-family table; word problems are tabled
+    the test's noise from this report's engines (section N; 9.3): 1.018 nat over 13 engines with at least 100 pairs (printed, not checked)
+    ok    A7's first half: the hinge's counts for the 10 never-run models with a readable deciding cell: the sentence with the hinge's counts in place of 'often': effect: effect: 'its own answer started with the right digit on 667 of 1000 failed problems, and 667 of its 667 rescues were among them'; floor: floor: 'its own answer started with the right digit on 667 of 1000 failed problems, and 0 of its 0 rescues were among them' [its gate word: field not used]; framer: framer: 'its own answer started  ...
+    ok    report diff (section 7; finding 3): the whole report against the same with S7's line at 0.25: 502 and 502 verdicts; 21 words differ, all on S7, claim 2 and rows A7's second half and A8, each from a judged word to not judged or not established: True; S7's models ['effect', 'framer', 'hcopier', 'hinted', 'place', 'plaus', 'premium', 'tied', 'untied'] (expected those judged on S7 in the whole report: ['effect', 'framer', 'hcopier', 'hinted', 'place', 'plaus', 'premium', 'tied', 'untied']); in one only 0; the same word with another detail 0
+    ok    report diff: a report against itself (0, 0, 0); a copy with effect's first statement word turned from pass to fail and row A5 taken out: [('S', 'not_told', 'S1a', 'model effect')] and [('Q', 'A5', 'row')]; a text that is not a report: text: no verdict in its sections S and Q: not a report of this analysis script
+    ok    the cap: with s7_line 0.25, S7 not established, claim 2 not established; A7's second half not established: the clause leaves page 1 (S7's line 0.25 is above its cap 0.20); A8 not established
+    ok    the time-box: S7 not established, claim 2 not established; effect's S7 not judged (S7 time-boxed: its part of the rehearsal had not finished by its time); A7's second half not established: the clause leaves page 1 (S7 time-boxed: its part of the rehearsal had not finished by its time, so S7 is judged in no model); A8 not established
+
+all as expected

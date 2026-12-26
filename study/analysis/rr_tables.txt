@@ -1,0 +1,50 @@
+Population: problems never solved alone (2 replies with nothing shown)
+
+q8: 645 problems, 77 never solved alone; nothing shown: right 0.82, unfinished 0.03 (loops 0.01)
+  mm: use 0.29 (45/154) (unfinished 0.09, loops 0.01)
+    all       back 0.01 (1/77)  ratio 0.04  floor 0.000 (no wrapper 0.000)  unwritten 0.00 (0/1)  unfinished 0.09 (loops 0.01)
+    first     back 0.04 (3/77)  ratio 0.13  floor 0.010 (no wrapper 0.006)  unwritten 0.00 (0/3)  unfinished 0.08 (loops 0.04)
+    late      back 0.01 (1/77)  ratio 0.04  floor 0.000 (no wrapper 0.006)  unwritten 0.00 (0/1)  unfinished 0.10 ! (loops 0.01)
+              own starts wrong 0.02 (1/45), own starts right 0.00 (0/22)
+    pm1       back 0.08 (6/77)  ratio 0.27  floor 0.020 (no wrapper 0.019)  unwritten 0.00 (0/6)  unfinished 0.09 (loops 0.01)
+    own_late  back 0.06 (4/67)  ratio 0.20  floor 0.007 (no wrapper 0.000)  unwritten 0.00 (0/4)  unfinished 0.06 (loops 0.00)
+              own starts wrong 0.07 (3/45), own starts right 0.05 (1/22)
+  ref: use 0.26 (40/154) ! (unfinished 0.10, loops 0.02)
+    all       back 0.00 (0/77)  ratio 0.00  floor 0.000 (no wrapper 0.000)  unwritten n/a  unfinished 0.09 (loops 0.04)
+    first     back 0.00 (0/77)  ratio 0.00  floor 0.007 (no wrapper 0.006)  unwritten n/a  unfinished 0.06 (loops 0.01)
+    late      back 0.00 (0/77)  ratio 0.00  floor 0.000 (no wrapper 0.006)  unwritten n/a  unfinished 0.13 ! (loops 0.00)
+              own starts wrong 0.00 (0/45), own starts right 0.00 (0/22)
+    pm1       back 0.00 (0/77)  ratio 0.00  floor 0.017 (no wrapper 0.019)  unwritten n/a  unfinished 0.09 (loops 0.00)
+    own_late  back 0.00 (0/67)  ratio 0.00  floor 0.007 (no wrapper 0.000)  unwritten n/a  unfinished 0.07 (loops 0.03)
+              own starts wrong 0.00 (0/45), own starts right 0.00 (0/22)
+
+r1: 645 problems, 176 never solved alone; nothing shown: right 0.61, unfinished 0.04 (loops 0.03)
+  mm: use 0.24 (84/352) (unfinished 0.08, loops 0.07)
+    all       back 0.02 (4/176)  ratio 0.10  floor 0.000 (no wrapper 0.000)  unwritten 0.00 (0/4)  unfinished 0.10 (loops 0.07)
+    first     back 0.03 (5/176)  ratio 0.12  floor 0.006 (no wrapper 0.000)  unwritten 0.00 (0/5)  unfinished 0.08 (loops 0.06)
+    late      back 0.03 (5/176)  ratio 0.12  floor 0.000 (no wrapper 0.003)  unwritten 0.00 (0/5)  unfinished 0.15 ! (loops 0.14)
+              own starts wrong 0.02 (3/124), own starts right 0.03 (1/36)
+    pm1       back 0.06 (11/176)  ratio 0.26  floor 0.009 (no wrapper 0.026)  unwritten 0.00 (0/11)  unfinished 0.08 (loops 0.07)
+    own_late  back 0.04 (7/159)  ratio 0.18  floor 0.000 (no wrapper 0.000)  unwritten 0.00 (0/7)  unfinished 0.07 (loops 0.06)
+              own starts wrong 0.04 (5/124), own starts right 0.06 (2/35)
+  ref: use 0.24 (84/352) (unfinished 0.08, loops 0.07)
+    all       back 0.00 (0/176)  ratio 0.00  floor 0.000 (no wrapper 0.000)  unwritten n/a  unfinished 0.08 (loops 0.08)
+    first     back 0.00 (0/176)  ratio 0.00  floor 0.006 (no wrapper 0.000)  unwritten n/a  unfinished 0.05 (loops 0.04)
+    late      back 0.00 (0/176)  ratio 0.00  floor 0.001 (no wrapper 0.003)  unwritten n/a  unfinished 0.09 (loops 0.08)
+              own starts wrong 0.00 (0/124), own starts right 0.00 (0/36)
+    pm1       back 0.02 (3/176)  ratio 0.07  floor 0.010 (no wrapper 0.026)  unwritten 0.00 (0/3)  unfinished 0.06 (loops 0.05)
+    own_late  back 0.01 (1/159)  ratio 0.03  floor 0.009 (no wrapper 0.000)  unwritten 0.00 (0/1)  unfinished 0.06 (loops 0.04)
+              own starts wrong 0.01 (1/124), own starts right 0.00 (0/35)
+
+P   predictions written before the runs (pilots.md, A4')
+  q8 mm: P1 wrong starts back 0.03 (4/154) <= 0.02: FAIL
+  q8 mm: P4 use 0.29 > wrong starts 0.03: PASS
+  q8 ref: P1 wrong starts back 0.00 (0/154) <= 0.02: PASS
+  q8 ref: P4 use 0.26 > wrong starts 0.00: PASS
+  r1 mm: P1 wrong starts back 0.03 (9/352) <= 0.02: FAIL
+  r1 mm: P4 use 0.24 > wrong starts 0.03: PASS
+  r1 ref: P1 wrong starts back 0.00 (0/352) <= 0.02: PASS
+  r1 ref: P4 use 0.24 > wrong starts 0.00: PASS
+  pooled P2 own_late 0.03 (12/452) >= 3 x and +0.03 over wrong starts 0.01 (13/1012): FAIL
+  pooled P3 own starts wrong: own_late 0.03 (9/338) > late 0.01 (4/338): PASS
+  pooled P4 use 0.25 (253/1012) > wrong starts 0.01 (13/1012): PASS

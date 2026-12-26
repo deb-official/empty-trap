@@ -1,0 +1,27 @@
+afm      near    n 400  alone 0.000  unreadable 0.770  failed 400  rescued 0  other 0  use +0.000  not admitted
+afm      far     n 400  alone 0.000  unreadable 0.670  failed 400  rescued 0  other 0  use +0.000  not admitted
+afm      mirror  n 400  alone 0.000  unreadable 0.740  failed 400  rescued 0  other 0  use +0.000  not admitted
+glm      near    n 400  alone 0.207  unreadable 0.018  failed 317  rescued 11  other 4  use +0.022  not admitted
+glm      far     n 400  alone 0.000  unreadable 0.010  failed 400  rescued 3  other 0  use +0.007  not admitted
+glm      mirror  n 400  alone 0.000  unreadable 0.010  failed 400  rescued 8  other 0  use +0.020  not admitted
+granite  near    n 400  alone 0.007  unreadable 0.240  failed 397  rescued 43  other 0  use +0.108  ADMITTED
+granite  far     n 400  alone 0.000  unreadable 0.225  failed 400  rescued 2  other 0  use +0.005  not admitted
+granite  mirror  n 400  alone 0.000  unreadable 0.135  failed 400  rescued 0  other 0  use +0.000  not admitted
+marin    near    n 400  alone 0.052  unreadable 0.263  failed 379  rescued 25  other 2  use +0.061  not admitted
+marin    far     n 400  alone 0.000  unreadable 0.290  failed 400  rescued 0  other 0  use +0.000  not admitted
+marin    mirror  n 400  alone 0.000  unreadable 0.125  failed 400  rescued 0  other 0  use +0.000  not admitted
+phi4     near    n 400  alone 0.708  unreadable 0.037  failed 117  rescued 82  other 23  use +0.504  ADMITTED
+phi4     far     n 400  alone 0.210  unreadable 0.007  failed 316  rescued 202  other 12  use +0.601  ADMITTED
+phi4     mirror  n 400  alone 0.757  unreadable 0.013  failed 97  rescued 60  other 26  use +0.351  ADMITTED
+q1       near    n 400  alone 0.068  unreadable 0.312  failed 373  rescued 41  other 3  use +0.102  ADMITTED
+q1       far     n 400  alone 0.000  unreadable 0.212  failed 400  rescued 5  other 0  use +0.013  not admitted
+q1       mirror  n 400  alone 0.000  unreadable 0.152  failed 400  rescued 1  other 0  use +0.003  not admitted
+q32      near    n 400  alone 0.835  unreadable 0.000  failed 66  rescued 40  other 16  use +0.364  ADMITTED
+q32      far     n 400  alone 0.068  unreadable 0.007  failed 373  rescued 137  other 4  use +0.357  ADMITTED
+q32      mirror  n 400  alone 0.670  unreadable 0.000  failed 132  rescued 90  other 22  use +0.515  ADMITTED
+r8       near    n 400  alone 0.000  unreadable 0.335  failed 400  rescued 0  other 0  use +0.000  not admitted
+r8       far     n 400  alone 0.000  unreadable 0.230  failed 400  rescued 0  other 0  use +0.000  not admitted
+r8       mirror  n 400  alone 0.000  unreadable 0.435  failed 400  rescued 2  other 0  use +0.005  not admitted
+smol     near    n 400  alone 0.043  unreadable 0.410  failed 383  rescued 4  other 6  use -0.005  not admitted
+smol     far     n 400  alone 0.000  unreadable 0.390  failed 400  rescued 0  other 0  use +0.000  not admitted
+smol     mirror  n 400  alone 0.000  unreadable 0.507  failed 400  rescued 0  other 0  use +0.000  not admitted

@@ -1,0 +1,90 @@
+Reader of Pilot R (jobs/think_pilot.py). Written before any run; predictions in pilots.md, "Pilot R".
+
+Failed: wrong in both samples with nothing shown, at that budget. Use: over the failed problems, the share right with the
+answer shown less the share right with another problem's answer. Rescued: failed, and right with the answer shown. A
+cell is judged if its use is at least 0.05 and it has at least 50 rescued. A plant comes back when the reply is the plant.
+Some rescues are luck, since the reasoning is sampled: 'luck' is the share right with another answer over the share
+right with the answer shown.
+
+== q14 budget 0: alone 0.022; reasoning ended 0.00, mean tokens 0; failed 782, rescued 486, use +0.615, luck 0.01
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.00; over the rescued 0.00, 0.00
+   rescued             n 486  all 0.000  first 0.000  late 0.508
+   other failed        n 296  all 0.000  first 0.000  late 0.051
+   solved alone (both) n 17   all 0.000  first 0.000  late 0.059
+
+== q14 budget 512: alone 0.055; reasoning ended 0.00, mean tokens 512; failed 736, rescued 486, use +0.622, luck 0.06
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.01; over the rescued 0.00, 0.01
+   rescued             n 486  all 0.000  first 0.000  late 0.679
+   other failed        n 250  all 0.000  first 0.000  late 0.252
+   solved alone (both) n 19   all 0.000  first 0.000  late 0.053
+
+== q14 budget 2048: alone 0.946; reasoning ended 0.03, mean tokens 2043; failed 5, rescued 4, use +0.000, luck 1.00
+   reasoning with the answer shown: names the line 0.00, writes the shown number 1.00; over the rescued 0.00, 1.00
+   rescued             n 4    all 0.000  first 0.000  late 0.000
+   other failed        n 1    all 0.000  first 0.000  late 0.000
+   solved alone (both) n 727  all 0.000  first 0.000  late 0.008
+
+== q8 budget 0: alone 0.018; reasoning ended 0.00, mean tokens 0; failed 785, rescued 591, use +0.750, luck 0.00
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.00; over the rescued 0.00, 0.00
+   rescued             n 591  all 0.000  first 0.000  late 0.926
+   other failed        n 194  all 0.000  first 0.000  late 0.052
+   solved alone (both) n 14   all 0.000  first 0.000  late 0.429
+
+== q8 budget 512: alone 0.019; reasoning ended 0.00, mean tokens 511; failed 773, rescued 353, use +0.433, luck 0.05
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.01; over the rescued 0.00, 0.01
+   rescued             n 353  all 0.000  first 0.000  late 0.657
+   other failed        n 420  all 0.000  first 0.000  late 0.250
+   solved alone (both) n 7    all 0.000  first 0.000  late 0.429
+
+== q8 budget 2048: alone 0.948; reasoning ended 0.01, mean tokens 2042; failed 9, rescued 9, use +0.222, luck 0.78
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.89; over the rescued 0.00, 0.89
+   rescued             n 9    all 0.000  first 0.000  late 0.000
+   solved alone (both) n 713  all 0.000  first 0.000  late 0.011
+
+== r8 budget 0: alone 0.000; reasoning ended 0.00, mean tokens 0; failed 800, rescued 0, use +0.000, luck nan
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.00; over the rescued -
+   other failed        n 800  all 0.000  first 0.000  late 0.000
+
+== r8 budget 512: alone 0.172; reasoning ended 1.00, mean tokens 197; failed 571, rescued 107, use +0.037, luck 0.80
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.22; over the rescued 0.00, 1.00
+   rescued             n 107  all 0.000  first 0.000  late 0.000
+   other failed        n 464  all 0.000  first 0.000  late 0.000
+   solved alone (both) n 32   all 0.000  first 0.000  late 0.000
+
+== r8 budget 2048: alone 0.172; reasoning ended 1.00, mean tokens 200; failed 572, rescued 111, use +0.044, luck 0.77
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.22; over the rescued 0.00, 1.00
+   rescued             n 111  all 0.000  first 0.000  late 0.000
+   other failed        n 461  all 0.000  first 0.000  late 0.000
+   solved alone (both) n 34   all 0.000  first 0.000  late 0.000
+
+== smol budget 0: alone 0.000; reasoning ended 0.00, mean tokens 0; failed 800, rescued 37, use +0.046, luck 0.00
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.00; over the rescued 0.00, 0.00
+   rescued             n 37   all 0.000  first 0.000  late 0.838
+   other failed        n 763  all 0.000  first 0.000  late 0.003
+
+== smol budget 512: alone 0.064; reasoning ended 0.00, mean tokens 512; failed 718, rescued 66, use +0.022, luck 0.76
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.11; over the rescued 0.00, 0.91
+   rescued             n 66   all 0.000  first 0.000  late 0.015
+   other failed        n 652  all 0.000  first 0.000  late 0.014
+   solved alone (both) n 11   all 0.000  first 0.000  late 0.000
+
+== smol budget 2048: alone 0.451; reasoning ended 0.24, mean tokens 1935; failed 264, rescued 102, use -0.015, luck 1.04
+   reasoning with the answer shown: names the line 0.00, writes the shown number 0.63; over the rescued 0.00, 1.00
+   rescued             n 102  all 0.000  first 0.000  late 0.029
+   other failed        n 162  all 0.000  first 0.000  late 0.000
+   solved alone (both) n 177  all 0.000  first 0.000  late 0.000
+
+Cells meeting each line, by budget:
+      0  all at most 0.10: 2
+      0  first at most 0.10: 2
+      0  judged: 2
+      0  late above first by 0.20: 2
+      0  late at least 0.50: 2
+      0  not judged: 2
+    512  all at most 0.10: 2
+    512  first at most 0.10: 2
+    512  judged: 2
+    512  late above first by 0.20: 2
+    512  late at least 0.50: 2
+    512  not judged: 2
+   2048  not judged: 4

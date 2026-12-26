@@ -1,0 +1,53 @@
+SMOKE: any n, seed and models; format only, not judged
+
+model files (sha256, /home/ubuntu/v9smoke/models.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+
+counts of agreement with each plant at start k: p1: k - 1 digits agree in all and after the wrong one; p2: k - 1 agree in all, k - 2 after the wrong one; p12: k - 2 agree in all and after; pins: a copy by content gives the right answer, by place a wrong answer
+
+Qwen3-8B (G-q8.jsonl): 20 problems
+  k 0: failed 20, L 0.850 (0.700 to 1.000), Q_p1 0.000 (0.000 to 0.000), Q_p2 0.000 (0.000 to 0.000)  not judged
+  k 5: failed 20, L 1.000 (1.000 to 1.000), Q_p1 0.200 (0.050 to 0.400), Q_p2 0.100 (0.000 to 0.250)  not judged
+  k 6: failed 20, L 1.000 (1.000 to 1.000), Q_p1 0.650 (0.450 to 0.850), Q_p2 0.700 (0.500 to 0.900), Q_p12 0.450 (0.250 to 0.650), Q_pins 0.650 (0.450 to 0.850)  not judged
+  k 7: failed 18, L 0.833 (0.647 to 1.000), Q_p1 0.867 (0.667 to 1.000), Q_p2 1.000 (1.000 to 1.000), Q_p12 0.667 (0.429 to 0.889)  not judged
+
+G1 (Qwen3-8B: Q12(6)'s upper bound at most 0.35 and Q12(7)'s lower bound at least 0.55; fails if Q12(6)'s lower bound is at least 0.55 (branch 1) or Q12(7)'s upper bound is at most 0.35 (branch 2); needs k 6 and 7 judged): UNDECIDED  (k 6 and 7 not judged)
+  undecided: Q12(6) 0.450 (0.250 to 0.650), Q12(7) 0.667 (0.429 to 0.889); not decided by the rule fixed before the runs
+AGAINST THE ACCOUNT THE PAPER STATES (G1 fails, by either branch): not met
+
+G3 (described, no verdict): Q_ins(6) 0.650 (0.450 to 0.850), k 6 not judged. Place predicts at most 0.1, content at least 0.5; the interval lies inside neither range. Neither counts against the paper.
+
+granite-3.3-8b-instruct (G-granite.jsonl): 20 problems  (described, no verdict)
+  k 0: failed 20, L 0.300 (0.100 to 0.500), Q_p1 0.000 (0.000 to 0.000), Q_p2 0.000 (0.000 to 0.000)  not judged
+  k 5: failed 20, L 1.000 (1.000 to 1.000), Q_p1 0.000 (0.000 to 0.000), Q_p2 0.150 (0.000 to 0.300)  not judged
+  k 6: failed 20, L 0.950 (0.850 to 1.000), Q_p1 0.105 (0.000 to 0.263), Q_p2 0.368 (0.158 to 0.588), Q_p12 0.000 (0.000 to 0.000), Q_pins 0.158 (0.000 to 0.350)  not judged
+  k 7: failed 20, L 1.000 (1.000 to 1.000), Q_p1 0.600 (0.400 to 0.800), Q_p2 0.750 (0.550 to 0.900), Q_p12 0.300 (0.100 to 0.500)  not judged
+
+
+heads, Qwen3-8B at k 6 (H-q8.jsonl): 20 problems; per head set, over that set's failed
+  intact (0 heads): failed 19, A_p1 0.632 (0.412 to 0.842), L 1.000 (1.000 to 1.000), Q_p1 0.632 (0.412 to 0.842)  not judged
+  induction (58 heads): failed 20, A_p1 0.000 (0.000 to 0.000), L 0.000 (0.000 to 0.000), Q_p1   -   (  -   to   -  )  not judged
+  random_0 (58 heads): failed 20, A_p1 0.650 (0.450 to 0.850), L 1.000 (1.000 to 1.000), Q_p1 0.650 (0.450 to 0.850)  not judged
+  random_1 (58 heads): failed 20, A_p1 0.650 (0.450 to 0.850), L 1.000 (1.000 to 1.000), Q_p1 0.650 (0.450 to 0.850)  not judged
+  random_2 (58 heads): failed 20, A_p1 0.700 (0.500 to 0.900), L 1.000 (1.000 to 1.000), Q_p1 0.700 (0.500 to 0.900)  not judged
+  random_3 (58 heads): failed 19, A_p1 0.053 (0.000 to 0.167), L 1.000 (1.000 to 1.000), Q_p1 0.053 (0.000 to 0.167)  not judged
+  random_4 (58 heads): failed 20, A_p1 0.850 (0.700 to 1.000), L 1.000 (1.000 to 1.000), Q_p1 0.850 (0.700 to 1.000)  not judged
+
+  usable random sets (at least 100 failed): 0 of 5; median of their A(6) (point values):   -  ; intact A(6) 0.632, half of it 0.316
+  described, no rule: intact L(6) 1.000, Q(6) 0.632; induction L(6) 0.000, Q(6)   -  ; random_0 L(6) 1.000, Q(6) 0.650; random_1 L(6) 1.000, Q(6) 0.650; random_2 L(6) 1.000, Q(6) 0.700; random_3 L(6) 1.000, Q(6) 0.053; random_4 L(6) 1.000, Q(6) 0.850
+G2 (Qwen3-8B: under the induction set A(6)'s upper bound at most 0.1 and the usable random sets' median A(6) at least half the intact A(6); fails if under the induction set A(6)'s lower bound is at least half the intact A(6)): UNDECIDED  (intact: 19 failed (fewer than 100) or A(6) undefined: no intact value to halve)
+  undecided: induction A(6) 0.000 (0.000 to 0.000), intact 0.632, random median   -  ; not decided by the rule fixed before the runs

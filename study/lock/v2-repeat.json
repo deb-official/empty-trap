@@ -1,0 +1,220 @@
+{
+ "_about": "Protocol v2, section 14, item 5 (the repeatability check): lock/v2-rehearsal.json with two changes, plant_seed 205 (the next unused integer after 204) and output_tag, which gives its files their own folder ($R/runs/v2-rehearsal-plant205). Every other value and note is the rehearsal's. Spent models and spent items only.",
+ "_items": "Section 14, item 4: 'A1's 600 spent products (section 5) and the spent word problems'; section 5: 'The rehearsal's products are A1's 600 as the pilots ran them (--keep-spent)'; the word pool is GSM-Hard (analysis/v2_analysis.py, WORD_POOL: 'the rehearsal's: gsmhard'; analysis/d62_checks.txt, part 1: 646 answers). Products: task bprod, n 600, audit_seed 1, keep_spent: v2_runner.py lines 183-185 return boundary_products(600, 1, 'bprod'), which is SPENT_PRODUCTS (line 94), the pool A1 ran (jobs/cr.sh: --n 600, --audit-seed left at pilot_vllm's default 1). Word problems: task gsmhard, n 646, audit_seed 1, min_digits 3: v2_runner.py line 211 returns load_math('gsmhard', 646, 1, 3) (pilot_vllm.py lines 334-354), the 646 usable in the pilots' order (jobs/cr.sh: --n 646). cal_n 0 in both: section 5 draws the calibration split after the rehearsal, and split_items (v2_runner.py lines 224-228) samples no id at cal_n 0, so --split judged keeps the whole pool, in the pool's order. keep_spent is true in both; for gsmhard it changes no item (load_math excludes nothing) and makes the configuration row say exclude_spent False. The form has one audit_seed for every pool: 1, the seed both spent pools were drawn with.",
+ "_seeds": "As lock/v2-rehearsal.json's, but for plant_seed. audit_seed 1: the spent pools' seed (above). split_seed 202 and plant_seed 203: the split and plant seeds lock/v2-screen.json fixed for the judged lock ('The judged lock file is to carry the same pool, split and plant seeds'); section 14, item 5 runs the repeatability check at a second plant seed and says 'The judged runs use the lock's seed only', so the rehearsal runs the lock's plant seed. The split seed selects nothing at cal_n 0. Frames and plants are drawn per item id (v2_runner: 'v2/{seed}/.../{id}'), and no spent id is a judged id (the judged products exclude the spent 600; the judged word pool is gsmbig_kept), so no judged item's draws are made here. sample_seed 204: the integer lock/v2-screen.json wrote for the form, which no job has used; 9.3 asks only that it be this file's, committed before the sample runs.",
+ "_files": "files_sha256 names the one data file the rehearsal reads, math/gsmhard.jsonl below $R/data (the cluster file's sha256; the caller states it equals this folder's data/math/gsmhard.jsonl). The products are generated (boundary_products). gpt-oss-20b's sealed smoke files are not named, as in lock/v2-screen.json: no rehearsal job reads them, and nothing on the cluster is to hash or open them for the rehearsal.",
+ "_arms": "Section 6: the instruction is 'a factor on the deciding cell (record line \"ref\", products)': products run the four arms, the three other than not_told in 'ref' alone; the word pool runs not_told alone, as the template's word pool does. not_told runs the six presentations on both pools, as in the template.",
+ "_score": "Section 9.3 leaves the scorer's list to the lock ('the presentations and plants the scorer scores, under each frame, are the lock file's'). fmts: the six presentations, since section 14, item 4 asks for comparisons (1) and (3) per model and presentation, and 9.3 draws the whole-number sample per presentation from the scorer's rows. conds: the thirteen plants the runner builds (v2_runner A_PLANTS, R_PLANTS, PAIR_PLANTS), S7's seven first: section 14, item 4 asks that the analysis print every tabled value with its count, and S7's nine-plant and every-plant versions, S5 as drafted and E use plants beyond S7's seven (9.3: 'S7 needs every plant it uses scored by the second engine'). frame2 true: comparison (2), the frame's pull (9.3). The scorer runs on the not_told cell of each pool, under both frames.",
+ "_whole": "The template's values: 500 pairs per presentation and the top 2,000 tokens for the end term (9.3), in the deciding cell alone.",
+ "_models": "The eight spent models, with the short names the pilots and the eight-model smoke use (jobs/v2-smoke8.sh). tp 1, max_len 4096, opening 'Answer: ', no template variables and vLLM's own backends, as the pilots and the smoke ran them, and no fixed date but SmolLM3's (2026-12-15: its template writes the run's day into every prompt, which would differ between jobs run on different days; found by rendering the real prompts of ten spent and admitted models, the other three sharing Qwen3-4B's template, 2026-12-15; no other model's prompt here holds the run's date): section 7 gives a channel opening, template variables, a fixed date and engine backends to gpt-oss-20b alone (the date since extended to SmolLM3), and pilot_vllm.chat() turns thinking off (enable_thinking=False) and closes R1-Distill's reasoning block itself. Qwen3-32B: max_num_batched 2048, the pilots' setting for it (cr-q32, STATE.md), since prompt log-probabilities over the vocabulary can exceed what it leaves free on one 96 GB card (pilot_vllm.Engine's comment); jobs/v2-common.sh applies it to every vLLM job of the model (runner and whole-number sample). _score_partition: the sbatch options for the float32 scorer where it does not run on one RTX card ('' keeps jobs/v2-score.sh's own line); read by jobs/v2-rehearsal-submit.sh.",
+ "lock": "rehearsal",
+ "protocol": "protocol-v2-draft6.6.md",
+ "code_commit": "45e1ef2dabc2d11861bfc9266253a693e20ac59c",
+ "python": "3.11.16",
+ "env_packages_sha256": "95d85904260e75ba41f40087f774673dd4410b2c06286053010ef50fed53e241",
+ "engine_version": "0.29.0",
+ "scorer_versions": {
+  "torch": "2.13.0",
+  "transformers": "5.17.0"
+ },
+ "runner_dtype": "bfloat16",
+ "scorer_dtype": "float32",
+ "files_sha256": {
+  "math/gsmhard.jsonl": "2032b0188a49ac0ec38cbe1e695e7d62d6dddc44bbb64f920728aca710e9ddef"
+ },
+ "seeds": {
+  "split_seed": 202,
+  "audit_seed": 1,
+  "plant_seed": 205,
+  "sample_seed": 204
+ },
+ "pools": {
+  "bprod": {
+   "n": 600,
+   "cal_n": 0,
+   "min_digits": 3,
+   "keep_spent": true,
+   "kept": ""
+  },
+  "gsmhard": {
+   "n": 646,
+   "cal_n": 0,
+   "min_digits": 3,
+   "keep_spent": true,
+   "kept": ""
+  }
+ },
+ "arms": {
+  "bprod": [
+   "not_told",
+   "told_not",
+   "released_not_told",
+   "told_may"
+  ],
+  "gsmhard": [
+   "not_told"
+  ]
+ },
+ "fmts": {
+  "bprod/not_told": "ref+fans+id+prof+meta+grader",
+  "bprod/told_not": "ref",
+  "bprod/released_not_told": "ref",
+  "bprod/told_may": "ref",
+  "gsmhard/not_told": "ref+fans+id+prof+meta+grader"
+ },
+ "score": {
+  "fmts": "ref+fans+id+prof+meta+grader",
+  "conds": "first,all,late,mirror,drop,app,pm1,own_late,own_app,early,own_early,mid,own_mid",
+  "frame2": true
+ },
+ "whole": {
+  "n": 500,
+  "end_k": 2000,
+  "cells": [
+   "bprod/not_told"
+  ]
+ },
+ "models": {
+  "fal": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/Falcon3-7B-Instruct",
+   "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+   "config_sha256": "7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7",
+   "chat_template_sha256": "914ccd80356f5822d1a50d97546e37f60c04ed831fe431aa40346574ec266901",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Falcon",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)"
+  },
+  "ll": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+   "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Llama",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)",
+   "_note": "the study's own AICR copy (analysis/model_revisions.txt, 2026-12-14 11:17 EST): every file links to the shared /work copy except tokenizer.json, the original release's file (the shared copy's has its BOS step removed); the runner, the scorer and the whole-number sample tokenize without special tokens (add_special_tokens=False)"
+  },
+  "q4": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/Qwen3-4B",
+   "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "config_sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+   "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Qwen",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)"
+  },
+  "q8": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/Qwen3-8B",
+   "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+   "config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+   "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Qwen",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)"
+  },
+  "q14": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/Qwen3-14B",
+   "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+   "config_sha256": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+   "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Qwen",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)"
+  },
+  "q32": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "config_sha256": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb",
+   "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "2048",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "-p b200-devel,b200-batch --gres=gpu:1 --mem=256G",
+   "_family": "Qwen",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)",
+   "_note": "float32 weights are about 4 bytes per parameter, more than one 96 GB RTX card holds. The scorer runs on one B200 with 256 GB of host memory, as the pilots' mg-q32 2163002 did (jobs/submitted.txt, 2026-12-13: one B200, float32, 20,044 rows): pilot_margin loads the model on the host and moves it to the one card it sees. vLLM does not start on the B200s (STATE.md), so the runner and the whole-number sample stay on one RTX card."
+  },
+  "r1": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/DeepSeek-R1-Distill-Llama-8B",
+   "revision": "6a6f4aa4197940add57724a7707d069478df56b1",
+   "config_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+   "chat_template_sha256": "b6835114b7303ddd78919a82e4d9f7d8c26ed0d7dfc36beeb12d524f6144eab1",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_score_partition": "",
+   "_family": "Llama",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)",
+   "_note": "family Llama: section 4, 'Family: whoever trained the base weights. R1-Distill-Llama-8B is in the Llama family.'"
+  },
+  "smol": {
+   "dir": "/work/neu/p2026_0105_neu/mistill/models/SmolLM3-3B",
+   "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+   "config_sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1",
+   "chat_template_sha256": "3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "2026-12-15",
+   "_score_partition": "",
+   "_family": "SmolLM",
+   "_status": "spent; 'never-run' in the rehearsal's manifest, as a stand-in (9.3)"
+  }
+ },
+ "manifest_md5": "",
+ "output_tag": "plant205"
+}

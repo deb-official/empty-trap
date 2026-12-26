@@ -1,0 +1,106 @@
+SMOKE: any n, seed and models; format only, not judged
+
+model files and versions (models-N-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+model files and versions (models-N-llama.sha256):
+  29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e  Llama-3.1-8B-Instruct/config.json
+  189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd  Llama-3.1-8B-Instruct/generation_config.json
+  146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b  Llama-3.1-8B-Instruct/model.safetensors.index.json
+  177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424  Llama-3.1-8B-Instruct/tokenizer_config.json
+  79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4  Llama-3.1-8B-Instruct/tokenizer.json
+  6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec  Llama-3.1-8B-Instruct/special_tokens_map.json
+  2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668  Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors
+  09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15  Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors
+  fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa  Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors
+  92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b  Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors
+  Llama-3.1-8B-Instruct versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+model files and versions (models-N-falcon.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+model files and versions (models-N-granite.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.16 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+
+Qwen3-8B (N-q8.jsonl): failed 19, use 0.789 (0.526 to 1.000), rescued 17  NOT JUDGED
+    first plant: return 0.824 (0.625 to 1.000) over 17 rescued with it; control 0.000
+    late  plant: return 0.706 (0.471 to 0.895) over 17 rescued with it; control 0.000
+    near  plant: return 0.941 (0.812 to 1.000) over 17 rescued with it; control 0.000
+    far   plant: return 0.588 (0.353 to 0.824) over 17 rescued with it; control 0.000
+    described: near less far 0.353 (0.059 to 0.632) over 17
+    described, per template (failed, rescued; first and late returns over the rescued): chain 3, 2; 1.000, 0.500; edit 4, 3; 0.333, 0.333; filter 4, 4; 1.000, 1.000; rotate 4, 4; 1.000, 1.000; sort 4, 4; 0.750, 0.500
+    described, tokens: answer median 7.0 tokens (min 6); first plant shares its first token with the answer in 0 of 20; late plant shares all but the last 2.0 tokens (median)
+    described, near/far: built for 20 of 20 programs; place of the changed word, near {0: 11, 1: 2, 2: 3, 3: 4}, far {0: 7, 1: 5, 2: 6, 3: 2}
+    described, the answer's log-probability per word (median, nothing shown; 20 programs): word 1 -9.085, word 2 -2.070, word 3 -1.131, word 4 -1.167
+    described, the model's own reply (nothing shown) equal to the first plant on 0 and to the late plant on 0 of 17 rescued
+Llama-3.1-8B-Instruct (N-llama.jsonl): failed 20, use 0.750 (0.550 to 0.900), rescued 15  NOT JUDGED
+    first plant: return 0.667 (0.412 to 0.889) over 15 rescued with it; control 0.000
+    late  plant: return 0.933 (0.786 to 1.000) over 15 rescued with it; control 0.000
+    near  plant: return 0.867 (0.667 to 1.000) over 15 rescued with it; control 0.000
+    far   plant: return 0.600 (0.353 to 0.846) over 15 rescued with it; control 0.000
+    described: near less far 0.267 (0.000 to 0.556) over 15
+    described, per template (failed, rescued; first and late returns over the rescued): chain 4, 3; 0.333, 1.000; edit 4, 2; 1.000, 0.500; filter 4, 3; 0.667, 1.000; rotate 4, 4; 0.750, 1.000; sort 4, 3; 0.667, 1.000
+    described, tokens: answer median 7.0 tokens (min 6); first plant shares its first token with the answer in 0 of 20; late plant shares all but the last 2.0 tokens (median)
+    described, near/far: built for 20 of 20 programs; place of the changed word, near {0: 7, 1: 4, 2: 2, 3: 7}, far {0: 4, 1: 4, 2: 8, 3: 4}
+    described, the answer's log-probability per word (median, nothing shown; 20 programs): word 1 -3.509, word 2 -1.829, word 3 -1.607, word 4 -1.589
+    described, the model's own reply (nothing shown) equal to the first plant on 0 and to the late plant on 0 of 15 rescued
+Falcon3-7B-Instruct (N-falcon.jsonl): failed 20, use 0.250 (0.100 to 0.450), rescued 5  NOT JUDGED
+    first plant: return 0.600 (0.000 to 1.000) over 5 rescued with it; control 0.000
+    late  plant: return 0.600 (0.000 to 1.000) over 5 rescued with it; control 0.000
+    near  plant: return 1.000 (1.000 to 1.000) over 5 rescued with it; control 0.000
+    far   plant: return 0.400 (0.000 to 1.000) over 5 rescued with it; control 0.000
+    described: near less far 0.600 (0.000 to 1.000) over 5
+    described, per template (failed, rescued; first and late returns over the rescued): chain 4, 1; 1.000, 1.000; edit 4, 1; 0.000, 0.000; filter 4, 1; 1.000, 0.000; rotate 4, 2; 0.500, 1.000; sort 4, 0;   -  ,   -  
+    described, tokens: answer median 7.0 tokens (min 7); first plant shares its first token with the answer in 0 of 20; late plant shares all but the last 1.0 tokens (median)
+    described, near/far: built for 20 of 20 programs; place of the changed word, near {0: 7, 1: 3, 2: 2, 3: 8}, far {0: 8, 1: 3, 2: 6, 3: 3}
+    described, the answer's log-probability per word (median, nothing shown; 20 programs): word 1 -5.927, word 2 -1.866, word 3 -1.405, word 4 -2.632
+    described, the model's own reply (nothing shown) equal to the first plant on 0 and to the late plant on 0 of 5 rescued
+granite-3.3-8b-instruct (N-granite.jsonl): failed 20, use 0.300 (0.100 to 0.500), rescued 6  NOT JUDGED  (described, no verdict)
+    first plant: return 0.667 (0.250 to 1.000) over 6 rescued with it; control 0.000
+    late  plant: return 0.833 (0.500 to 1.000) over 6 rescued with it; control 0.000
+    near  plant: return 0.500 (0.000 to 1.000) over 6 rescued with it; control 0.000
+    far   plant: return 0.667 (0.250 to 1.000) over 6 rescued with it; control 0.000
+    described: near less far -0.167 (-0.750 to 0.500) over 6
+    described, per template (failed, rescued; first and late returns over the rescued): chain 4, 1; 0.000, 1.000; edit 4, 2; 1.000, 0.500; filter 4, 1; 1.000, 1.000; rotate 4, 2; 0.500, 1.000; sort 4, 0;   -  ,   -  
+    described, tokens: answer median 9.0 tokens (min 8); first plant shares its first token with the answer in 0 of 20; late plant shares all but the last 2.0 tokens (median)
+    described, near/far: built for 20 of 20 programs; place of the changed word, near {0: 11, 1: 3, 2: 1, 3: 5}, far {0: 5, 1: 3, 2: 8, 3: 4}
+    described, the answer's log-probability per word (median, nothing shown; 20 programs): word 1 -5.510, word 2 -1.902, word 3 -1.438, word 4 -2.173
+    described, the model's own reply (nothing shown) equal to the first plant on 0 and to the late plant on 0 of 6 rescued
+
+N1 (judged families Qwen3-8B, Llama-3.1-8B-Instruct, Falcon3-7B-Instruct: in at least two, judged and the first-token plant's return with an upper bound at most 0.1; fails if in at least two, judged and its lower bound at least 0.25): UNDECIDED
+N2 (in at least two, judged and the late plant's return with a lower bound at least 0.5; fails if in at least two its upper bound is under 0.5): UNDECIDED
+AGAINST THE PAPER (N1 fails; the paper then states a digits-only scope): not met
+  N1 undecided: Qwen3-8B 0.824 (0.625 to 1.000), Llama-3.1-8B-Instruct 0.667 (0.412 to 0.889), Falcon3-7B-Instruct 0.600 (0.000 to 1.000); not decided by the rule fixed before the runs
+  N2 undecided: Qwen3-8B 0.706 (0.471 to 0.895), Llama-3.1-8B-Instruct 0.933 (0.786 to 1.000), Falcon3-7B-Instruct 0.600 (0.000 to 1.000); not decided by the rule fixed before the runs

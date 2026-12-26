@@ -1,0 +1,6 @@
+q32: 1862 replies; right 0.910, unfinished 0.002, unreadable 0.000
+r1: 3724 replies; right 0.184, unfinished 0.003, unreadable 0.000
+kept 1717 of 1862 problems (0.922)
+never reached, by answer digits: 3: 3/5, 4: 1/2, 5: 0/13, 6: 9/151, 7: 63/790, 8: 39/622, 9: 22/199, 10: 5/53, 11: 0/17, 12: 0/3, 13: 0/3, 14: 3/4
+never reached, by split: test: 31/273, train: 114/1589
+wrote data/math/gsmbig_kept.txt

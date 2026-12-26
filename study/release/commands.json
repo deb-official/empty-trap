@@ -1,0 +1,170 @@
+{
+ "release_places": [
+  "analysis/release_places.py"
+ ],
+ "sure_vs_return": [
+  "analysis/sure_vs_return.py"
+ ],
+ "places_split": [
+  "analysis/places_split.py"
+ ],
+ "hinge_split": [
+  "analysis/hinge_split.py"
+ ],
+ "e1_repair_vs_firing": [
+  "analysis/e1_repair_vs_firing.py"
+ ],
+ "r4_checks": [
+  "analysis/r4_checks.py"
+ ],
+ "place_vs_size": [
+  "analysis/place_vs_size.py"
+ ],
+ "pl_plz": [
+  "analysis/pl_plz.py"
+ ],
+ "dist_read": [
+  "analysis/dist_read.py"
+ ],
+ "rule_oc": [
+  "analysis/rule_oc.py"
+ ],
+ "prefix_unique": [
+  "analysis/prefix_unique.py"
+ ],
+ "rates": [
+  "analysis/rates.py"
+ ],
+ "shares_models_ci": [
+  "analysis/shares_models_ci.py"
+ ],
+ "round18_recounts": [
+  "analysis/round18_recounts.py"
+ ],
+ "procedure_dryrun": [
+  "analysis/procedure_dryrun.py"
+ ],
+ "gate_near": [
+  "analysis/gate_near.py"
+ ],
+ "fourth_share": [
+  "analysis/fourth_share.py"
+ ],
+ "evasion": [
+  "analysis/evasion.py"
+ ],
+ "mp_tables": [
+  "analysis/mp_tables.py"
+ ],
+ "exposure": [
+  "analysis/exposure.py",
+  "code/penalty"
+ ],
+ "late_read": [
+  "analysis/late_read.py",
+  "code/penalty"
+ ],
+ "copying_count": [
+  "analysis/copying_count.py",
+  "code/penalty"
+ ],
+ "silent_prob": [
+  "analysis/silent_prob.py",
+  "code/penalty"
+ ],
+ "signal_read": [
+  "analysis/signal_read.py",
+  "code/penalty"
+ ],
+ "mixed_read": [
+  "analysis/mixed_read.py",
+  "code/penalty"
+ ],
+ "validity_over_training": [
+  "analysis/validity_over_training.py",
+  "code/penalty"
+ ],
+ "copy_curve": [
+  "analysis/copy_curve.py",
+  "code/release"
+ ],
+ "order_strata": [
+  "analysis/order_strata.py",
+  "data/order/*.jsonl"
+ ],
+ "order_read": [
+  "analysis/order_read.py",
+  "data/order/*.jsonl"
+ ],
+ "order2_read": [
+  "analysis/order2_read.py",
+  "data/order2/*.jsonl"
+ ],
+ "think_read": [
+  "analysis/think_read.py",
+  "data/think/*.jsonl"
+ ],
+ "sq_read": [
+  "analysis/sq_read.py",
+  "data/sq/*.jsonl"
+ ],
+ "sq2_bins": [
+  "analysis/sq2_bins.py",
+  "data/sq2/*.jsonl"
+ ],
+ "sq_sure_bins": [
+  "analysis/sq_sure_bins.py",
+  "data/sq/*.jsonl"
+ ],
+ "sq2_read": [
+  "analysis/sq_read.py",
+  "data/sq2/*.jsonl"
+ ],
+ "think_long2_read": [
+  "analysis/think_long_read.py",
+  "data/think-long2/*.jsonl"
+ ],
+ "sym_screen": [
+  "analysis/sym_screen_read.py",
+  "data/sym/*.jsonl"
+ ],
+ "sym_read": [
+  "analysis/sym_read.py",
+  "[withheld]",
+  "data/symtest/q1.jsonl",
+  "data/symtest/q32.jsonl",
+  "data/symtest/granite.jsonl",
+  "data/symtest/phi4.jsonl"
+ ],
+ "s5_matched": [
+  "analysis/s5_matched.py",
+  "data/mg/*_margin.jsonl"
+ ],
+ "rr_base": [
+  "analysis/rr_base.py",
+  "data/rr/*_aime_p*.jsonl"
+ ],
+ "e1tier1_read": [
+  "analysis/e1_read.py",
+  "data/e1tier1",
+  "--code",
+  "code/penalty",
+  "--runs",
+  "jobs/e1tier1.tsv"
+ ],
+ "e1tier2_read": [
+  "analysis/e1_read.py",
+  "data/e1tier2",
+  "--code",
+  "code/penalty",
+  "--runs",
+  "jobs/e1tier2.tsv"
+ ],
+ "e1v12_read": [
+  "e1v12/e1v12_read.py",
+  "data/e1v12",
+  "data/e1tier1",
+  "--code",
+  "code/penalty"
+ ]
+}

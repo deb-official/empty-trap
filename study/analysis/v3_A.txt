@@ -1,0 +1,36 @@
+A-q4.jsonl@256: failed 1472, rescued 611, use +0.412 (+0.387 to +0.437): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.664 (0.626 to 0.702)  met
+A-q4.jsonl@512: failed 1461, rescued 495, use +0.324 (+0.299 to +0.348): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.509 (0.465 to 0.554)  undecided
+A-q4.jsonl@1024: failed 675, rescued 322, use +0.164 (+0.113 to +0.215): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.189 (0.148 to 0.234)  contradicted
+A-q32.jsonl@256: failed 1437, rescued 724, use +0.498 (+0.473 to +0.524): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.511 (0.475 to 0.547)  undecided
+A-q32.jsonl@512: failed 1435, rescued 690, use +0.456 (+0.428 to +0.482): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.423 (0.387 to 0.461)  contradicted
+A-q32.jsonl@1024: failed 790, rescued 430, use +0.266 (+0.220 to +0.310): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.277 (0.234 to 0.320)  contradicted
+A-granite.jsonl@256: failed 1487, rescued 346, use +0.228 (+0.206 to +0.249): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.327 (0.277 to 0.377)  contradicted
+A-granite.jsonl@512: failed 1139, rescued 326, use +0.159 (+0.127 to +0.191): judged
+  A1 first 0.000 (0.000 to 0.000)  met
+  A2 all   0.000 (0.000 to 0.000)  met
+  A3 late  0.101 (0.069 to 0.135)  contradicted
+
+A1: families {'Qwen': 'passes', 'Granite': 'passes'}: HOLDS IN TWO FAMILIES
+A2: families {'Qwen': 'passes', 'Granite': 'passes'}: HOLDS IN TWO FAMILIES
+A3: families {'Qwen': 'fails', 'Granite': 'fails'}: FAILS

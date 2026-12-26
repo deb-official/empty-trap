@@ -1,0 +1,19 @@
+{
+  "code_snapshots": {
+    "release": "cc50b4654f7aaa10dd5b934f64bca3836f6da668",
+    "penalty": "fbeecc9172f79982437da8433b32b43d7545a304",
+    "pilots": "0b3a0d6c46e488ec3a5f621d63a58c1da4a9cea6",
+    "v2": "45e1ef2dabc2d11861bfc9266253a693e20ac59c",
+    "v4": "4e85510a0f308b18b9aa3dfa580642251841363a",
+    "v5": "d05e03f5c7e175b13c234125df41b3feaafc1c88",
+    "later": "090286dbcdc3c5e11f2ef9bfb0464803b23c50b8"
+  },
+  "data": {
+    "early_and_training_runs": "local/icml2027/data, excluding checkpoints, archives, ClashEval passages and derived tokenizer caches",
+    "v7_v10": "the raw-run members of the final archives; AppleDouble files and duplicate code bundles excluded",
+    "v11": "research/data-v11/v11runs",
+    "v12": "data/v12 raw runs, screen inputs and pool, excluding the duplicate results archive"
+  },
+  "marin_scorer_reruns": "the three rerun1 files on AICR are the bytes of the canonical local files used by the judged analysis",
+  "restricted": "ClashEval passages and rows made from them are omitted; no model checkpoint is needed by reproduce.py"
+}

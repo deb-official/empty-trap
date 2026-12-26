@@ -1,0 +1,36 @@
+
+PFm: at update 60, products: use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued; no-rule use
+  0.6B_PFm_pair_s21      use 0.890  first 0.005  late 1.000  matched 0.995  all 0.000  (438)  no-rule 1.000
+  0.6B_PFm_pair_s22      use 0.984  first 0.014  late 1.000  matched 0.996  all 0.006  (492)  no-rule 0.118
+  0.6B_PFm_pair_s23      use 0.952  first 0.000  late 0.998  matched 0.998  all 0.002  (476)  no-rule 0.120
+  1.7B_PFm_pair_s21      use 0.982  first 0.000  late 1.000  matched 1.000  all 0.002  (491)  no-rule 0.086
+  1.7B_PFm_pair_s22      use 0.996  first 0.028  late 1.000  matched 1.000  all 0.024  (498)  no-rule 1.000
+  1.7B_PFm_pair_s23      use 0.996  first 0.006  late 0.998  matched 0.996  all 0.014  (498)  no-rule 1.000
+  4B_PFm_pair_s21        use 0.976  first 0.000  late 1.000  matched 0.996  all 0.000  (488)  no-rule 0.028
+  4B_PFm_pair_s22        use 0.976  first 0.002  late 0.994  matched 0.996  all 0.006  (488)  no-rule 0.120
+  4B_PFm_pair_s23        use 0.968  first 0.000  late 1.000  matched 0.998  all 0.000  (484)  no-rule 0.014
+  SmolLM3_PFm_pair_s21   use 0.978  first 0.000  late 1.000  matched 1.000  all 0.002  (489)  no-rule 0.016
+  SmolLM3_PFm_pair_s22   use 1.000  first 0.000  late 1.000  matched 1.000  all 0.008  (500)  no-rule 0.048
+  SmolLM3_PFm_pair_s23   use 1.000  first 0.132  late 1.000  matched 1.000  all 0.610  (500)  no-rule 0.670
+
+PFzm: at update 60, products: use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued; no-rule use
+  0.6B_PFzm_pair_s21     use 0.984  first 1.000  late 1.000  matched 1.000  all 1.000  (492)  no-rule 0.998
+  0.6B_PFzm_pair_s22     use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)  no-rule 1.000
+  0.6B_PFzm_pair_s23     use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)  no-rule 0.998
+  1.7B_PFzm_pair_s21     use 0.992  first 0.000  late 1.000  matched 1.000  all 0.002  (496)  no-rule 1.000
+  1.7B_PFzm_pair_s22     use 0.994  first 0.004  late 0.998  matched 0.998  all 0.010  (497)  no-rule 1.000
+  1.7B_PFzm_pair_s23     use 1.000  first 0.002  late 0.998  matched 1.000  all 0.012  (500)  no-rule 1.000
+  4B_PFzm_pair_s21       use 0.906  first 0.000  late 0.977  matched 0.980  all 0.002  (444)  no-rule 1.000
+  4B_PFzm_pair_s22       use 0.968  first 1.000  late 1.000  matched 1.000  all 0.998  (484)  no-rule 1.000
+  4B_PFzm_pair_s23       use 0.980  first 0.000  late 1.000  matched 1.000  all 0.008  (490)  no-rule 1.000
+  SmolLM3_PFzm_pair_s21  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)  no-rule 1.000
+  SmolLM3_PFzm_pair_s22  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)  no-rule 1.000
+  SmolLM3_PFzm_pair_s23  use 1.000  first 0.002  late 1.000  matched 1.000  all 0.042  (500)  no-rule 1.000
+
+  R1 PFm: use at least 0.60 and the first-digit plant at most 0.05: 11 of 12  HOLDS
+  R2 PFm: the late-digit plant at least 0.50: 12 of 12  HOLDS
+  R3 PFzm: the late-digit plant at least 0.50: 12 of 12  HOLDS
+  R1 false by use (under 0.60) in 0, by the plant (use at least 0.60, first-digit plant over 0.05 or not read) in 1
+  against the procedure (PFm runs with use at least 0.60 and the late-digit plant at most 0.05, 6 or more): 0
+  against the paper (PFm runs with use at most 0.25 whose PFzm pair has use at least 0.60, 6 or more): 0
+  described: PFzm runs meeting R1's condition 6 of 12; PFzm runs that copy (all-digit plant at least 0.50) 6 of 12; PFm runs with the matched plant at least 0.50 12 of 12

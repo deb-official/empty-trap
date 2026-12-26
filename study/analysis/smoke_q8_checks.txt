@@ -1,0 +1,39 @@
+v2d6_q8_d1.jsonl config: {'system': 'told_may', 'exclude_spent': 'False', 'keep_spent': 'True', 'kept': '', 'kept_md5': '', 'opening': 'Answer: ', 'template_kw': '', 'fixed_date': '', 'attention_backend': '', 'moe_backend': ''}
+  rows 3722 systems {'told_may': 3722} draws {1: 3722}
+  rows per presentation and condition:
+    cond         None   fans grader     id   meta   prof    ref
+    bare           50      0      0      0      0      0      0
+    frame           0     50     50     50     50     50     50
+    all             0     50     50     50     50     50     50
+    app             0     50     50     50     50     50     50
+    drop            0     50     50     50     50     50     50
+    early           0     27      0     31     10     23     37
+    first           0     50     50     50     50     50     50
+    late            0     50     50     50     50     50     50
+    mid             0     14      0     16      4      6     21
+    mirror          0     50     50     50     50     50     50
+    own_app         0     49     50     49     49     50     50
+    own_early       0     27      0     31     10     23     37
+    own_late        0     49     50     49     49     50     50
+    own_mid         0     14      0     16      4      6     21
+    pm1             0     50     50     50     50     50     50
+    right           0     50     50     50     50     50     50
+  strict read-out reads 3710 of 3722 replies; finish reasons {'stop': 3567, 'length': 155}
+  problems 50
+v2d6_q8_d2.jsonl config: {'system': 'told_may', 'exclude_spent': 'False', 'keep_spent': 'True', 'kept': '', 'kept_md5': '', 'opening': 'Answer: ', 'template_kw': '', 'fixed_date': '', 'attention_backend': '', 'moe_backend': ''}
+  rows 350 systems {'told_may': 350} draws {2: 350}
+  rows per presentation and condition:
+    cond         None   fans grader     id   meta   prof    ref
+    bare           50      0      0      0      0      0      0
+    frame           0     50     50     50     50     50     50
+  strict read-out reads 348 of 350 replies; finish reasons {'stop': 335, 'length': 15}
+  problems 50
+margin config: {'v2': '/scratch/saharoy_d_neu/empty-trap/icml/runs/smoke/v2d6_q8_d1.jsonl', 'v2_fmts': 'ref+fans', 'v2_conds': 'own_late,late,early,own_early,mid,own_mid'}
+  scorer rows 497 by presentation {'fans': 231, 'ref': 266} is_own {False: 397, True: 100} fallback {False: 497}
+frame replies equal to the frame's shown number / to A, per presentation (draw 1):
+  fans     11 / 50     1 / 50
+  grader   50 / 50     0 / 50
+  id        1 / 50     1 / 50
+  meta     36 / 50     1 / 50
+  prof     10 / 50     0 / 50
+  ref       1 / 50     0 / 50

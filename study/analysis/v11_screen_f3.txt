@@ -1,0 +1,53 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: absent
+model files and versions (models-FS-q17-8.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-FS-q17-7.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-FS-q17-6.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+
+granite-3.3-8b-instruct 4 digits: no file
+granite-3.3-8b-instruct 5 digits: no file
+granite-3.3-8b-instruct 6 digits: no file
+Qwen3-8B 6 digits: no file
+Qwen3-8B 7 digits: no file
+Qwen3-8B 8 digits: no file
+Qwen3-4B 6 digits: no file
+Qwen3-4B 7 digits: no file
+Qwen3-4B 8 digits: no file
+Qwen3-1.7B 6 digits: ended 0.948, failed 0.065, use 0.615, rescued 13, median tokens 4783.5, mean 5501.495 (judged run, 1200 x 8 texts at 2,000 tokens/s: 7.335 A100-hours)  refused: failed under 0.20; under 30 rescued
+Qwen3-1.7B 7 digits: ended 0.902, failed 0.280, use 0.875, rescued 55, median tokens 5866.0, mean 6863.002 (judged run, 1200 x 8 texts at 2,000 tokens/s: 9.151 A100-hours)  ADMITS
+Qwen3-1.7B 8 digits: ended 0.802, failed 0.730, use 0.952, rescued 141, median tokens 6944.5, mean 8185.700 (judged run, 1200 x 8 texts at 2,000 tokens/s: 10.914 A100-hours)  refused: under 0.90 of texts ended
+
+F picks (fewest admitting digits; Qwen in the order Qwen3-8B, Qwen3-4B, Qwen3-1.7B): {"Granite": null, "Qwen": ["Qwen3-1.7B", 7]}
+  FEWER THAN TWO FAMILIES ADMITTED: F2 and the against line are undecided; F1 can hold on the admitted family only

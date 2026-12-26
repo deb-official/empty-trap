@@ -1,0 +1,19 @@
+v12_read.py sha256 b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1
+  Falcon3-7B-Instruct / reasoning: problems 200, failed 155 (0.775), rescued 15, other failed 140, use -0.013, readable 0.555, ended 0.223, mean tokens 898.769
+    refuses: readable below 0.90; naturally ended below 0.90; use below 0.10; fewer than 30 rescued
+  Llama-3.1-8B-Instruct / reasoning: problems 200, failed 172 (0.860), rescued 20, other failed 152, use 0.070, readable 0.766, ended 0.489, mean tokens 4121.974
+    refuses: readable below 0.90; naturally ended below 0.90; use below 0.10; fewer than 30 rescued
+  Mistral-7B-Instruct-v0.3 / reasoning: problems 200, failed 198 (0.990), rescued 1, other failed 197, use 0.000, readable 0.186, ended 0.989, mean tokens 507.766
+    refuses: readable below 0.90; use below 0.10; fewer than 30 rescued
+  Falcon3-7B-Instruct / direct: problems 200, failed 194 (0.970), rescued 10, other failed 184, use 0.041, readable 0.845, ended 0.963, mean tokens 10.337
+    refuses: readable below 0.90; use below 0.10; fewer than 30 rescued
+  Llama-3.1-8B-Instruct / direct: problems 200, failed 197 (0.985), rescued 14, other failed 183, use 0.056, readable 0.763, ended 0.923, mean tokens 13.742
+    refuses: readable below 0.90; use below 0.10; fewer than 30 rescued
+  Mistral-7B-Instruct-v0.3 / direct: problems 200, failed 194 (0.970), rescued 3, other failed 191, use 0.010, readable 0.725, ended 0.960, mean tokens 13.543
+    refuses: readable below 0.90; use below 0.10; fewer than 30 rescued
+admitted: []
+  reasoning: fewer than two families admitted; the cross-family statement is underpowered
+  sentence: "The published natural-math setting did not admit enough families with readable, rescued and other failed problems to judge the cross-family statements; we report the flow and abstain."
+  direct: fewer than two families admitted; the cross-family statement is underpowered
+  sentence: "The published natural-math setting did not admit enough families with readable, rescued and other failed problems to judge the cross-family statements; we report the flow and abstain."
+admission manifest sha256 ff55e6a481ebff0a09f0d8cc97a38177ba6350adc52bd9d6389e1aaba0243c41

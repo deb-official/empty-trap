@@ -1,0 +1,33 @@
+Protocol v2 draft 6.6: the simulated test over noises of 1.00 to 2.00 nats in steps of 0.05, then at six noises off the grid (analysis/v2_simtest.py, 27 runs; md5 v2_simtest.py 61203cc6, v2_analysis.py 0b6f5060; the runner ~/research/code/empty-trap-d61/src)
+
+  1.00 nat: exit 0; h 0.0081; first four seeds' largest S7 +0.077; new seeds' largest not run; S7's line 0.10 after 0 rounds; the cap does not bind; 504 met, 0 missed, 0 S7 checks not checked; md5 1a542f9c
+  1.05 nat: exit 0; h 0.0081; first four seeds' largest S7 +0.083; new seeds' largest not run; S7's line 0.10 after 0 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 cc36663e
+  1.10 nat: exit 0; h 0.0088; first four seeds' largest S7 +0.088; new seeds' largest not run; S7's line 0.10 after 0 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 2f6a0bc2
+  1.15 nat: exit 0; h 0.0082; first four seeds' largest S7 +0.093; new seeds' largest +0.089; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 e3044cea
+  1.20 nat: exit 0; h 0.0086; first four seeds' largest S7 +0.099; new seeds' largest +0.094; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 3ecb32d3
+  1.25 nat: exit 0; h 0.0084; first four seeds' largest S7 +0.105; new seeds' largest +0.099; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 f0dc7014
+  1.30 nat: exit 0; h 0.0085; first four seeds' largest S7 +0.111; new seeds' largest +0.105; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 e0a77193
+  1.35 nat: exit 0; h 0.0083; first four seeds' largest S7 +0.117; new seeds' largest +0.111; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 4e74f419
+  1.40 nat: exit 0; h 0.0084; first four seeds' largest S7 +0.122; new seeds' largest +0.117; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 bc99f8b5
+  1.45 nat: exit 0; h 0.0084; first four seeds' largest S7 +0.128; new seeds' largest +0.124; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 95600c47
+  1.50 nat: exit 0; h 0.0085; first four seeds' largest S7 +0.133; new seeds' largest +0.130; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 58c0e023
+  1.55 nat: exit 0; h 0.0085; first four seeds' largest S7 +0.140; new seeds' largest +0.136; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 1d22c0f4
+  1.60 nat: exit 0; h 0.0085; first four seeds' largest S7 +0.145; new seeds' largest +0.141; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 ad21b57a
+  1.65 nat: exit 0; h 0.0087; first four seeds' largest S7 +0.151; new seeds' largest +0.149; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 ba5fa8b3
+  1.70 nat: exit 0; h 0.0084; first four seeds' largest S7 +0.157; new seeds' largest +0.157; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 1f870fd6
+  1.75 nat: exit 0; h 0.0088; first four seeds' largest S7 +0.162; new seeds' largest +0.164; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 e9f2091e
+  1.80 nat: exit 0; h 0.0086; first four seeds' largest S7 +0.170; new seeds' largest +0.172; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 31dbcc1c
+  1.85 nat: exit 0; h 0.0087; first four seeds' largest S7 +0.176; new seeds' largest +0.178; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 899eb587
+  1.90 nat: exit 0; h 0.0089; first four seeds' largest S7 +0.182; new seeds' largest +0.184; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 be07ccaf
+  1.95 nat: exit 0; h 0.0091; first four seeds' largest S7 +0.187; new seeds' largest +0.190; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 d65ffec3
+  2.00 nat: exit 0; h 0.0091; first four seeds' largest S7 +0.192; new seeds' largest not run; S7's line 0.25 after 0 rounds; the cap binds (note printed); 490 met, 0 missed, 13 S7 checks not checked; md5 b52f4960
+
+  off the grid (6.6; the check of 6.5, finding 4):
+  1.114 nat: exit 0; h 0.0088; first four seeds' largest S7 +0.090; new seeds' largest not run; S7's line 0.10 after 0 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 bf079210
+  1.143 nat: exit 0; h 0.0083; first four seeds' largest S7 +0.092; new seeds' largest +0.088; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 3cfd1f46
+  1.144 nat: exit 0; h 0.0082; first four seeds' largest S7 +0.092; new seeds' largest +0.088; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 5fce1da0
+  1.243 nat: exit 0; h 0.0084; first four seeds' largest S7 +0.104; new seeds' largest +0.098; S7's line 0.15 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 a857e33e
+  1.905 nat: exit 0; h 0.0089; first four seeds' largest S7 +0.183; new seeds' largest +0.185; S7's line 0.20 after 1 rounds; the cap does not bind; 503 met, 0 missed, 0 S7 checks not checked; md5 cdf30b67
+  3.0 nat: exit 0; h 0.0090; first four seeds' largest S7 +0.290; new seeds' largest not run; S7's line 0.30 after 0 rounds; the cap binds (note printed); 490 met, 0 missed, 13 S7 checks not checked; md5 e021e913
+
+27 of 27 runs exit 0; the cap binds at 2.00, 3.0

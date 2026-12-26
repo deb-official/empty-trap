@@ -1,0 +1,5 @@
+{"kept": 1717, "test_split_dropped": 242, "spent_text_dropped": 0, "short_dropped": 0, "pool": 1475}
+pool 1475; distinct ids 1475; distinct questions 1475; distinct masked texts 1475
+masked texts that occur more than once: 0 (problems in them: 0; to drop if the first of each is kept: 0)
+answer digits: 3: 2, 4: 1, 5: 10, 6: 123, 7: 626, 8: 501, 9: 149, 10: 41, 11: 15, 12: 3, 13: 3, 14: 1
+after the calibration split of 200: 1275 judged problems, with repeats dropped

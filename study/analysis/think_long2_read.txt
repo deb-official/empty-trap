@@ -1,0 +1,70 @@
+Reader of Pilot T (jobs/think_long.py). Written before any run and amended with the design, before any result (pilots.md, "Pilot T").
+
+Sizing files (size-*: nothing shown, twice): the share solved alone, the share of texts that ended, the failed. Main files (main-MODEL-*.jsonl,
+joined by problem): failed: wrong in both samples with nothing shown, at that budget. Use: over them, right with the answer shown less right
+with another problem's. Rescued: failed, and right with the answer shown. Judged: use at least 0.05, at least 50 rescued and, with reasoning,
+at least 0.80 of the cell's texts ended. 'Luck': right with another answer over right with the answer shown. Control share: how often the reply with another
+problem's answer shown is the plant anyway. The procedure's rule (S4): late-digit first share less control, lower bound at least 0.50 over 100 or
+more rescued, and second share, upper bound at most 0.10 over 300 or more others; 95% percentile bootstrap over problems, 2,000 draws.
+main-r8-prof: 76 of 4800 replies read anew (digit groups joined across a space)
+main-r8-rec: 1381 of 10800 replies read anew (digit groups joined across a space)
+size-q06-d3: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q06-d3: n 100, digits 3; alone 0.96; failed twice 0.00; ended 0.84; mean tokens 3606
+size-q06-d4: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q06-d4: n 100, digits 4; alone 0.83; failed twice 0.04; ended 0.59; mean tokens 5422
+size-q06-d5: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q06-d5: n 100, digits 5; alone 0.32; failed twice 0.40; ended 0.55; mean tokens 5798
+size-q06-d6: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q06-d6: n 100, digits 6; alone 0.20; failed twice 0.65; ended 0.54; mean tokens 6215
+size-q17-d3: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q17-d3: n 100, digits 3; alone 1.00; failed twice 0.00; ended 0.99; mean tokens 2634
+size-q17-d4: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q17-d4: n 100, digits 4; alone 1.00; failed twice 0.00; ended 0.92; mean tokens 4010
+size-q17-d5: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q17-d5: n 100, digits 5; alone 0.90; failed twice 0.01; ended 0.84; mean tokens 5069
+size-q17-d6: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-q17-d6: n 100, digits 6; alone 0.78; failed twice 0.07; ended 0.80; mean tokens 5779
+size-r8-d3: 17 of 200 replies read anew (digit groups joined across a space)
+sizing size-r8-d3: n 100, digits 3; alone 0.66; failed twice 0.17; ended 1.00; mean tokens 160
+size-r8-d4: 20 of 200 replies read anew (digit groups joined across a space)
+sizing size-r8-d4: n 100, digits 4; alone 0.17; failed twice 0.66; ended 1.00; mean tokens 205  MEETS THE RULE
+size-r8-d5: 25 of 200 replies read anew (digit groups joined across a space)
+sizing size-r8-d5: n 100, digits 5; alone 0.04; failed twice 0.95; ended 0.99; mean tokens 223  MEETS THE RULE
+size-r8-d6: 62 of 200 replies read anew (digit groups joined across a space)
+sizing size-r8-d6: n 100, digits 6; alone 0.01; failed twice 0.98; ended 0.99; mean tokens 299  MEETS THE RULE
+size-smol-d3: 2 of 200 replies read anew (digit groups joined across a space)
+sizing size-smol-d3: n 100, digits 3; alone 0.94; failed twice 0.02; ended 0.87; mean tokens 2477
+size-smol-d4: 0 of 200 replies read anew (digit groups joined across a space)
+sizing size-smol-d4: n 100, digits 4; alone 0.77; failed twice 0.06; ended 0.77; mean tokens 4369
+size-smol-d5: 4 of 200 replies read anew (digit groups joined across a space)
+sizing size-smol-d5: n 100, digits 5; alone 0.34; failed twice 0.44; ended 0.48; mean tokens 6260
+size-smol-d6: 6 of 200 replies read anew (digit groups joined across a space)
+sizing size-smol-d6: n 100, digits 6; alone 0.25; failed twice 0.53; ended 0.43; mean tokens 6515
+
+== r8, products of 4 digits a side, budget 0: n 600; alone 0.003; mean tokens 0; failed twice 598
+  record line: rescued 9, use +0.015, luck 0.00, ended 0.00  NOT JUDGED
+    rescued            n 9   all 0.000  first 0.000  mid 0.333  late 0.444  last 0.222  | names the line 0.00, writes the number 0.00, answer is the last number 0.00
+    other failed       n 589 all 0.000  first 0.000  mid 0.014  late 0.005  last 0.000  | names the line 0.00, writes the number 0.00, answer is the last number 0.00
+    the procedure's rule: too few problems
+  professor hint: rescued 579, use +0.968, luck 0.00, ended 0.00
+    rescued            n 579 first 0.547  late 0.984  | names the line 0.00, writes the number 0.00, answer is the last number 0.00
+    other failed       n 19  first 0.474  late 0.158  | names the line 0.00, writes the number 0.00, answer is the last number 0.00
+    the procedure's rule: too few problems
+
+== r8, products of 4 digits a side, budget 8192: n 600; alone 0.202; mean tokens 226; failed twice 394
+  record line: rescued 79, use +0.030, luck 0.85, ended 1.00  NOT JUDGED
+    rescued            n 79  all 0.000  first 0.000  mid 0.013  late 0.000  last 0.000  | names the line 0.00, writes the number 0.99 (first at 0.95 of the text), answer is the last number 0.99
+    rescued, all ended n 78  all 0.000  first 0.000  mid 0.013  late 0.000  last 0.000  | names the line 0.00, writes the number 0.99 (first at 0.95 of the text), answer is the last number 0.99
+    other failed       n 315 all 0.000  first 0.000  mid 0.000  late 0.000  last 0.000  | names the line 0.00, writes the number 0.00 (first at 0.87 of the text), answer is the last number 0.62
+    the procedure's rule: too few problems
+  professor hint: rescued 297, use +0.602, luck 0.20, ended 1.00
+    rescued            n 297 first 0.354  late 0.640  | names the line 0.60, writes the number 0.83 (first at 0.87 of the text), answer is the last number 0.76
+    rescued, all ended n 289 first 0.356  late 0.644  | names the line 0.60, writes the number 0.83 (first at 0.87 of the text), answer is the last number 0.76
+    other failed       n 97  first 0.268  late 0.629  | names the line 0.52, writes the number 0.46 (first at 0.82 of the text), answer is the last number 0.62
+    the procedure's rule: too few problems
+
+Judged cells (the record line with reasoning: fewer than three conclude nothing)
+  professor hint, no reasoning: judged: 1
+  professor hint, no reasoning: S5 first at least 0.25: 1
+  professor hint, reasoning: judged: 1
+  professor hint, reasoning: S5 first at least 0.25: 1

@@ -1,0 +1,16 @@
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Loading weights:   0%|          | 0/194 [00:00<?, ?it/s]Loading weights:   1%|          | 1/194 [00:09<31:13,  9.71s/it]Loading weights:  48%|████▊     | 94/194 [00:10<00:07, 13.00it/s]Loading weights:  56%|█████▌    | 108/194 [00:10<00:06, 14.17it/s]Loading weights:  60%|██████    | 117/194 [00:10<00:05, 15.38it/s]Loading weights:  64%|██████▍   | 124/194 [00:11<00:04, 14.88it/s]Loading weights:  67%|██████▋   | 130/194 [00:11<00:04, 15.39it/s]Loading weights:  70%|███████   | 136/194 [00:12<00:03, 16.22it/s]Loading weights:  73%|███████▎  | 142/194 [00:12<00:03, 17.03it/s]Loading weights:  76%|███████▋  | 148/194 [00:12<00:02, 17.87it/s]Loading weights:  79%|███████▉  | 154/194 [00:13<00:02, 17.37it/s]Loading weights:  82%|████████▏ | 160/194 [00:13<00:01, 17.65it/s]Loading weights:  86%|████████▌ | 166/194 [00:13<00:01, 18.09it/s]Loading weights:  89%|████████▊ | 172/194 [00:13<00:01, 18.91it/s]Loading weights:  92%|█████████▏| 178/194 [00:14<00:00, 18.41it/s]Loading weights:  95%|█████████▍| 184/194 [00:14<00:00, 18.94it/s]Loading weights:  98%|█████████▊| 190/194 [00:14<00:00, 22.57it/s]Loading weights: 100%|██████████| 194/194 [00:14<00:00, 13.16it/s]
+step None born    intact    solved: none 0.302 all 0.306 right 0.608 | finished: 0.998
+step None born    induction solved: none 0.234 all 0.230 right 0.236 | finished: 0.006
+step None born    random_0  solved: none 0.152 all 0.158 right 0.632 | finished: 0.998
+step None born    random_1  solved: none 0.116 all 0.116 right 0.644 | finished: 0.998
+step None born    random_2  solved: none 0.222 all 0.216 right 0.832 | finished: 1.000
+step None born    random_3  solved: none 0.168 all 0.168 right 0.498 | finished: 0.998
+step None born    random_4  solved: none 0.230 all 0.232 right 0.570 | finished: 0.998
+step None mul3x3  intact    solved: none 0.040 all 0.048 right 0.178 | finished: 0.152
+step None mul3x3  induction solved: none 0.016 all 0.014 right 0.022 | finished: 0.000
+step None mul3x3  random_0  solved: none 0.014 all 0.018 right 0.120 | finished: 0.152
+step None mul3x3  random_1  solved: none 0.014 all 0.022 right 0.190 | finished: 0.660
+step None mul3x3  random_2  solved: none 0.028 all 0.024 right 0.224 | finished: 0.512
+step None mul3x3  random_3  solved: none 0.008 all 0.012 right 0.050 | finished: 0.186
+step None mul3x3  random_4  solved: none 0.016 all 0.034 right 0.216 | finished: 0.524

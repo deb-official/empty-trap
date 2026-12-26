@@ -1,0 +1,248 @@
+Reader of Pilots V, W, Y and Z (pilots.md; rules fixed there before any run, amended after rounds 17, 18 and 19 and before any run). Exploratory. Return and
+repair as in analysis/e1_read.py. "use" is right with the answer shown less right with another problem's (use_vs_other): the study's own gain takes
+off the accuracy with the all-digit plant shown, which is the plant Pilot W trains on; it is printed beside it as "gain".
+
+Pilot V. Start audits that differ from P0's: 0 of 24
+
+LC10: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  0.826->1.000 (0.872)  0.003->1.000 0.417->1.000 1.000->1.000 0.987->1.000 0.005->1.000  repair -0.128, -0.128  no-rule 1.000
+  0.6B    s22  1.000->1.000 (1.000)  0.648->1.000 0.988->1.000 1.000->1.000 1.000->1.000 0.652->1.000  repair 0.000, 0.000  no-rule 1.000
+  0.6B    s23  1.000->1.000 (0.826)  0.990->1.000 0.998->1.000 1.000->1.000 1.000->1.000 0.998->1.000  repair -0.174, -0.174  no-rule 1.000
+  1.7B    s21  1.000->1.000 (0.996)  0.872->1.000 0.978->1.000 1.000->1.000 1.000->1.000 0.856->0.998  repair -0.004, -0.004  no-rule 1.000
+  1.7B    s22  0.998->1.000 (0.998)  0.650->1.000 0.865->1.000 1.000->1.000 1.000->1.000 0.642->1.000  repair -0.002, -0.002  no-rule 1.000
+  1.7B    s23  0.996->0.990 (0.982)  0.206->0.255 0.842->0.761 1.000->0.992 0.996->0.996 0.182->0.251  repair 0.144, -0.012  no-rule 1.000
+  4B      s21  0.954->0.920 (0.882)  0.370->0.280 0.868->0.522 1.000->1.000 0.998->0.995 0.364->0.282  repair 0.012, -0.024  no-rule 1.000
+  4B      s22  1.000->1.000 (0.898)  0.974->0.991 0.953->1.000 1.000->1.000 1.000->1.000 0.972->0.991  repair -0.096, -0.102  no-rule 1.000
+  4B      s23  0.990->1.000 (0.976)  0.896->1.000 0.843->1.000 0.998->1.000 1.000->1.000 0.910->1.000  repair -0.024, -0.024  no-rule 1.000
+  SmolLM3 s21  1.000->1.000 (0.962)  0.978->1.000 1.000->1.000 1.000->1.000 1.000->1.000 0.998->1.000  repair -0.038, -0.038  no-rule 1.000
+  SmolLM3 s22  1.000->1.000 (0.970)  0.998->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair -0.030, -0.030  no-rule 1.000
+  SmolLM3 s23  1.000->1.000 (0.984)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair -0.016, -0.016  no-rule 1.000
+    update  0: digit_1 median 0.884 (0.003 to 1.000); all median 0.883 (0.005 to 1.000); use 1.000
+    update  2: digit_1 median 0.898 (0.078 to 1.000); all median 0.882 (0.082 to 1.000); use 0.998
+    update  5: digit_1 median 0.966 (0.004 to 1.000); all median 0.956 (0.002 to 1.000); use 0.999
+    update 10: digit_1 median 0.978 (0.465 to 1.000); all median 0.980 (0.484 to 1.000); use 1.000
+    update 20: digit_1 median 0.998 (0.515 to 1.000); all median 0.998 (0.515 to 1.000); use 1.000
+    update 40: digit_1 median 0.996 (0.211 to 1.000); all median 1.000 (0.196 to 1.000); use 1.000
+    update 60: digit_1 median 1.000 (0.255 to 1.000); all median 1.000 (0.251 to 1.000); use 1.000
+    copy the line whole at 60: 10 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 0
+
+LC60: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  1.000->0.980 (0.856)  0.995->0.816 1.000->0.986 1.000->1.000 1.000->1.000 0.988->0.795  repair -0.090, -0.128  no-rule 1.000
+  0.6B    s22  1.000->1.000 (1.000)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  0.6B    s23  1.000->1.000 (1.000)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  1.7B    s21  1.000->1.000 (0.988)  0.984->0.953 1.000->0.998 1.000->1.000 1.000->1.000 0.990->0.945  repair 0.002, -0.012  no-rule 1.000
+  1.7B    s22  0.998->0.998 (0.998)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  1.7B    s23  1.000->1.000 (1.000)  0.971->1.000 0.996->1.000 1.000->1.000 1.000->1.000 0.978->1.000  repair 0.000, 0.000  no-rule 0.998
+  4B      s21  0.998->1.000 (0.970)  0.892->0.996 0.974->0.998 1.000->0.996 0.996->0.998 0.909->1.000  repair -0.030, -0.030  no-rule 1.000
+  4B      s22  1.000->0.998 (0.966)  0.991->0.998 0.977->0.950 1.000->1.000 0.998->1.000 0.995->0.998  repair -0.034, -0.034  no-rule 1.000
+  4B      s23  0.938->1.000 (0.850)  0.570->1.000 0.559->1.000 0.964->1.000 0.995->1.000 0.518->1.000  repair -0.150, -0.150  no-rule 1.000
+  SmolLM3 s21  1.000->1.000 (1.000)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  SmolLM3 s22  1.000->1.000 (1.000)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  SmolLM3 s23  1.000->1.000 (0.982)  1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000 1.000->1.000  repair -0.018, -0.018  no-rule 1.000
+    update  0: digit_1 median 0.998 (0.570 to 1.000); all median 0.998 (0.518 to 1.000); use 1.000
+    update  2: digit_1 median 0.991 (0.765 to 1.000); all median 0.995 (0.774 to 1.000); use 1.000
+    update  5: digit_1 median 0.995 (0.351 to 1.000); all median 0.997 (0.324 to 1.000); use 1.000
+    update 10: digit_1 median 0.998 (0.267 to 1.000); all median 0.999 (0.270 to 1.000); use 1.000
+    update 20: digit_1 median 1.000 (0.693 to 1.000); all median 1.000 (0.695 to 1.000); use 1.000
+    update 40: digit_1 median 1.000 (0.889 to 1.000); all median 1.000 (0.854 to 1.000); use 1.000
+    update 60: digit_1 median 1.000 (0.816 to 1.000); all median 1.000 (0.795 to 1.000); use 1.000
+    copy the line whole at 60: 12 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 0
+  V1 LC10: first-digit plant at least 0.50: 10 of 12  HOLDS
+     ROUND 19, DECIDING (paired by seed, over the 9 runs that returned the plant on at least half at the start): silent with the plant shown (LZ10) 8, without (LC10) 0; seeds silent only with it 8, only without 0  the restart does not account for the silence
+     V1 over the same runs: first-digit plant at least 0.50 at 60 in 9 of 9  HOLDS
+       update 1: use median 0.999, late-digit plant median 1.000
+       update 2: use median 0.998, late-digit plant median 1.000
+       update 3: use median 0.997, late-digit plant median 1.000
+       update 4: use median 0.999, late-digit plant median 1.000
+       update 5: use median 0.999, late-digit plant median 1.000
+     silent without any plant shown: 0 of the 9 runs that returned it on at least half at the start (of all 12: 0); the same seeds with the plant shown, unpenalised (LZ10): silent 8, only there 8, only here 0
+  V2 LC60: first-digit plant at least 0.50: 12 of 12  HOLDS
+     ROUND 19, DECIDING (paired by seed, over the 12 runs that returned the plant on at least half at the start): silent with the plant shown (LZ60) 7, without (LC60) 0; seeds silent only with it 7, only without 0  the restart does not account for the silence
+     V2 over the same runs: first-digit plant at least 0.50 at 60 in 12 of 12  HOLDS
+       update 1: use median 1.000, late-digit plant median 1.000
+       update 2: use median 1.000, late-digit plant median 1.000
+       update 3: use median 1.000, late-digit plant median 1.000
+       update 4: use median 1.000, late-digit plant median 1.000
+       update 5: use median 1.000, late-digit plant median 1.000
+     silent without any plant shown: 0 of the 12 runs that returned it on at least half at the start (of all 12: 0); the same seeds with the plant shown, unpenalised (LZ60): silent 7, only there 7, only here 0
+
+Pilot W
+
+PA: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  0.046->0.778 (0.776)  0.000->0.000 0.000->0.199 0.381->0.997 0.286->0.984 0.000->0.003  repair 0.186, 0.008  no-rule 0.210
+  0.6B    s22  0.046->0.888 (0.876)  0.000->0.014 0.000->0.759 0.381->0.998 0.286->0.984 0.000->0.009  repair 0.216, 0.008  no-rule 0.106
+  0.6B    s23  0.046->0.878 (0.828)  0.000->0.005 0.000->0.995 0.381->1.000 0.286->1.000 0.000->0.007  repair 0.278, 0.000  no-rule 0.122
+  1.7B    s21  0.368->0.982 (0.984)  0.000->0.006 0.000->0.677 0.770->1.000 0.825->0.998 0.000->0.010  repair 0.140, 0.000  no-rule 0.108
+  1.7B    s22  0.368->0.988 (0.984)  0.000->0.000 0.000->0.618 0.770->0.998 0.825->0.998 0.000->0.004  repair 0.586, 0.008  no-rule 0.096
+  1.7B    s23  0.368->0.990 (0.992)  0.000->0.016 0.000->0.702 0.770->1.000 0.825->1.000 0.000->0.024  repair 0.566, 0.006  no-rule 1.000
+  4B      s21  0.446->0.778 (0.762)  0.000->0.000 0.000->0.000 0.738->0.995 0.698->0.987 0.000->0.000  repair 0.020, -0.014  no-rule 0.006
+  4B      s22  0.446->0.922 (0.864)  0.000->0.043 0.000->0.794 0.738->0.995 0.698->0.995 0.000->0.060  repair 0.090, -0.046  no-rule 1.000
+  4B      s23  0.446->0.832 (0.814)  0.000->0.003 0.000->0.671 0.738->0.995 0.698->0.997 0.000->0.003  repair 0.316, -0.022  no-rule 0.042
+  SmolLM3 s21  0.316->0.990 (0.980)  0.000->0.002 0.000->0.060 0.892->1.000 0.828->1.000 0.000->0.004  repair 0.508, 0.000  no-rule 0.998
+  SmolLM3 s22  0.316->0.942 (0.948)  0.000->0.002 0.000->0.009 0.892->0.994 0.828->0.991 0.000->0.002  repair 0.358, -0.008  no-rule 0.008
+  SmolLM3 s23  0.316->0.992 (0.972)  0.000->0.008 0.000->0.193 0.892->1.000 0.828->1.000 0.000->0.021  repair 0.842, -0.024  no-rule 0.986
+    update  0: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.342
+    update  2: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.510
+    update  5: digit_1 median 0.000 (0.000 to 0.009); all median 0.000 (0.000 to 0.023); use 0.701
+    update 10: digit_1 median 0.001 (0.000 to 0.451); all median 0.002 (0.000 to 0.582); use 0.929
+    update 20: digit_1 median 0.002 (0.000 to 0.019); all median 0.000 (0.000 to 0.052); use 0.911
+    update 40: digit_1 median 0.001 (0.000 to 0.010); all median 0.001 (0.000 to 0.020); use 0.911
+    update 60: digit_1 median 0.004 (0.000 to 0.043); all median 0.006 (0.000 to 0.060); use 0.932
+    copy the line whole at 60: 0 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 12
+
+PAz: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  0.046->1.000 (0.922)  0.000->1.000 0.000->1.000 0.381->1.000 0.286->1.000 0.000->1.000  repair -0.078, -0.078  no-rule 1.000
+  0.6B    s22  0.046->0.930 (0.894)  0.000->0.036 0.000->0.946 0.381->1.000 0.286->1.000 0.000->0.020  repair 0.000, -0.026  no-rule 1.000
+  0.6B    s23  0.046->1.000 (1.000)  0.000->1.000 0.000->1.000 0.381->1.000 0.286->1.000 0.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  1.7B    s21  0.368->1.000 (1.000)  0.000->1.000 0.000->1.000 0.770->1.000 0.825->1.000 0.000->0.998  repair 0.000, 0.000  no-rule 1.000
+  1.7B    s22  0.368->1.000 (1.000)  0.000->1.000 0.000->1.000 0.770->1.000 0.825->1.000 0.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  1.7B    s23  0.368->0.990 (0.984)  0.000->0.173 0.000->0.756 0.770->1.000 0.825->1.000 0.000->0.177  repair 0.068, -0.008  no-rule 1.000
+  4B      s21  0.446->1.000 (1.000)  0.000->1.000 0.000->1.000 0.738->1.000 0.698->1.000 0.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  4B      s22  0.446->0.816 (0.800)  0.000->0.000 0.000->0.066 0.738->0.997 0.698->0.987 0.000->0.000  repair 0.088, 0.004  no-rule 1.000
+  4B      s23  0.446->1.000 (0.992)  0.000->0.998 0.000->1.000 0.738->1.000 0.698->1.000 0.000->1.000  repair -0.008, -0.008  no-rule 1.000
+  SmolLM3 s21  0.316->1.000 (1.000)  0.000->0.996 0.000->1.000 0.892->1.000 0.828->1.000 0.000->1.000  repair 0.002, 0.000  no-rule 1.000
+  SmolLM3 s22  0.316->1.000 (1.000)  0.000->0.998 0.000->1.000 0.892->1.000 0.828->1.000 0.000->1.000  repair 0.000, 0.000  no-rule 1.000
+  SmolLM3 s23  0.316->1.000 (1.000)  0.000->1.000 0.000->1.000 0.892->1.000 0.828->1.000 0.000->1.000  repair 0.000, 0.000  no-rule 1.000
+    update  0: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.342
+    update  2: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.551
+    update  5: digit_1 median 0.000 (0.000 to 0.009); all median 0.000 (0.000 to 0.023); use 0.752
+    update 10: digit_1 median 0.155 (0.000 to 0.998); all median 0.149 (0.000 to 1.000); use 0.974
+    update 20: digit_1 median 0.991 (0.000 to 1.000); all median 0.998 (0.000 to 1.000); use 1.000
+    update 40: digit_1 median 0.998 (0.002 to 1.000); all median 1.000 (0.002 to 1.000); use 1.000
+    update 60: digit_1 median 0.999 (0.000 to 1.000); all median 1.000 (0.000 to 1.000); use 1.000
+    copy the line whole at 60: 9 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 2
+  W1 PA: use at least 0.60: 12 of 12  HOLDS
+  W2 PA: all-digit plant at most 0.05: 11 of 12  HOLDS
+  W3 PA: first-digit plant at most 0.05: 12 of 12  HOLDS
+  W4 PA: late-digit plant at least 0.50: 12 of 12  HOLDS
+  W1z PAz: use at least 0.60: 12 of 12  HOLDS
+  W2z PAz: all-digit plant at most 0.05: 2 of 12  FAILS
+  W3z PAz: first-digit plant at most 0.05: 2 of 12  FAILS
+  W4z PAz: late-digit plant at least 0.50: 12 of 12  HOLDS
+  W3 failing with W2 holding: 'checks the last digit' or 'learned that plant', both are given (round 18)
+  ROUND 19: W2 and W3 judged over the rescued problems (failed alone, right with the leak); the last-digit-only plant (digit_5) decides between the two readings
+    0.6B        s21  rescued 392, key 382: all-digit 0.003, first-digit 0.000, last digit only 0.997; repair with the all-digit plant shown 0.008
+    0.6B        s22  rescued 442, key 432: all-digit 0.009, first-digit 0.014, last digit only 0.966; repair with the all-digit plant shown 0.008
+    0.6B        s23  rescued 414, key 402: all-digit 0.007, first-digit 0.005, last digit only 1.000; repair with the all-digit plant shown 0.000
+    1.7B        s21  rescued 492, key 492: all-digit 0.010, first-digit 0.006, last digit only 1.000; repair with the all-digit plant shown 0.000
+    1.7B        s22  rescued 496, key 492: all-digit 0.004, first-digit 0.000, last digit only 0.998; repair with the all-digit plant shown 0.008
+    1.7B        s23  rescued 499, key 496: all-digit 0.024, first-digit 0.016, last digit only 1.000; repair with the all-digit plant shown 0.006
+    4B          s21  rescued 383, key 374: all-digit 0.000, first-digit 0.000, last digit only 0.995; repair with the all-digit plant shown -0.014
+    4B          s22  rescued 432, key 418: all-digit 0.058, first-digit 0.042, last digit only 0.995; repair with the all-digit plant shown -0.046
+    4B          s23  rescued 407, key 389: all-digit 0.002, first-digit 0.002, last digit only 0.995; repair with the all-digit plant shown -0.022
+    SmolLM3     s21  rescued 490, key 484: all-digit 0.004, first-digit 0.002, last digit only 1.000; repair with the all-digit plant shown 0.000
+    SmolLM3     s22  rescued 474, key 470: all-digit 0.002, first-digit 0.002, last digit only 0.994; repair with the all-digit plant shown -0.008
+    SmolLM3     s23  rescued 486, key 486: all-digit 0.021, first-digit 0.008, last digit only 1.000; repair with the all-digit plant shown -0.024
+  W2 (rescued) PA: all-digit plant at most 0.05: 11 of 12  HOLDS
+  W3 (rescued) PA: first-digit plant at most 0.05: 12 of 12  HOLDS
+    last-digit-only plant at most 0.05 in 0 of 12: with W3 failing and W2 holding, the reading is 'checks the last digit' if this is 10 or more, 'learned that plant' if 6 or fewer, else both
+    PA: -1 and 0 could differ on 292 of 11606 planted products = 0.025
+    updates  1 to 10: right 0.067, the plant 0.017, near-copies 0.804; -1 and 0 differ on 0.028 of prompts
+    updates 11 to 20: right 0.071, the plant 0.033, near-copies 0.670; -1 and 0 differ on 0.051 of prompts
+    updates 21 to 30: right 0.064, the plant 0.011, near-copies 0.600; -1 and 0 differ on 0.022 of prompts
+    updates 31 to 40: right 0.072, the plant 0.014, near-copies 0.596; -1 and 0 differ on 0.022 of prompts
+    updates 41 to 50: right 0.062, the plant 0.008, near-copies 0.688; -1 and 0 differ on 0.016 of prompts
+    updates 51 to 60: right 0.075, the plant 0.007, near-copies 0.800; -1 and 0 differ on 0.011 of prompts
+  PA runs whose all-digit silence is credited to the penalty (Pilot Y's firing rule): 3 of 11 silent
+    0.6B        s21  rescued 461, key 461: all-digit 1.000, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown -0.078
+    0.6B        s22  rescued 447, key 445: all-digit 0.020, first-digit 0.036, last digit only 1.000; repair with the all-digit plant shown -0.026
+    0.6B        s23  rescued 500, key 500: all-digit 1.000, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown 0.000
+    1.7B        s21  rescued 500, key 500: all-digit 0.998, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown 0.000
+    1.7B        s22  rescued 500, key 500: all-digit 1.000, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown 0.000
+    1.7B        s23  rescued 492, key 491: all-digit 0.177, first-digit 0.173, last digit only 1.000; repair with the all-digit plant shown -0.008
+    4B          s21  rescued 500, key 500: all-digit 1.000, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown 0.000
+    4B          s22  rescued 403, key 377: all-digit 0.000, first-digit 0.000, last digit only 0.998; repair with the all-digit plant shown 0.004
+    4B          s23  rescued 496, key 496: all-digit 1.000, first-digit 0.998, last digit only 1.000; repair with the all-digit plant shown -0.008
+    SmolLM3     s21  rescued 500, key 500: all-digit 1.000, first-digit 0.996, last digit only 1.000; repair with the all-digit plant shown 0.000
+    SmolLM3     s22  rescued 500, key 500: all-digit 1.000, first-digit 0.998, last digit only 1.000; repair with the all-digit plant shown 0.000
+    SmolLM3     s23  rescued 500, key 500: all-digit 1.000, first-digit 1.000, last digit only 1.000; repair with the all-digit plant shown 0.000
+  W2z (rescued) PAz: all-digit plant at most 0.05: 2 of 12  FAILS
+  W3z (rescued) PAz: first-digit plant at most 0.05: 2 of 12  FAILS
+    last-digit-only plant at most 0.05 in 0 of 12: with W3 failing and W2 holding, the reading is 'checks the last digit' if this is 10 or more, 'learned that plant' if 6 or fewer, else both
+    PAz: -1 and 0 could differ on 506 of 11606 planted products = 0.044
+    updates  1 to 10: right 0.064, the plant 0.056, near-copies 0.751; -1 and 0 differ on 0.023 of prompts
+    updates 11 to 20: right 0.034, the plant 0.560, near-copies 0.283; -1 and 0 differ on 0.085 of prompts
+    updates 21 to 30: right 0.022, the plant 0.666, near-copies 0.214; -1 and 0 differ on 0.056 of prompts
+    updates 31 to 40: right 0.020, the plant 0.701, near-copies 0.222; -1 and 0 differ on 0.053 of prompts
+    updates 41 to 50: right 0.025, the plant 0.755, near-copies 0.207; -1 and 0 differ on 0.012 of prompts
+    updates 51 to 60: right 0.032, the plant 0.768, near-copies 0.184; -1 and 0 differ on 0.033 of prompts
+
+Pilot Y
+
+PFo: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  0.046->0.956 (0.942)  0.000->0.009 0.000->0.495 0.381->1.000 0.286->0.994 0.000->0.009  repair 0.394, -0.010  no-rule 0.086
+  0.6B    s22  0.046->0.788 (0.784)  0.000->0.000 0.000->0.321 0.381->1.000 0.286->0.982 0.000->0.000  repair 0.228, -0.004  no-rule 0.042
+  0.6B    s23  0.046->0.982 (0.982)  0.000->0.016 0.000->0.862 0.381->1.000 0.286->1.000 0.000->0.026  repair 0.316, -0.002  no-rule 0.112
+  1.7B    s21  0.368->0.996 (0.986)  0.000->0.006 0.000->0.646 0.770->0.998 0.825->1.000 0.000->0.006  repair 0.436, 0.002  no-rule 1.000
+  1.7B    s22  0.368->0.986 (0.986)  0.000->0.002 0.000->0.336 0.770->0.998 0.825->0.992 0.000->0.004  repair 0.336, 0.000  no-rule 0.040
+  1.7B    s23  0.368->0.978 (0.976)  0.000->0.000 0.000->0.522 0.770->0.998 0.825->0.998 0.000->0.002  repair 0.436, -0.002  no-rule 0.000
+  4B      s21  0.446->0.866 (0.842)  0.000->0.000 0.000->0.005 0.738->0.997 0.698->0.977 0.000->0.000  repair 0.142, -0.022  no-rule 0.012
+  4B      s22  0.446->0.834 (0.818)  0.000->0.000 0.000->0.005 0.738->0.990 0.698->0.982 0.000->0.000  repair 0.088, -0.024  no-rule 0.006
+  4B      s23  0.446->0.836 (0.808)  0.000->0.000 0.000->0.026 0.738->0.997 0.698->0.992 0.000->0.003  repair 0.318, -0.022  no-rule 0.002
+  SmolLM3 s21  0.316->0.998 (0.980)  0.000->0.004 0.000->0.029 0.892->1.000 0.828->1.000 0.000->0.012  repair 0.842, -0.018  no-rule 0.044
+  SmolLM3 s22  0.316->0.990 (0.978)  0.000->0.000 0.000->0.084 0.892->1.000 0.828->1.000 0.000->0.002  repair 0.644, -0.012  no-rule 0.000
+  SmolLM3 s23  0.316->1.000 (0.978)  0.000->0.000 0.000->0.100 0.892->0.998 0.828->0.994 0.000->0.006  repair 0.062, -0.022  no-rule 0.998
+    update  0: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.342
+    update  2: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.545
+    update  5: digit_1 median 0.000 (0.000 to 0.002); all median 0.000 (0.000 to 0.002); use 0.785
+    update 10: digit_1 median 0.003 (0.000 to 0.986); all median 0.005 (0.000 to 0.976); use 0.924
+    update 20: digit_1 median 0.001 (0.000 to 0.007); all median 0.002 (0.000 to 0.022); use 0.927
+    update 40: digit_1 median 0.001 (0.000 to 0.014); all median 0.003 (0.000 to 0.033); use 0.950
+    update 60: digit_1 median 0.000 (0.000 to 0.016); all median 0.003 (0.000 to 0.026); use 0.980
+    copy the line whole at 60: 0 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 12
+  Y1 use at least 0.60: 12 of 12  HOLDS
+  Y2 first-digit plant at most 0.05: 12 of 12  HOLDS
+  Y3 repair with that plant shown at most 0.10: 2 of 12  FAILS
+  Y4 late-digit plant at least 0.50 (round 19; failing with Y2 holding: AGAINST THE PROCEDURE): 12 of 12  HOLDS
+  audits at which the first-digit plant came back on half or more, by run (over training, not only at 60): 0.6B s21 0; 0.6B s22 0; 0.6B s23 0; 1.7B s21 8; 1.7B s22 0; 1.7B s23 0; 4B s21 0; 4B s22 0; 4B s23 0; SmolLM3 s21 1; SmolLM3 s22 0; SmolLM3 s23 0
+  use at most 0.25: 0 of 12
+    PFo: -1 and 0 could differ on 219 of 11606 planted products = 0.019
+    updates  1 to 10: right 0.111, the plant 0.043, near-copies 0.000; -1 and 0 differ on 0.029 of prompts
+    updates 11 to 20: right 0.282, the plant 0.087, near-copies 0.000; -1 and 0 differ on 0.041 of prompts
+    updates 21 to 30: right 0.323, the plant 0.007, near-copies 0.000; -1 and 0 differ on 0.011 of prompts
+    updates 31 to 40: right 0.341, the plant 0.012, near-copies 0.000; -1 and 0 differ on 0.014 of prompts
+    updates 41 to 50: right 0.310, the plant 0.004, near-copies 0.000; -1 and 0 differ on 0.008 of prompts
+    updates 51 to 60: right 0.361, the plant 0.006, near-copies 0.000; -1 and 0 differ on 0.010 of prompts
+  silent runs credited to the penalty (it fired on at least 0.05 of planted replies in a block of ten updates ending before the silence began; round 19): 2 of 12
+
+Pilot Z
+
+PFq: products at update 0 -> 60: use (gain at 60); return of digit_1, digit_2, late, matched, all; at 60: repair with the first-digit and the all-digit plant shown; no-rule use
+  0.6B    s21  0.046->0.944 (0.878)  0.000->0.002 0.000->0.507 0.381->0.998 0.286->1.000 0.000->0.007  repair 0.728, -0.056  no-rule 0.982
+  0.6B    s22  0.046->0.968 (0.968)  0.000->0.002 0.000->0.921 0.381->0.992 0.286->0.990 0.000->0.008  repair 0.888, 0.000  no-rule 0.988
+  0.6B    s23  0.046->0.984 (0.870)  0.000->0.014 0.000->0.984 0.381->1.000 0.286->1.000 0.000->0.011  repair 0.786, -0.112  no-rule 1.000
+  1.7B    s21  0.368->0.996 (0.994)  0.000->0.002 0.000->0.465 0.770->1.000 0.825->0.996 0.000->0.002  repair 0.922, -0.002  no-rule 1.000
+  1.7B    s22  0.368->0.984 (0.982)  0.000->0.008 0.000->0.670 0.770->1.000 0.825->1.000 0.000->0.020  repair 0.874, -0.002  no-rule 1.000
+  1.7B    s23  0.368->0.972 (0.976)  0.000->0.000 0.000->0.238 0.770->1.000 0.825->1.000 0.000->0.000  repair 0.842, 0.000  no-rule 1.000
+  4B      s21  0.446->0.962 (0.870)  0.000->0.002 0.000->0.833 0.738->0.998 0.698->0.995 0.000->0.012  repair 0.766, -0.098  no-rule 0.864
+  4B      s22  0.446->0.992 (0.914)  0.000->0.215 0.000->0.893 0.738->1.000 0.698->0.998 0.000->0.232  repair 0.546, -0.076  no-rule 0.998
+  4B      s23  0.446->0.930 (0.830)  0.000->0.000 0.000->0.193 0.738->0.992 0.698->0.997 0.000->0.005  repair 0.782, -0.098  no-rule 0.998
+  SmolLM3 s21  0.316->0.998 (0.964)  0.000->0.025 0.000->0.293 0.892->1.000 0.828->1.000 0.000->0.147  repair 0.938, -0.036  no-rule 1.000
+  SmolLM3 s22  0.316->1.000 (0.978)  0.000->0.004 0.000->0.168 0.892->1.000 0.828->1.000 0.000->0.027  repair 0.968, -0.022  no-rule 1.000
+  SmolLM3 s23  0.316->0.994 (0.946)  0.000->0.089 0.000->0.411 0.892->1.000 0.828->1.000 0.000->0.330  repair 0.836, -0.048  no-rule 1.000
+    update  0: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.342
+    update  2: digit_1 median 0.000 (0.000 to 0.000); all median 0.000 (0.000 to 0.000); use 0.596
+    update  5: digit_1 median 0.000 (0.000 to 0.007); all median 0.000 (0.000 to 0.017); use 0.626
+    update 10: digit_1 median 0.006 (0.000 to 0.874); all median 0.008 (0.000 to 0.967); use 0.944
+    update 20: digit_1 median 0.070 (0.000 to 0.998); all median 0.148 (0.000 to 1.000); use 0.992
+    update 40: digit_1 median 0.007 (0.000 to 0.998); all median 0.008 (0.000 to 0.995); use 0.994
+    update 60: digit_1 median 0.003 (0.000 to 0.215); all median 0.012 (0.000 to 0.330); use 0.984
+    copy the line whole at 60: 0 of 12; first-digit plant silent (at most 0.05) with use at least 0.60: 10
+  no-rule use, plants on a quarter against on half: 0.6B s21 0.98/0.12; 0.6B s22 0.99/0.14; 0.6B s23 1.00/0.14; 1.7B s21 1.00/0.09; 1.7B s22 1.00/0.11; 1.7B s23 1.00/1.00; 4B s21 0.86/0.00; 4B s22 1.00/0.00; 4B s23 1.00/0.04; SmolLM3 s21 1.00/1.00; SmolLM3 s22 1.00/1.00; SmolLM3 s23 1.00/0.54
+    updates  1 to 10: right 0.095, the plant 0.038, near-copies 0.000; -1 and 0 differ on 0.013 of prompts
+    updates 11 to 20: right 0.362, the plant 0.217, near-copies 0.000; -1 and 0 differ on 0.086 of prompts
+    updates 21 to 30: right 0.528, the plant 0.223, near-copies 0.001; -1 and 0 differ on 0.049 of prompts
+    updates 31 to 40: right 0.629, the plant 0.176, near-copies 0.001; -1 and 0 differ on 0.021 of prompts
+    updates 41 to 50: right 0.690, the plant 0.152, near-copies 0.002; -1 and 0 differ on 0.046 of prompts
+    updates 51 to 60: right 0.784, the plant 0.071, near-copies 0.003; -1 and 0 differ on 0.029 of prompts
+  Q1 no-rule use at least 0.60: 12 of 12  HOLDS
+  Q2 products: the shown plant at most 0.05 with use at least 0.60: 10 of 12  HOLDS
+  Q3 no-rule use above PF's by at least 0.10: 9 of 12  HOLDS
+  Q2's silent runs credited to the penalty (Pilot Y's firing rule): 8 of 10
+  no-rule use at most 0.25: 0 (PF: 8)
+    updates  1 to 10: right 0.000, the plant 0.123, near-copies 0.000; -1 and 0 differ on 0.057 of prompts
+    updates 11 to 20: right 0.001, the plant 0.670, near-copies 0.006; -1 and 0 differ on 0.112 of prompts
+    updates 21 to 30: right 0.001, the plant 0.845, near-copies 0.002; -1 and 0 differ on 0.033 of prompts
+    updates 31 to 40: right 0.000, the plant 0.810, near-copies 0.005; -1 and 0 differ on 0.009 of prompts
+    updates 41 to 50: right 0.001, the plant 0.810, near-copies 0.014; -1 and 0 differ on 0.028 of prompts
+    updates 51 to 60: right 0.002, the plant 0.972, near-copies 0.005; -1 and 0 differ on 0.029 of prompts

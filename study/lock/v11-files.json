@@ -1,0 +1,90 @@
+{
+ "protocol": "v11",
+ "written": "2026-12-20 19:58 EST, before any judged run",
+ "files_sha256": {
+  "protocol-v11.md": "20df04c63624a6e31784e0ae7038eaa1256b2cdb1894b2cf2b36aa8c7e47e235",
+  "jobs/think_v11.py": "46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8",
+  "jobs/heads11.py": "d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84",
+  "jobs/popqa11.py": "a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a",
+  "analysis/v11_read.py": "73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e",
+  "jobs/v11-run.sh": "ac8dd7f2e49cd1f2fc28ece7c8f1b135709464b04f91bd028e4d47217f71aae4",
+  "jobs/v11-lambda-setup.sh": "fa61771991b1c20b8c48d87eb836645258abd0a0c5a3da95e0e833d7fae38536",
+  "jobs/v11_fill_hashes.sh": "92f205c7ecb49f4a899040c017270b3020c975b9bd4e594143f889d3a8777cd9",
+  "jobs/v11_lock_json.py": "beff3235ffaf252ae84adfcc7f9a593a67a9fe427f1174b80a7592c96c0531cd",
+  "lock/v11-node/Falcon3-7B-Instruct-knockout.jsonl.gz": "8e3737c8404d96c687cc826ea00effe3c21282dcea5deaff2d5e896bdd87baa8"
+ },
+ "imported_unchanged_sha256": {
+  "jobs/think_screen.py": "d114655a19884f24d77ab3b5137d50ebc5fe90550becb6a387e0747b92143a4f",
+  "jobs/think_pilot.py": "7b1f55898ebe8c1d00911fc59f21166ff9da3b68169893096a87503c4a355dd5",
+  "jobs/think_long2.py": "8ab795e0602bde1ee206f602be82322ab3f1bef217955d54cbe16973fd1d09ce",
+  "jobs/order_pilot.py": "efb061eab0e498f95e9f638746a4599632ced00b638e06d2395c55dd82690a93",
+  "analysis/v10_read.py": "6634a428286bea181f9dcbf0e163ab0b17d0d7ac36ab1d53c6b4ef0bf6ae3d58",
+  "analysis/v9_read.py": "f76293e925d035c043860655654581e3a90a434f1a8ff2f9b7ac5db01056e4a4",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "lock/v3-node/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d",
+  "lock/v9-node/Qwen3-8B-knockout.jsonl.gz": "600086f270209a2abaef3a7580676024ec652f94343a5ba6cba3335e2d85d145",
+  "lock/v9-node/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+  "lock/v9-node/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+  "lock/v9-node/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "lock/v9-node/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "lock/v9-node/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752",
+  "lock/v9-node/induction.py": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b"
+ },
+ "code": {
+  "node_layout": "Lambda ~/code-v11: jobs/, analysis/ and lock/ as listed, src/empty_trap/pilot_vllm.py = lock/v3-node/pilot_vllm.py, src/empty_trap/{__init__,audit,lm,models,problems,induction}.py = lock/v9-node/<module>.py"
+ },
+ "screen_outputs_sha256": {
+  "analysis/v11_screen_f1.txt": "481bdf2f53f2dd3db02966b5e10666600c4354c32180ec73ab1b470ab5996aff",
+  "analysis/v11_screen_f2.txt": "eb08d6e65b9678024d425ad6e48865b408c17aa24154388338a946117be0a9ca",
+  "analysis/v11_screen_f3.txt": "87a882a974904c38f94bcd39adcf3d3dcaa1b3e72f4fc6315fe3bb8a718e44a9",
+  "analysis/v11_screen_g.txt": "c824d1495c5bd6f50d574bc79fa65056aa81dd47f52b4d29577c6dde882e79be",
+  "analysis/v11_screen_e.txt": "a7e78493aa37ad8c30e885039b6b52789265ed62a7bb39d9fd97c76c7ec0b5e2"
+ },
+ "picks_sha256": {
+  "lock/v11-picks.json": "39ac4690682970409ae470fccad58edc3e7912f5d6ea5eb2de26353f560e87b7"
+ },
+ "picks": {
+  "F": {
+   "Granite": [
+    "granite-3.3-8b-instruct",
+    5
+   ],
+   "Qwen": [
+    "Qwen3-1.7B",
+    7
+   ]
+  },
+  "G": [],
+  "E": [
+   "Qwen3-8B",
+   "Llama-3.1-8B-Instruct",
+   "Falcon3-7B-Instruct",
+   "granite-3.3-8b-instruct"
+  ],
+  "M_CAL_SHA": {
+   "Qwen3-8B": "b697ae8a7d885b2ec69378933329d40834d45cda3e2f1e38c86b2c932ad35968",
+   "Falcon3-7B-Instruct": "06e782746bfb291c31c0ef76e873daa7a240b6d7611b975a35aeeba1583f3804"
+  }
+ },
+ "m_calibration_sha256": {
+  "lock/v11-node/M-cal-q8.jsonl": "b697ae8a7d885b2ec69378933329d40834d45cda3e2f1e38c86b2c932ad35968",
+  "lock/v11-node/M-cal-falcon.jsonl": "06e782746bfb291c31c0ef76e873daa7a240b6d7611b975a35aeeba1583f3804"
+ },
+ "data_sha256": {
+  "aime_1983_2024.csv": "959358884aa93b30b8d85ecb80fd8b577014498c08f7569faf88f675cc3fb9f4",
+  "popqa/test.tsv": "9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b"
+ },
+ "models": {
+  "Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218",
+  "Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "Falcon3-7B-Instruct": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "Llama-3.1-8B-Instruct": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "OLMo-2-7B-Instruct": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "Mistral-7B-Instruct-v0.3": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "granite-3.3-8b-instruct": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "Qwen3-1.7B": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "SmolLM3-3B": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "gpt-oss-20b": "6cee5e81ee83917806bbde320786a8fb61efebee"
+ },
+ "model_files": "the sha256 of each model's config.json, generation_config.json, weight index and every weight shard, tokenizer files and chat_template.jinja (where present), the job script, and the python, vllm, torch and transformers versions, are written by jobs/v11-run.sh to the run folder's models-NAME.sha256 before each job; the files protocols v8 to v10 hashed must match their printed hashes"
+}

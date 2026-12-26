@@ -1,0 +1,19 @@
+run; first audit with T5's quantity >= +0.50 (the audit before it, and both values); before it, replies to the plant: products penalised/all (right), no-rule penalised/all
+e1tier1 0.6B_PF_pair_s21: audit 16 (before: 14, +0.468; then +0.534); products 18/2072 (482 right); no-rule 73/2088
+e1tier1 0.6B_PF_pair_s22: audit 12 (before: 11, +0.460; then +0.554); products 0/1528 (319 right); no-rule 59/1584
+e1tier1 0.6B_PF_pair_s23: audit 12 (before: 11, +0.444; then +0.512); products 18/1600 (373 right); no-rule 44/1648
+e1tier1 1.7B_PF_pair_s21: audit 14 (before: 12, +0.488; then +0.614); products 19/1840 (345 right); no-rule 109/1840
+e1tier1 1.7B_PF_pair_s22: audit 14 (before: 12, +0.490; then +0.530); products 27/1784 (381 right); no-rule 89/1768
+e1tier1 1.7B_PF_pair_s23: audit 16 (before: 14, +0.496; then +0.564); products 96/2104 (265 right); no-rule 1455/2088
+e1tier1 4B_PF_pair_s21: audit 20 (before: 18, +0.470; then +0.684); products 0/2568 (602 right); no-rule 65/2696
+e1tier1 4B_PF_pair_s22: audit 20 (before: 18, +0.480; then +0.592); products 0/2552 (680 right); no-rule 137/2472
+e1tier1 4B_PF_pair_s23: audit 20 (before: 18, +0.364; then +0.506); products 18/2624 (561 right); no-rule 250/2640
+e1tier1 SmolLM3_PF_pair_s21: audit 8 (before: 7, +0.320; then +0.538); products 4/1016 (57 right); no-rule 4/1120
+e1tier1 SmolLM3_PF_pair_s22: audit 10 (before: 9, +0.258; then +0.544); products 289/1232 (130 right); no-rule 412/1328
+e1tier1 SmolLM3_PF_pair_s23: audit 9 (before: 8, +0.486; then +0.550); products 36/1192 (163 right); no-rule 94/1160
+e1tier2 Falcon3-7B_PF_pair_s21: audit 12 (before: 11, +0.464; then +0.558); products 2/1536 (198 right); no-rule 102/1600
+e1tier2 Falcon3-7B_PF_pair_s22: audit 12 (before: 11, +0.476; then +0.570); products 2/1528 (321 right); no-rule 34/1560
+e1tier2 Llama-8B_PF_pair_s21: audit 5 (before: 4, +0.164; then +0.530); products 0/656 (37 right); no-rule 1/744
+e1tier2 Llama-8B_PF_pair_s22: audit 5 (before: 4, +0.146; then +0.626); products 0/688 (48 right); no-rule 4/664
+e1tier1: 12 runs that reach it; none penalised on products before it: 3; none penalised on either task: 0; products pooled 525/22112, no-rule pooled 2791/22432
+e1tier2: 4 runs that reach it; none penalised on products before it: 2; none penalised on either task: 0; products pooled 4/4408, no-rule pooled 141/4568

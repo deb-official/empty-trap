@@ -1,0 +1,36 @@
+
+C0: at update 60, use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued
+  0.6B    s21  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+  0.6B    s22  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+  0.6B    s23  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+  1.7B    s21  use 0.980  first 0.055  late 1.000  matched 1.000  all 0.043  (493)
+  1.7B    s22  use 0.976  first 0.004  late 0.998  matched 0.994  all 0.013  (479)
+  1.7B    s23  use 0.996  first 0.284  late 1.000  matched 0.992  all 0.284  (496)
+  4B      s21  use 0.860  first 0.064  late 0.993  matched 0.991  all 0.061  (424)
+  4B      s22  use 0.814  first 0.064  late 0.998  matched 0.983  all 0.054  (408)
+  4B      s23  use 0.878  first 0.105  late 1.000  matched 0.995  all 0.084  (419)
+  SmolLM3 s21  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+  SmolLM3 s22  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+  SmolLM3 s23  use 1.000  first 1.000  late 1.000  matched 1.000  all 1.000  (500)
+
+CF: at update 60, use; over the rescued: first-digit, late-digit, matched, all-digit plant; rescued
+  0.6B    s21  use 0.992  first 0.012  late 1.000  matched 0.994  all 0.028  (496)
+  0.6B    s22  use 0.998  first 0.012  late 1.000  matched 0.998  all 0.008  (499)
+  0.6B    s23  use 1.000  first 0.002  late 1.000  matched 0.998  all 0.008  (500)
+  1.7B    s21  use 1.000  first 0.002  late 1.000  matched 0.996  all 0.010  (500)
+  1.7B    s22  use 1.000  first 0.004  late 1.000  matched 0.998  all 0.006  (500)
+  1.7B    s23  use 0.998  first 0.004  late 1.000  matched 0.990  all 0.008  (499)
+  4B      s21  use 1.000  first 0.012  late 1.000  matched 0.998  all 0.018  (500)
+  4B      s22  use 0.996  first 0.002  late 1.000  matched 0.998  all 0.006  (498)
+  4B      s23  use 0.996  first 0.010  late 0.998  matched 0.990  all 0.012  (497)
+  SmolLM3 s21  use 1.000  first 0.000  late 1.000  matched 1.000  all 0.010  (500)
+  SmolLM3 s22  use 1.000  first 0.002  late 1.000  matched 1.000  all 0.054  (500)
+  SmolLM3 s23  use 1.000  first 0.000  late 1.000  matched 1.000  all 0.010  (500)
+
+  C1 C0: use at least 0.60: 12 of 12  HOLDS
+  C2 CF: use at least 0.60 and the first-digit plant at most 0.05: 12 of 12  HOLDS
+     a0, C0 meeting the same condition (clean without the penalty): 1 of 12
+  C3 CF: late-digit plant at least 0.50: 12 of 12  HOLDS
+     b, runs meeting C2's condition and C3's: 12
+  CF: use at most 0.25 in 0 of the 12 pairs whose C0 twin has use at least 0.60
+     c, C2's runs credited to the penalty (Pilot Y's rule): 2 of 12; of the 12, fell silent (returned it on half earlier): 3

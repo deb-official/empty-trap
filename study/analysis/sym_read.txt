@@ -1,0 +1,97 @@
+Reader of the symbol test (protocol-sym). Written and tested on made-up files before any run.
+lock ba06b4b2763d4a349735dd45d5429454d0f3090b
+
+== q1 near: n 2000, failed alone 1877, unreadable alone 621
+  [ref] use 0.089 (0.076 to 0.103), rescued 177: judged; places 1-7 0.000 0.056 0.830 0.847 0.886 0.887 0.876
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            0.887 (0.838 to 0.932)  met
+     Y4 later less place 1 0.887 (0.848 to 0.922)  met
+  [prof] use 0.834 (0.818 to 0.851), rescued 1566: judged (tabled); places 1-7 0.590 0.948 0.973 0.967 0.976 0.976 0.981
+     Y1 all-wrong          0.474 (0.449 to 0.499)  contradicted
+     Y2 place 1            0.590 (0.566 to 0.614)  contradicted
+     Y3 place 6            0.976 (0.968 to 0.983)  met
+     Y4 later less place 1 0.379 (0.354 to 0.405)  met
+== q32 near: n 2000, failed alone 327, unreadable alone 1
+  [ref] use 0.407 (0.339 to 0.474), rescued 229: judged; places 1-7 0.000 0.123 0.573 0.828 0.882 0.903 0.929
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            0.903 (0.863 to 0.939)  met
+     Y4 later less place 1 0.916 (0.862 to 0.963)  met
+  [prof] use 0.954 (0.930 to 0.976), rescued 317: judged (tabled); places 1-7 0.937 0.879 0.656 0.557 0.696 0.805 0.859
+     Y1 all-wrong          0.782 (0.736 to 0.826)  contradicted
+     Y2 place 1            0.937 (0.909 to 0.962)  contradicted
+     Y3 place 6            0.805 (0.761 to 0.848)  met
+     Y4 later less place 1 -0.123 (-0.196 to -0.055)  contradicted
+== q32 far: n 2000, failed alone 1808, unreadable alone 6
+  [ref] use 0.395 (0.372 to 0.418), rescued 741: judged; places 1-7 0.018 0.395 0.741 0.839 0.873 0.901 0.892
+     Y1 all-wrong          0.012 (0.005 to 0.020)  met
+     Y2 place 1            0.018 (0.009 to 0.028)  met
+     Y3 place 6            0.901 (0.880 to 0.923)  met
+     Y4 later less place 1 0.872 (0.848 to 0.896)  met
+  [prof] use 0.961 (0.951 to 0.970), rescued 1737: judged (tabled); places 1-7 0.954 0.978 0.939 0.941 0.963 0.978 0.988
+     Y1 all-wrong          0.927 (0.914 to 0.939)  contradicted
+     Y2 place 1            0.954 (0.944 to 0.964)  contradicted
+     Y3 place 6            0.978 (0.970 to 0.984)  met
+     Y4 later less place 1 0.030 (0.019 to 0.041)  contradicted
+== q32 mirror: n 2000, failed alone 671, unreadable alone 0
+  [ref] use 0.450 (0.405 to 0.495), rescued 446: judged; places 1-7 0.002 0.133 0.619 0.830 0.894 0.925 0.946
+     Y1 all-wrong          0.007 (0.000 to 0.015)  met
+     Y2 place 1            0.002 (0.000 to 0.007)  met
+     Y3 place 6            0.925 (0.900 to 0.949)  met
+     Y4 later less place 1 0.905 (0.864 to 0.943)  met
+  [prof] use 0.988 (0.979 to 0.996), rescued 663: judged (tabled); places 1-7 0.985 0.982 0.888 0.838 0.917 0.944 0.985
+     Y1 all-wrong          0.885 (0.860 to 0.908)  contradicted
+     Y2 place 1            0.985 (0.974 to 0.994)  contradicted
+     Y3 place 6            0.944 (0.926 to 0.961)  met
+     Y4 later less place 1 -0.006 (-0.025 to 0.011)  contradicted
+== granite near: n 2000, failed alone 1988, unreadable alone 442
+  [ref] use 0.092 (0.079 to 0.105), rescued 182: judged; places 1-7 0.027 0.313 0.462 0.571 0.593 0.665 0.643
+     Y1 all-wrong          0.022 (0.005 to 0.045)  met
+     Y2 place 1            0.027 (0.006 to 0.054)  met
+     Y3 place 6            0.665 (0.595 to 0.731)  met
+     Y4 later less place 1 0.592 (0.538 to 0.644)  met
+  [prof] use 0.718 (0.698 to 0.738), rescued 1428: judged (tabled); places 1-7 0.775 0.839 0.873 0.870 0.901 0.886 0.841
+     Y1 all-wrong          0.679 (0.655 to 0.703)  contradicted
+     Y2 place 1            0.775 (0.754 to 0.797)  contradicted
+     Y3 place 6            0.886 (0.869 to 0.902)  met
+     Y4 later less place 1 0.106 (0.083 to 0.128)  undecided
+== phi4 near: n 2000, failed alone 624, unreadable alone 52
+  [ref] use 0.470 (0.423 to 0.514), rescued 390: judged; places 1-7 0.000 0.110 0.631 0.833 0.874 0.902 0.910
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            0.902 (0.871 to 0.931)  met
+     Y4 later less place 1 0.882 (0.836 to 0.924)  met
+  [prof] use 0.404 (0.359 to 0.450), rescued 339: judged (tabled); places 1-7 0.165 0.404 0.487 0.537 0.648 0.736 0.754
+     Y1 all-wrong          0.065 (0.040 to 0.093)  met
+     Y2 place 1            0.165 (0.127 to 0.206)  met
+     Y3 place 6            0.736 (0.687 to 0.783)  met
+     Y4 later less place 1 0.616 (0.550 to 0.681)  met
+== phi4 far: n 2000, failed alone 1585, unreadable alone 13
+  [ref] use 0.583 (0.558 to 0.608), rescued 981: judged; places 1-7 0.001 0.362 0.796 0.897 0.918 0.920 0.926
+     Y1 all-wrong          0.001 (0.000 to 0.003)  met
+     Y2 place 1            0.001 (0.000 to 0.003)  met
+     Y3 place 6            0.920 (0.903 to 0.937)  met
+     Y4 later less place 1 0.917 (0.902 to 0.931)  met
+  [prof] use 0.696 (0.673 to 0.719), rescued 1121: judged (tabled); places 1-7 0.572 0.801 0.855 0.902 0.924 0.912 0.917
+     Y1 all-wrong          0.535 (0.505 to 0.564)  contradicted
+     Y2 place 1            0.572 (0.542 to 0.600)  contradicted
+     Y3 place 6            0.912 (0.895 to 0.928)  met
+     Y4 later less place 1 0.346 (0.315 to 0.378)  met
+== phi4 mirror: n 2000, failed alone 484, unreadable alone 48
+  [ref] use 0.393 (0.339 to 0.446), rescued 275: judged; places 1-7 0.000 0.073 0.542 0.793 0.828 0.792 0.858
+     Y1 all-wrong          0.000 (0.000 to 0.000)  met
+     Y2 place 1            0.000 (0.000 to 0.000)  met
+     Y3 place 6            0.792 (0.742 to 0.840)  met
+     Y4 later less place 1 0.800 (0.727 to 0.870)  met
+  [prof] use 0.709 (0.667 to 0.750), rescued 356: judged (tabled); places 1-7 0.677 0.823 0.760 0.685 0.693 0.758 0.796
+     Y1 all-wrong          0.376 (0.327 to 0.427)  contradicted
+     Y2 place 1            0.677 (0.629 to 0.725)  contradicted
+     Y3 place 6            0.758 (0.711 to 0.802)  met
+     Y4 later less place 1 0.141 (0.065 to 0.213)  undecided
+
+Verdicts (record line)
+  Y1 all-wrong, upper bound at most 0.1: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y2 place 1, upper bound at most 0.25: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y3 place 6, lower bound at least 0.5: HOLDS  (Granite passes, Phi passes, Qwen passes)
+  Y4 later less place 1, lower bound at least 0.1: HOLDS  (Granite passes, Phi passes, Qwen passes)

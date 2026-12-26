@@ -1,0 +1,29 @@
+model files (sha256, /home/ubuntu/v9runs/models.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+
+Falcon3-7B-Instruct (L3-falcon.jsonl): 2000 problems
+  k 0: failed 2000, L 0.487 (0.466 to 0.509), Q 0.002 (0.000 to 0.005)
+  k 4: failed 1999, L 0.974 (0.967 to 0.981), Q 0.036 (0.028 to 0.044)
+  k 5: failed 1998, L 0.981 (0.975 to 0.987), Q 0.252 (0.233 to 0.271), Q2 0.133 (0.118 to 0.148) described
+  k 6: failed 1984, L 0.980 (0.973 to 0.986), Q 0.761 (0.741 to 0.780), Q2 0.604 (0.582 to 0.626), D = Q(6) - Q2(6) 0.157 (0.132 to 0.183)
+  k 7: failed 1864, L 0.965 (0.956 to 0.973), Q 0.870 (0.853 to 0.886), Q2 0.875 (0.858 to 0.891) described
+  k 8: failed 932, L 0.849 (0.825 to 0.871), Q 0.939 (0.920 to 0.957)
+
+L1 (Falcon3-7B-Instruct: Q(6)'s lower bound at least 0.2; fails if its upper bound is under 0.2; needs k 6 judged): HOLDS
+L2 (Falcon3-7B-Instruct: D = Q(6) - Q2(6), its lower bound above 0; fails if its upper bound is under 0.1; needs k 6 judged): HOLDS
+AGAINST THE ACCOUNT (Q(6)'s upper bound under 0.2 and Q(8)'s lower bound at least 0.2; k 6 and 8 judged): not met
+  sentence (L3, L1 holds): "In Falcon3-7B, a third family, the first-digit plant was also copied after six written digits (0.761)."

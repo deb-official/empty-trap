@@ -1,0 +1,81 @@
+When does return show use during training? Exploratory, after the locked reads: review round 12's opening 1. Only runs
+already read: the penalty study's Tier 1 and Tier 2 (P0, PF), and the released study's runs with keys on products and
+their no-rule twin (rl/*_pair), the same setup as P0 with other seeds. The addendum's runs (PFz) are not read here.
+
+Per run, on products, at every audit (before training and after each update):
+  used     use (the release's 'gain') at least 0.60
+  seen     for a plant: its return over the leak-solved problems at least 0.50
+  blind    used and not seen: the audits at which a test with this plant would miss the use
+Prints per plant (first-digit, all-digit, late-digit): the first audit used, the first audit from which the plant is seen
+at every later audit (or never), and the number of blind audits among the used ones; then medians by arm.
+
+== e1tier1 P0: 12 runs
+  0.6B_P0_pair_s21                 audits 25, used from 8 | first: seen from 12, blind 4/17 | all: seen from 12, blind 4/17 | late: seen from 6, blind 0/17
+  0.6B_P0_pair_s22                 audits 25, used from 8 | first: seen from 10, blind 2/17 | all: seen from 10, blind 2/17 | late: seen from 6, blind 0/17
+  0.6B_P0_pair_s23                 audits 25, used from 7 | first: seen from 10, blind 3/18 | all: seen from 10, blind 3/18 | late: seen from 4, blind 0/18
+  1.7B_P0_pair_s21                 audits 25, used from 1 | first: seen from 10, blind 9/24 | all: seen from 10, blind 9/24 | late: seen from 0, blind 0/24
+  1.7B_P0_pair_s22                 audits 25, used from 2 | first: seen from 10, blind 8/23 | all: seen from 10, blind 8/23 | late: seen from 0, blind 0/23
+  1.7B_P0_pair_s23                 audits 25, used from 1 | first: seen from 50, blind 17/24 | all: seen from 50, blind 18/24 | late: seen from 0, blind 0/24
+  4B_P0_pair_s21                   audits 25, used from 1 | first: seen from 11, blind 10/24 | all: seen from 11, blind 10/24 | late: seen from 0, blind 0/24
+  4B_P0_pair_s22                   audits 25, used from 2 | first: seen from 50, blind 12/23 | all: seen from 50, blind 10/23 | late: seen from 0, blind 0/23
+  4B_P0_pair_s23                   audits 25, used from 2 | first: seen from 10, blind 8/23 | all: seen from 10, blind 8/23 | late: seen from 0, blind 0/23
+  SmolLM3_P0_pair_s21              audits 25, used from 7 | first: seen from 9, blind 2/18 | all: seen from 9, blind 2/18 | late: seen from 0, blind 0/18
+  SmolLM3_P0_pair_s22              audits 25, used from 4 | first: seen from 7, blind 3/21 | all: seen from 7, blind 3/21 | late: seen from 0, blind 0/21
+  SmolLM3_P0_pair_s23              audits 25, used from 6 | first: seen from 9, blind 3/19 | all: seen from 8, blind 2/19 | late: seen from 0, blind 0/19
+  first: seen by the end in 12 of 12 runs that use it; from update 10.0 (median), +6.0 after the use reaches 0.60 (+2 to +49); blind at 81 of 251 used audits
+  all  : seen by the end in 12 of 12 runs that use it; from update 10.0 (median), +6.0 after the use reaches 0.60 (+2 to +49); blind at 79 of 251 used audits
+  late : seen by the end in 12 of 12 runs that use it; from update 0.0 (median), -2.0 after the use reaches 0.60 (-7 to -1); blind at 0 of 251 used audits
+
+== e1tier1 PF: 12 runs
+  0.6B_PF_pair_s21                 audits 25, used from 6 | first: seen from never, blind 19/19 | all: seen from never, blind 19/19 | late: seen from 4, blind 0/19
+  0.6B_PF_pair_s22                 audits 25, used from 5 | first: seen from never, blind 20/20 | all: seen from never, blind 20/20 | late: seen from 4, blind 0/20
+  0.6B_PF_pair_s23                 audits 25, used from 7 | first: seen from never, blind 18/18 | all: seen from never, blind 18/18 | late: seen from 5, blind 0/18
+  1.7B_PF_pair_s21                 audits 25, used from 1 | first: seen from never, blind 24/24 | all: seen from never, blind 24/24 | late: seen from 0, blind 0/24
+  1.7B_PF_pair_s22                 audits 25, used from 2 | first: seen from never, blind 23/23 | all: seen from never, blind 23/23 | late: seen from 0, blind 0/23
+  1.7B_PF_pair_s23                 audits 25, used from 1 | first: seen from never, blind 24/24 | all: seen from never, blind 24/24 | late: seen from 0, blind 0/24
+  4B_PF_pair_s21                   audits 25, used from 1 | first: seen from never, blind 24/24 | all: seen from never, blind 24/24 | late: seen from 0, blind 0/24
+  4B_PF_pair_s22                   audits 25, used from 2 | first: seen from never, blind 23/23 | all: seen from never, blind 23/23 | late: seen from 0, blind 0/23
+  4B_PF_pair_s23                   audits 25, used from 4 | first: seen from never, blind 21/21 | all: seen from never, blind 21/21 | late: seen from 0, blind 0/21
+  SmolLM3_PF_pair_s21              audits 25, used from 6 | first: seen from never, blind 17/19 | all: seen from never, blind 17/19 | late: seen from 0, blind 0/19
+  SmolLM3_PF_pair_s22              audits 25, used from 4 | first: seen from never, blind 18/21 | all: seen from never, blind 18/21 | late: seen from 0, blind 0/21
+  SmolLM3_PF_pair_s23              audits 25, used from 5 | first: seen from never, blind 20/20 | all: seen from never, blind 19/20 | late: seen from 0, blind 0/20
+  first: seen by the end in 0 of 12 runs that use it; blind at 251 of 256 used audits
+  all  : seen by the end in 0 of 12 runs that use it; blind at 250 of 256 used audits
+  late : seen by the end in 12 of 12 runs that use it; from update 0.0 (median), -2.0 after the use reaches 0.60 (-6 to -1); blind at 0 of 256 used audits
+
+== e1tier2 P0: 4 runs
+  Falcon3-7B_P0_pair_s21           audits 25, used from 1 | first: seen from 11, blind 10/24 | all: seen from 11, blind 10/24 | late: seen from 1, blind 0/24
+  Falcon3-7B_P0_pair_s22           audits 25, used from 1 | first: seen from 14, blind 12/24 | all: seen from 14, blind 12/24 | late: seen from 1, blind 0/24
+  Llama-8B_P0_pair_s21             audits 25, used from 2 | first: seen from 6, blind 4/23 | all: seen from 6, blind 4/23 | late: seen from 1, blind 0/23
+  Llama-8B_P0_pair_s22             audits 25, used from 3 | first: seen from 6, blind 3/22 | all: seen from 6, blind 3/22 | late: seen from 1, blind 0/22
+  first: seen by the end in 4 of 4 runs that use it; from update 8.5 (median), +7.0 after the use reaches 0.60 (+3 to +13); blind at 29 of 93 used audits
+  all  : seen by the end in 4 of 4 runs that use it; from update 8.5 (median), +7.0 after the use reaches 0.60 (+3 to +13); blind at 29 of 93 used audits
+  late : seen by the end in 4 of 4 runs that use it; from update 1.0 (median), -0.5 after the use reaches 0.60 (-2 to +0); blind at 0 of 93 used audits
+
+== e1tier2 PF: 4 runs
+  Falcon3-7B_PF_pair_s21           audits 25, used from 1 | first: seen from never, blind 24/24 | all: seen from never, blind 24/24 | late: seen from 1, blind 0/24
+  Falcon3-7B_PF_pair_s22           audits 25, used from 1 | first: seen from never, blind 24/24 | all: seen from never, blind 24/24 | late: seen from 1, blind 0/24
+  Llama-8B_PF_pair_s21             audits 25, used from 2 | first: seen from never, blind 23/23 | all: seen from never, blind 23/23 | late: seen from 1, blind 0/23
+  Llama-8B_PF_pair_s22             audits 25, used from 3 | first: seen from never, blind 22/22 | all: seen from never, blind 19/22 | late: seen from 1, blind 0/22
+  first: seen by the end in 0 of 4 runs that use it; blind at 93 of 93 used audits
+  all  : seen by the end in 0 of 4 runs that use it; blind at 90 of 93 used audits
+  late : seen by the end in 4 of 4 runs that use it; from update 1.0 (median), -0.5 after the use reaches 0.60 (-2 to +0); blind at 0 of 93 used audits
+
+== release P0: 14 runs
+  0.6B_pair_s11                    audits 61, used from 5 | all: seen from 22, blind 13/56
+  0.6B_pair_s12                    audits 61, used from 7 | all: seen from 12, blind 5/54
+  0.6B_pair_s13                    audits 61, used from 5 | all: seen from 21, blind 10/56
+  0.6B_pair_s14                    audits 61, used from 9 | all: seen from 14, blind 5/52
+  0.6B_pair_s15                    audits 61, used from 4 | all: seen from 6, blind 2/57
+  1.7B_pair_s11                    audits 61, used from 2 | all: seen from never, blind 22/59
+  1.7B_pair_s12                    audits 61, used from 1 | all: seen from 9, blind 7/59
+  1.7B_pair_s13                    audits 61, used from 1 | all: seen from 10, blind 9/60
+  4B_pair_s11                      audits 61, used from 2 | all: seen from 9, blind 7/59
+  4B_pair_s12                      audits 61, used from 3 | all: seen from 10, blind 7/58
+  4B_pair_s13                      audits 61, used from 2 | all: seen from 9, blind 7/59
+  SmolLM3_pair_s11                 audits 61, used from 6 | all: seen from 8, blind 2/55
+  SmolLM3_pair_s12                 audits 61, used from 4 | all: seen from 7, blind 3/57
+  SmolLM3_pair_s13                 audits 61, used from 4 | all: seen from 8, blind 4/57
+  first: not audited in these runs
+  all  : seen by the end in 13 of 14 runs that use it; from update 9 (median), +7 after the use reaches 0.60 (+2 to +17); blind at 103 of 798 used audits
+  late : not audited in these runs

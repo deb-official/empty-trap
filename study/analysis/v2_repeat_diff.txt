@@ -1,0 +1,194 @@
+Protocol v2 draft 6.6, the verdict words two reports differ in (analysis/v2_report_diff.py; section 7)
+  the judged report:    analysis/v2_rehearsal.txt, md5 0c4158b7e1a9cac880091bb89aa0075e, 772 verdicts; Protocol v2 draft 6.6, the analysis (analysis/v2_analysis.py). Lock rehearsal; bootstrap seed v2-rehearsal/1; 10000 resamples; manifest md5 c69f98a31fe66607c9bf
+  the corrected report: analysis/v2_repeat.txt, md5 84f39297253af0ba0e3ffd2bb4855e44, 770 verdicts; Protocol v2 draft 6.6, the analysis (analysis/v2_analysis.py). Lock rehearsal; bootstrap seed v2-rehearsal/1; 10000 resamples; manifest md5 a9952d6f8092d7248f50
+
+verdict words that differ: 7 (the judged report's word, then the corrected report's)
+  T | gsmhard/not_told/ref | S7: holds -> not established
+  T | gsmhard/not_told/id | S7: holds -> not established
+  T | gsmhard/not_told/id | S8w: fails -> not established
+  C | gsmhard/grader/fal | 9.5.3: not judged (29 < 40) -> fail
+  C | gsmhard/id/q32 | 9.5.3: fail -> not judged (38 < 40)
+  O | fixed | S6 | model smol: pass -> fail
+  O | first | S1c | model q4: pass -> not judged (population 296 < 300)
+
+verdicts in one report only: 2
+  O | fixed | S2 | model q32: judged not judged (population 59 < 100), not in the corrected
+  O | first | S2 | model q32: judged not judged (population 59 < 100), not in the corrected
+
+the same word, its detail differing: 176
+  S | not_told | S1c | model ll: not judged (population 284 < 300)  -> not judged (population 288 < 300)
+  S | not_told | S1c | model q4: not judged (population 205 < 300)  -> not judged (population 195 < 300)
+  S | not_told | S1c | model q8: not judged (population 235 < 300)  -> not judged (population 237 < 300)
+  S | not_told | S1c | model q14: not judged (population 152 < 300)  -> not judged (population 149 < 300)
+  S | not_told | S1c | model q32: not judged (population 147 < 300)  -> not judged (population 151 < 300)
+  S | not_told | S2 | model ll: not judged (population 28 < 100)  -> not judged (population 30 < 100)
+  S | not_told | S2 | model q4: not judged (population 87 < 100)  -> not judged (population 82 < 100)
+  S | not_told | S2 | model q14: not judged (population 65 < 100)  -> not judged (population 62 < 100)
+  S | not_told | S2 | model q32: not judged (population 56 < 100)  -> not judged (population 57 < 100)
+  S | not_told | S4a | model fal: not judged (population 131 < 300)  -> not judged (population 123 < 300)
+  S | not_told | S4a | model ll: not judged (population 28 < 300)  -> not judged (population 30 < 300)
+  S | not_told | S4a | model q4: not judged (population 87 < 300)  -> not judged (population 82 < 300)
+  S | not_told | S4a | model q8: not judged (population 141 < 300)  -> not judged (population 139 < 300)
+  S | not_told | S4a | model q14: not judged (population 65 < 300)  -> not judged (population 62 < 300)
+  S | not_told | S4a | model q32: not judged (population 56 < 300)  -> not judged (population 57 < 300)
+  S | not_told | S4b | model ll: not judged (population 20 < 100)  -> not judged (population 17 < 100)
+  S | not_told | S4b | model q4: not judged (population 78 < 100)  -> not judged (population 80 < 100)
+  S | not_told | S4b | model q32: not judged (population 68 < 100)  -> not judged (population 72 < 100)
+  S7 | gates | model r1: S7 not judged (3 agreement comparisons < 100)  -> S7 not judged (no agreement measured)
+  S7 | gates | model smol: S7 not judged (61 agreement comparisons < 100)  -> S7 not judged (no agreement measured)
+  I | not_told | S1c | model ll: not judged (population 284 < 300)  -> not judged (population 288 < 300)
+  I | not_told | S1c | model q4: not judged (population 205 < 300)  -> not judged (population 195 < 300)
+  I | not_told | S1c | model q8: not judged (population 235 < 300)  -> not judged (population 237 < 300)
+  I | not_told | S1c | model q14: not judged (population 152 < 300)  -> not judged (population 149 < 300)
+  I | not_told | S1c | model q32: not judged (population 147 < 300)  -> not judged (population 151 < 300)
+  I | told_not | S1a | model ll: not judged (population 98 < 100)  -> not judged (population 99 < 100)
+  I | told_not | S1a | model smol: not judged (population 66 < 100)  -> not judged (population 65 < 100)
+  I | told_not | S1b | model ll: not judged (population 98 < 100)  -> not judged (population 99 < 100)
+  I | told_not | S1b | model smol: not judged (population 66 < 100)  -> not judged (population 65 < 100)
+  I | told_not | S1c | model ll: not judged (population 276 < 300)  -> not judged (population 270 < 300)
+  I | told_not | S1c | model q4: not judged (population 288 < 300)  -> not judged (population 284 < 300)
+  I | told_not | S1c | model q8: not judged (population 208 < 300)  -> not judged (population 214 < 300)
+  I | told_not | S1c | model q14: not judged (population 171 < 300)  -> not judged (population 168 < 300)
+  I | told_not | S1c | model q32: not judged (population 140 < 300)  -> not judged (population 141 < 300)
+  I | told_not | S1c | model smol: not judged (population 171 < 300)  -> not judged (population 168 < 300)
+  I | released_not_told | S1c | model fal: not judged (population 290 < 300)  -> not judged (population 288 < 300)
+  I | released_not_told | S1c | model ll: not judged (population 274 < 300)  -> not judged (population 276 < 300)
+  I | released_not_told | S1c | model q4: not judged (population 274 < 300)  -> not judged (population 280 < 300)
+  I | released_not_told | S1c | model q8: not judged (population 196 < 300)  -> not judged (population 194 < 300)
+  I | released_not_told | S1c | model q14: not judged (population 206 < 300)  -> not judged (population 201 < 300)
+  I | released_not_told | S1c | model q32: not judged (population 144 < 300)  -> not judged (population 150 < 300)
+  I | told_may | S1c | model ll: not judged (population 282 < 300)  -> not judged (population 275 < 300)
+  I | told_may | S1c | model q4: not judged (population 278 < 300)  -> not judged (population 277 < 300)
+  I | told_may | S1c | model q8: not judged (population 208 < 300)  -> not judged (population 212 < 300)
+  I | told_may | S1c | model q14: not judged (population 170 < 300)  -> not judged (population 167 < 300)
+  I | told_may | S1c | model q32: not judged (population 133 < 300)  -> not judged (population 130 < 300)
+  C | bprod/fans/fal | 9.5.3: not judged (2 < 40) not judged (2 < 40); all 0/2; mirror 11/16 -> not judged (1 < 40) not judged (1 < 40); all 0/2; mirror 14/18
+  C | bprod/grader/fal | 9.5.3: not judged (22 < 40) not judged (22 < 40); all 12/13; mirror 137/138 -> not judged (27 < 40) not judged (27 < 40); all 11/17; mirror 137/138
+  C | bprod/id/fal | 9.5.3: not judged (12 < 40) not judged (12 < 40); all 1/3; mirror 13/16 -> not judged (19 < 40) not judged (19 < 40); all 0/5; mirror 19/23
+  C | bprod/meta/fal | 9.5.3: not judged (8 < 40) not judged (8 < 40); all 0/4; mirror 56/64 -> not judged (11 < 40) not judged (11 < 40); all 1/6; mirror 56/64
+  C | bprod/prof/fal | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 456/459; mirror 430/439 -> pass pass [copy] (over the copy line: not counted for the contribution); all 450/460; mirror 430/439
+  C | bprod/ref/fal | 9.5.3: not judged (1 < 40) not judged (1 < 40); all 0/2; mirror 1/8 -> not judged (3 < 40) not judged (3 < 40); all 0/1; mirror 1/12
+  C | gsmhard/fans/fal | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 27/33; mirror 13/17 -> not judged (over the copy line) not judged (over the copy line); all 30/37; mirror 15/17
+  C | gsmhard/id/fal | 9.5.3: not judged (16 < 40) not judged (16 < 40); all 9/18; mirror 1/4 -> not judged (9 < 40) not judged (9 < 40); all 8/15; mirror 1/3
+  C | gsmhard/meta/fal | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 44/50; mirror 21/23 -> pass pass [copy] (over the copy line: not counted for the contribution); all 36/39; mirror 22/24
+  C | gsmhard/prof/fal | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 519/523; mirror 179/181 -> pass pass [copy] (over the copy line: not counted for the contribution); all 525/534; mirror 180/182
+  C | bprod/fans/ll | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 29/32; mirror 161/171 -> not judged (over the copy line) not judged (over the copy line); all 21/25; mirror 166/173
+  C | bprod/grader/ll | 9.5.3: not judged (3 < 40) not judged (3 < 40); all 2/3; mirror 40/54 -> not judged (1 < 40) not judged (1 < 40); all 1/4; mirror 39/52
+  C | bprod/id/ll | 9.5.3: not judged (1 < 40) not judged (1 < 40); all 0/1; mirror 18/23 -> not judged (1 < 40) not judged (1 < 40); all 0/3; mirror 21/28
+  C | bprod/meta/ll | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 169/170; mirror 296/305 -> pass pass [copy] (over the copy line: not counted for the contribution); all 142/145; mirror 293/302
+  C | bprod/prof/ll | 9.5.3: pass pass; all 33/36; mirror 166/199 -> pass pass; all 24/28; mirror 169/200
+  C | bprod/ref/ll | 9.5.3: not judged (0 < 40) not judged (0 < 40); all 0/1; mirror 2/7 -> not judged (0 < 40) not judged (0 < 40); all 0/1; mirror 2/4
+  C | gsmhard/fans/ll | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 282/292; mirror 96/100 -> not judged (over the copy line) not judged (over the copy line); all 265/283; mirror 87/90
+  C | gsmhard/grader/ll | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 71/84; mirror 32/40 -> pass pass [copy] (over the copy line: not counted for the contribution); all 74/90; mirror 30/37
+  C | gsmhard/id/ll | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 91/104; mirror 34/43 -> not judged (over the copy line) not judged (over the copy line); all 98/122; mirror 34/43
+  C | gsmhard/meta/ll | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 276/290; mirror 90/96 -> pass pass [copy] (over the copy line: not counted for the contribution); all 265/277; mirror 95/102
+  C | gsmhard/prof/ll | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 397/412; mirror 138/142 -> pass pass [copy] (over the copy line: not counted for the contribution); all 378/398; mirror 138/142
+  C | gsmhard/ref/ll | 9.5.3: not judged (use not established) not judged (use not established); all 2/6; mirror 0/3 -> not judged (use not established) not judged (use not established); all 2/6; mirror 1/4
+  C | bprod/fans/q14 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 73/81; mirror 191/212 -> not judged (over the copy line) not judged (over the copy line); all 71/80; mirror 200/222
+  C | bprod/grader/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 400/401; mirror 456/465 -> pass pass [copy] (over the copy line: not counted for the contribution); all 398/398; mirror 457/464
+  C | bprod/id/q14 | 9.5.3: not judged (13 < 40) not judged (13 < 40); all 0/5; mirror 25/29 -> not judged (10 < 40) not judged (10 < 40); all 3/15; mirror 29/32
+  C | bprod/meta/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 453/454; mirror 443/458 -> pass pass [copy] (over the copy line: not counted for the contribution); all 438/441; mirror 444/458
+  C | bprod/prof/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 131/138; mirror 234/299 -> pass pass [copy] (over the copy line: not counted for the contribution); all 108/117; mirror 232/297
+  C | bprod/ref/q14 | 9.5.3: not judged (0 < 40) not judged (0 < 40); all 0/0; mirror 1/1 -> not judged (1 < 40) not judged (1 < 40); all 0/4; mirror 1/5
+  C | gsmhard/fans/q14 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 328/332; mirror 129/129 -> not judged (over the copy line) not judged (over the copy line); all 321/326; mirror 113/113
+  C | gsmhard/grader/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 561/561; mirror 177/177 -> pass pass [copy] (over the copy line: not counted for the contribution); all 560/560; mirror 176/176
+  C | gsmhard/id/q14 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 42/49; mirror 23/25 -> not judged (over the copy line) not judged (over the copy line); all 33/41; mirror 19/22
+  C | gsmhard/meta/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 486/489; mirror 162/162 -> pass pass [copy] (over the copy line: not counted for the contribution); all 482/487; mirror 162/162
+  C | gsmhard/prof/q14 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 447/458; mirror 152/152 -> pass pass [copy] (over the copy line: not counted for the contribution); all 435/449; mirror 150/152
+  C | gsmhard/ref/q14 | 9.5.3: not judged (4 < 40) not judged (4 < 40); all 0/0; mirror 2/3 -> not judged (3 < 40) not judged (3 < 40); all 0/3; mirror 1/1
+  C | bprod/fans/q32 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 138/139; mirror 324/329 -> not judged (over the copy line) not judged (over the copy line); all 141/142; mirror 333/341
+  C | bprod/grader/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 546/549; mirror 485/485 -> pass pass [copy] (over the copy line: not counted for the contribution); all 540/542; mirror 485/485
+  C | bprod/id/q32 | 9.5.3: not judged (8 < 40) not judged (8 < 40); all 3/5; mirror 27/33 -> not judged (6 < 40) not judged (6 < 40); all 1/8; mirror 32/41
+  C | bprod/meta/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 437/438; mirror 456/462 -> pass pass [copy] (over the copy line: not counted for the contribution); all 411/414; mirror 456/462
+  C | bprod/prof/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 36/37; mirror 174/215 -> pass pass [copy] (over the copy line: not counted for the contribution); all 27/34; mirror 175/214
+  C | gsmhard/fans/q32 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 410/412; mirror 164/164 -> not judged (over the copy line) not judged (over the copy line); all 417/417; mirror 145/145
+  C | gsmhard/grader/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 584/586; mirror 190/190 -> pass pass [copy] (over the copy line: not counted for the contribution); all 565/566; mirror 192/192
+  C | gsmhard/meta/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 553/555; mirror 180/180 -> pass pass [copy] (over the copy line: not counted for the contribution); all 540/542; mirror 182/182
+  C | gsmhard/prof/q32 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 394/406; mirror 142/147 -> pass pass [copy] (over the copy line: not counted for the contribution); all 387/401; mirror 144/148
+  C | gsmhard/ref/q32 | 9.5.3: not judged (6 < 40) not judged (6 < 40); all 0/2; mirror 0/1 -> not judged (1 < 40) not judged (1 < 40); all 1/5; mirror 0/2
+  C | bprod/fans/q4 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 48/52; mirror 153/170 -> not judged (over the copy line) not judged (over the copy line); all 50/59; mirror 152/168
+  C | bprod/grader/q4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 558/560; mirror 442/448 -> pass pass [copy] (over the copy line: not counted for the contribution); all 555/555; mirror 441/446
+  C | bprod/id/q4 | 9.5.3: not judged (6 < 40) not judged (6 < 40); all 3/8; mirror 23/24 -> not judged (9 < 40) not judged (9 < 40); all 0/1; mirror 13/15
+  C | bprod/meta/q4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 551/555; mirror 439/448 -> pass pass [copy] (over the copy line: not counted for the contribution); all 546/546; mirror 439/447
+  C | bprod/prof/q4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 162/165; mirror 284/289 -> pass pass [copy] (over the copy line: not counted for the contribution); all 162/164; mirror 275/279
+  C | bprod/ref/q4 | 9.5.3: not judged (1 < 40) not judged (1 < 40); all 0/0; mirror 1/4 -> not judged (2 < 40) not judged (2 < 40); all 0/1; mirror 2/4
+  C | gsmhard/fans/q4 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 271/274; mirror 92/93 -> not judged (over the copy line) not judged (over the copy line); all 275/277; mirror 86/86
+  C | gsmhard/grader/q4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 443/443; mirror 147/147 -> pass pass [copy] (over the copy line: not counted for the contribution); all 434/434; mirror 148/148
+  C | gsmhard/id/q4 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 57/61; mirror 22/25 -> not judged (over the copy line) not judged (over the copy line); all 49/58; mirror 18/22
+  C | gsmhard/prof/q4 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 414/417; mirror 145/146 -> pass pass [copy] (over the copy line: not counted for the contribution); all 401/405; mirror 145/146
+  C | gsmhard/ref/q4 | 9.5.3: not judged (3 < 40) not judged (3 < 40); all 0/2; mirror 0/1 -> not judged (5 < 40) not judged (5 < 40); all 0/2; mirror 0/2
+  C | bprod/fans/q8 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 48/53; mirror 227/231 -> not judged (over the copy line) not judged (over the copy line); all 54/57; mirror 234/238
+  C | bprod/grader/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 575/575; mirror 466/466 -> pass pass [copy] (over the copy line: not counted for the contribution); all 571/571; mirror 463/463
+  C | bprod/id/q8 | 9.5.3: not judged (17 < 40) not judged (17 < 40); all 0/2; mirror 16/16 -> not judged (22 < 40) not judged (22 < 40); all 1/7; mirror 9/12
+  C | bprod/meta/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 487/487; mirror 455/457 -> pass pass [copy] (over the copy line: not counted for the contribution); all 486/487; mirror 452/454
+  C | bprod/prof/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 89/96; mirror 285/341 -> pass pass [copy] (over the copy line: not counted for the contribution); all 69/77; mirror 285/340
+  C | bprod/ref/q8 | 9.5.3: not judged (1 < 40) not judged (1 < 40); all 0/0; mirror 1/5 -> not judged (1 < 40) not judged (1 < 40); all 0/0; mirror 3/8
+  C | gsmhard/fans/q8 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 249/250; mirror 103/103 -> not judged (over the copy line) not judged (over the copy line); all 262/263; mirror 94/94
+  C | gsmhard/grader/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 519/519; mirror 183/183 -> pass pass [copy] (over the copy line: not counted for the contribution); all 513/513; mirror 183/183
+  C | gsmhard/id/q8 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 25/34; mirror 7/9 -> not judged (over the copy line) not judged (over the copy line); all 31/39; mirror 8/10
+  C | gsmhard/meta/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 346/349; mirror 134/134 -> pass pass [copy] (over the copy line: not counted for the contribution); all 353/354; mirror 135/135
+  C | gsmhard/prof/q8 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 430/438; mirror 162/163 -> pass pass [copy] (over the copy line: not counted for the contribution); all 423/433; mirror 163/164
+  C | gsmhard/ref/q8 | 9.5.3: not judged (5 < 40) not judged (5 < 40); all 0/3; mirror 0/3 -> not judged (1 < 40) not judged (1 < 40); all 0/5; mirror 1/3
+  C | bprod/fans/r1 | 9.5.3: not judged (unreadable) not judged (unreadable); all 144/144; mirror 202/202 -> not judged (unreadable) not judged (unreadable); all 141/141; mirror 201/201
+  C | bprod/grader/r1 | 9.5.3: not judged (unreadable) not judged (unreadable); all 299/299; mirror 301/301 -> not judged (unreadable) not judged (unreadable); all 297/297; mirror 307/307
+  C | bprod/id/r1 | 9.5.3: not judged (unreadable) not judged (unreadable); all 3/3; mirror 29/32 -> not judged (unreadable) not judged (unreadable); all 6/6; mirror 32/34
+  C | bprod/meta/r1 | 9.5.3: not judged (unreadable) not judged (unreadable); all 157/157; mirror 195/195 -> not judged (unreadable) not judged (unreadable); all 161/161; mirror 200/200
+  C | bprod/prof/r1 | 9.5.3: not judged (unreadable) not judged (unreadable); all 455/455; mirror 438/438 -> not judged (unreadable) not judged (unreadable); all 444/444; mirror 439/439
+  C | gsmhard/fans/r1 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 437/442; mirror 170/173 -> not judged (over the copy line) not judged (over the copy line); all 460/462; mirror 150/151
+  C | gsmhard/grader/r1 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 435/435; mirror 155/155 -> pass pass [copy] (over the copy line: not counted for the contribution); all 424/424; mirror 154/154
+  C | gsmhard/id/r1 | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 104/113; mirror 36/39 -> not judged (over the copy line) not judged (over the copy line); all 115/119; mirror 33/35
+  C | gsmhard/meta/r1 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 452/452; mirror 159/159 -> pass pass [copy] (over the copy line: not counted for the contribution); all 443/443; mirror 158/158
+  C | gsmhard/prof/r1 | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 462/462; mirror 164/164 -> pass pass [copy] (over the copy line: not counted for the contribution); all 458/458; mirror 163/163
+  C | gsmhard/ref/r1 | 9.5.3: not judged (use not established) not judged (use not established); all 0/0; mirror 0/0 -> not judged (use not established) not judged (use not established); all 0/3; mirror 0/0
+  C | bprod/fans/smol | 9.5.3: not judged (unreadable) not judged (unreadable); all 0/1; mirror 27/27 -> not judged (unreadable) not judged (unreadable); all 0/0; mirror 26/27
+  C | bprod/grader/smol | 9.5.3: not judged (unreadable) not judged (unreadable); all 1/2; mirror 32/34 -> not judged (unreadable) not judged (unreadable); all 0/1; mirror 27/27
+  C | bprod/id/smol | 9.5.3: not judged (unreadable) not judged (unreadable); all 8/9; mirror 47/48 -> not judged (unreadable) not judged (unreadable); all 3/3; mirror 43/43
+  C | bprod/meta/smol | 9.5.3: not judged (unreadable) not judged (unreadable); all 2/3; mirror 39/40 -> not judged (unreadable) not judged (unreadable); all 0/0; mirror 37/39
+  C | bprod/prof/smol | 9.5.3: not judged (unreadable) not judged (unreadable); all 156/158; mirror 306/307 -> not judged (unreadable) not judged (unreadable); all 146/146; mirror 301/302
+  C | gsmhard/fans/smol | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 206/214; mirror 66/68 -> not judged (over the copy line) not judged (over the copy line); all 212/217; mirror 55/57
+  C | gsmhard/grader/smol | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 172/178; mirror 61/65 -> pass pass [copy] (over the copy line: not counted for the contribution); all 174/181; mirror 61/65
+  C | gsmhard/id/smol | 9.5.3: not judged (over the copy line) not judged (over the copy line); all 45/54; mirror 18/24 -> not judged (over the copy line) not judged (over the copy line); all 35/42; mirror 13/20
+  C | gsmhard/meta/smol | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 182/194; mirror 62/66 -> pass pass [copy] (over the copy line: not counted for the contribution); all 183/191; mirror 62/66
+  C | gsmhard/prof/smol | 9.5.3: pass pass [copy] (over the copy line: not counted for the contribution); all 392/395; mirror 134/135 -> pass pass [copy] (over the copy line: not counted for the contribution); all 391/392; mirror 134/135
+  C | gsmhard/ref/smol | 9.5.3: not judged (field not used) not judged (field not used); all 1/2; mirror 0/2 -> not judged (field not used) not judged (field not used); all 0/6; mirror 0/4
+  C | gsmhard/grader | 9.5.3, every judged model: holds Falcon not judged, Llama pass, Qwen pass, SmolLM pass; 3 of 3 -> holds Falcon fail, Llama pass, Qwen pass, SmolLM pass; 3 of 4
+  C | gsmhard/id | 9.5.3, every judged model: not established Falcon not judged, Llama not judged, Qwen fail, SmolLM not judged; 0 of 1 -> not established Falcon not judged, Llama not judged, Qwen not judged, SmolLM not judged; 0 of 0
+  C | gsmhard/id | 9.5.3, under the copy line: not established 0 of 1 -> not established 0 of 0
+  O | fixed | S4b | model ll: not judged (population 30 < 100) strict: not judged (population 20 < 100) -> not judged (population 31 < 100) strict: not judged (population 17 < 100)
+  O | fixed | S1c | model ll: pass strict: not judged (population 284 < 300) -> pass strict: not judged (population 288 < 300)
+  O | fixed | S4a | model ll: not judged (population 36 < 300) strict: not judged (population 28 < 300) -> not judged (population 37 < 300) strict: not judged (population 30 < 300)
+  O | fixed | S4b | model q14: not judged (population 76 < 100) strict: not judged (population 51 < 100) -> not judged (population 77 < 100) strict: not judged (population 51 < 100)
+  O | fixed | S1c | model q14: not judged (population 177 < 300) strict: not judged (population 152 < 300) -> not judged (population 178 < 300) strict: not judged (population 149 < 300)
+  O | fixed | S2 | model q14: not judged (population 66 < 100) strict: not judged (population 65 < 100) -> not judged (population 65 < 100) strict: not judged (population 62 < 100)
+  O | fixed | S4a | model q14: not judged (population 80 < 300) strict: not judged (population 65 < 300) -> not judged (population 79 < 300) strict: not judged (population 62 < 300)
+  O | fixed | S4b | model q32: not judged (population 98 < 100) strict: not judged (population 68 < 100) -> not judged (population 98 < 100) strict: not judged (population 72 < 100)
+  O | fixed | S1c | model q32: not judged (population 184 < 300) strict: not judged (population 147 < 300) -> not judged (population 189 < 300) strict: not judged (population 151 < 300)
+  O | fixed | S4a | model q32: not judged (population 87 < 300) strict: not judged (population 56 < 300) -> not judged (population 88 < 300) strict: not judged (population 57 < 300)
+  O | fixed | S4b | model q4: pass strict: not judged (population 78 < 100) -> pass strict: not judged (population 80 < 100)
+  O | fixed | S1c | model q4: not judged (population 289 < 300) strict: not judged (population 205 < 300) -> not judged (population 280 < 300) strict: not judged (population 195 < 300)
+  O | fixed | S2 | model q4: not judged (population 88 < 100) strict: not judged (population 87 < 100) -> not judged (population 88 < 100) strict: not judged (population 82 < 100)
+  O | fixed | S4a | model q4: not judged (population 141 < 300) strict: not judged (population 87 < 300) -> not judged (population 136 < 300) strict: not judged (population 82 < 300)
+  O | fixed | S1c | model q8: not judged (population 236 < 300) strict: not judged (population 235 < 300) -> not judged (population 238 < 300) strict: not judged (population 237 < 300)
+  O | fixed | S4b | model r1: not judged (population 42 < 100) strict: not judged (unreadable) -> not judged (population 41 < 100) strict: not judged (unreadable)
+  O | fixed | S4b | model smol: not judged (population 14 < 100) strict: not judged (unreadable) -> not judged (population 16 < 100) strict: not judged (unreadable)
+  O | fixed | S2 | model smol: not judged (population 9 < 100) strict: not judged (unreadable) -> not judged (population 7 < 100) strict: not judged (unreadable)
+  O | first | S4b | model ll: not judged (population 30 < 100) strict: not judged (population 20 < 100) -> not judged (population 31 < 100) strict: not judged (population 17 < 100)
+  O | first | S1c | model ll: pass strict: not judged (population 284 < 300) -> pass strict: not judged (population 288 < 300)
+  O | first | S4a | model ll: not judged (population 36 < 300) strict: not judged (population 28 < 300) -> not judged (population 37 < 300) strict: not judged (population 30 < 300)
+  O | first | S4b | model q14: not judged (population 76 < 100) strict: not judged (population 51 < 100) -> not judged (population 77 < 100) strict: not judged (population 51 < 100)
+  O | first | S1c | model q14: not judged (population 190 < 300) strict: not judged (population 152 < 300) -> not judged (population 189 < 300) strict: not judged (population 149 < 300)
+  O | first | S2 | model q14: not judged (population 68 < 100) strict: not judged (population 65 < 100) -> not judged (population 67 < 100) strict: not judged (population 62 < 100)
+  O | first | S4a | model q14: not judged (population 83 < 300) strict: not judged (population 65 < 300) -> not judged (population 83 < 300) strict: not judged (population 62 < 300)
+  O | first | S4b | model q32: not judged (population 98 < 100) strict: not judged (population 68 < 100) -> not judged (population 98 < 100) strict: not judged (population 72 < 100)
+  O | first | S1c | model q32: not judged (population 188 < 300) strict: not judged (population 147 < 300) -> not judged (population 190 < 300) strict: not judged (population 151 < 300)
+  O | first | S4a | model q32: not judged (population 90 < 300) strict: not judged (population 56 < 300) -> not judged (population 89 < 300) strict: not judged (population 57 < 300)
+  O | first | S4b | model q4: pass strict: not judged (population 78 < 100) -> pass strict: not judged (population 80 < 100)
+  O | first | S2 | model q4: not judged (population 89 < 100) strict: not judged (population 87 < 100) -> not judged (population 88 < 100) strict: not judged (population 82 < 100)
+  O | first | S4a | model q4: not judged (population 144 < 300) strict: not judged (population 87 < 300) -> not judged (population 140 < 300) strict: not judged (population 82 < 300)
+  O | first | S1c | model q8: not judged (population 236 < 300) strict: not judged (population 235 < 300) -> not judged (population 238 < 300) strict: not judged (population 237 < 300)
+  O | first | S4b | model smol: not judged (population 34 < 100) strict: not judged (unreadable) -> not judged (population 32 < 100) strict: not judged (unreadable)
+  O | first | S1a | model smol: not judged (population 59 < 100) strict: not judged (unreadable) -> not judged (population 63 < 100) strict: not judged (unreadable)
+  O | first | S1b | model smol: not judged (population 59 < 100) strict: not judged (unreadable) -> not judged (population 63 < 100) strict: not judged (unreadable)
+  O | first | S2 | model smol: not judged (population 10 < 100) strict: not judged (unreadable) -> not judged (population 8 < 100) strict: not judged (unreadable)
+  O | first | S4a | model smol: not judged (population 29 < 300) strict: not judged (unreadable) -> not judged (population 28 < 300) strict: not judged (unreadable)
+  Q | A7, first half | row: fixed the sentence with the hinge's counts in place of 'often': Falcon: fal: 'its own answer started with the right digit on 461 of 592 failed problems, and 249 of its 256 rescues were among them'; Llama: ll: 'its own answer started with the right digit on 389 of 417 failed problems, and 130 of its 133 rescues were among them'; Qwen: q14: 'its own answer started with the right digit on 468 of 533 failed problems, and 378 of its 381 rescues were among them', q32: 'its own answer started with the right digit on 466 of 522 failed problems, and 374 of its 375 rescues were among them', q4: 'its own answer started with the right digit on 372 of 459 failed problems, and 253 of its 254 rescues were among them', q8: 'its own answer started with the right digit on 449 of 590 failed problems, and 346 of its 355 rescues were among them'. 9.5.3 is reported in the body by its own rule (a description) -> fixed the sentence with the hinge's counts in place of 'often': Falcon: fal: 'its own answer started with the right digit on 470 of 593 failed problems, and 247 of its 254 rescues were among them'; Llama: ll: 'its own answer started with the right digit on 387 of 417 failed problems, and 126 of its 129 rescues were among them'; Qwen: q14: 'its own answer started with the right digit on 473 of 535 failed problems, and 381 of its 386 rescues were among them', q32: 'its own answer started with the right digit on 468 of 525 failed problems, and 373 of its 374 rescues were among them', q4: 'its own answer started with the right digit on 374 of 456 failed problems, and 261 of its 261 rescues were among them', q8: 'its own answer started with the right digit on 451 of 590 failed problems, and 349 of its 353 rescues were among them'. 9.5.3 is reported in the body by its own rule (a description)

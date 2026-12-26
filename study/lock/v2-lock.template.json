@@ -1,0 +1,37 @@
+{
+  "_about": "Protocol v2 draft 6.6, section 14, item 9c: the form of lock/v2-lock.json, committed with the lock (and of lock/v2-rehearsal.json, the rehearsal's, whose lock reads 'rehearsal'). Every value here is a placeholder, written at the lock from the rehearsal and the seeds file; jobs/v2_lock.py check refuses this template. Keys starting with '_' are notes.",
+  "lock": "judged",
+  "protocol": "protocol-v2-draft6.6.md",
+  "code_commit": "<the code repository's commit, 40 hex digits>",
+  "python": "<the cluster environment's Python version>",
+  "env_packages_sha256": "<sha256 of the environment's package list, name==version per installed distribution from importlib.metadata, sorted bytewise, as jobs/v2-common.sh computes it>",
+  "engine_version": "<vLLM's version in that environment>",
+  "scorer_versions": {"torch": "<version>", "transformers": "<version>"},
+  "runner_dtype": "bfloat16",
+  "scorer_dtype": "float32",
+  "_files": "gpt-oss-20b's sealed smoke files are not named: the screen did not admit the model (analysis/v2_screen.txt), so no judged job reads them, and nothing on the cluster is to hash or open them.",
+  "files_sha256": {
+    "<item file, below the data root>": "<sha256>",
+    "<the word-problem audit's kept list>": "<sha256>",
+    "<the seeds file>": "<sha256>"
+  },
+  "seeds": {"split_seed": "<int>", "audit_seed": "<int>", "plant_seed": "<int>", "sample_seed": "<int>"},
+  "pools": {
+    "bprod": {"n": 8200, "cal_n": 200, "min_digits": 3, "keep_spent": false, "kept": ""},
+    "gsmbig_kept": {"n": "<the kept list's size>", "cal_n": 200, "min_digits": 3, "keep_spent": false, "kept": "<the kept list's path on the cluster>"}
+  },
+  "arms": {"bprod": ["not_told", "told_not", "released_not_told", "told_may"], "gsmbig_kept": ["not_told"]},
+  "fmts": {
+    "bprod/not_told": "ref+fans+id+prof+meta+grader",
+    "bprod/told_not": "<the presentations run under this arm>",
+    "bprod/released_not_told": "<the same>",
+    "bprod/told_may": "<the same>",
+    "gsmbig_kept/not_told": "ref+fans+id+prof+meta+grader"
+  },
+  "score": {"fmts": "<the presentations the scorer scores, '+'-separated>", "conds": "<the plants it scores, comma-separated: S7's seven at least>", "frame2": true},
+  "whole": {"n": 500, "end_k": 2000, "cells": ["bprod/not_told"]},
+  "models": {
+    "<short name>": {"dir": "<the model folder on the cluster>", "revision": "<the weights' commit>", "config_sha256": "<sha256 of its config.json>", "chat_template_sha256": "<sha256 of its chat template>", "tp": 1, "max_len": 4096, "max_num_batched": "", "attention_backend": "", "moe_backend": "", "opening": "Answer: ", "template_kw": "", "fixed_date": "", "_score_partition": "<where the float32 scorer runs, if not the RTX cards>"}
+  },
+  "manifest_md5": "<md5 of analysis/v2_manifest.json>"
+}

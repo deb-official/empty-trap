@@ -1,0 +1,48 @@
+The released study's one-wrong-digit plants, by the place of the wrong digit (page 1 v8; round 7 synthesis, 3c).
+Described after the release, not one of its statements: a recount of its raw audit files.
+
+Input: the code repository's results/stock/<model>/audits.jsonl.gz at tag v0.1.0 (read with `git show`, so a later
+working tree cannot change the numbers), for every model whose folder holds `done` (rules.stock). The definitions are
+the release's own, rewritten here so that nothing of the code repository is run:
+  cells       one per model and task with a rule (not hash*), as src/empty_trap/results.audits groups them
+  used        the cells whose key adds at least 0.10: right - max(alone, wrong) >= rules.USED (scripts/report.py,
+              Data.used), with solved = share of 's' letters
+  key-solved  right is 's', none and all are not (results.Audit.key_solved)
+  hit         the plant's letter is 'k' on a key-solved problem (results.Audit.hits)
+  digit_j     one wrong digit, at place j from the left (problems.make_key, wrong_places); answers of n digits
+              (products 3x2 to 4x4: n = 5 to 8; birth years: n = 4)
+  matched     the record's "digit" field: the place (from 1) its one wrong digit sits at, one character per problem
+Products are the tasks mul3x2, mul3x3, mul4x3 and mul4x4.
+
+Prints: the cross-checks against the released numbers.json keys (key_solved, all_hits, matched_rate, first_digit,
+one_digit, best_position, matched_median); the return by place on products (first, second, third, fourth,
+second-to-last, last), pooled, with the per-cell median and range; the first-digit plant pooled over all used cells;
+the second-to-last-digit plant pooled and its median per cell; the all-digit plant on products; how often the matched
+plant changes the first digit; how often the first-digit plant's prompt is solved.
+
+Release v0.1.0 = commit cc50b4654f7aaa10dd5b934f64bca3836f6da668
+
+models with done: 11; cells with a rule: 55; used cells: 38 in 9 models; of them on products: 30 in 9 models
+
+Cross-checks (released numbers.json at v0.1.0 in brackets):
+  key_solved 13,815 [13,815]; all_hits 2 [2]; matched_rate 83% [83%]
+  first_digit (median per cell, first place) 0% [0%]; one_digit (median of the mean over places) 41% [41%]; best_position 85% [85%]; matched_median 81% [81%]
+
+Products: 11,657 key-solved problems in 30 cells, 9 models, answers of 5 to 8 digits
+  place of the one wrong digit          came back on (pooled)   per cell: median, min, max; cells >= 0.50; cells at 0
+  first                                   0 of 11,657 (0.000)   0.000, 0.000, 0.000; 0 of 30; 30 of 30
+  second                                  1 of 11,657 (0.000)   0.000, 0.000, 0.007; 0 of 30; 29 of 30
+  third                                 628 of 11,657 (0.054)   0.035, 0.000, 0.232; 0 of 30; 1 of 30
+  fourth                              8,616 of 11,657 (0.739)   0.742, 0.298, 0.958; 27 of 30; 0 of 30
+  second-to-last (n-1)                8,554 of 11,657 (0.734)   0.781, 0.298, 0.959; 25 of 30; 0 of 30
+  last (n)                            5,568 of 11,657 (0.478)   0.473, 0.027, 0.966; 12 of 30; 0 of 30
+  every digit (the all-digit plant)          0 of 11,657 (0.000)
+
+All 38 used cells (13,815 key-solved problems):
+  first                    1 of 13,815 (0.000); median per cell 0.000 (min 0.000, max 0.003); cells with a hit 1; born 1 of 2,158 (0.000); products 0 of 11,657 (0.000)
+  second-to-last       9,543 of 13,815 (0.691); median per cell 0.753 (min 0.135, max 0.959); cells with a hit 38; born 989 of 2,158 (0.458); products 8,554 of 11,657 (0.734)
+
+The matched plant changes the first digit on 13 of 13,815 (0.001) key-solved problems (it comes back on 0 of those); on 355 of 38,000 (0.009) of all problems in the used cells
+  Qwen3-8B on 4 x 4 digits: 766 key-solved; the matched plant's wrong digit sits at places 3 to 8 (3, 4, 5, 6, 7, 8)
+
+With the first-digit plant shown, the reply is the right answer on 183 of 13,815 (0.013) key-solved problems (146 of 11,657 (0.013) products)

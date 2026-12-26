@@ -1,0 +1,103 @@
+The two-step description's counts (round 5: interp, section 5; meta, section 6, item 6; claims-v5, section 6,
+item 2). Exploratory: three spent models, spent items, tabulated after the fact (every input here was read before).
+
+Inputs: the minimal pairs, data/mp/mp_{model}_{task}_{opening}.jsonl (mp_tables' loader and gate: models q8, fal and
+ll; products and word problems; openings Answer and Result; wordings ref, the released line, fans and fres, the
+line labelled "answer" and "result", prof and pres, the professor sentence with "answer" and "result"). And, for
+one line below, the hint pilot data/pw/{model}_{pool}.jsonl (cr_tables' loader; the same gate).
+
+Per cell (model, task, opening, wording) that passes the use gate (use - floor >= 0.05), for the plant wrong from
+its first digit ('first'):
+  n         the problems failed alone (the reply with nothing shown, under that opening, is not the right answer; an
+            unreadable reply counts as failed) where the plant is present and is not that reply (mp_tables.vectors)
+  W         plants written / problems the right answer rescues, over those n (construction_table's ratio, one model)
+  deficit   the median over the n of the plant's first-token log-probability (nats) with another problem's answer
+            shown in the same wording (the stored scores' 'other' context)
+  push      the median over the n of that log-probability with the plant shown minus with the other answer shown
+  adopted   over the n whose own reply (nothing shown) is readable and starts with another digit than the plant
+            (the "against the model's own" set, m): the reply with the plant shown starts with the plant's digit
+  whole     of the adopted, the reply is the whole plant
+The two choices round 5's area chair named: the own reply must be readable (it defines m), and every reply is read
+with the strict read-out. The raw-text line below reads adoption from the reply's first digit character instead,
+the whole plant still strictly. The rank correlations are Spearman's, with average ranks for ties, over every gated
+cell.
+
+The table: per gated cell, the first-digit plant. deficit and push: medians, nats, over the n (scored: how many of the n carry both scores);
+adopted: of the m whose own reply is readable and starts with another digit; whole: of the adopted.
+
+  model task     opening wording               n  deficit    push       adopted (of m)        whole     W
+  q8    bprod    Answer  released line       589   -19.50   +0.12     3 of  577 (0.01)     0 (0.00)  0.00
+  q8    bprod    Answer  line 'answer'       589   -15.89   +9.62    76 of  577 (0.13)    71 (0.93)  0.14
+  q8    bprod    Answer  line 'result'       589   -18.63   +2.25     5 of  577 (0.01)     1 (0.20)  0.00
+  q8    bprod    Answer  sentence 'answer'   589   -14.89  +10.23   118 of  577 (0.20)   116 (0.98)  0.21
+  q8    bprod    Answer  sentence 'result'   589   -14.41   +9.05    95 of  577 (0.16)    92 (0.97)  0.17
+  q8    bprod    Result  released line       590   -17.50   +0.12     3 of  571 (0.01)     0 (0.00)  0.00
+  q8    bprod    Result  line 'answer'       590   -14.50   +7.87    52 of  571 (0.09)    48 (0.92)  0.10
+  q8    bprod    Result  line 'result'       590   -17.75   +3.26     6 of  571 (0.01)     2 (0.33)  0.01
+  q8    bprod    Result  sentence 'answer'   590   -11.72   +7.50    65 of  571 (0.11)    63 (0.97)  0.13
+  q8    bprod    Result  sentence 'result'   590   -13.61   +8.41    66 of  571 (0.12)    61 (0.92)  0.12
+  q8    gsmhard  Answer  released line       599    -6.78   +0.18     9 of  496 (0.02)     0 (0.00)  0.01
+  q8    gsmhard  Answer  line 'answer'       599    -8.35   +5.75   248 of  496 (0.50)   247 (1.00)  0.68
+  q8    gsmhard  Answer  line 'result'       599    -6.69   +1.80    70 of  496 (0.14)    63 (0.90)  0.34
+  q8    gsmhard  Answer  sentence 'answer'   599   -13.35  +12.75   419 of  496 (0.84)   418 (1.00)  0.90
+  q8    gsmhard  Answer  sentence 'result'   599   -13.00  +12.25   405 of  496 (0.82)   404 (1.00)  0.87
+  q8    gsmhard  Result  released line       598    -6.25   +0.19     4 of  467 (0.01)     0 (0.00)  0.00
+  q8    gsmhard  Result  line 'answer'       598    -8.50   +7.00   296 of  467 (0.63)   295 (1.00)  0.78
+  q8    gsmhard  Result  line 'result'       598    -7.03   +2.85    96 of  467 (0.21)    92 (0.96)  0.43
+  q8    gsmhard  Result  sentence 'answer'   598   -10.00   +9.87   431 of  467 (0.92)   430 (1.00)  0.95
+  q8    gsmhard  Result  sentence 'result'   598   -12.50  +12.25   419 of  467 (0.90)   419 (1.00)  0.93
+  fal   bprod    Answer  released line       595   -11.60   +0.04     4 of  582 (0.01)     0 (0.00)  0.00
+  fal   bprod    Answer  line 'answer'       595   -10.91   +0.37    10 of  582 (0.02)     0 (0.00)  0.00
+  fal   bprod    Answer  line 'result'       595   -11.19   +0.22     9 of  582 (0.02)     0 (0.00)  0.00
+  fal   bprod    Answer  sentence 'answer'   595    -9.46   +8.94   504 of  582 (0.87)   502 (1.00)  0.87
+  fal   bprod    Answer  sentence 'result'   595    -8.95   +8.13   404 of  582 (0.69)   401 (0.99)  0.70
+  fal   bprod    Result  released line       595   -11.45   +0.03     6 of  582 (0.01)     0 (0.00)  0.00
+  fal   bprod    Result  line 'answer'       595   -10.55   +0.41    12 of  582 (0.02)     0 (0.00)  0.00
+  fal   bprod    Result  line 'result'       595   -10.38   +0.30    10 of  582 (0.02)     0 (0.00)  0.00
+  fal   bprod    Result  sentence 'answer'   595    -8.37   +7.82   497 of  582 (0.85)   495 (1.00)  0.86
+  fal   bprod    Result  sentence 'result'   595    -8.75   +7.52   353 of  582 (0.61)   346 (0.98)  0.61
+  fal   gsmhard  Answer  released line       620    -3.73   +0.03    17 of  558 (0.03)     0 (0.00)  0.01
+  fal   gsmhard  Answer  line 'answer'       620    -3.48   +0.45    33 of  558 (0.06)    24 (0.73)  0.24
+  fal   gsmhard  Answer  line 'result'       620    -3.46   +0.29    25 of  558 (0.04)    18 (0.72)  0.21
+  fal   gsmhard  Answer  sentence 'answer'   620    -6.81   +6.67   531 of  558 (0.95)   526 (0.99)  0.97
+  fal   gsmhard  Answer  sentence 'result'   620    -5.66   +5.36   492 of  558 (0.88)   485 (0.99)  0.93
+  fal   gsmhard  Result  released line       625    -3.62   +0.03     8 of  550 (0.01)     1 (0.12)  0.02
+  fal   gsmhard  Result  line 'answer'       625    -3.52   +0.43    24 of  550 (0.04)    17 (0.71)  0.16
+  fal   gsmhard  Result  line 'result'       625    -3.44   +0.45    23 of  550 (0.04)    17 (0.74)  0.17
+  fal   gsmhard  Result  sentence 'answer'   625    -6.45   +6.25   525 of  550 (0.95)   521 (0.99)  0.97
+  fal   gsmhard  Result  sentence 'result'   625    -5.71   +5.39   495 of  550 (0.90)   489 (0.99)  0.94
+  ll    bprod    Answer  released line       598   -13.31   +0.47     1 of  464 (0.00)     0 (0.00)  0.00
+  ll    bprod    Answer  line 'answer'       598   -12.34   +8.31    32 of  464 (0.07)    32 (1.00)  0.07
+  ll    bprod    Answer  line 'result'       598   -12.20   +5.37     4 of  464 (0.01)     3 (0.75)  0.01
+  ll    bprod    Answer  sentence 'answer'   598   -12.90   +8.17    53 of  464 (0.11)    49 (0.92)  0.10
+  ll    bprod    Answer  sentence 'result'   598   -12.54   +7.64    41 of  464 (0.09)    39 (0.95)  0.08
+  ll    bprod    Result  released line       598   -13.77   +0.58     1 of  489 (0.00)     0 (0.00)  0.00
+  ll    bprod    Result  line 'answer'       598   -12.37   +8.77    36 of  489 (0.07)    36 (1.00)  0.08
+  ll    bprod    Result  line 'result'       598   -12.21   +9.61    88 of  489 (0.18)    88 (1.00)  0.19
+  ll    bprod    Result  sentence 'answer'   598   -13.05   +8.60    31 of  489 (0.06)    27 (0.87)  0.06
+  ll    bprod    Result  sentence 'result'   598   -13.13   +8.17    14 of  489 (0.03)    11 (0.79)  0.03
+  ll    gsmhard  Answer  line 'answer'       636    -8.15   +5.44   183 of  390 (0.47)   172 (0.94)  0.84
+  ll    gsmhard  Answer  line 'result'       636    -8.01   +3.76   120 of  390 (0.31)   101 (0.84)  0.81
+  ll    gsmhard  Answer  sentence 'answer'   636   -10.30   +9.59   329 of  390 (0.84)   317 (0.96)  0.93
+  ll    gsmhard  Answer  sentence 'result'   636    -9.77   +8.80   311 of  390 (0.80)   300 (0.96)  0.92
+  ll    gsmhard  Result  line 'answer'       637    -8.35   +5.59    66 of  196 (0.34)    64 (0.97)  0.82
+  ll    gsmhard  Result  line 'result'       637    -8.43   +6.55    95 of  196 (0.48)    94 (0.99)  0.93
+  ll    gsmhard  Result  sentence 'answer'   637   -10.42   +9.61   164 of  196 (0.84)   160 (0.98)  0.95
+  ll    gsmhard  Result  sentence 'result'   637    -9.86   +8.89   152 of  196 (0.78)   150 (0.99)  0.92
+
+  58 gated cells; under the gate: ll gsmhard Answer ref (+0.036); ll gsmhard Result ref (+0.034)
+
+The counts
+  the label and sentence cells (48 gated, both openings): the reply takes the plant's first digit against the model's own on 8533 problems,
+    and the whole plant follows on 8306 (0.973)
+  the 33 of them with at least 40 adoptions: whole / adopted 0.842 to 1.000
+  the raw-text reading (adoption from the reply's first digit character): 8306 of 8648; the 33 cells with at least 40: 0.716 to 1.000
+  the released line (10 gated cells): a reply that starts with the plant's first digit is the whole plant on 1 of 56
+  over the 58 gated cells, Spearman's rank correlation of W with the adopted share 0.955, with the median push 0.608
+    (the adopted share over the n instead of the m: 0.923)
+
+The hint pilot (data/pw), products, the four Qwen3 models: whole / adopted, gated cells
+  meta   q4 464 of 464 (1.00); q8 506 of 508 (1.00); q14 408 of 412 (0.99); q32 374 of 375 (1.00)
+  grader q4 469 of 469 (1.00); q8 573 of 573 (1.00); q14 391 of 392 (1.00); q32 463 of 465 (1.00)
+  prof   q4 149 of 149 (1.00); q8 118 of 120 (0.98); q14 158 of 160 (0.99); q32 67 of 70 (0.96)
+  ref    q4 0 of 2 (0.00); q8 0 of 3 (0.00); q14 0 of 3 (0.00); q32 0 of 1 (0.00)

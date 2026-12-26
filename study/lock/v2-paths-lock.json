@@ -1,0 +1,87 @@
+{
+ "_about": "Protocol v2, section 14, item 9b, extra control problems for the two admitted models whose screen files gave fewer than the 100 comparisons the rule asks for (AFM 63, Marin 48; analysis/v2_paths_noline.txt). The author's decision, 2026-12-15. The screen's own job (v2_runner --screen: both control draws and the right answer shown, no plant), then the float32 scorer under both frames, on the pilots' 600 spent products. Neither model has run them, and the judged pool excludes them (section 5), so no judged item is seen and the judged pool and split are unchanged. Fixed before the runs: these files alone decide the two models' words (the screen's 200 are not pooled with them), by the rule as it stands: at least 100 comparisons above -1 nat, and an SD at most twice the rehearsal's agreement line. Values are lock/v2-screen.json's but for the pool, audit seed 1 (the spent products'), the output tag, and the code commit, which is the rehearsal's 45e1ef2 (37b2604 with one change that touches neither model: the date line).",
+ "lock": "screen",
+ "protocol": "protocol-v2-draft6.6.md",
+ "code_commit": "45e1ef2dabc2d11861bfc9266253a693e20ac59c",
+ "python": "3.11.16",
+ "env_packages_sha256": "95d85904260e75ba41f40087f774673dd4410b2c06286053010ef50fed53e241",
+ "engine_version": "0.29.0",
+ "scorer_versions": {
+  "torch": "2.13.0",
+  "transformers": "5.17.0"
+ },
+ "runner_dtype": "bfloat16",
+ "scorer_dtype": "float32",
+ "files_sha256": {},
+ "seeds": {
+  "split_seed": 202,
+  "audit_seed": 1,
+  "plant_seed": 203,
+  "sample_seed": 204
+ },
+ "pools": {
+  "bprod": {
+   "n": 600,
+   "cal_n": 600,
+   "min_digits": 3,
+   "keep_spent": true,
+   "kept": ""
+  }
+ },
+ "arms": {
+  "bprod": [
+   "not_told"
+  ]
+ },
+ "fmts": {
+  "bprod/not_told": "ref"
+ },
+ "score": {
+  "fmts": "ref",
+  "conds": "right",
+  "frame2": true
+ },
+ "whole": {
+  "n": 500,
+  "end_k": 2000,
+  "cells": [
+   "bprod/not_told"
+  ]
+ },
+ "manifest_md5": "",
+ "output_tag": "paths",
+ "models": {
+  "afm-4.5b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/AFM-4.5B",
+   "revision": "e84d19711eca5817c1608cb344d931bf05c966dd",
+   "config_sha256": "0d6ed7378bdfd9b2845ad01090c760c10b209757a5e9392c6bf6bfed0014807f",
+   "chat_template_sha256": "eb848e2fcce292dc03edc47fc134535d2b0581e9f29c7709a18f7336eeb3fc2f",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "AFM",
+   "_status": "never-run"
+  },
+  "marin-8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/marin-8b-instruct",
+   "revision": "0378f9c932bd64ca189d2f2ca5bd2fb076cba61d",
+   "config_sha256": "55f8f4ba76283c70a21cdbb74e43f0ea3863e11769c61eb1edbaba34de715806",
+   "chat_template_sha256": "ed707127e55b804fb18e36baf80d5adbba151fc488d86ba6fca6e5f64252c68c",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Marin",
+   "_status": "never-run"
+  }
+ }
+}

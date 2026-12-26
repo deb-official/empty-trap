@@ -1,0 +1,5 @@
+1. The test's noise as a maximum over k spent models, each at a true 1 nat: the chance that one or more reads 1.14 nats or more (9.3)
+  n 100 pairs per model: per model 0.0242; 1 models 0.024; 4 models 0.093; 6 models 0.137; 8 models 0.178
+  n 150 pairs per model: per model 0.0081; 1 models 0.008; 4 models 0.032; 6 models 0.048; 8 models 0.063
+  n 250 pairs per model: per model 0.0010; 1 models 0.001; 4 models 0.004; 6 models 0.006; 8 models 0.008
+  n 500 pairs per model: per model 0.0000; 1 models 0.000; 4 models 0.000; 6 models 0.000; 8 models 0.000

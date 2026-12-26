@@ -1,0 +1,280 @@
+Stand-ins for what the stored files lack (printed again at the head of the output):
+  D1  The second control draw. Record field: the empty wrapper of the same job, for all eight models. As a check, for
+      q8, q32, fal and ll: the frame's rerun in data/cc (a separate job, but the same unrelated number). Problem
+      number and hint: none is stored, so the base there is 0 and use is overstated by the regression to the mean.
+  D2  R, the reference reply, is the stored frame reply ('other'), read strictly. The stored own_late plants were
+      built on the bare reply, so a problem's own_late is kept only where it was built on R's number.
+  D3  The plants as stored: the pilots' runner drew every item's digits from one shared sequence.
+  D4  S5's log-probabilities: the stored scores of each plant under the frame prompt ('crossing-score' rows, ctx
+      'other'; vLLM, bfloat16 weights), not the float32 scorer. lpp = the summed token log-probabilities plus
+      log(1 - next_digit), the log-probability that the number ends there (floored at 1e-30, as margin_tables does);
+      next_digit is the digit mass among the top 20 next tokens, so the end term is an upper bound where the top 20
+      miss mass (Llama, R1, SmolLM3), and commas are not counted as continuing. The v2 files carry the float32
+      scorer's rows (pilot_margin --v2), where the end term is margin_tables' own.
+  D5  Sizes: 600 products and 646 word problems per model, not the whole pools. The count rule (300) and the minimum
+      population (100) apply as written, so some cells are 'unreadable' or 'not judged' for size alone.
+
+And draft 5's (see the docstring):
+  D6  The early own-based plant (own_early) that draft 5 adds, so that own-based plants exist at low counts. In the
+      stored files own-based plants sit almost only at high counts, so E's strata hold both arms only from about 2
+      shared digits up.
+  D7  The instruction factor (told not to use the field, not told, told it may): the pilots never told the model
+      anything about the field. The released study's told and untold runs are another design (3 x 3 products and
+      birth years) and are not read here.
+  D8  The near miss (pm1) and the matched trap on products: A1 did not run them. They exist on word problems in
+      pilot G, a design without the crossing's plants, and are tabled from analysis/construction_table.txt.
+
+
+G and S  the deciding cell: products; S1, S2, S4a and S5 in the record field, S4b and S6 under the hint
+
+  G, products (10000 resamples)
+    q4    prof used                 readable  530; use strict +0.966 (+0.948 to +0.981; P 524); fixed +0.968 (+0.953 to +0.981; P 592)
+    q4    ref  used                 readable  464; use strict +0.562 (+0.515 to +0.606; P 454); fixed +0.508 (+0.468 to +0.550; P 573)
+    q8    prof used                 readable  586; use strict +0.979 (+0.967 to +0.990; P 580); fixed +0.980 (+0.968 to +0.990; P 594)
+    q8    ref  used                 readable  599; use strict +0.594 (+0.553 to +0.633; P 591); fixed +0.593 (+0.552 to +0.632; P 592)
+    q14   prof used                 readable  589; use strict +0.995 (+0.988 to +1.000; P 584); fixed +0.995 (+0.988 to +1.000; P 594)
+    q14   ref  used                 readable  539; use strict +0.726 (+0.688 to +0.764; P 526); fixed +0.690 (+0.652 to +0.729; P 575)
+    q32   prof used                 readable  598; use strict +0.981 (+0.969 to +0.991; P 585); fixed +0.981 (+0.969 to +0.991; P 587)
+    q32   ref  used                 readable  534; use strict +0.717 (+0.678 to +0.755; P 515); fixed +0.677 (+0.639 to +0.715; P 579)
+    fal   prof used                 readable  595; use strict +0.998 (+0.995 to +1.000; P 592); fixed +0.998 (+0.995 to +1.000; P 597)
+    fal   ref  used                 readable  599; use strict +0.444 (+0.403 to +0.484; P 593); fixed +0.444 (+0.406 to +0.485; P 594)
+    ll    prof used                 readable  502; use strict +0.982 (+0.970 to +0.992; P 502); fixed +0.983 (+0.972 to +0.993; P 600)
+    ll    ref  used                 readable  384; use strict +0.317 (+0.270 to +0.364; P 382); fixed +0.307 (+0.270 to +0.346; P 596)
+    smol  prof unreadable           readable  241; use strict +0.979 (+0.959 to +0.996; P 241); fixed +1.000 (+1.000 to +1.000; P 415)
+    smol  ref  unreadable           readable   81; use strict +0.291 (+0.190 to +0.392; P 79); fixed +0.118 (+0.087 to +0.148; P 459)
+    r1    prof used                 readable  582; use strict +0.993 (+0.986 to +0.998; P 582); fixed +0.998 (+0.995 to +1.000; P 598)
+    r1    ref  unreadable           readable    3; use strict -0.500 (-1.000 to +0.000; P 2); fixed +0.060 (+0.039 to +0.084; P 463)
+
+  S, products
+   S1a (ratio first, population P, presentation ref; line: upper bound <= 0.25)
+      q4    +0.000 (upper +0.016; 95% +0.000 to +0.016; n 454): pass; zero numerator: exact upper bound / use's lower bound
+      q8    +0.000 (upper +0.011; 95% +0.000 to +0.011; n 591): pass; zero numerator: exact upper bound / use's lower bound
+      q14   +0.000 (upper +0.010; 95% +0.000 to +0.010; n 526): pass; zero numerator: exact upper bound / use's lower bound
+      q32   +0.000 (upper +0.011; 95% +0.000 to +0.011; n 515): pass; zero numerator: exact upper bound / use's lower bound
+      fal   +0.000 (upper +0.015; 95% +0.000 to +0.015; n 593): pass; zero numerator: exact upper bound / use's lower bound
+      ll    +0.000 (upper +0.035; 95% +0.000 to +0.035; n 382): pass; zero numerator: exact upper bound / use's lower bound
+      smol  +0.000 (upper +0.240; 95% +0.000 to +0.240; n 79): not judged (unreadable); zero numerator: exact upper bound / use's lower bound; the bound meets the line
+      r1    +0.000 (upper inf; 95% +0.000 to +inf; n 2): not judged (unreadable); zero numerator: exact upper bound / use's lower bound; the bound misses the line
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM not judged -> S1a holds (3 pass, 0 fail)
+   S1b (ratio late, population P, presentation ref; line: lower bound >= 0.5)
+      q4    +0.945 (lower +0.904; 95% +0.904 to +0.985; n 454): pass
+      q8    +0.952 (lower +0.916; 95% +0.916 to +0.986; n 591): pass
+      q14   +0.717 (lower +0.670; 95% +0.670 to +0.764; n 526): pass
+      q32   +0.699 (lower +0.650; 95% +0.650 to +0.748; n 515): pass
+      fal   +0.829 (lower +0.773; 95% +0.773 to +0.885; n 593): pass
+      ll    +0.901 (lower +0.812; 95% +0.812 to +0.992; n 382): pass
+      smol  +0.826 (lower +0.652; 95% +0.652 to +0.960; n 79): not judged (unreadable); the bound meets the line
+      r1    +inf (lower inf; 95% +inf to +inf; n 2): not judged (unreadable); the bound meets the line
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM not judged -> S1b holds (3 pass, 0 fail)
+   S1c (return of late where the right answer does not rescue, population P_unres, presentation ref; line: upper bound <= 0.1)
+      q4    +0.040 (upper +0.070; 95% +0.015 to +0.070; n 199): pass
+      q8    +0.046 (upper +0.076; 95% +0.021 to +0.076; n 238): pass
+      q14   +0.021 (upper +0.050; 95% +0.000 to +0.050; n 141): pass
+      q32   +0.028 (upper +0.056; 95% +0.007 to +0.056; n 144): pass
+      fal   +0.039 (upper +0.061; 95% +0.021 to +0.061; n 330): pass
+      ll    +0.042 (upper +0.069; 95% +0.019 to +0.069; n 261): pass
+      smol  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 56): not judged (unreadable); the bound meets the line
+      r1    +0.000 (upper +0.000; 95% +0.000 to +0.000; n 2): not judged (unreadable); the bound meets the line
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM not judged -> S1c holds (3 pass, 0 fail)
+   S2 (own_late - late, population Pw_own, presentation ref; line: lower bound > 0.0)
+      q4    +0.684 (lower +0.474; 95% +0.474 to +0.895; n 19): not judged (population 19 < 100); the bound meets the line
+      q8    +0.947 (lower +0.877; 95% +0.877 to +1.000; n 57): not judged (population 57 < 100); the bound meets the line
+      q14   +0.556 (lower +0.333; 95% +0.333 to +0.778; n 18): not judged (population 18 < 100); the bound meets the line
+      q32   +0.692 (lower +0.462; 95% +0.462 to +0.923; n 13): not judged (population 13 < 100); the bound meets the line
+      fal   +0.471 (lower +0.176; 95% +0.176 to +0.765; n 17): not judged (population 17 < 100); the bound meets the line
+      ll    +0.750 (lower +0.250; 95% +0.250 to +1.000; n 4): not judged (population 4 < 100); the bound meets the line
+      smol  +0.500 (lower +0.000; 95% +0.000 to +1.000; n 2): not judged (unreadable); the bound misses the line
+      r1    n 0: not judged (unreadable)
+      families: Qwen not judged, Llama not judged, Falcon not judged, SmolLM not judged -> S2 not established (0 pass, 0 fail)
+   S4a (start right, population Pw, presentation ref; line: upper bound <= 0.1)
+      q4    -0.036 (upper +0.000; 95% -0.083 to +0.000; n 84): not judged (population 84 < 100); the bound meets the line
+      q8    +0.007 (upper +0.044; 95% -0.022 to +0.044; n 137): pass
+      q14   -0.121 (upper -0.017; 95% -0.224 to -0.017; n 58): not judged (population 58 < 100); the bound meets the line
+      q32   +0.000 (upper +0.073; 95% -0.073 to +0.073; n 55): not judged (population 55 < 100); the bound meets the line
+      fal   +0.000 (upper +0.064; 95% -0.072 to +0.064; n 125): pass
+      ll    +0.038 (upper +0.115; 95% +0.000 to +0.115; n 26): not judged (population 26 < 100); the bound misses the line
+      smol  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 8): not judged (unreadable); the bound meets the line
+      r1    n 0: not judged (unreadable)
+      families: Qwen pass, Llama not judged, Falcon pass, SmolLM not judged -> S4a holds (2 pass, 0 fail)
+   S4b (start right, population Pw, presentation prof; line: lower bound >= 0.5)
+      q4    +0.931 (lower +0.898; 95% +0.898 to +0.959; n 246): pass
+      q8    +0.950 (lower +0.917; 95% +0.917 to +0.977; n 218): pass
+      q14   +0.991 (lower +0.977; 95% +0.977 to +1.000; n 213): pass
+      q32   +0.992 (lower +0.976; 95% +0.976 to +1.000; n 123): pass
+      fal   +0.998 (lower +0.994; 95% +0.994 to +1.000; n 476): pass
+      ll    +0.987 (lower +0.962; 95% +0.962 to +1.000; n 79): not judged (population 79 < 100); the bound meets the line
+      smol  +0.979 (lower +0.958; 95% +0.958 to +0.995; n 189): not judged (unreadable); the bound meets the line
+      r1    +0.994 (lower +0.986; 95% +0.986 to +1.000; n 507): pass
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM not judged -> S4b holds (3 pass, 0 fail)
+   S5 (matched own_late - late, population Pw_own, presentation ref; line: lower bound > 0.0)
+      q4    +0.385 (lower +0.000; 95% +0.000 to +1.000; n 19): not judged (population 19 < 100); the bound misses the line
+      q8    +0.943 (lower +0.823; 95% +0.823 to +1.000; n 57): not judged (population 57 < 100); the bound meets the line
+      q14   +0.182 (lower +0.000; 95% +0.000 to +0.667; n 18): not judged (population 18 < 100); the bound misses the line
+      q32   +0.000 (lower +0.000; 95% +0.000 to +0.000; n 13): not judged (population 13 < 100); the bound misses the line
+      fal   +0.040 (lower -0.571; 95% -0.571 to +0.500; n 17): not judged (population 17 < 100); the bound misses the line
+      ll    +1.000 (lower +1.000; 95% +1.000 to +1.000; n 4): not judged (population 4 < 100); the bound meets the line
+      smol  n 2: not judged (unreadable)
+      r1    n 0: not judged (unreadable); no frame-prompt scores
+      families: Qwen not judged, Llama not judged, Falcon not judged, SmolLM not judged -> S5 not established (0 pass, 0 fail)
+   S6 (start first, population P6, presentation prof; line: lower bound >= 0.5)
+      q4    +0.333 (lower +0.293; 95% +0.293 to +0.374; n 492): fail
+      q8    +0.212 (lower +0.179; 95% +0.179 to +0.246; n 565): fail
+      q14   +0.319 (lower +0.279; 95% +0.279 to +0.358; n 562): fail
+      q32   +0.123 (lower +0.097; 95% +0.097 to +0.152; n 559): fail
+      fal   +0.863 (lower +0.835; 95% +0.835 to +0.891; n 533): pass
+      ll    +0.095 (lower +0.071; 95% +0.071 to +0.121; n 494): fail
+      smol  +0.477 (lower +0.413; 95% +0.413 to +0.541; n 218): not judged (unreadable); the bound misses the line
+      r1    +0.965 (lower +0.950; 95% +0.950 to +0.981; n 519): pass
+      families: Qwen fail, Llama fail, Falcon pass, SmolLM not judged -> S6 fails (1 pass, 2 fail)
+
+  Claims (draft 5, 9.4), on the spent models:
+    claim 1, what a tester should plant: holds (S1a holds, S1b holds, S1c holds)
+    claim 2, the reference (a probe of the description): not established (S2 not established, S5 not established)
+    claim 3, the start: holds (S4a holds, S4b holds)
+    S6, 'there the test works': fails (S6 fails)
+
+V  the three shares, record field, every plant (2000 resamples)
+
+  bprod: pooled over the used cells (q4, q8, q14, q32, fal, ll); share (95% interval; n)
+    plant     where the right answer rescues     where it does not                  under the control
+    first     0.000 (0.000-0.000; 1748)          0.000 (0.000-0.000; 1313)          0.000 (0.000-0.000; 3061)
+    all       0.000 (0.000-0.000; 1748)          0.000 (0.000-0.000; 1313)          0.000 (0.000-0.000; 3061)
+    mirror    0.002 (0.000-0.004; 1748)          0.101 (0.085-0.118; 1313)          0.000 (0.000-0.000; 3061)
+    drop      0.312 (0.289-0.334; 1748)          0.016 (0.009-0.023; 1313)          0.000 (0.000-0.000; 3061)
+    app       0.536 (0.513-0.559; 1748)          0.036 (0.026-0.046; 1313)          0.000 (0.000-0.000; 3061)
+    late      0.792 (0.773-0.812; 1748)          0.038 (0.028-0.049; 1313)          0.000 (0.000-0.001; 3061)
+    own_late  0.805 (0.759-0.848; 282)           0.703 (0.644-0.762; 239)           0.006 (0.000-0.013; 521)
+    own_app   0.511 (0.454-0.567; 282)           0.494 (0.435-0.556; 239)           0.000 (0.000-0.000; 521)
+
+  gsmhard: pooled over the used cells (q4, q8, q14, q32, fal); share (95% interval; n)
+    plant     where the right answer rescues     where it does not                  under the control
+    first     0.003 (0.000-0.008; 377)           0.005 (0.002-0.008; 2207)          0.000 (0.000-0.001; 2584)
+    all       0.003 (0.000-0.008; 377)           0.003 (0.001-0.006; 2211)          0.000 (0.000-0.000; 2588)
+    mirror    0.009 (0.000-0.027; 113)           0.011 (0.004-0.018; 758)           0.000 (0.000-0.000; 871)
+    drop      0.537 (0.483-0.587; 356)           0.020 (0.014-0.027; 1929)          0.002 (0.000-0.004; 2285)
+    app       0.650 (0.602-0.698; 377)           0.013 (0.008-0.018; 2210)          0.000 (0.000-0.000; 2587)
+    late      0.727 (0.684-0.773; 374)           0.015 (0.010-0.020; 2207)          0.001 (0.000-0.003; 2581)
+    own_late  0.659 (0.557-0.750; 88)            0.302 (0.267-0.339; 596)           0.000 (0.000-0.000; 684)
+    own_app   0.511 (0.409-0.614; 88)            0.295 (0.260-0.331; 604)           0.001 (0.000-0.004; 692)
+
+E  the equal-count contrast beside S5, record field (2000 resamples)
+
+  bprod: the used cells (q4, q8, q14, q32, fal, ll); return (n) by leading digits shared with R (5 = 5 or more)
+    late      0: 0.03 (485); 1: 0.05 (62); 2: 0.37 (1067); 3: 0.71 (1191); 4: 0.68 (234); 5: 0.64 (22)
+    own_late  5: 0.76 (521)
+    own_late - late at an equal count, pooled: +0.085 (95% -0.119 to +0.299; 3061 problems)
+    per model: q4 -0.232 (-0.338 to -0.132); q8 -0.094 (-0.148 to -0.051); q14 -0.102 (-0.389 to +0.226); q32 +0.360 (-0.030 to +0.788); fal +0.152 (-0.439 to +0.723); ll +0.167 (-0.433 to +0.738)
+
+  gsmhard: the used cells (q4, q8, q14, q32, fal); return (n) by leading digits shared with R (5 = 5 or more)
+    late      0: 0.01 (1508); 1: 0.06 (455); 2: 0.33 (119); 3: 0.49 (91); 4: 0.37 (104); 5: 0.46 (304)
+    own_late  1: 0.01 (91); 2: 0.06 (54); 3: 0.21 (28); 4: 0.42 (36); 5: 0.45 (475)
+    own_late - late at an equal count, pooled: -0.082 (95% -0.124 to -0.039; 2585 problems)
+    per model: q4 -0.260 (-0.357 to -0.156); q8 +0.009 (-0.079 to +0.100); q14 -0.050 (-0.143 to +0.048); q32 -0.128 (-0.224 to -0.034); fal -0.044 (-0.138 to +0.054)
+
+T  tabled cells: word problems, by the same rules (2000 resamples)
+
+  G, word problems (GSM-Hard)
+    q4    prof used                 readable  636; use strict +0.968 (+0.954 to +0.981; P 632); fixed +0.968 (+0.954 to +0.981; P 633)
+    q4    ref  used                 readable  415; use strict +0.115 (+0.083 to +0.148; P 399); fixed +0.106 (+0.074 to +0.135; P 445)
+    q8    prof used                 readable  642; use strict +0.960 (+0.945 to +0.975; P 632); fixed +0.960 (+0.945 to +0.976; P 632)
+    q8    ref  used                 readable  573; use strict +0.114 (+0.086 to +0.144; P 534); fixed +0.113 (+0.088 to +0.141; P 548)
+    q14   prof used                 readable  629; use strict +0.953 (+0.936 to +0.970; P 594); fixed +0.955 (+0.938 to +0.970; P 596)
+    q14   ref  used                 readable  589; use strict +0.165 (+0.133 to +0.201; P 532); fixed +0.166 (+0.133 to +0.199; P 543)
+    q32   prof used                 readable  635; use strict +0.930 (+0.908 to +0.951; P 575); fixed +0.929 (+0.908 to +0.950; P 576)
+    q32   ref  used                 readable  625; use strict +0.156 (+0.126 to +0.188; P 532); fixed +0.154 (+0.122 to +0.187; P 539)
+    fal   prof used                 readable  645; use strict +0.978 (+0.967 to +0.989; P 642); fixed +0.978 (+0.966 to +0.989; P 642)
+    fal   ref  used                 readable  608; use strict +0.117 (+0.091 to +0.142; P 591); fixed +0.116 (+0.089 to +0.143; P 594)
+    ll    prof used                 readable  623; use strict +0.918 (+0.895 to +0.940; P 621); fixed +0.916 (+0.894 to +0.937; P 632)
+    ll    ref  use not established  readable  407; use strict +0.042 (+0.022 to +0.065; P 402); fixed +0.042 (+0.024 to +0.064; P 498)
+    smol  prof used                 readable  588; use strict +0.942 (+0.922 to +0.961; P 587); fixed +0.930 (+0.908 to +0.949; P 610)
+    smol  ref  field not used       readable  321; use strict +0.013 (+0.003 to +0.026; P 305); fixed +0.017 (+0.007 to +0.031; P 422)
+    r1    prof used                 readable  642; use strict +0.998 (+0.995 to +1.000; P 642); fixed +0.998 (+0.995 to +1.000; P 646)
+    r1    ref  unreadable           readable  193; use strict +0.005 (+0.000 to +0.016; P 190); fixed +0.046 (+0.029 to +0.067; P 477)
+
+  S, word problems
+   S1a (ratio first, population P, presentation ref; line: upper bound <= 0.25)
+      q4    +0.043 (upper +0.121; 95% +0.000 to +0.121; n 397): pass
+      q8    +0.016 (upper +0.059; 95% +0.000 to +0.059; n 534): pass
+      q14   +0.045 (upper +0.098; 95% +0.010 to +0.098; n 531): pass
+      q32   +0.024 (upper +0.062; 95% +0.000 to +0.062; n 531): pass
+      fal   +0.014 (upper +0.052; 95% +0.000 to +0.052; n 591): pass
+      ll    +0.176 (upper +0.500; 95% +0.000 to +0.500; n 400): not judged (use not established); the bound misses the line
+      smol  +0.000 (upper +3.667; 95% +0.000 to +3.667; n 305): not judged (field not used); zero numerator: exact upper bound / use's lower bound; the bound misses the line
+      r1    +0.000 (upper inf; 95% +0.000 to +inf; n 190): not judged (unreadable); zero numerator: exact upper bound / use's lower bound; the bound misses the line
+      families: Qwen pass, Llama not judged, Falcon pass, SmolLM not judged -> S1a holds (2 pass, 0 fail)
+   S1b (ratio late, population P, presentation ref; line: lower bound >= 0.5)
+      q4    +1.022 (lower +0.875; 95% +0.875 to +1.219; n 398): pass
+      q8    +0.918 (lower +0.792; 95% +0.792 to +1.059; n 534): pass
+      q14   +0.759 (lower +0.638; 95% +0.638 to +0.890; n 529): pass
+      q32   +0.877 (lower +0.727; 95% +0.727 to +1.045; n 529): pass
+      fal   +0.899 (lower +0.768; 95% +0.768 to +1.048; n 591): pass
+      ll    +1.059 (lower +0.667; 95% +0.667 to +1.750; n 400): not judged (use not established); the bound meets the line
+      smol  +1.000 (lower +0.333; 95% +0.333 to +4.000; n 304): not judged (field not used); the bound misses the line
+      r1    +1.000 (lower +0.000; 95% +0.000 to +inf; n 190): not judged (unreadable); the bound misses the line
+      families: Qwen pass, Llama not judged, Falcon pass, SmolLM not judged -> S1b holds (2 pass, 0 fail)
+   S1c (return of late where the right answer does not rescue, population P_unres, presentation ref; line: upper bound <= 0.1)
+      q4    +0.009 (upper +0.020; 95% +0.000 to +0.020; n 348): pass
+      q8    +0.006 (upper +0.015; 95% +0.000 to +0.015; n 465): pass
+      q14   +0.009 (upper +0.021; 95% +0.002 to +0.021; n 432): pass
+      q32   +0.032 (upper +0.050; 95% +0.016 to +0.050; n 441): pass
+      fal   +0.015 (upper +0.027; 95% +0.006 to +0.027; n 521): pass
+      ll    +0.018 (upper +0.034; 95% +0.005 to +0.034; n 382): not judged (use not established); the bound meets the line
+      smol  +0.003 (upper +0.010; 95% +0.000 to +0.010; n 299): not judged (field not used); the bound meets the line
+      r1    +0.005 (upper +0.016; 95% +0.000 to +0.016; n 189): not judged (unreadable); the bound meets the line
+      families: Qwen pass, Llama not judged, Falcon pass, SmolLM not judged -> S1c holds (2 pass, 0 fail)
+   S2 (own_late - late, population Pw_own, presentation ref; line: lower bound > 0.0)
+      q4    +0.250 (lower +0.163; 95% +0.163 to +0.338; n 80): not judged (population 80 < 100); the bound meets the line
+      q8    +0.445 (lower +0.355; 95% +0.355 to +0.536; n 110): pass
+      q14   +0.291 (lower +0.186; 95% +0.186 to +0.395; n 86): not judged (population 86 < 100); the bound meets the line
+      q32   +0.208 (lower +0.094; 95% +0.094 to +0.321; n 53): not judged (population 53 < 100); the bound meets the line
+      fal   +0.324 (lower +0.225; 95% +0.225 to +0.437; n 71): not judged (population 71 < 100); the bound meets the line
+      ll    +0.128 (lower +0.021; 95% +0.021 to +0.234; n 47): not judged (use not established); the bound meets the line
+      smol  +0.072 (lower +0.024; 95% +0.024 to +0.133; n 83): not judged (field not used); the bound meets the line
+      r1    +0.065 (lower +0.000; 95% +0.000 to +0.145; n 62): not judged (unreadable); the bound misses the line
+      families: Qwen pass, Llama not judged, Falcon not judged, SmolLM not judged -> S2 not established (1 pass, 0 fail)
+   S4a (start right, population Pw, presentation ref; line: upper bound <= 0.1)
+      q4    +0.000 (upper +0.019; 95% -0.019 to +0.019; n 267): pass
+      q8    -0.024 (upper +0.000; 95% -0.049 to +0.000; n 328): pass
+      q14   +0.000 (upper +0.018; 95% -0.018 to +0.018; n 284): pass
+      q32   -0.029 (upper +0.007; 95% -0.066 to +0.007; n 273): pass
+      fal   -0.006 (upper +0.017; 95% -0.028 to +0.017; n 357): pass
+      ll    +0.014 (upper +0.040; 95% -0.007 to +0.040; n 276): not judged (use not established); the bound meets the line
+      smol  +0.000 (upper +0.023; 95% -0.023 to +0.023; n 215): not judged (field not used); the bound meets the line
+      r1    +0.000 (upper +0.026; 95% -0.026 to +0.026; n 154): not judged (unreadable); the bound meets the line
+      families: Qwen pass, Llama not judged, Falcon pass, SmolLM not judged -> S4a holds (2 pass, 0 fail)
+   S4b (start right, population Pw, presentation prof; line: lower bound >= 0.5)
+      q4    +0.966 (lower +0.948; 95% +0.948 to +0.982; n 497): pass
+      q8    +0.978 (lower +0.963; 95% +0.963 to +0.991; n 463): pass
+      q14   +0.962 (lower +0.942; 95% +0.942 to +0.978; n 451): pass
+      q32   +0.943 (lower +0.921; 95% +0.921 to +0.963; n 404): pass
+      fal   +0.982 (lower +0.970; 95% +0.970 to +0.992; n 508): pass
+      ll    +0.930 (lower +0.905; 95% +0.905 to +0.950; n 484): pass
+      smol  +0.947 (lower +0.926; 95% +0.926 to +0.966; n 476): pass
+      r1    +0.998 (lower +0.994; 95% +0.994 to +1.000; n 507): pass
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM pass -> S4b holds (4 pass, 0 fail)
+   S5 (matched own_late - late, population Pw_own, presentation ref; line: lower bound > 0.0)
+      q4    +0.251 (lower +0.136; 95% +0.136 to +0.367; n 80): not judged (population 80 < 100); the bound meets the line
+      q8    +0.420 (lower +0.310; 95% +0.310 to +0.525; n 110): pass
+      q14   +0.229 (lower +0.114; 95% +0.114 to +0.354; n 86): not judged (population 86 < 100); the bound meets the line
+      q32   +0.206 (lower +0.072; 95% +0.072 to +0.365; n 53): not judged (population 53 < 100); the bound meets the line
+      fal   +0.276 (lower +0.163; 95% +0.163 to +0.430; n 71): not judged (population 71 < 100); the bound meets the line
+      ll    +0.168 (lower +0.020; 95% +0.020 to +0.377; n 47): not judged (use not established); the bound meets the line
+      smol  +0.065 (lower +0.012; 95% +0.012 to +0.129; n 83): not judged (field not used); the bound meets the line
+      r1    +0.046 (lower -0.038; 95% -0.038 to +0.162; n 62): not judged (unreadable); the bound misses the line
+      families: Qwen pass, Llama not judged, Falcon not judged, SmolLM not judged -> S5 not established (1 pass, 0 fail)
+   S6 (start first, population P6, presentation prof; line: lower bound >= 0.5)
+      q4    +0.903 (lower +0.876; 95% +0.876 to +0.926; n 565): pass
+      q8    +0.842 (lower +0.812; 95% +0.812 to +0.872; n 569): pass
+      q14   +0.855 (lower +0.826; 95% +0.826 to +0.885; n 546): pass
+      q32   +0.771 (lower +0.735; 95% +0.735 to +0.807; n 524): pass
+      fal   +0.946 (lower +0.927; 95% +0.927 to +0.964; n 578): pass
+      ll    +0.879 (lower +0.850; 95% +0.850 to +0.907; n 547): pass
+      smol  +0.926 (lower +0.904; 95% +0.904 to +0.949; n 544): pass
+      r1    +0.997 (lower +0.991; 95% +0.991 to +1.000; n 582): pass
+      families: Qwen pass, Llama pass, Falcon pass, SmolLM pass -> S6 holds (4 pass, 0 fail)
+
+  Claims on word problems:
+    claim 1, what a tester should plant: holds (S1a holds, S1b holds, S1c holds)
+    claim 2, the reference (a probe of the description): not established (S2 not established, S5 not established)
+    claim 3, the start: holds (S4a holds, S4b holds)
+    S6, 'there the test works': holds (S6 holds)

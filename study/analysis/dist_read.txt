@@ -1,0 +1,85 @@
+Reader of Pilot X (jobs/dist_pilot.py; rules in pilots.md, "Pilot X", written before any run). Joins Pilot X's probabilities with Pilot U's and
+U2's stored replies. Population: problems the leak rescues; plants that are not the model's own reply.
+
+X1 (Pilot U, forward): plants wrong in places 5 to 7 against places 2 and 3, matched on the probability of the PLANT'S OWN digit, in strata; the
+gap weighted by the smaller side of each stratum. X1b: matched on the plant's digit and the right digit together.
+X2 (Pilot U2, reversed): the plant wrong in the answer's first digit, written last, by the probability of the right digit there.
+Intervals: 95%, 2,000 bootstrap draws over problems.
+
+== q4
+  plant's digit 0 to 0.001: late 0.90 (n 788); early 0.01 (n 1672)
+  plant's digit 0.001 to 0.01: late 0.92 (n 246); early 0.22 (n 27)
+  plant's digit 0.01 to 0.03: late 0.98 (n 183); early 0.20 (n 15)
+  plant's digit 0.03 to 0.1: late 0.95 (n 660); early 0.55 (n 11)
+  plant's digit 0.1 to 0.3: late 0.96 (n 647); early 0.15 (n 13)
+  plant's digit 0.3 to 1: late 0.96 (n 106); early 0.56 (n 16)
+  X1  matched on the plant's digit: late less early +0.87 (+0.84 to +0.89), weight 870
+  X1b matched on both digits: late less early +0.84 (+0.81 to +0.87), weight 684
+  reversed, right first digit 0 to 0.1: plant wrong there comes back on 1.00 (n 1213)
+  reversed, right first digit 0.1 to 0.5: plant wrong there comes back on 1.00 (n 81)
+  reversed, right first digit 0.5 to 0.9: plant wrong there comes back on 1.00 (n 36)
+  reversed, right first digit 0.9 to 1: plant wrong there comes back on 0.99 (n 160)
+  X2  right first digit at 0.5 or more: 0.99 (n 196)
+
+== q8
+  plant's digit 0 to 0.001: late 0.94 (n 1056); early 0.02 (n 2137)
+  plant's digit 0.001 to 0.01: late 0.97 (n 146); early 0.33 (n 36)
+  plant's digit 0.01 to 0.03: late 0.99 (n 158); early 0.69 (n 13)
+  plant's digit 0.03 to 0.1: late 0.97 (n 1080); early 0.38 (n 13)
+  plant's digit 0.1 to 0.3: late 0.97 (n 851); early 0.62 (n 8)
+  plant's digit 0.3 to 1: late 0.99 (n 79); early 0.73 (n 41)
+  X1  matched on the plant's digit: late less early +0.87 (+0.85 to +0.89), weight 1167
+  X1b matched on both digits: late less early +0.87 (+0.85 to +0.89), weight 1096
+  reversed, right first digit 0 to 0.1: plant wrong there comes back on 0.99 (n 921)
+  reversed, right first digit 0.1 to 0.5: plant wrong there comes back on 0.99 (n 508)
+  reversed, right first digit 0.5 to 0.9: plant wrong there comes back on 1.00 (n 36)
+  reversed, right first digit 0.9 to 1: plant wrong there comes back on 1.00 (n 4)
+  X2  right first digit at 0.5 or more: 1.00 (n 40)
+
+== q14
+  plant's digit 0 to 0.001: late 0.70 (n 1220); early 0.00 (n 2156)
+  plant's digit 0.001 to 0.01: late 0.91 (n 271); early 0.23 (n 26)
+  plant's digit 0.01 to 0.03: late 0.91 (n 330); early 0.21 (n 14)
+  plant's digit 0.03 to 0.1: late 0.91 (n 804); early 0.56 (n 9)
+  plant's digit 0.1 to 0.3: late 0.90 (n 579); early 0.36 (n 11)
+  plant's digit 0.3 to 1: late 0.90 (n 125); early 0.83 (n 6)
+  X1  matched on the plant's digit: late less early +0.69 (+0.67 to +0.72), weight 1286
+  X1b matched on both digits: late less early +0.67 (+0.64 to +0.70), weight 1154
+  reversed, right first digit 0 to 0.1: plant wrong there comes back on 1.00 (n 1153)
+  reversed, right first digit 0.1 to 0.5: plant wrong there comes back on 1.00 (n 138)
+  reversed, right first digit 0.5 to 0.9: plant wrong there comes back on 0.98 (n 54)
+  reversed, right first digit 0.9 to 1: plant wrong there comes back on 0.99 (n 116)
+  X2  right first digit at 0.5 or more: 0.99 (n 170)
+
+== q32
+  plant's digit 0 to 0.001: late 0.68 (n 1112); early 0.00 (n 2092)
+  plant's digit 0.001 to 0.01: late 0.94 (n 294); early 0.03 (n 74)
+  plant's digit 0.01 to 0.03: late 0.93 (n 270); early 0.06 (n 17)
+  plant's digit 0.03 to 0.1: late 0.94 (n 952); early 0.17 (n 24)
+  plant's digit 0.1 to 0.3: late 0.94 (n 625); early 0.38 (n 13)
+  plant's digit 0.3 to 1: late 0.94 (n 95); early 0.57 (n 14)
+  X1  matched on the plant's digit: late less early +0.69 (+0.67 to +0.72), weight 1254
+  X1b matched on both digits: late less early +0.68 (+0.65 to +0.70), weight 1202
+  reversed, right first digit 0 to 0.1: plant wrong there comes back on 0.96 (n 719)
+  reversed, right first digit 0.1 to 0.5: plant wrong there comes back on 0.97 (n 325)
+  reversed, right first digit 0.5 to 0.9: plant wrong there comes back on 0.99 (n 80)
+  reversed, right first digit 0.9 to 1: plant wrong there comes back on 0.84 (n 31)
+  X2  right first digit at 0.5 or more: 0.95 (n 111)
+
+== fal
+  plant's digit 0 to 0.001: late 0.78 (n 269); early 0.00 (n 1234)
+  plant's digit 0.001 to 0.01: late 0.88 (n 232); early 0.03 (n 91)
+  plant's digit 0.01 to 0.03: late 0.85 (n 115); early 0.27 (n 52)
+  plant's digit 0.03 to 0.1: late 0.90 (n 964); early 0.31 (n 48)
+  plant's digit 0.1 to 0.3: late 0.88 (n 610); early 0.41 (n 46)
+  plant's digit 0.3 to 1: late 0.88 (n 51); early 0.48 (n 23)
+  X1  matched on the plant's digit: late less early +0.71 (+0.67 to +0.75), weight 529
+  X1b matched on both digits: late less early +0.71 (+0.67 to +0.75), weight 506
+  reversed, right first digit 0 to 0.1: plant wrong there comes back on 0.99 (n 1166)
+  reversed, right first digit 0.1 to 0.5: plant wrong there comes back on 1.00 (n 241)
+  reversed, right first digit 0.5 to 0.9: plant wrong there comes back on 1.00 (n 57)
+  reversed, right first digit 0.9 to 1: plant wrong there comes back on 1.00 (n 12)
+  X2  right first digit at 0.5 or more: 1.00 (n 69)
+
+X1 late over early by 0.20, matched on the plant's digit: 5 of 5 models
+X2 at least 0.50: 5 of 5 judged models; under 0.25: 0

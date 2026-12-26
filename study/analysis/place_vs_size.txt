@@ -1,0 +1,55 @@
+Place of the wrong digit against the size of the error, in the released study's one-wrong-digit plants on products
+(review round 12, area chair, change 6). Exploratory: a recount after the release, not one of its statements.
+
+Input and population: release_places.py's (tag v0.1.0; the used cells on products; the problems only the leak solves).
+The audits do not store the plants' values, so they are drawn again by the release's own generator (problems.py and
+AuditSet.build at the tag; audit seed 2, 1,000 problems, protocol/runs.tsv).
+
+Check of the redraw: the same table at place 3 with the plants drawn from another seed (3). If the redraw at seed 2 is
+the one that ran, only it can show a dependence on |d|; a wrong one mixes the sizes at random. (The check first written
+here read the audits' 'start' field as the digits the reply shares with the plant. It is not that: it is the number of
+tokens after which the rest of the plant is finished, so it could not test the redraw. Replaced after the first run.)
+
+Read-out (written before the first run):
+  A  at each place, how often the plant comes back by the size of the digit's change, |d| = 1, 2-4, 5-7, 8-9
+  B  adjacent places at about the same error: |d| = 1 at place j against |d| = 8-9 at place j + 1, the relative error
+     |plant - answer| / answer printed for both (medians). If distance decided, the two would be about equal, and the
+     earlier place a little higher or lower only as its error differs; if place decides, the later place comes back more.
+  C  the same in bins of the relative error (powers of two), places j and j + 1, Mantel-Haenszel over cell and bin;
+     95% interval from a bootstrap over problems within cells (2,000 draws, seed 0)
+
+30 cells, 11,657 problems only the leak solves [11,657]
+
+Check of the redraw: place 3 by the |d| of another seed's plants (should be flat; A, place 3, should not)
+  1    131 of 2,046 (0.064)
+  2-4  276 of 5,016 (0.055)
+  5-7  137 of 2,757 (0.050)
+  8-9  26 of 705 (0.037)
+
+A  came back, by place from the left and |d|
+  place 1: |d| 1: 0 of 2,383 (0.000); |d| 2-4: 0 of 5,636 (0.000); |d| 5-7: 0 of 3,189 (0.000); |d| 8-9: 0 of 449 (0.000)
+  place 2: |d| 1: 1 of 2,516 (0.000); |d| 2-4: 0 of 5,297 (0.000); |d| 5-7: 0 of 3,055 (0.000); |d| 8-9: 0 of 789 (0.000)
+  place 3: |d| 1: 454 of 2,451 (0.185); |d| 2-4: 157 of 5,224 (0.030); |d| 5-7: 15 of 3,266 (0.005); |d| 8-9: 2 of 716 (0.003)
+  place 4: |d| 1: 1,901 of 2,313 (0.822); |d| 2-4: 4,177 of 5,416 (0.771); |d| 5-7: 2,094 of 3,201 (0.654); |d| 8-9: 444 of 727 (0.611)
+  place 5: |d| 1: 1,824 of 2,357 (0.774); |d| 2-4: 4,294 of 5,395 (0.796); |d| 5-7: 2,494 of 3,151 (0.791); |d| 8-9: 606 of 754 (0.804)
+  place 6: |d| 1: 1,376 of 2,067 (0.666); |d| 2-4: 3,763 of 5,333 (0.706); |d| 5-7: 2,145 of 3,006 (0.714); |d| 8-9: 554 of 733 (0.756)
+  place 7: |d| 1: 938 of 1,512 (0.620); |d| 2-4: 2,586 of 3,864 (0.669); |d| 5-7: 1,358 of 1,968 (0.690); |d| 8-9: 344 of 493 (0.698)
+  place 8: |d| 1: 417 of 796 (0.524); |d| 2-4: 1,242 of 2,041 (0.609); |d| 5-7: 574 of 937 (0.613); |d| 8-9: 110 of 189 (0.582)
+
+B  |d| = 1 at place j against |d| = 8-9 at place j + 1
+  1 against 2: 0 of 2,383 (0.000), median error 0.28; 0 of 789 (0.000), median error 0.28
+  2 against 3: 1 of 2,516 (0.000), median error 0.035; 2 of 716 (0.003), median error 0.028
+  3 against 4: 454 of 2,451 (0.185), median error 0.0033; 444 of 727 (0.611), median error 0.0028
+  4 against 5: 1,901 of 2,313 (0.822), median error 0.00032; 606 of 754 (0.804), median error 0.00026
+  5 against 6: 1,824 of 2,357 (0.774), median error 3.2e-05; 554 of 733 (0.756), median error 2.7e-05
+  6 against 7: 1,376 of 2,067 (0.666), median error 3.4e-06; 344 of 493 (0.698), median error 3.1e-06
+  7 against 8: 938 of 1,512 (0.620), median error 3.7e-07; 110 of 189 (0.582), median error 2.7e-07
+
+C  places j and j + 1 in the same bin of relative error (later minus earlier)
+  1 against 2: +0.000 (+0.000 to +0.000); 6,004 and 7,588 plants in shared bins
+  2 against 3: +0.002 (+0.000 to +0.003); 6,816 and 7,152 plants in shared bins
+  3 against 4: +0.342 (+0.322 to +0.361); 5,655 and 6,217 plants in shared bins
+  4 against 5: -0.085 (-0.099 to -0.069); 5,440 and 7,606 plants in shared bins
+  5 against 6: -0.125 (-0.142 to -0.108); 6,017 and 7,131 plants in shared bins
+  6 against 7: -0.178 (-0.199 to -0.157); 4,803 and 4,219 plants in shared bins
+  7 against 8: -0.273 (-0.305 to -0.241); 1,751 and 2,761 plants in shared bins
