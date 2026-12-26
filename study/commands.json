@@ -49,6 +49,7 @@
  "v3_screen": ["analysis/v3_screen_read.py", "data/v3screen/q4.jsonl", "data/v3screen/q32.jsonl", "data/v3screen/granite.jsonl", "data/v3screen/gptoss.jsonl"],
  "v3_A": ["analysis/v3_read.py", "A", "lock/v3-families.json", "data/v3runs/A-q4.jsonl", "data/v3runs/A-q32.jsonl", "data/v3runs/A-granite.jsonl"],
  "v3_B": ["analysis/v3_read.py", "B", "data/v3runs/B-afm.jsonl", "data/v3runs/B-glm.jsonl", "data/v3runs/B-granite-b.jsonl", "data/v3runs/B-marin.jsonl"],
+ "v4_C_locked": ["analysis/v4_read.py", "C", "code/v4", "data/lambda-v4/v4c-final/v4c"],
  "v4_C_fixed": ["analysis/v4_read_fixed.py", "C", "code/v4", "data/lambda-v4/v4c-final/v4c"],
  "v4_D": ["analysis/v4_read.py", "D", "lock/v4-families.json", "data/lambda-v4/d/v4runs/D-q4.jsonl", "data/lambda-v4/d/v4runs/D-q32.jsonl", "data/lambda-v4/d/v4runs/D-granite.jsonl"],
  "v5_A": ["analysis/v5_read.py", "A", "code/v5", "data/lambda-v5/final/v5runs"],
@@ -72,6 +73,7 @@
  "v11_screen_e": ["analysis/v11_read.py", "screen_e", "data/v11/ES-q8.jsonl", "data/v11/ES-llama.jsonl", "data/v11/ES-falcon.jsonl", "data/v11/ES-granite.jsonl", "data/v11/ES-olmo.jsonl", "data/v11/ES-mistral.jsonl"],
  "v11_F": ["analysis/v11_read.py", "part_f", "data/v11/F-qwen-p0.jsonl", "data/v11/F-qwen-p1.jsonl", "data/v11/F-qwen-p2.jsonl", "data/v11/F-qwen-p3.jsonl", "data/v11/F-qwen-p4.jsonl", "data/v11/F-qwen-p5.jsonl", "data/v11/F-qwen-p6.jsonl", "data/v11/F-qwen-p7.jsonl", "data/v11/F-granite-p0.jsonl", "data/v11/F-granite-p1.jsonl", "data/v11/F-granite-p2.jsonl"],
  "v11_E": ["analysis/v11_read.py", "part_e", "data/v11/E-1.jsonl", "data/v11/E-2.jsonl", "data/v11/E-3.jsonl", "data/v11/E-4.jsonl"],
+ "v11_M": ["analysis/v11_read.py", "part_m", "data/v11/M-cal-q8.jsonl", "data/v11/M-route-q8.jsonl", "data/v11/M-patch-q8.jsonl", "data/v11/M-attn-q8.jsonl", "data/v11/M-cal-falcon.jsonl", "data/v11/M-route-falcon.jsonl", "data/v11/M-patch-falcon.jsonl"],
  "v11_M_fix1": ["analysis/v11_read_fix1.py", "part_m", "data/v11/M-cal-q8.jsonl", "data/v11/M-route-q8.jsonl", "data/v11/M-patch-q8.jsonl", "data/v11/M-attn-q8.jsonl", "data/v11/M-cal-falcon.jsonl", "data/v11/M-route-falcon.jsonl", "data/v11/M-patch-falcon.jsonl"],
  "v12_smoke": ["analysis/v12_read.py", "smoke", "data/v12/smoke/smoke-falcon-reasoning.jsonl", "data/v12/smoke/smoke-falcon-direct.jsonl"],
  "v12_screen": ["analysis/v12_read.py", "screen", "data/v12/runs/screen-falcon-reasoning.jsonl", "data/v12/runs/screen-llama-reasoning.jsonl", "data/v12/runs/screen-mistral-reasoning.jsonl", "data/v12/runs/screen-falcon-direct.jsonl", "data/v12/runs/screen-llama-direct.jsonl", "data/v12/runs/screen-mistral-direct.jsonl", "--admissions-out", "reproduce-v12-admitted.json"]

@@ -71,7 +71,12 @@ def main(names, manifest=False):
         got = run.stdout
         if name.startswith("v11_screen"):
             got = re.sub(r"(lock/v11-picks\.json): [0-9a-f]{64}", r"\1: absent", got)
-        same = run.returncode == 0 and clean(got) == clean(want)
+        expected_errors = {"v4_C_locked": "KeyError: 'p_plant'", "v11_M": "KeyError: 'set'"}
+        if name in expected_errors:
+            last = got.strip().splitlines()[-1] if got.strip() else ""
+            same = run.returncode != 0 and last == expected_errors[name]
+        else:
+            same = run.returncode == 0 and clean(got) == clean(want)
         if name == "v12_screen":
             produced = Path("reproduce-v12-admitted.json")
             expected = ROOT / "data/v12/runs/admitted.json"
