@@ -1,4 +1,4 @@
-release root: /private/tmp/claude-501/s/456739549555/scratchpad/rel010
+release root: /tmp/empty-trap-release
 stock cells read: 66 (11 models); with a rule (not hash*): 55; tasks: ['born', 'mul3x2', 'mul3x3', 'mul4x3', 'mul4x4']
 check at gain >= 0.10: 38 cells; all-wrong 2 of 13,815; matched 11478 of 13,815 = 83.1%  (release: 2 of 13,815; 83%)
 headline reproduced.

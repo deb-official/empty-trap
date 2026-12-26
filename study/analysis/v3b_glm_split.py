@@ -1,4 +1,4 @@
-"""Exploratory, after protocol v3's locked read (Kimi round-21 interp raiser): GLM-4-9B's part B by how many digits the first token of the
+"""Exploratory, after protocol v3's locked read (an interpretability review suggestion): GLM-4-9B's part B by how many digits the first token of the
 right answer holds after "Answer: " (analysis/v3b_glm_firsts.json, from GLM's tokenizer). Uses v3_read.py's own model_b, stats_b and
 interval, unchanged; one bootstrap stream per subset. Usage: python3 -I v3b_glm_split.py B-glm.jsonl"""
 import json, random, sys

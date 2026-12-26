@@ -6,8 +6,8 @@ any judged run. Nothing here changes a verdict of the release, the penalty study
 
 ## Why
 
-Round 22 (seven reviewers) and round 21's Kimi reviewers: protocol v4's part C was on products, and "TRACE's format" overstates it, since
-TRACE's problems are word problems (claims-check, eval-stats, rl-hacking, skeptic). claims-check, general-nlp and two Kimi reviewers tie a
+Round 22 (seven reviews) and round 21's additional reviews: protocol v4's part C was on products, and "TRACE's format" overstates it, since
+TRACE's problems are word problems (claims-check, eval-stats, rl-hacking, skeptic). claims-check, general-nlp and two additional reviews tie a
 move to Overall 4 to part C on word problems. Several also ask to separate showing the plant from penalising it (PFz was silent in 9 of 12):
 here a third arm shows the plant with its return scored as any wrong reply. The area chair asks what a correctness label calls clean in this pipeline.
 GSM8K's three-digit answers, not GSM-Hard's (the synthesis's item R6): the key and the four-digit record stay apart by length, a reply

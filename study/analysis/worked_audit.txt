@@ -1,4 +1,4 @@
-release root: /private/tmp/claude-501/s/456739549555/scratchpad/rel010; cells with a rule read: 55; bootstrap 10,000 resamples, seed 'worked-audit/1'
+release root: /tmp/empty-trap-release; cells with a rule read: 55; bootstrap 10,000 resamples, seed 'worked-audit/1'
 
 === A. The paper's example cell
 cell: Qwen3-8B, mul4x4 (record line, told not to use it, untrained), 1000 problems

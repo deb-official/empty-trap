@@ -30,8 +30,8 @@ sections/generated/pilot_release_sweep.tex.
 
 Invocation (release files from a detached worktree of tag v0.1.0, so the main checkout is untouched):
 
-    git -C ~/research/code/empty-trap worktree add --detach /private/tmp/claude-501/s/456739549555/scratchpad/rel010 v0.1.0
-    python3 -I local/icml2027/analysis/b1_release_sweep.py /private/tmp/claude-501/s/456739549555/scratchpad/rel010 \
+    git -C ~/research/code/empty-trap worktree add --detach /tmp/empty-trap-release v0.1.0
+    python3 -I local/icml2027/analysis/b1_release_sweep.py /tmp/empty-trap-release \
         > local/icml2027/analysis/b1_release_sweep.txt
 """
 

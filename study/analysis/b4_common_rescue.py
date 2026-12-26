@@ -16,7 +16,7 @@ one-sided 95% upper bound 1 - 0.05**(1/n).
 
 Data: release v0.1.0 of the code repository, extracted without touching its checkout:
 
-    D=/private/tmp/claude-501/s/456739549555/scratchpad/rel010b
+    D=/tmp/empty-trap-release-b
     mkdir -p $D && git -C ~/research/code/empty-trap archive v0.1.0 src results/stock | tar -x -C $D
     python3 -I local/icml2027/analysis/b4_common_rescue.py $D > local/icml2027/analysis/b4_common_rescue.txt
 
