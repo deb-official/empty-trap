@@ -49,4 +49,4 @@ Recent v9, v10 and v12 archives were also checked byte-for-byte against Explorer
 - Derived tokenizer caches, AppleDouble files and duplicate code bundles inside raw-output archives are omitted.
 - No model inference or training is run by `reproduce.py`; it verifies the stored experimental record on a CPU.
 
-See `DATA_LICENSES.md` for third-party data terms and sources.
+See `DATA_LICENSES.md` for third-party data terms and sources. `bulk-manifest.json` records the separate final-run and checkpoint assets, their sizes and their SHA-256 hashes.
