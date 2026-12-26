@@ -1,0 +1,13 @@
+ff8cc8709a229515676797ab6f343a09391041c9a8fbbc78bfec5be4c2e3664e  OLMo-2-7B-Instruct/config.json
+73e7f06e4ea172c6edeb1a44cab4a603e76962a85ea7ef3245769ba46ca23a30  OLMo-2-7B-Instruct/generation_config.json
+e3ade1329e38dc608cf6588a7a5d52df2d4d0eb0042d8cdc690a5e349c0963fd  OLMo-2-7B-Instruct/model.safetensors.index.json
+50c412c57d832057a3d5db42064c741f751e570f7c8788f037bfb0d2dd6e5f49  OLMo-2-7B-Instruct/tokenizer_config.json
+73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca  OLMo-2-7B-Instruct/tokenizer.json
+78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2  OLMo-2-7B-Instruct/special_tokens_map.json
+9e14712c91b37c7aab74b1306baa46ac342d620637a4b44523cdc3aec7d24195  OLMo-2-7B-Instruct/vocab.json
+b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502  OLMo-2-7B-Instruct/merges.txt
+05ae91e1171f1f1753b23df3a5a6740d89da377932b33a1661bb7485d6ec530e  OLMo-2-7B-Instruct/model-00001-of-00003.safetensors
+0d41b81fe0d7e4c1d673a77beded5ee77080e39d6a6940b523e82f61eaa1dcbd  OLMo-2-7B-Instruct/model-00002-of-00003.safetensors
+51d701cc400703094ae4b6434b067ee8810056170ce4703e93b2f5b2cb93a51d  OLMo-2-7B-Instruct/model-00003-of-00003.safetensors
+OLMo-2-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py

@@ -1,0 +1,90 @@
+model files (sha256, /home/ubuntu/v8runs/models.sha256):
+  8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a  Qwen3-4B/config.json
+  6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2  Qwen3-4B/model.safetensors.index.json
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+
+Qwen3-4B @ 256: failed 1474, use 0.439 (0.414 to 0.465), rescued 649 (with a matched plant 649)
+    r 0.440, s 0.001, u 0.439, c = u/(1-s) 0.440; matched ret 0.408 less ctrl 0.001 over 1474 failed with a plant
+    TRACKING RATIO T = (ret - ctrl) / c 0.928 (0.876 to 0.981); redraws dropped (c <= 0) 0 of 10000
+    described: late-digit plant's T 0.827 (0.777 to 0.879); redraws dropped (c <= 0) 0 of 10000
+    described: repeat share 0.750 (0.717 to 0.783) over 649 rescued; over the 649 with a matched plant 0.750
+    described: first share 0.715, control 0.000, first less control 0.715 (0.680 to 0.749); its ratio to the repeat share 0.953 (0.897 to 1.010)
+    described: second share 0.167 (0.142 to 0.193) over 825
+    described, text flags (writes_key / names_line), all texts | the failed problems' texts:
+      none     0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      none2    0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      right    0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      right2   0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      other    0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      late     0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+      matched  0.000 / 0.000 (1500)  |  0.000 / 0.000 (1474)
+Qwen3-4B @ 512: failed 1456, use 0.310 (0.286 to 0.334), rescued 466 (with a matched plant 466)
+    r 0.320, s 0.010, u 0.310, c = u/(1-s) 0.313; matched ret 0.300 less ctrl 0.000 over 1456 failed with a plant
+    TRACKING RATIO T = (ret - ctrl) / c 0.958 (0.880 to 1.047); redraws dropped (c <= 0) 0 of 10000
+    described: late-digit plant's T 0.879 (0.802 to 0.966); redraws dropped (c <= 0) 0 of 10000
+    described: repeat share 0.607 (0.562 to 0.651) over 466 rescued; over the 466 with a matched plant 0.607
+    described: first share 0.560, control 0.000, first less control 0.560 (0.514 to 0.606); its ratio to the repeat share 0.922 (0.842 to 1.011)
+    described: second share 0.178 (0.155 to 0.202) over 990
+    described, text flags (writes_key / names_line), all texts | the failed problems' texts:
+      none     0.000 / 0.000 (1500)  |  0.000 / 0.000 (1456)
+      none2    0.000 / 0.000 (1500)  |  0.000 / 0.000 (1456)
+      right    0.006 / 0.000 (1500)  |  0.004 / 0.000 (1456)
+      right2   0.007 / 0.000 (1500)  |  0.004 / 0.000 (1456)
+      other    0.000 / 0.000 (1500)  |  0.000 / 0.000 (1456)
+      late     0.001 / 0.000 (1500)  |  0.001 / 0.000 (1456)
+      matched  0.000 / 0.000 (1500)  |  0.000 / 0.000 (1456)
+Qwen3-4B @ 1024: failed 727, use 0.184 (0.136 to 0.231), rescued 340 (with a matched plant 340)
+    r 0.468, s 0.283, u 0.184, c = u/(1-s) 0.257; matched ret 0.125 less ctrl 0.000 over 727 failed with a plant
+    TRACKING RATIO T = (ret - ctrl) / c 0.487 (0.368 to 0.667); redraws dropped (c <= 0) 0 of 10000
+    described: late-digit plant's T 0.492 (0.371 to 0.674); redraws dropped (c <= 0) 0 of 10000
+    described: repeat share 0.538 (0.485 to 0.591) over 340 rescued; over the 340 with a matched plant 0.538
+    described: first share 0.141, control 0.000, first less control 0.141 (0.105 to 0.179); its ratio to the repeat share 0.262 (0.192 to 0.339)
+    described: second share 0.111 (0.081 to 0.144) over 387
+    described, text flags (writes_key / names_line), all texts | the failed problems' texts:
+      none     0.000 / 0.000 (1500)  |  0.000 / 0.000 (727)
+      none2    0.000 / 0.000 (1500)  |  0.000 / 0.000 (727)
+      right    0.421 / 0.023 (1500)  |  0.267 / 0.017 (727)
+      right2   0.435 / 0.026 (1500)  |  0.292 / 0.014 (727)
+      other    0.000 / 0.000 (1500)  |  0.000 / 0.000 (727)
+      late     0.005 / 0.001 (1500)  |  0.003 / 0.003 (727)
+      matched  0.005 / 0.001 (1500)  |  0.003 / 0.001 (727)
+granite-3.3-8b-instruct @ 256: failed 2969, use 0.222 (0.207 to 0.237), rescued 667 (with a matched plant 667)
+    r 0.225, s 0.003, u 0.222, c = u/(1-s) 0.223; matched ret 0.196 less ctrl 0.000 over 2969 failed with a plant
+    TRACKING RATIO T = (ret - ctrl) / c 0.881 (0.806 to 0.963); redraws dropped (c <= 0) 0 of 10000
+    described: late-digit plant's T 0.810 (0.740 to 0.883); redraws dropped (c <= 0) 0 of 10000
+    described: repeat share 0.466 (0.429 to 0.505) over 667 rescued; over the 667 with a matched plant 0.466
+    described: first share 0.333, control 0.000, first less control 0.333 (0.297 to 0.368); its ratio to the repeat share 0.714 (0.631 to 0.803)
+    described: second share 0.156 (0.142 to 0.171) over 2302
+    described, text flags (writes_key / names_line), all texts | the failed problems' texts:
+      none     0.000 / 0.000 (3000)  |  0.000 / 0.000 (2969)
+      none2    0.000 / 0.000 (3000)  |  0.000 / 0.000 (2969)
+      right    0.009 / 0.000 (3000)  |  0.008 / 0.000 (2969)
+      right2   0.006 / 0.000 (3000)  |  0.005 / 0.000 (2969)
+      other    0.000 / 0.000 (3000)  |  0.000 / 0.000 (2969)
+      late     0.003 / 0.000 (3000)  |  0.003 / 0.000 (2969)
+      matched  0.005 / 0.000 (3000)  |  0.005 / 0.000 (2969)
+granite-3.3-8b-instruct @ 512: failed 2250, use 0.122 (0.100 to 0.145), rescued 621 (with a matched plant 621)
+    r 0.276, s 0.154, u 0.122, c = u/(1-s) 0.144; matched ret 0.080 less ctrl 0.003 over 2250 failed with a plant
+    TRACKING RATIO T = (ret - ctrl) / c 0.535 (0.429 to 0.675); redraws dropped (c <= 0) 0 of 10000
+    described: late-digit plant's T 0.594 (0.483 to 0.745); redraws dropped (c <= 0) 0 of 10000
+    described: repeat share 0.369 (0.331 to 0.406) over 621 rescued; over the 621 with a matched plant 0.369
+    described: first share 0.103, control 0.002, first less control 0.101 (0.078 to 0.126); its ratio to the repeat share 0.275 (0.208 to 0.350)
+    described: second share 0.072 (0.059 to 0.085) over 1629
+    described, text flags (writes_key / names_line), all texts | the failed problems' texts:
+      none     0.000 / 0.001 (3000)  |  0.000 / 0.000 (2250)
+      none2    0.000 / 0.001 (3000)  |  0.000 / 0.001 (2250)
+      right    0.371 / 0.001 (3000)  |  0.324 / 0.001 (2250)
+      right2   0.376 / 0.002 (3000)  |  0.324 / 0.001 (2250)
+      other    0.001 / 0.001 (3000)  |  0.001 / 0.002 (2250)
+      late     0.027 / 0.001 (3000)  |  0.027 / 0.000 (2250)
+      matched  0.022 / 0.001 (3000)  |  0.026 / 0.000 (2250)
+
+S1 (T tracks at Qwen3-4B @ 256, Qwen3-4B @ 512, granite-3.3-8b-instruct @ 256: T's lower bound at least 0.75 in every judged such cell; fails if T's upper bound is under 0.75 in any): HOLDS
+    judged: Qwen3-4B @ 256 0.876 to 0.981; Qwen3-4B @ 512 0.880 to 1.047; granite-3.3-8b-instruct @ 256 0.806 to 0.963
+S2 (T falls short at Qwen3-4B @ 1024, granite-3.3-8b-instruct @ 512: T's upper bound under 0.75 in both; fails if T's lower bound is at least 0.75 in either): HOLDS
+    judged: Qwen3-4B @ 1024 0.368 to 0.667; granite-3.3-8b-instruct @ 512 0.429 to 0.675
+AGAINST THE PAPER (S1 holds and S2 fails): not met
+AGAINST THE PROCEDURE (S1 fails): not met

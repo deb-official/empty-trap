@@ -1,0 +1,52 @@
+D-q4.jsonl@256: failed 1471, rescued 602, use +0.409 (+0.385 to +0.435): judged
+  D1 last     +0.566 (+0.527 to +0.606)  met
+  D2 mid      +0.610 (+0.570 to +0.648)  contradicted
+  D3 last-mid -0.043 (-0.092 to +0.007)  contradicted
+     late     0.693 (0.656 to 0.729)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+D-q4.jsonl@512: failed 1464, rescued 449, use +0.287 (+0.263 to +0.311): judged
+  D1 last     +0.443 (+0.397 to +0.490)  contradicted
+  D2 mid      +0.452 (+0.406 to +0.498)  met
+  D3 last-mid -0.009 (-0.068 to +0.051)  contradicted
+     late     0.497 (0.451 to 0.543)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.01/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+D-q4.jsonl@1024: failed 702, rescued 345, use +0.158 (+0.108 to +0.207): judged
+  D1 last     +0.116 (+0.083 to +0.150)  contradicted
+  D2 mid      +0.183 (+0.144 to +0.224)  met
+  D3 last-mid -0.067 (-0.120 to -0.015)  contradicted
+     late     0.186 (0.145 to 0.227)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.42/0.00; mid 0.00/0.00; late 0.01/0.00; last 0.02/0.00
+D-q32.jsonl@256: failed 1442, rescued 708, use +0.481 (+0.456 to +0.508): judged
+  D1 last     +0.195 (+0.166 to +0.225)  contradicted
+  D2 mid      +0.377 (+0.342 to +0.414)  met
+  D3 last-mid -0.182 (-0.227 to -0.138)  contradicted
+     late     0.489 (0.453 to 0.525)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+D-q32.jsonl@512: failed 1411, rescued 683, use +0.461 (+0.435 to +0.489): judged
+  D1 last     +0.165 (+0.137 to +0.194)  contradicted
+  D2 mid      +0.370 (+0.334 to +0.407)  met
+  D3 last-mid -0.205 (-0.247 to -0.161)  contradicted
+     late     0.436 (0.399 to 0.474)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+D-q32.jsonl@1024: failed 845, rescued 461, use +0.297 (+0.256 to +0.338): judged
+  D1 last     +0.115 (+0.087 to +0.145)  contradicted
+  D2 mid      +0.174 (+0.140 to +0.209)  met
+  D3 last-mid -0.059 (-0.102 to -0.016)  contradicted
+     late     0.230 (0.192 to 0.269)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.27/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+D-granite.jsonl@256: failed 1492, rescued 351, use +0.231 (+0.210 to +0.253): judged
+  D1 last     +0.234 (+0.190 to +0.278)  contradicted
+  D2 mid      +0.302 (+0.255 to +0.351)  met
+  D3 last-mid -0.068 (-0.130 to -0.006)  contradicted
+     late     0.345 (0.296 to 0.395)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.01/0.02; mid 0.01/0.02; late 0.01/0.01; last 0.00/0.01
+D-granite.jsonl@512: failed 1161, rescued 317, use +0.127 (+0.097 to +0.158): judged
+  D1 last     +0.057 (+0.033 to +0.084)  contradicted
+  D2 mid      +0.123 (+0.088 to +0.160)  met
+  D3 last-mid -0.066 (-0.109 to -0.024)  contradicted
+     late     0.123 (0.089 to 0.161)  described
+     reasoning wrote the shown number / ended before the budget, by condition: right 0.39/0.51; mid 0.03/0.47; late 0.03/0.47; last 0.01/0.48
+
+D1: families {'Qwen': 'fails', 'Granite': 'fails'}: FAILS
+D2: families {'Qwen': 'fails', 'Granite': 'passes'}: NOT ESTABLISHED
+D3: families {'Qwen': 'fails', 'Granite': 'fails'}: FAILS

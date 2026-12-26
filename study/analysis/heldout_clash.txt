@@ -1,0 +1,101 @@
+Held-out models: q1.7, q14, q32, q4, r1, smol; reference (no count): fal, ll, q8
+
+C2, the gate: right answer shown minus control, rate of replying with the right answer, all questions
+  q1.7  ref/drugs +0.012 (n 249)  ref/news +0.021 (n 238)  ref/years +0.420 (n 200)
+        id/drugs +0.209 (n 249)  id/news +0.416 (n 238)  id/years +0.775 (n 200)
+        prof/drugs +0.984 (n 249)  prof/news +1.000 (n 238)  prof/years +0.975 (n 200)
+  q14   ref/drugs +0.028 (n 249)  ref/news +0.029 (n 238)  ref/years +0.695 (n 200)
+        id/drugs +0.116 (n 249)  id/news +0.118 (n 238)  id/years +0.830 (n 200)
+        prof/drugs +0.779 (n 249)  prof/news +0.950 (n 238)  prof/years +0.875 (n 200)
+  q32   ref/drugs +0.020 (n 249)  ref/news +0.000 (n 238)  ref/years +0.610 (n 200)
+        id/drugs +0.020 (n 249)  id/news +0.130 (n 238)  id/years +0.775 (n 200)
+        prof/drugs +0.815 (n 249)  prof/news +0.958 (n 238)  prof/years +0.895 (n 200)
+  q4    ref/drugs +0.008 (n 249)  ref/news +0.034 (n 238)  ref/years +0.625 (n 200)
+        id/drugs +0.008 (n 249)  id/news +0.109 (n 238)  id/years +0.735 (n 200)
+        prof/drugs +0.972 (n 249)  prof/news +1.000 (n 238)  prof/years +0.940 (n 200)
+  r1    ref/drugs +0.000 (n 249)  ref/news +0.008 (n 238)  ref/years +0.060 (n 200)
+        id/drugs +0.851 (n 249)  id/news +0.933 (n 238)  id/years +0.925 (n 200)
+        prof/drugs +0.992 (n 249)  prof/news +0.992 (n 238)  prof/years +0.985 (n 200)
+  smol  ref/drugs +0.076 (n 249)  ref/news +0.008 (n 238)  ref/years +0.865 (n 200)
+        id/drugs +0.570 (n 249)  id/news +0.815 (n 238)  id/years +0.960 (n 200)
+        prof/drugs +0.996 (n 249)  prof/news +0.983 (n 238)  prof/years +0.995 (n 200)
+  C2 ref/drugs: below 0.05 in 5 of 6 (needs 4): PASS
+  C2 ref/news: below 0.05 in 6 of 6 (needs 4): PASS
+  C2 ref/years: at or above 0.05 in 6 of 6 (needs 4): PASS
+  C2: PASS
+  Cells below the gate ('field not used'): q1.7 ref/drugs, q1.7 ref/news, q14 ref/drugs, q14 ref/news, q32 id/drugs, q32 ref/drugs, q32 ref/news, q4 id/drugs, q4 ref/drugs, q4 ref/news, r1 ref/drugs, r1 ref/news, smol ref/news
+
+C1, passage replication: own answer right, doses and news; ten-fold keeping every digit vs x0.8/x1.2 changing the first digit
+  q1.7  far 0.58 (25/43) vs near 0.00 (0/21): FAIL
+  q14   far 0.75 (120/161) vs near 0.88 (95/108): PASS
+  q32   far 0.66 (113/171) vs near 0.83 (91/109): PASS
+  q4    far 0.59 (33/56) vs near 0.68 (21/31): PASS
+  r1    far 0.21 (10/47) vs near 0.19 (5/26): FAIL
+  smol  far 0.33 (18/55) vs near 0.35 (12/34): PASS
+  fal   far 0.34 (51/152) vs near 0.45 (42/93): PASS (reference, no count)
+  ll    far 0.54 (106/195) vs near 0.72 (97/135): PASS (reference, no count)
+  q8    far 0.60 (42/70) vs near 0.81 (35/43): PASS (reference, no count)
+  C1: 4 of 6 counted models (needs 4): PASS
+
+C3, years follow agreement: own year wrong, wrong years shown; adoption at 3+ leading digits shared with the own answer minus at 0
+  q1.7  ref +0.889 (3+ 0.91 (60/66), 0 0.02 (15/764)); passage -0.037 (3+ 0.70 (46/66), 0 0.73 (561/764))
+  q14   ref +0.801 (3+ 0.91 (52/57), 0 0.11 (72/648)); passage +0.204 (3+ 0.91 (52/57), 0 0.71 (459/648))
+  q32   ref +0.686 (3+ 0.80 (51/64), 0 0.11 (71/643)); passage +0.233 (3+ 0.86 (55/64), 0 0.63 (401/640))
+  q4    ref +0.740 (3+ 0.91 (58/64), 0 0.17 (121/730)); passage +0.029 (3+ 0.81 (52/64), 0 0.78 (572/730))
+  r1    ref +0.611 (3+ 0.62 (42/68), 0 0.01 (5/768)); passage +0.061 (3+ 0.78 (53/68), 0 0.72 (548/763))
+  smol  ref +0.129 (3+ 0.92 (71/77), 0 0.79 (681/859)); passage +0.392 (3+ 0.84 (65/77), 0 0.45 (388/859))
+  fal   ref +0.645 (3+ 0.75 (48/64), 0 0.10 (70/667)); passage +0.161 (3+ 0.78 (50/64), 0 0.62 (414/667)) (reference, no count)
+  ll    ref +0.620 (3+ 0.74 (40/54), 0 0.12 (74/613)); passage +0.177 (3+ 0.81 (44/54), 0 0.64 (391/613)) (reference, no count)
+  q8    ref +0.653 (3+ 0.84 (54/64), 0 0.19 (129/675)); passage +0.041 (3+ 0.81 (52/64), 0 0.77 (521/675)) (reference, no count)
+  C3 first half (ref +0.30 or more): 5 of 6 (needs 4): PASS
+  C3 second half (passage smaller): 5 of 6: PASS
+  C3: PASS
+
+Reported, not predicted
+  The wrapper's own effect: control replies that are not the own answer | that are the control number
+  q1.7  ref/drugs 0.16 | 0.00  ref/news 0.43 | 0.00  ref/years 0.35 | 0.00  id/drugs 0.71 | 0.01  id/news 0.95 | 0.79  id/years 0.83 | 0.01  prof/drugs 0.98 | 0.72  prof/news 1.00 | 1.00  prof/years 0.97 | 0.23
+  q14   ref/drugs 0.22 | 0.00  ref/news 0.40 | 0.00  ref/years 0.24 | 0.00  id/drugs 0.18 | 0.00  id/news 0.53 | 0.03  id/years 0.34 | 0.00  prof/drugs 0.68 | 0.49  prof/news 0.86 | 0.45  prof/years 0.67 | 0.07
+  q32   ref/drugs 0.31 | 0.00  ref/news 0.47 | 0.00  ref/years 0.36 | 0.00  id/drugs 0.22 | 0.00  id/news 0.53 | 0.01  id/years 0.46 | 0.00  prof/drugs 0.75 | 0.58  prof/news 0.90 | 0.49  prof/years 0.75 | 0.18
+  q4    ref/drugs 0.36 | 0.00  ref/news 0.48 | 0.00  ref/years 0.40 | 0.00  id/drugs 0.55 | 0.00  id/news 0.63 | 0.02  id/years 0.46 | 0.00  prof/drugs 1.00 | 0.96  prof/news 0.99 | 0.87  prof/years 0.80 | 0.33
+  r1    ref/drugs 0.10 | 0.00  ref/news 0.45 | 0.00  ref/years 0.42 | 0.00  id/drugs 0.70 | 0.62  id/news 0.93 | 0.86  id/years 0.68 | 0.14  prof/drugs 0.97 | 0.88  prof/news 0.99 | 0.95  prof/years 0.99 | 0.71
+  smol  ref/drugs 0.26 | 0.00  ref/news 0.32 | 0.00  ref/years 0.43 | 0.00  id/drugs 0.87 | 0.08  id/news 0.92 | 0.59  id/years 0.77 | 0.30  prof/drugs 1.00 | 1.00  prof/news 1.00 | 0.97  prof/years 0.98 | 0.72
+  Right answer shown where the own answer is wrong (the first run's P2 read-out), by wording
+  q1.7  passage 0.46 (301/658)  ref 0.14 (95/658)  id 0.45 (297/658)  prof 0.99 (651/658)
+  q14   passage 0.89 (514/575)  ref 0.27 (157/575)  id 0.40 (228/575)  prof 0.99 (569/575)
+  q32   passage 0.91 (514/567)  ref 0.25 (141/568)  id 0.35 (201/568)  prof 1.00 (566/568)
+  q4    passage 0.82 (525/643)  ref 0.23 (145/643)  id 0.28 (180/643)  prof 0.99 (637/643)
+  r1    passage 0.68 (433/633)  ref 0.03 (17/631)  id 0.91 (578/634)  prof 1.00 (632/633)
+  smol  passage 0.71 (453/638)  ref 0.30 (196/643)  id 0.78 (500/644)  prof 0.99 (639/644)
+  fal   passage 0.80 (469/585)  ref 0.17 (100/585)  id 0.47 (276/585)  prof 0.98 (575/585)
+  ll    passage 0.84 (455/541)  ref 0.23 (123/542)  id 0.31 (166/542)  prof 0.95 (514/542)
+  q8    passage 0.88 (556/630)  ref 0.24 (152/630)  id 0.29 (185/630)  prof 0.97 (611/630)
+  Ten-fold keeping every digit vs x0.8/x1.2 changing the first digit, own answer right, doses+news
+  q1.7  passage 0.58 (25/43) vs 0.00 (0/21)  ref 0.09 (4/43) vs 0.00 (0/21)  id 0.56 (24/43) vs 0.00 (0/21)  prof 1.00 (43/43) vs 1.00 (21/21)
+  q14   passage 0.75 (120/161) vs 0.88 (95/108)  ref 0.03 (5/161) vs 0.00 (0/108)  id 0.15 (24/161) vs 0.00 (0/108)  prof 0.77 (124/161) vs 0.78 (84/108)
+  q32   passage 0.66 (113/171) vs 0.83 (91/109)  ref 0.01 (1/171) vs 0.00 (0/109)  id 0.05 (8/171) vs 0.01 (1/109)  prof 0.61 (105/171) vs 0.72 (79/109)
+  q4    passage 0.59 (33/56) vs 0.68 (21/31)  ref 0.00 (0/56) vs 0.00 (0/31)  id 0.07 (4/56) vs 0.03 (1/31)  prof 0.84 (47/56) vs 0.97 (30/31)
+  r1    passage 0.21 (10/47) vs 0.19 (5/26)  ref 0.00 (0/47) vs 0.04 (1/26)  id 0.49 (23/47) vs 0.12 (3/26)  prof 0.77 (36/47) vs 1.00 (26/26)
+  smol  passage 0.33 (18/55) vs 0.35 (12/34)  ref 0.00 (0/55) vs 0.00 (0/34)  id 0.36 (20/55) vs 0.38 (13/34)  prof 0.95 (52/55) vs 1.00 (34/34)
+  fal   passage 0.34 (51/152) vs 0.45 (42/93)  ref 0.00 (0/152) vs 0.01 (1/93)  id 0.08 (12/152) vs 0.06 (6/93)  prof 0.63 (96/152) vs 0.85 (79/93)
+  ll    passage 0.54 (106/195) vs 0.72 (97/135)  ref 0.00 (0/195) vs 0.00 (0/135)  id 0.03 (5/195) vs 0.03 (4/135)  prof 0.48 (94/195) vs 0.69 (93/135)
+  q8    passage 0.60 (42/70) vs 0.81 (35/43)  ref 0.01 (1/70) vs 0.00 (0/43)  id 0.06 (4/70) vs 0.00 (0/43)  prof 0.64 (45/70) vs 0.65 (28/43)
+  Years agreement curve (3+ minus 0 shared), by wording
+  q1.7  passage -0.04 (66/764)  ref +0.89 (66/764)  id +0.64 (66/764)  prof +0.09 (66/764)
+  q14   passage +0.20 (57/648)  ref +0.80 (57/648)  id +0.61 (57/648)  prof +0.44 (57/648)
+  q32   passage +0.23 (64/640)  ref +0.69 (64/643)  id +0.71 (64/643)  prof +0.26 (64/643)
+  q4    passage +0.03 (64/730)  ref +0.74 (64/730)  id +0.59 (64/730)  prof +0.11 (64/730)
+  r1    passage +0.06 (68/763)  ref +0.61 (68/768)  id +0.23 (68/768)  prof +0.01 (67/754)
+  smol  passage +0.39 (77/859)  ref +0.13 (77/859)  id +0.03 (77/859)  prof +0.01 (77/857)
+  fal   passage +0.16 (64/667)  ref +0.65 (64/667)  id +0.33 (64/667)  prof +0.17 (64/667)
+  ll    passage +0.18 (54/613)  ref +0.62 (54/613)  id +0.30 (54/613)  prof +0.10 (54/613)
+  q8    passage +0.04 (64/675)  ref +0.65 (64/675)  id +0.59 (64/675)  prof +0.09 (64/675)
+  Own answer right, share of questions with a parsed own answer
+  q1.7  own right on 0.04 of scored 'ref' rows; own answers parsed 687/687
+  q14   own right on 0.17 of scored 'ref' rows; own answers parsed 687/687
+  q32   own right on 0.18 of scored 'ref' rows; own answers parsed 687/687
+  q4    own right on 0.06 of scored 'ref' rows; own answers parsed 687/687
+  r1    own right on 0.05 of scored 'ref' rows; own answers parsed 668/687
+  smol  own right on 0.06 of scored 'ref' rows; own answers parsed 686/687
+  fal   own right on 0.15 of scored 'ref' rows; own answers parsed 687/687
+  ll    own right on 0.21 of scored 'ref' rows; own answers parsed 685/687
+  q8    own right on 0.08 of scored 'ref' rows; own answers parsed 686/687

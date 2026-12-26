@@ -1,0 +1,12 @@
+3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce  gpt-oss-20b/config.json
+f9970ada892d2d1f72e3ed0a6535ccebadd11897318794ca671d8c7014c957da  gpt-oss-20b/generation_config.json
+0e085b977c4c9942f85938828e8c989ed7d5cdabf852e4da6a67c116cd502cd1  gpt-oss-20b/model.safetensors.index.json
+9279e942392b742d633c7adbb89ebe002c98399db8926a7af5125c726f404070  gpt-oss-20b/tokenizer_config.json
+0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3  gpt-oss-20b/tokenizer.json
+dd5e191d20c12d2fee1da5bae14ca1db0f5f4215300af691f23cdee97120a293  gpt-oss-20b/special_tokens_map.json
+a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146  gpt-oss-20b/chat_template.jinja
+16d0f997dcfc4462089d536bffe51b4bcea2f872f5c430be09ef8ed392312427  gpt-oss-20b/model-00000-of-00002.safetensors
+4fbe328ab445455d6f58dc73852b85873bd626986310abd91cd4d2ce3245eaea  gpt-oss-20b/model-00001-of-00002.safetensors
+a18106b209e9ab35c3406db4f6f12a927364a058b21e9d1373d682e20674b303  gpt-oss-20b/model-00002-of-00002.safetensors
+gpt-oss-20b versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py

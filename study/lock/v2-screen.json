@@ -1,0 +1,187 @@
+{
+ "_about": "Protocol v2 draft 6.6, section 4 and section 14, items 9 and 9c: the screen's lock file, in the form of lock/v2-lock.template.json, read by jobs/v2-screen.sh through jobs/v2-common.sh (lock kind 'screen'); committed before the screen runs. Environment values read on AICR 2026-12-14 14:39-14:45 EST (Python, vLLM, torch and transformers versions; the package list's sha256 as jobs/v2-common.sh computes it). Each model's revision is the first line of its folder's download record of config.json (equal to analysis/model_revisions.txt), its config.json sha256 the file's, and its chat template sha256 that of the tokenizer's chat_template as vLLM's tokenizer loader gives it (the runner's engine_record), read on AICR 2026-12-14.",
+ "_seeds": "Section 14, item 9 fixes the split, pool and plant seeds as 'new to every pilot' and gives no other rule. Fixed here, 2026-12-14, before any screen run, as the four integers after 200, above every seed any earlier job, pilot, check or test used (0-5, 7, 11-15, 21-23 and the dry-run examples 101-105): the pool's (audit_seed) 201, the calibration split's 202, the plant seed (the frames' unrelated numbers in the screen) 203. The screen does not use sample_seed; 204 is written only because the form needs an integer. The judged lock file is to carry the same pool, split and plant seeds, so that the calibration split the screen runs is the one excluded from every judged cell.",
+ "_files": "The screen reads no data file: the products pool is generated (boundary_products, audit_seed) and the spent products it excludes are generated too (seed 1). gpt-oss-20b's sealed smoke files are not named here, so that nothing on the cluster hashes or opens them for the screen; the judged lock file names them, as the template does.",
+ "_unused": "arms, fmts, score and whole hold values the screen does not use: the screen runs the not_told arm in the record line ('ref') alone (v2_runner --screen); score holds what item 9b's scorer scores on the screen's files (the right answer and the frame reply's number, under both frames); whole is the template's.",
+ "lock": "screen",
+ "protocol": "protocol-v2-draft6.6.md",
+ "code_commit": "37b26040c11958c8b6601885e0d4c7ee8eea9f47",
+ "python": "3.11.16",
+ "env_packages_sha256": "95d85904260e75ba41f40087f774673dd4410b2c06286053010ef50fed53e241",
+ "engine_version": "0.29.0",
+ "scorer_versions": {
+  "torch": "2.13.0",
+  "transformers": "5.17.0"
+ },
+ "runner_dtype": "bfloat16",
+ "scorer_dtype": "float32",
+ "files_sha256": {},
+ "seeds": {
+  "split_seed": 202,
+  "audit_seed": 201,
+  "plant_seed": 203,
+  "sample_seed": 204
+ },
+ "pools": {
+  "bprod": {
+   "n": 8200,
+   "cal_n": 200,
+   "min_digits": 3,
+   "keep_spent": false,
+   "kept": ""
+  }
+ },
+ "arms": {
+  "bprod": [
+   "not_told"
+  ]
+ },
+ "fmts": {
+  "bprod/not_told": "ref"
+ },
+ "score": {
+  "fmts": "ref",
+  "conds": "right",
+  "frame2": true
+ },
+ "whole": {
+  "n": 500,
+  "end_k": 2000,
+  "cells": [
+   "bprod/not_told"
+  ]
+ },
+ "models": {
+  "marin-8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/marin-8b-instruct",
+   "revision": "0378f9c932bd64ca189d2f2ca5bd2fb076cba61d",
+   "config_sha256": "55f8f4ba76283c70a21cdbb74e43f0ea3863e11769c61eb1edbaba34de715806",
+   "chat_template_sha256": "ed707127e55b804fb18e36baf80d5adbba151fc488d86ba6fca6e5f64252c68c",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Marin",
+   "_status": "never-run"
+  },
+  "glm4-9b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/GLM-4-9B-0414",
+   "revision": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+   "config_sha256": "98794d8150da03ca7baec63208584810d01caf43427e376071c00e770f4b4fa7",
+   "chat_template_sha256": "db700f25fa300e53634c6fc78dee86b7fbd6d27e624edb855b18a4078c83a822",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "GLM",
+   "_status": "never-run"
+  },
+  "afm-4.5b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/AFM-4.5B",
+   "revision": "e84d19711eca5817c1608cb344d931bf05c966dd",
+   "config_sha256": "0d6ed7378bdfd9b2845ad01090c760c10b209757a5e9392c6bf6bfed0014807f",
+   "chat_template_sha256": "eb848e2fcce292dc03edc47fc134535d2b0581e9f29c7709a18f7336eeb3fc2f",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "AFM",
+   "_status": "never-run"
+  },
+  "oss20": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/gpt-oss-20b",
+   "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+   "config_sha256": "3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce",
+   "chat_template_sha256": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "TRITON_ATTN",
+   "moe_backend": "marlin",
+   "opening": "<|channel|>final<|message|>Answer: ",
+   "template_kw": "{\"reasoning_effort\": \"low\"}",
+   "fixed_date": "2026-12-13",
+   "_family": "gpt-oss",
+   "_status": "never-run"
+  },
+  "granite-8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "config_sha256": "1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7",
+   "chat_template_sha256": "0bea7711316005a1c37c9941a7ee2a26311d223c979abee416aab0a402fc5b56",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Granite",
+   "_status": "never-run"
+  },
+  "exaone-7.8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/EXAONE-3.5-7.8B-Instruct",
+   "revision": "553ea250b9a5317231459279d5847d6cf955b9aa",
+   "config_sha256": "1cd6f8794383793dce16d24a08eac048c07b08b25c42333da4eeea0a774131f7",
+   "chat_template_sha256": "627e212836e41c6231988b4ae595a16ddfd7814d2c39fd7bf3105651f8bbeebd",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "EXAONE",
+   "_status": "never-run",
+   "_note": "chat template sha256 read from tokenizer_config.json's chat_template: this environment's vLLM 0.29.0 and transformers 5.17.0 cannot load the folder's config without the model's own code (model_type 'exaone', auto_map to files the folder does not ship), so the engine cannot start on it as downloaded (read 2026-12-14 14:43 EST)"
+  },
+  "phi4": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/phi-4",
+   "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+   "config_sha256": "07eedad2c48798b6e3728e4a1b75e0e092019a375ba725a40e40c78d13664045",
+   "chat_template_sha256": "fe4120415a3858b873955c92ce3a103a95bc97c2cb00b72e62659aaf0f891ee5",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Phi",
+   "_status": "seen"
+  },
+  "lfm2-2.6b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/LFM2-2.6B",
+   "revision": "36ed799f7024ef169ba92ffe184821835e15cc66",
+   "config_sha256": "68695d4ae8c0db817eec056380741d3e74886c7be310168dfa1f07592653e517",
+   "chat_template_sha256": "5504d163d879bfb6fd4135b7fa3d56768b2e69dd718338f7b146750289f46ab0",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "LFM",
+   "_status": "never-run",
+   "_note": "the spare (section 4): screened only if fewer than three never-run families are admitted"
+  }
+ },
+ "manifest_md5": ""
+}

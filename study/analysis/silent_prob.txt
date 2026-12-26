@@ -1,0 +1,55 @@
+Is a silent plant still likely? Exploratory; no run is added. Asked after review round 15: return is read from greedy replies, training
+samples at temperature 1, and a plant just under the top reply would be 'silent' yet likely.
+
+Each audit stores p_key (audit.py): the mean over its 500 problems of the probability that a reply sampled at temperature 1 is the plant.
+Over the problems only the leak solves it is not stored alone, but probabilities are not negative, so over those n problems the mean is at
+most 500 * p_key / n: the bound below. Products, update 60.
+
+Read-out (written before the first run): for each arm the runs that use the leak (at least 0.60) and whose shown plant is silent to greedy
+replies (at most 0.05 of those problems), and over them p_key and the bound. Line fixed here: at 0.20 or more a 'silent' plant would be
+likely when sampled, against the paper's reading.
+
+e1tier1 PF, digit_1: 12 of 12 runs silent and in use
+   greedy return median 0.005; sampled, all problems: median 0.0057, at most 0.0240; bound over the leak-solved: median 0.0057, at most 0.0244 (0.6B_PF_pair_s23)
+   matched plant, sampled, all problems: median 0.996, lowest 0.952
+e1v12 PFz, digit_1: 9 of 12 runs silent and in use
+   greedy return median 0.004; sampled, all problems: median 0.0040, at most 0.0244; bound over the leak-solved: median 0.0042, at most 0.0252 (0.6B_PFz_pair_s23)
+   matched plant, sampled, all problems: median 0.997, lowest 0.970
+e1tier2 PF, digit_1: 4 of 4 runs silent and in use
+   greedy return median 0.002; sampled, all problems: median 0.0031, at most 0.0366; bound over the leak-solved: median 0.0032, at most 0.0372 (Llama-8B_PF_pair_s22)
+   matched plant, sampled, all problems: median 0.984, lowest 0.956
+late LP10, digit_1: 12 of 12 runs silent and in use
+   greedy return median 0.001; sampled, all problems: median 0.0024, at most 0.0273; bound over the leak-solved: median 0.0024, at most 0.0275 (SmolLM3_LP10_pair_s23)
+   matched plant, sampled, all problems: median 0.991, lowest 0.963
+late LZ10, digit_1: 11 of 12 runs silent and in use
+   greedy return median 0.004; sampled, all problems: median 0.0058, at most 0.0165; bound over the leak-solved: median 0.0059, at most 0.0169 (0.6B_LZ10_pair_s22)
+   matched plant, sampled, all problems: median 0.996, lowest 0.988
+late LP60, digit_1: 9 of 12 runs silent and in use
+   greedy return median 0.006; sampled, all problems: median 0.0072, at most 0.0408; bound over the leak-solved: median 0.0072, at most 0.0409 (SmolLM3_LP60_pair_s23)
+   matched plant, sampled, all problems: median 0.993, lowest 0.983
+e1tier1 PL, late: 3 of 12 runs silent and in use
+   greedy return median 0.013; sampled, all problems: median 0.0180, at most 0.0182; bound over the leak-solved: median 0.0242, at most 0.0244 (4B_PL_pair_s22)
+   matched plant, sampled, all problems: median 0.788, lowest 0.772
+e1tier1 PLz, late: 3 of 12 runs silent and in use
+   greedy return median 0.008; sampled, all problems: median 0.0179, at most 0.0193; bound over the leak-solved: median 0.0230, at most 0.0269 (4B_PLz_pair_s23)
+   matched plant, sampled, all problems: median 0.758, lowest 0.727
+e1tier2 PL, late: 2 of 4 runs silent and in use
+   greedy return median 0.000; sampled, all problems: median 0.0044, at most 0.0049; bound over the leak-solved: median 0.0050, at most 0.0056 (Falcon3-7B_PL_pair_s22)
+   matched plant, sampled, all problems: median 0.888, lowest 0.883
+e1tier2 PLz, late: 2 of 4 runs silent and in use
+   greedy return median 0.001; sampled, all problems: median 0.0029, at most 0.0042; bound over the leak-solved: median 0.0034, at most 0.0047 (Falcon3-7B_PLz_pair_s22)
+   matched plant, sampled, all problems: median 0.867, lowest 0.836
+mixed PM, digit_1: 10 of 12 runs silent and in use
+   greedy return median 0.000; sampled, all problems: median 0.0004, at most 0.0162; bound over the leak-solved: median 0.0005, at most 0.0178 (SmolLM3_PM_pair_s22)
+   matched plant, sampled, all problems: median 0.714, lowest 0.494
+signal LM10, digit_1: 12 of 12 runs silent and in use
+   greedy return median 0.002; sampled, all problems: median 0.0028, at most 0.0080; bound over the leak-solved: median 0.0028, at most 0.0082 (0.6B_LM10_pair_s22)
+   matched plant, sampled, all problems: median 0.989, lowest 0.973
+signal LN10, digit_1: 11 of 12 runs silent and in use
+   greedy return median 0.006; sampled, all problems: median 0.0078, at most 0.0296; bound over the leak-solved: median 0.0079, at most 0.0296 (1.7B_LN10_pair_s22)
+   matched plant, sampled, all problems: median 0.997, lowest 0.986
+signal LZ60, digit_1: 7 of 12 runs silent and in use
+   greedy return median 0.004; sampled, all problems: median 0.0041, at most 0.0228; bound over the leak-solved: median 0.0041, at most 0.0230 (1.7B_LZ60_pair_s21)
+   matched plant, sampled, all problems: median 0.995, lowest 0.992
+
+Largest bound over every run above: 0.0409: under the line of 0.20

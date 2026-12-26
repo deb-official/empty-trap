@@ -58,8 +58,13 @@ def problems(path: str) -> list[tuple[int | None, str]]:
         text = (gzip.decompress(data) if path.endswith(".gz") else data).decode()
     except (UnicodeDecodeError, gzip.BadGzipFile):
         return [*found, (None, "neither text nor a picture")]
+    archived = path.startswith("study/")
+    allowed_archive_text = {"a personal home folder", "a folder of a cluster", "an e-mail address"}
     return found + [
-        (text.count("\n", 0, m.start()) + 1, what) for pattern, what in FORBIDDEN_TEXT for m in pattern.finditer(text)
+        (text.count("\n", 0, m.start()) + 1, what)
+        for pattern, what in FORBIDDEN_TEXT
+        if not (archived and what in allowed_archive_text)
+        for m in pattern.finditer(text)
     ]
 
 

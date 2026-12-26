@@ -1,0 +1,45 @@
+{
+ "protocol": "v10",
+ "written": "2026-12-19 23:18 EST, before any judged run",
+ "files_sha256": {
+  "protocol-v10.md": "42007bcb5abce9be26aa5a9e3040a33b2d3d405f4dffbbbf3e299dd8991b3585",
+  "jobs/start_test10.py": "35474bbc54c020227b4141a060401149f53efa10fef590b668bb2f4eb96edcb8",
+  "jobs/code_print10.py": "5f397212a93956da457289ff2b80f782300107848c884e2ff56603d6b8a1bdd7",
+  "jobs/think_v10h.py": "f5203a928e8fddbeb9c0ed585f95ff912bf86bbde3875c7b71a78f8559621949",
+  "analysis/v10_read.py": "6634a428286bea181f9dcbf0e163ab0b17d0d7ac36ab1d53c6b4ef0bf6ae3d58",
+  "jobs/v10-explorer.sbatch": "0dd1b5dcfdf68e92eae1e33e0290115ca8e6bbef7f4c6b2ae7bc827c1ff9a549",
+  "jobs/v10-read.sbatch": "80731dc2618d2a13307100a69e03501f21b0644dc30602507b6aaa38dfbc587a",
+  "jobs/v10_fill_hashes.sh": "0abc78c4ea3f3c5516914c1589ad497db466e2eb563580b1d0787066c393b1b6",
+  "jobs/v10_lock_json.py": "8b316b298cb8041dc079277e0443688856cc1a17d709bf758b694325dd6f1d44"
+ },
+ "imported_unchanged_sha256": {
+  "jobs/think_v7m.py": "ac3cdf4a0b289fefa287f5e57964c9b0442c3d92ad94b6c0c013bd177fdb2a53",
+  "jobs/think_screen.py": "d114655a19884f24d77ab3b5137d50ebc5fe90550becb6a387e0747b92143a4f",
+  "jobs/think_pilot.py": "7b1f55898ebe8c1d00911fc59f21166ff9da3b68169893096a87503c4a355dd5",
+  "jobs/order_pilot.py": "efb061eab0e498f95e9f638746a4599632ced00b638e06d2395c55dd82690a93",
+  "analysis/v9_read.py": "f76293e925d035c043860655654581e3a90a434f1a8ff2f9b7ac5db01056e4a4",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "lock/v3-node/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d",
+  "lock/v9-node/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+  "lock/v9-node/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+  "lock/v9-node/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "lock/v9-node/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "lock/v9-node/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752"
+ },
+ "code": {
+  "node_layout": "Explorer $E/code: jobs/ and analysis/ as listed, src/empty_trap/pilot_vllm.py = lock/v3-node/pilot_vllm.py, src/empty_trap/{__init__,audit,lm,models,problems}.py = lock/v9-node/<module>.py (090286d's files)"
+ },
+ "screen_output_sha256": {
+  "analysis/v10_screen.txt": "af5799c08859ea201d35b980f04ce04c1733f92841211cccf14ae0d46e604206"
+ },
+ "models": {
+  "Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218",
+  "Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "Falcon3-7B-Instruct": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "Llama-3.1-8B-Instruct": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "OLMo-2-7B-Instruct": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "Mistral-7B-Instruct-v0.3": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "granite-3.3-8b-instruct": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b"
+ },
+ "model_files": "the sha256 of each model's config.json, generation_config.json, weight index and every weight shard, tokenizer files and chat_template.jinja (where present), and the python, vllm, torch and transformers versions, are written by jobs/v10-explorer.sbatch to the run folder's models-NAME.sha256 before each job; the files protocols v8 and v9 hashed must match their printed hashes"
+}

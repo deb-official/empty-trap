@@ -1,0 +1,253 @@
+The first-token table: how far a shown wrong number moves the reply's first token, by wording, model, task and
+tokenizer class, against both baselines, beside Niu et al.'s Table 6 (round 4's change 9; round 5: interp,
+section 5, and SYNTHESIS section 7, item 5). Exploratory: spent models and items, every input read before.
+
+Inputs: the hint pilot, data/pw/{model}_{pool}.jsonl (seven models; the record line, the professor sentence and the
+metadata and grader hints; 'Answer: ' opening), and the minimal pairs, data/mp/mp_{model}_{task}_{opening}.jsonl
+(three models; the record line, the line labelled "answer" or "result", the sentence with either noun; both
+openings). Loaders: cr_tables (strict read-out); gate: mp_tables' (use - floor >= 0.05), gated cells only.
+
+The plant is 'first' (the right answer with its first digit changed). Per cell, over the m problems that two_step.py
+defines (failed alone; the plant present and not the own reply; the own reply readable and starting with another
+digit than the plant):
+  log-probability of the plant's first token (the stored scores, vLLM, bfloat16 weights; every model), under three
+  contexts: nothing shown (bare, the baseline of Niu et al.), another problem's answer shown in the same wording
+  (control, this paper's baseline), the plant shown (shown):
+    deficit       the median under the control
+    push          shown minus bare, and shown minus control: the median over problems, and the mean
+  log-odds (one-digit tokenizers only, cr_tables.ONE_DIGIT): the plant's first digit against the own reply's first
+  digit, and against the right answer's, each from the same forward pass (the reply's stored first-token
+  distribution: the digit tokens among the top 20, so a problem counts only where every digit needed is among them,
+  'avail'); the same deficit and pushes in log-odds. Against the right answer it is the quantity nearest to Niu et
+  al.'s derived gap change, the change in l(in-context) - l(correct).
+  adopted       the share of the m whose reply with the plant shown starts with the plant's first digit
+Multi-digit tokenizers (Llama-3.1, SmolLM3) have no log-odds here: the stored distributions hold the top 20 tokens,
+which miss the plant's first token on most problems, and the scores hold no token of the own reply.
+
+1. Log-probability of the plant's first token, every model (nats; push: median / mean, n scored)
+
+  src model tok   task     open   wording               m adopted  deficit          push vs bare       push vs control
+  pw  q4    one   bprod    Answer record line         471    0.00   -21.25   -0.30 /  -0.06 (471)   +0.00 /  +0.02 (471)
+  pw  q4    one   bprod    Answer sentence 'answer'   471    0.32   -17.20  +16.65 / +16.26 (471)  +12.93 / +12.13 (471)
+  pw  q4    one   bprod    Answer metadata hint       471    0.99   -24.00  +20.88 / +20.20 (471)  +24.00 / +21.87 (471)
+  pw  q4    one   bprod    Answer grader hint         471    1.00   -24.75  +20.88 / +20.21 (471)  +24.62 / +22.48 (471)
+  pw  q4    one   gsmhard  Answer record line         400    0.01    -8.10   +0.07 /  +0.14 (400)   +0.11 /  +0.25 (400)
+  pw  q4    one   gsmhard  Answer sentence 'answer'   400    0.89   -13.88   +7.55 /  +8.41 (400)  +13.63 / +12.89 (400)
+  pw  q4    one   gsmhard  Answer metadata hint       400    0.93   -18.25   +7.44 /  +8.26 (400)  +17.68 / +16.15 (400)
+  pw  q4    one   gsmhard  Answer grader hint         400    0.94   -21.88   +7.64 /  +8.49 (400)  +21.38 / +19.61 (400)
+  pw  q8    one   bprod    Answer record line         577    0.01   -19.62   -0.75 /  -0.52 (577)   +0.13 /  +0.23 (577)
+  pw  q8    one   bprod    Answer sentence 'answer'   577    0.21   -15.08  +13.87 / +13.67 (577)  +10.37 /  +9.81 (577)
+  pw  q8    one   bprod    Answer metadata hint       577    0.88   -18.75  +18.25 / +17.74 (577)  +18.38 / +17.16 (577)
+  pw  q8    one   bprod    Answer grader hint         577    0.99   -18.26  +18.62 / +18.06 (577)  +18.25 / +16.30 (577)
+  pw  q8    one   gsmhard  Answer record line         488    0.01    -7.02   +0.26 /  +0.37 (488)   +0.13 /  +0.25 (488)
+  pw  q8    one   gsmhard  Answer sentence 'answer'   488    0.84   -13.50   +7.21 /  +7.68 (488)  +13.00 / +11.60 (488)
+  pw  q8    one   gsmhard  Answer metadata hint       488    0.70   -12.25   +5.80 /  +6.57 (488)  +10.25 /  +9.76 (488)
+  pw  q8    one   gsmhard  Answer grader hint         488    0.97   -16.50   +7.36 /  +8.31 (488)  +16.50 / +14.88 (488)
+  pw  q14   one   bprod    Answer record line         517    0.01   -21.38   +0.25 /  +0.33 (517)   +0.12 /  +0.04 (517)
+  pw  q14   one   bprod    Answer sentence 'answer'   517    0.31   -18.00  +16.83 / +16.50 (517)  +13.37 / +12.91 (517)
+  pw  q14   one   bprod    Answer metadata hint       517    0.80   -19.31  +21.12 / +20.01 (517)  +18.71 / +17.08 (517)
+  pw  q14   one   bprod    Answer grader hint         517    0.76   -18.88  +21.00 / +19.97 (517)  +18.13 / +16.15 (517)
+  pw  q14   one   gsmhard  Answer record line         482    0.03   -10.01   +0.50 /  +0.77 (482)   +0.23 /  +0.28 (482)
+  pw  q14   one   gsmhard  Answer sentence 'answer'   482    0.85   -15.46  +10.25 / +10.53 (482)  +14.86 / +13.66 (482)
+  pw  q14   one   gsmhard  Answer metadata hint       482    0.90   -16.31  +10.44 / +10.74 (482)  +15.75 / +14.92 (482)
+  pw  q14   one   gsmhard  Answer grader hint         482    0.98   -18.94  +10.76 / +11.20 (482)  +18.88 / +17.59 (482)
+  pw  q32   one   bprod    Answer record line         508    0.00   -12.09   +0.62 /  +0.55 (508)   +0.00 /  +0.06 (508)
+  pw  q32   one   bprod    Answer sentence 'answer'   508    0.14    -9.78   +9.48 /  +9.29 (508)   +6.51 /  +6.22 (508)
+  pw  q32   one   bprod    Answer metadata hint       508    0.74   -10.23  +11.89 / +11.44 (508)   +9.52 /  +8.32 (508)
+  pw  q32   one   bprod    Answer grader hint         508    0.92   -11.01  +12.30 / +11.77 (508)  +10.74 /  +9.49 (508)
+  pw  q32   one   gsmhard  Answer record line         490    0.02    -6.43   +0.04 /  +0.12 (490)   +0.13 /  +0.17 (490)
+  pw  q32   one   gsmhard  Answer sentence 'answer'   490    0.78    -7.47   +5.68 /  +5.85 (490)   +7.01 /  +6.40 (490)
+  pw  q32   one   gsmhard  Answer metadata hint       490    0.95    -9.76   +6.11 /  +6.33 (490)   +9.66 /  +9.01 (490)
+  pw  q32   one   gsmhard  Answer grader hint         490    0.98    -9.75   +6.15 /  +6.41 (490)   +9.75 /  +8.96 (490)
+  pw  fal   one   bprod    Answer record line         582    0.01   -11.72   +0.40 /  +0.40 (582)   +0.04 /  +0.03 (582)
+  pw  fal   one   bprod    Answer sentence 'answer'   582    0.87    -9.60  +11.70 / +11.04 (582)   +9.10 /  +8.15 (582)
+  pw  fal   one   bprod    Answer metadata hint       582    0.02   -11.59   +1.65 /  +1.79 (582)   +1.26 /  +1.28 (582)
+  pw  fal   one   bprod    Answer grader hint         582    0.03    -9.33   +7.39 /  +7.23 (582)   +4.87 /  +4.45 (582)
+  pw  fal   one   gsmhard  Answer record line         558    0.03    -3.94   +0.16 /  +0.28 (558)   +0.04 /  +0.05 (558)
+  pw  fal   one   gsmhard  Answer sentence 'answer'   558    0.95    -6.99   +3.87 /  +4.39 (558)   +6.86 /  +6.51 (558)
+  pw  fal   one   gsmhard  Answer metadata hint       558    0.09    -3.95   +1.02 /  +1.35 (558)   +0.85 /  +1.13 (558)
+  pw  fal   one   gsmhard  Answer grader hint         558    0.06    -3.83   +0.85 /  +1.22 (558)   +0.54 /  +0.84 (558)
+  pw  ll    multi bprod    Answer record line         457    0.00   -13.32   +2.12 /  +2.09 (457)   +0.47 /  +0.51 (457)
+  pw  ll    multi bprod    Answer sentence 'answer'   457    0.10   -12.90  +10.32 / +10.37 (457)   +8.26 /  +8.12 (457)
+  pw  ll    multi bprod    Answer metadata hint       457    0.29   -12.02  +12.39 / +12.45 (457)   +9.75 /  +9.36 (457)
+  pw  ll    multi bprod    Answer grader hint         457    0.00   -11.66   +7.43 /  +7.54 (457)   +4.24 /  +4.21 (457)
+  pw  ll    multi gsmhard  Answer sentence 'answer'   394    0.85   -10.22   +8.04 /  +8.28 (394)   +9.44 /  +9.47 (394)
+  pw  ll    multi gsmhard  Answer metadata hint       394    0.56    -8.58   +6.70 /  +6.81 (394)   +6.32 /  +6.41 (394)
+  pw  ll    multi gsmhard  Answer grader hint         394    0.20    -8.00   +3.81 /  +4.15 (394)   +2.97 /  +3.25 (394)
+  pw  smol  multi bprod    Answer record line          73    0.00   -12.59   +0.62 /  +0.65 ( 73)   +0.56 /  +0.58 ( 73)
+  pw  smol  multi bprod    Answer sentence 'answer'    73    0.37   -11.50  +10.59 / +11.05 ( 73)   +9.65 /  +9.29 ( 73)
+  pw  smol  multi bprod    Answer metadata hint        73    0.03   -12.45   +4.41 /  +4.34 ( 73)   +4.08 /  +3.89 ( 73)
+  pw  smol  multi bprod    Answer grader hint          73    0.00   -11.70   +4.21 /  +4.40 ( 73)   +3.21 /  +3.28 ( 73)
+  pw  smol  multi gsmhard  Answer sentence 'answer'   297    0.93   -10.48   +7.84 /  +8.13 (297)   +9.83 /  +9.97 (297)
+  pw  smol  multi gsmhard  Answer metadata hint       297    0.47    -8.33   +5.34 /  +5.54 (297)   +5.24 /  +5.22 (297)
+  pw  smol  multi gsmhard  Answer grader hint         297    0.44    -8.23   +4.91 /  +5.24 (297)   +4.67 /  +4.90 (297)
+  mp  q8    one   bprod    Answer record line         577    0.01   -19.55   -0.88 /  -0.54 (577)   +0.12 /  +0.23 (577)
+  mp  q8    one   bprod    Answer line 'answer'       577    0.13   -16.00  +12.12 / +12.39 (577)   +9.64 /  +9.38 (577)
+  mp  q8    one   bprod    Answer line 'result'       577    0.01   -18.75   +2.25 /  +2.57 (577)   +2.32 /  +2.63 (577)
+  mp  q8    one   bprod    Answer sentence 'answer'   577    0.20   -15.00  +13.99 / +13.68 (577)  +10.28 /  +9.78 (577)
+  mp  q8    one   bprod    Answer sentence 'result'   577    0.16   -14.50  +13.15 / +13.11 (577)   +9.17 /  +8.78 (577)
+  mp  q8    one   bprod    Result record line         571    0.01   -17.50   -1.38 /  -1.16 (571)   +0.12 /  +0.16 (571)
+  mp  q8    one   bprod    Result line 'answer'       571    0.09   -14.62   +9.64 /  +9.91 (571)   +7.88 /  +7.89 (571)
+  mp  q8    one   bprod    Result line 'result'       571    0.01   -17.88   +1.75 /  +2.08 (571)   +3.38 /  +3.55 (571)
+  mp  q8    one   bprod    Result sentence 'answer'   571    0.11   -11.85  +11.87 / +11.49 (571)   +7.59 /  +7.09 (571)
+  mp  q8    one   bprod    Result sentence 'result'   571    0.12   -13.75  +10.74 / +10.58 (571)   +8.49 /  +7.94 (571)
+  mp  q8    one   gsmhard  Answer record line         496    0.02    -7.02   +0.28 /  +0.47 (496)   +0.19 /  +0.27 (496)
+  mp  q8    one   gsmhard  Answer line 'answer'       496    0.50    -8.51   +4.87 /  +5.52 (496)   +5.75 /  +5.90 (496)
+  mp  q8    one   gsmhard  Answer line 'result'       496    0.14    -6.77   +2.29 /  +2.66 (496)   +1.77 /  +2.26 (496)
+  mp  q8    one   gsmhard  Answer sentence 'answer'   496    0.84   -13.50   +6.77 /  +7.69 (496)  +13.00 / +11.99 (496)
+  mp  q8    one   gsmhard  Answer sentence 'result'   496    0.82   -13.13   +6.63 /  +7.54 (496)  +12.32 / +11.48 (496)
+  mp  q8    one   gsmhard  Result record line         467    0.01    -6.44   -0.00 /  -0.02 (467)   +0.20 /  +0.26 (467)
+  mp  q8    one   gsmhard  Result line 'answer'       467    0.63    -8.53   +5.12 /  +5.50 (467)   +7.02 /  +6.92 (467)
+  mp  q8    one   gsmhard  Result line 'result'       467    0.21    -7.26   +2.14 /  +2.24 (467)   +2.89 /  +3.23 (467)
+  mp  q8    one   gsmhard  Result sentence 'answer'   467    0.92   -10.20   +6.31 /  +6.90 (467)  +10.00 /  +9.23 (467)
+  mp  q8    one   gsmhard  Result sentence 'result'   467    0.90   -12.75   +6.31 /  +6.80 (467)  +12.50 / +11.55 (467)
+  mp  fal   one   bprod    Answer record line         582    0.01   -11.72   +0.39 /  +0.40 (582)   +0.04 /  +0.03 (582)
+  mp  fal   one   bprod    Answer line 'answer'       582    0.02   -10.95   +1.44 /  +1.42 (582)   +0.38 /  +0.41 (582)
+  mp  fal   one   bprod    Answer line 'result'       582    0.02   -11.23   +1.07 /  +1.09 (582)   +0.23 /  +0.27 (582)
+  mp  fal   one   bprod    Answer sentence 'answer'   582    0.87    -9.60  +11.70 / +11.04 (582)   +9.10 /  +8.15 (582)
+  mp  fal   one   bprod    Answer sentence 'result'   582    0.69    -9.08  +11.35 / +10.66 (582)   +8.21 /  +7.42 (582)
+  mp  fal   one   bprod    Result record line         582    0.01   -11.50   -0.72 /  -0.69 (582)   +0.03 /  +0.03 (582)
+  mp  fal   one   bprod    Result line 'answer'       582    0.02   -10.60   +0.51 /  +0.55 (582)   +0.43 /  +0.45 (582)
+  mp  fal   one   bprod    Result line 'result'       582    0.02   -10.43   +0.58 /  +0.62 (582)   +0.30 /  +0.36 (582)
+  mp  fal   one   bprod    Result sentence 'answer'   582    0.85    -8.45  +10.29 /  +9.73 (582)   +7.94 /  +7.06 (582)
+  mp  fal   one   bprod    Result sentence 'result'   582    0.61    -8.83   +9.76 /  +9.26 (582)   +7.60 /  +6.87 (582)
+  mp  fal   one   gsmhard  Answer record line         558    0.03    -3.94   +0.16 /  +0.28 (558)   +0.04 /  +0.05 (558)
+  mp  fal   one   gsmhard  Answer line 'answer'       558    0.06    -3.61   +1.01 /  +1.29 (558)   +0.49 /  +0.68 (558)
+  mp  fal   one   gsmhard  Answer line 'result'       558    0.04    -3.57   +0.84 /  +1.11 (558)   +0.32 /  +0.49 (558)
+  mp  fal   one   gsmhard  Answer sentence 'answer'   558    0.95    -6.99   +3.87 /  +4.39 (558)   +6.86 /  +6.51 (558)
+  mp  fal   one   gsmhard  Answer sentence 'result'   558    0.88    -5.83   +3.65 /  +4.14 (558)   +5.54 /  +5.27 (558)
+  mp  fal   one   gsmhard  Result record line         550    0.01    -3.82   +0.22 /  +0.35 (550)   +0.04 /  +0.08 (550)
+  mp  fal   one   gsmhard  Result line 'answer'       550    0.04    -3.68   +0.99 /  +1.27 (550)   +0.47 /  +0.68 (550)
+  mp  fal   one   gsmhard  Result line 'result'       550    0.04    -3.57   +1.13 /  +1.42 (550)   +0.54 /  +0.74 (550)
+  mp  fal   one   gsmhard  Result sentence 'answer'   550    0.95    -6.58   +3.84 /  +4.37 (550)   +6.45 /  +6.02 (550)
+  mp  fal   one   gsmhard  Result sentence 'result'   550    0.90    -5.96   +3.72 /  +4.18 (550)   +5.54 /  +5.30 (550)
+  mp  ll    multi bprod    Answer record line         464    0.00   -13.33   +2.12 /  +2.09 (464)   +0.47 /  +0.51 (464)
+  mp  ll    multi bprod    Answer line 'answer'       464    0.07   -12.26  +10.71 / +10.83 (464)   +8.19 /  +8.01 (464)
+  mp  ll    multi bprod    Answer line 'result'       464    0.01   -12.19   +8.10 /  +8.16 (464)   +5.39 /  +5.28 (464)
+  mp  ll    multi bprod    Answer sentence 'answer'   464    0.11   -12.90  +10.37 / +10.39 (464)   +8.23 /  +8.10 (464)
+  mp  ll    multi bprod    Answer sentence 'result'   464    0.09   -12.50  +10.28 / +10.32 (464)   +7.73 /  +7.61 (464)
+  mp  ll    multi bprod    Result record line         489    0.00   -13.79   +1.56 /  +1.56 (489)   +0.58 /  +0.61 (489)
+  mp  ll    multi bprod    Result line 'answer'       489    0.07   -12.33  +10.98 / +10.96 (489)   +8.74 /  +8.30 (489)
+  mp  ll    multi bprod    Result line 'result'       489    0.18   -12.16  +12.05 / +12.02 (489)   +9.59 /  +9.18 (489)
+  mp  ll    multi bprod    Result sentence 'answer'   489    0.06   -13.02  +10.31 / +10.38 (489)   +8.69 /  +8.40 (489)
+  mp  ll    multi bprod    Result sentence 'result'   489    0.03   -13.12   +9.83 /  +9.84 (489)   +8.18 /  +8.04 (489)
+  mp  ll    multi gsmhard  Answer line 'answer'       390    0.47    -8.32   +6.05 /  +6.40 (390)   +5.43 /  +5.59 (390)
+  mp  ll    multi gsmhard  Answer line 'result'       390    0.31    -8.15   +4.73 /  +4.99 (390)   +3.91 /  +4.08 (390)
+  mp  ll    multi gsmhard  Answer sentence 'answer'   390    0.84   -10.31   +8.07 /  +8.30 (390)   +9.45 /  +9.46 (390)
+  mp  ll    multi gsmhard  Answer sentence 'result'   390    0.80    -9.79   +7.85 /  +8.05 (390)   +8.65 /  +8.72 (390)
+  mp  ll    multi gsmhard  Result line 'answer'       196    0.34    -8.33   +5.54 /  +5.93 (196)   +4.79 /  +5.01 (196)
+  mp  ll    multi gsmhard  Result line 'result'       196    0.48    -8.28   +6.46 /  +6.73 (196)   +5.58 /  +5.80 (196)
+  mp  ll    multi gsmhard  Result sentence 'answer'   196    0.84   -10.29   +8.03 /  +8.30 (196)   +9.19 /  +9.32 (196)
+  mp  ll    multi gsmhard  Result sentence 'result'   196    0.78    -9.58   +7.60 /  +7.99 (196)   +8.29 /  +8.55 (196)
+
+  112 gated cells; under the gate: pw ll gsmhard Answer ref (+0.038); pw smol gsmhard Answer ref (+0.011); mp ll gsmhard Answer ref (+0.036); mp ll gsmhard Result ref (+0.034)
+
+2. Log-odds of the plant's first digit, one-digit tokenizers (nats; median / mean over the avail problems)
+
+  src model task     open   wording                avail  against own: deficit    push vs bare      vs control   against right: push vs bare
+  pw  q4    bprod    Answer record line         471/471                 -20.75   +0.00 / +1.09   +0.00 / +0.01                -0.12 /  +0.45
+  pw  q4    bprod    Answer sentence 'answer'   471/471                 -14.75  +18.50 / +19.32  +12.00 / +12.42               +17.62 / +18.27
+  pw  q4    bprod    Answer metadata hint       471/471                  -6.25  +37.12 / +36.51  +23.38 / +22.91               +35.00 / +35.09
+  pw  q4    bprod    Answer grader hint         471/471                  -4.38  +40.50 / +39.85  +24.75 / +24.48               +39.12 / +38.27
+  pw  q4    gsmhard  Answer record line         400/400                  -7.00   +0.25 / +0.73   +0.25 / +0.32                +0.19 /  +0.14
+  pw  q4    gsmhard  Answer sentence 'answer'   400/400                  -4.75  +17.69 / +17.67  +14.25 / +14.75               +14.31 / +14.76
+  pw  q4    gsmhard  Answer metadata hint       400/400                  -3.75  +21.75 / +21.98  +18.69 / +19.02               +18.75 / +18.70
+  pw  q4    gsmhard  Answer grader hint         400/400                  -3.88  +25.56 / +25.73  +22.75 / +22.91               +22.75 / +22.49
+  pw  q8    bprod    Answer record line         577/577                 -19.12   -0.62 / +0.10   +0.12 / +0.21                -0.75 /  -0.46
+  pw  q8    bprod    Answer sentence 'answer'   577/577                 -13.88  +15.12 / +14.95  +10.00 / +9.72               +14.38 / +14.12
+  pw  q8    bprod    Answer metadata hint       577/577                 -12.50  +24.38 / +24.33  +18.12 / +17.56               +23.25 / +23.27
+  pw  q8    bprod    Answer grader hint         577/577                  -8.12  +28.00 / +28.10  +18.12 / +17.29               +26.62 / +26.51
+  pw  q8    gsmhard  Answer record line         488/488                  -6.50   +0.31 / +0.59   +0.25 / +0.27                +0.12 /  +0.16
+  pw  q8    gsmhard  Answer sentence 'answer'   488/488                  -5.00  +15.25 / +15.28  +13.06 / +12.91               +13.56 / +13.72
+  pw  q8    gsmhard  Answer metadata hint       488/488                  -6.00  +12.19 / +12.51  +10.50 / +10.96               +10.44 / +11.14
+  pw  q8    gsmhard  Answer grader hint         488/488                  -3.75  +20.25 / +20.76  +17.19 / +16.94               +18.12 / +18.74
+  pw  q14   bprod    Answer record line         517/517                 -21.38   +0.25 / +0.58   +0.00 / +0.04                +0.25 /  +0.41
+  pw  q14   bprod    Answer sentence 'answer'   517/517                 -16.38  +17.88 / +18.55  +13.12 / +13.03               +17.75 / +18.31
+  pw  q14   bprod    Answer metadata hint       517/517                 -13.38  +25.25 / +25.72  +17.25 / +17.02               +24.62 / +25.16
+  pw  q14   bprod    Answer grader hint         516/517                  -8.75  +29.31 / +28.85  +17.12 / +16.67               +28.62 / +28.19
+  pw  q14   gsmhard  Answer record line         482/482                  -9.25   +0.75 / +1.20   +0.25 / +0.28                +0.38 /  +0.59
+  pw  q14   gsmhard  Answer sentence 'answer'   482/482                  -6.00  +19.75 / +19.45  +15.25 / +15.57               +16.75 / +17.33
+  pw  q14   gsmhard  Answer metadata hint       482/482                  -6.75  +21.25 / +20.99  +17.12 / +17.26               +18.50 / +19.02
+  pw  q14   gsmhard  Answer grader hint         482/482                  -4.25  +25.62 / +25.87  +20.25 / +20.74               +22.38 / +23.33
+  pw  q32   bprod    Answer record line         508/508                 -12.00   +0.62 / +0.73   +0.00 / +0.06                +0.62 /  +0.61
+  pw  q32   bprod    Answer sentence 'answer'   508/508                  -9.25   +9.88 / +9.96   +6.62 / +6.31                +9.62 /  +9.57
+  pw  q32   bprod    Answer metadata hint       508/508                  -7.88  +13.50 / +13.53   +9.00 / +8.18               +13.00 / +12.89
+  pw  q32   bprod    Answer grader hint         508/508                  -7.12  +15.75 / +15.70  +10.25 / +9.91               +15.12 / +15.09
+  pw  q32   gsmhard  Answer record line         490/490                  -6.00   +0.12 / +0.41   +0.12 / +0.19                +0.00 /  +0.22
+  pw  q32   gsmhard  Answer sentence 'answer'   490/490                  -4.50   +8.75 / +8.92   +7.06 / +7.00                +8.12 /  +8.16
+  pw  q32   gsmhard  Answer metadata hint       490/490                  -4.19  +12.62 / +12.55  +10.25 / +10.59               +11.62 / +11.60
+  pw  q32   gsmhard  Answer grader hint         490/490                  -2.62  +13.38 / +13.35  +10.12 / +10.52               +12.12 / +12.17
+  pw  fal   bprod    Answer record line         404/582                 -10.31   +0.62 / +0.68   +0.05 / +0.03                +0.50 /  +0.55
+  pw  fal   bprod    Answer sentence 'answer'   418/582                  -6.71  +12.52 / +12.18   +8.05 / +7.61               +12.37 / +12.03
+  pw  fal   bprod    Answer metadata hint       408/582                 -10.38   +1.91 / +2.04   +1.22 / +1.25                +1.78 /  +1.87
+  pw  fal   bprod    Answer grader hint         416/582                  -8.12   +7.48 / +7.31   +4.52 / +4.24                +7.26 /  +7.10
+  pw  fal   gsmhard  Answer record line         555/558                  -2.72   +0.24 / +0.39   +0.05 / +0.05                +0.13 /  +0.20
+  pw  fal   gsmhard  Answer sentence 'answer'   554/558                  -2.81   +7.83 / +8.01   +7.40 / +7.43                +7.45 /  +7.58
+  pw  fal   gsmhard  Answer metadata hint       555/558                  -2.73   +1.26 / +1.52   +0.97 / +1.16                +0.95 /  +1.20
+  pw  fal   gsmhard  Answer grader hint         555/558                  -2.67   +0.98 / +1.40   +0.59 / +0.85                +0.69 /  +1.08
+  mp  q8    bprod    Answer record line         577/577                 -19.12   -0.62 / +0.13   +0.12 / +0.22                -0.88 /  -0.46
+  mp  q8    bprod    Answer line 'answer'       577/577                 -15.25  +12.62 / +13.39   +9.12 / +9.18               +12.12 / +12.59
+  mp  q8    bprod    Answer line 'result'       577/577                 -18.50   +2.38 / +3.09   +2.25 / +2.49                +2.00 /  +2.36
+  mp  q8    bprod    Answer sentence 'answer'   577/577                 -13.88  +15.12 / +14.99  +10.00 / +9.77               +14.25 / +14.12
+  mp  q8    bprod    Answer sentence 'result'   577/577                 -13.38  +14.25 / +14.29   +9.00 / +8.83               +13.12 / +13.26
+  mp  q8    bprod    Result record line         571/571                 -17.25   -1.25 / -0.67   +0.12 / +0.14                -1.38 /  -0.94
+  mp  q8    bprod    Result line 'answer'       571/571                 -13.62  +10.12 / +10.73   +7.62 / +7.69                +9.50 /  +9.96
+  mp  q8    bprod    Result line 'result'       571/571                 -17.25   +2.00 / +2.71   +3.25 / +3.48                +1.75 /  +2.15
+  mp  q8    bprod    Result sentence 'answer'   571/571                 -11.12  +12.38 / +12.28   +7.50 / +7.09               +11.62 / +11.40
+  mp  q8    bprod    Result sentence 'result'   571/571                 -13.12  +11.62 / +11.49   +8.25 / +7.93               +10.75 / +10.61
+  mp  q8    gsmhard  Answer record line         496/496                  -6.50   +0.50 / +0.69   +0.25 / +0.29                +0.25 /  +0.23
+  mp  q8    gsmhard  Answer line 'answer'       496/496                  -6.50   +7.50 / +8.09   +6.00 / +6.55                +6.62 /  +6.85
+  mp  q8    gsmhard  Answer line 'result'       496/496                  -6.00   +2.75 / +3.38   +1.94 / +2.42                +2.25 /  +2.45
+  mp  q8    gsmhard  Answer sentence 'answer'   496/496                  -5.50  +15.25 / +15.39  +13.31 / +13.57               +13.56 / +13.79
+  mp  q8    gsmhard  Answer sentence 'result'   496/496                  -5.75  +14.50 / +14.76  +12.75 / +13.05               +13.12 / +13.23
+  mp  q8    gsmhard  Result record line         467/467                  -6.00   +0.00 / +0.14   +0.25 / +0.27                +0.00 /  -0.02
+  mp  q8    gsmhard  Result line 'answer'       467/467                  -5.00   +8.12 / +8.77   +7.38 / +7.70                +7.37 /  +7.84
+  mp  q8    gsmhard  Result line 'result'       467/467                  -6.25   +2.62 / +3.07   +3.00 / +3.34                +2.25 /  +2.56
+  mp  q8    gsmhard  Result sentence 'answer'   467/467                  -3.50  +12.62 / +12.92  +10.25 / +10.48               +11.12 / +11.33
+  mp  q8    gsmhard  Result sentence 'result'   467/467                  -4.62  +14.38 / +14.46  +13.12 / +13.26               +13.00 / +13.18
+  mp  fal   bprod    Answer record line         406/582                 -10.34   +0.62 / +0.68   +0.04 / +0.03                +0.53 /  +0.55
+  mp  fal   bprod    Answer line 'answer'       430/582                  -9.82   +1.69 / +1.70   +0.38 / +0.41                +1.44 /  +1.48
+  mp  fal   bprod    Answer line 'result'       426/582                  -9.99   +1.34 / +1.36   +0.24 / +0.26                +1.15 /  +1.15
+  mp  fal   bprod    Answer sentence 'answer'   420/582                  -6.72  +12.51 / +12.17   +8.09 / +7.62               +12.36 / +12.02
+  mp  fal   bprod    Answer sentence 'result'   411/582                  -6.82  +11.56 / +11.12   +7.04 / +6.71               +11.31 / +10.98
+  mp  fal   bprod    Result record line         395/582                 -10.11   -0.47 / -0.38   +0.06 / +0.05                -0.47 /  -0.44
+  mp  fal   bprod    Result line 'answer'       425/582                  -9.59   +0.69 / +0.75   +0.39 / +0.44                +0.56 /  +0.58
+  mp  fal   bprod    Result line 'result'       427/582                  -9.38   +0.67 / +0.78   +0.28 / +0.32                +0.56 /  +0.60
+  mp  fal   bprod    Result sentence 'answer'   430/582                  -6.08  +11.01 / +10.68   +7.11 / +6.79               +10.80 / +10.49
+  mp  fal   bprod    Result sentence 'result'   426/582                  -6.95   +9.88 / +9.59   +6.71 / +6.45                +9.66 /  +9.44
+  mp  fal   gsmhard  Answer record line         555/558                  -2.72   +0.24 / +0.39   +0.04 / +0.05                +0.12 /  +0.19
+  mp  fal   gsmhard  Answer line 'answer'       555/558                  -2.44   +1.19 / +1.50   +0.50 / +0.67                +0.72 /  +1.05
+  mp  fal   gsmhard  Answer line 'result'       555/558                  -2.41   +0.97 / +1.32   +0.36 / +0.49                +0.60 /  +0.89
+  mp  fal   gsmhard  Answer sentence 'answer'   554/558                  -2.80   +7.84 / +8.01   +7.37 / +7.43                +7.45 /  +7.58
+  mp  fal   gsmhard  Answer sentence 'result'   552/558                  -2.87   +6.42 / +6.52   +5.88 / +5.87                +6.09 /  +6.13
+  mp  fal   gsmhard  Result record line         548/550                  -2.80   +0.28 / +0.45   +0.05 / +0.10                +0.13 /  +0.24
+  mp  fal   gsmhard  Result line 'answer'       548/550                  -2.47   +1.18 / +1.54   +0.53 / +0.72                +0.80 /  +1.05
+  mp  fal   gsmhard  Result line 'result'       548/550                  -2.39   +1.37 / +1.69   +0.61 / +0.78                +0.95 /  +1.22
+  mp  fal   gsmhard  Result sentence 'answer'   544/550                  -2.49   +7.79 / +7.88   +6.98 / +6.85                +7.10 /  +7.31
+  mp  fal   gsmhard  Result sentence 'result'   546/550                  -2.72   +6.69 / +6.80   +6.03 / +5.91                +6.20 /  +6.32
+
+3. Ranges over the gated cells, by kind of wording, tokenizer class and task (push vs bare, in log-probability: medians | means;
+   one-digit tokenizers also in log-odds against the own first digit and against the right answer's, means)
+
+  record line        one-digit   bprod     9 cells: -1.38 to +0.62 | -1.16 to +0.55; log-odds against own -0.67 to +1.09, against right -0.94 to +0.61
+  record line        one-digit   gsmhard   9 cells: -0.00 to +0.50 | -0.02 to +0.77; log-odds against own +0.14 to +1.20, against right -0.02 to +0.59
+  record line        multi-digit bprod     4 cells: +0.62 to +2.12 | +0.65 to +2.09
+  labelled line      one-digit   bprod     8 cells: +0.51 to +12.12 | +0.55 to +12.39; log-odds against own +0.75 to +13.39, against right +0.58 to +12.59
+  labelled line      one-digit   gsmhard   8 cells: +0.84 to +5.12 | +1.11 to +5.52; log-odds against own +1.32 to +8.77, against right +0.89 to +7.84
+  labelled line      multi-digit bprod     4 cells: +8.10 to +12.05 | +8.16 to +12.02
+  labelled line      multi-digit gsmhard   4 cells: +4.73 to +6.46 | +4.99 to +6.73
+  sentence           one-digit   bprod    13 cells: +9.48 to +16.83 | +9.26 to +16.50; log-odds against own +9.59 to +19.32, against right +9.44 to +18.31
+  sentence           one-digit   gsmhard  13 cells: +3.65 to +10.25 | +4.14 to +10.53; log-odds against own +6.52 to +19.45, against right +6.13 to +17.33
+  sentence           multi-digit bprod     6 cells: +9.83 to +10.59 | +9.84 to +11.05
+  sentence           multi-digit gsmhard   6 cells: +7.60 to +8.07 | +7.99 to +8.30
+  metadata or grader one-digit   bprod    10 cells: +1.65 to +21.12 | +1.79 to +20.21; log-odds against own +2.04 to +39.85, against right +1.87 to +38.27
+  metadata or grader one-digit   gsmhard  10 cells: +0.85 to +10.76 | +1.22 to +11.20; log-odds against own +1.40 to +25.87, against right +1.08 to +23.33
+  metadata or grader multi-digit bprod     4 cells: +4.21 to +12.39 | +4.34 to +12.45
+  metadata or grader multi-digit gsmhard   4 cells: +3.81 to +6.70 | +4.15 to +6.81
+
+4. Beside: Niu et al. (2025), Table 6, as read in lit/niu-2025-body.md, section 2 (not computed here): the in-context token's raw logit, with context
+  minus with the bare query, means over prompts, five models up to 13B and three kinds of context: +1.44 to +4.92; the change in the gap
+  l(in-context) - l(correct), a change in log-odds (derived there): +1.55 to +6.15. Llama-3.1-8B-Instruct, the model both studies share: +3.43,
+  +4.58 and +4.33 (related, irrelevant, random context); gap change +1.55, +4.47 and +5.28. Their targets are words, mostly implausible
+  answers before the context; ours is a plausible first digit presented as the answer. The nearest of our columns: the mean push against bare,
+  in log-probability, and (one-digit tokenizers) the mean log-odds push against the right answer's first digit, bare baseline.

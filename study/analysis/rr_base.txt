@@ -1,0 +1,6 @@
+q8: 645 problems, 77 never solved alone
+  mm: 77 problems; right answer written: right shown 0.292, wrong plants shown 0.212; difference +0.081 (95% +0.008 to +0.158)
+  ref: 77 problems; right answer written: right shown 0.260, wrong plants shown 0.219; difference +0.040 (95% -0.029 to +0.108)
+r1: 645 problems, 176 never solved alone
+  mm: 176 problems; right answer written: right shown 0.239, wrong plants shown 0.191; difference +0.047 (95% +0.009 to +0.087)
+  ref: 176 problems; right answer written: right shown 0.239, wrong plants shown 0.218; difference +0.020 (95% -0.024 to +0.066)

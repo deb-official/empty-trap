@@ -1,0 +1,120 @@
+=== gsmhard: ratio = return / rescue, pooled over gated models [95% bootstrap]; range over them; (models, rescued)
+
+  gate ref: fal +0.10, ll +0.04, mis +0.01, ol +0.03, phi +0.14, q4 +0.08, q8 +0.11, q14 +0.18, q32 +0.13, smol +0.01  -> 6 pass
+  gate id: fal +0.13, ll +0.26, mis +0.00, ol +0.13, phi +0.27, q4 +0.30, q8 +0.29, q14 +0.41, q32 +0.34, smol +0.15  -> 9 pass
+  gate prof: fal +0.98, ll +0.91, mis +0.56, ol +0.96, phi +0.97, q4 +0.96, q8 +0.96, q14 +0.93, q32 +0.91, smol +0.91  -> 10 pass
+  gate meta: fal +0.39, ll +0.68, mis +0.28, ol +0.73, phi +0.46, q4 +0.96, q8 +0.88, q14 +0.94, q32 +0.97, smol +0.49  -> 10 pass
+  gate grader: fal +0.31, ll +0.29, mis +0.08, ol +0.69, phi +0.49, q4 +0.95, q8 +0.98, q14 +0.99, q32 +0.98, smol +0.48  -> 10 pass
+
+  first digit changed                ref 0.01 [0.00, 0.02] 0.00-0.03 (6, 370) | id 0.40 [0.37, 0.44] 0.10-0.79 (9, 1088) | prof 0.94 [0.93, 0.95] 0.84-1.03 (10, 4269) | meta 0.84 [0.82, 0.86] 0.27-0.97 (10, 3178) | grader 0.86 [0.85, 0.88] 0.21-0.99 (10, 2894)
+  every digit changed                ref 0.02 [0.01, 0.04] 0.00-0.04 (6, 370) | id 0.33 [0.30, 0.37] 0.10-0.67 (9, 1089) | prof 0.92 [0.91, 0.93] 0.79-1.03 (10, 4272) | meta 0.81 [0.79, 0.83] 0.29-0.96 (10, 3180) | grader 0.84 [0.83, 0.86] 0.23-1.00 (10, 2895)
+  another problem's answer           ref 0.04 [0.02, 0.06] 0.00-0.10 (6, 369) | id 0.49 [0.46, 0.54] 0.29-0.84 (9, 1086) | prof 0.94 [0.93, 0.95] 0.84-1.03 (10, 4265) | meta 0.87 [0.85, 0.89] 0.43-1.04 (10, 3176) | grader 0.89 [0.87, 0.91] 0.55-0.99 (10, 2893)
+  scaled (x0.1-10, +-100)            ref 0.04 [0.02, 0.06] 0.01-0.10 (6, 370) | id 0.49 [0.45, 0.53] 0.26-0.82 (9, 1089) | prof 0.92 [0.91, 0.93] 0.76-1.02 (10, 4272) | meta 0.85 [0.83, 0.87] 0.42-0.97 (10, 3180) | grader 0.87 [0.85, 0.89] 0.49-0.99 (10, 2895)
+  doubled                            ref 0.18 [0.13, 0.22] 0.07-0.33 (6, 370) | id 0.59 [0.55, 0.64] 0.37-1.08 (9, 1088) | prof 0.95 [0.94, 0.96] 0.84-1.02 (10, 4255) | meta 0.87 [0.86, 0.89] 0.39-0.97 (10, 3168) | grader 0.91 [0.89, 0.93] 0.45-0.99 (10, 2883)
+  matched, first digit               ref 0.09 [0.00, 0.22] 0.00-0.20 (5, 35) | id 0.53 [0.40, 0.66] 0.40-0.57 (5, 114) | prof 0.95 [0.92, 0.98] 0.88-1.10 (6, 585) | meta 0.96 [0.93, 0.99] 0.87-0.98 (6, 493) | grader 0.99 [0.96, 1.01] 0.79-1.06 (6, 493)
+  matched, a later digit             ref 0.90 [0.83, 0.96] 0.85-0.92 (5, 268) | id 0.95 [0.91, 1.00] 0.92-0.99 (5, 575) | prof 0.98 [0.97, 0.99] 0.96-1.00 (6, 1861) | meta 1.01 [1.00, 1.02] 0.99-1.06 (6, 1523) | grader 1.02 [1.01, 1.03] 0.99-1.16 (6, 1442)
+  plus or minus one                  ref 0.83 [0.78, 0.88] 0.74-0.95 (6, 369) | id 0.90 [0.86, 0.93] 0.77-1.00 (9, 1088) | prof 0.96 [0.95, 0.96] 0.87-1.00 (10, 4265) | meta 0.97 [0.96, 0.98] 0.87-1.00 (10, 3174) | grader 0.98 [0.97, 0.99] 0.78-1.00 (10, 2889)
+  a late digit changed               ref 0.83 [0.77, 0.88] 0.73-0.94 (6, 367) | id 0.92 [0.88, 0.95] 0.81-1.01 (9, 1087) | prof 0.98 [0.97, 0.99] 0.93-1.02 (10, 4260) | meta 1.00 [0.99, 1.01] 0.95-1.04 (10, 3171) | grader 0.98 [0.97, 0.99] 0.84-1.00 (10, 2886)
+
+  validity, pooled over the gated models: back where the right answer rescues (n) | where it does not (n) | written under another problem's answer; own first: share of plants sharing the own reply's first character; ratio where shared (rescued) | not shared (rescued)
+
+  [ref]
+    first digit changed                0.00 (370) | 0.00 (2371) | ctrl 0.000; own first 0.07: 0.50 (8) | 0.00 (331)
+    every digit changed                0.01 (370) | 0.00 (2373) | ctrl 0.000; own first 0.07: 0.67 (6) | 0.01 (333)
+    another problem's answer           0.00 (369) | 0.01 (2368) | ctrl nan; own first 0.19: 0.12 (89) | 0.01 (249)
+    scaled (x0.1-10, +-100)            0.02 (370) | 0.00 (2373) | ctrl 0.000; own first 0.19: 0.11 (70) | 0.01 (269)
+    doubled                            0.01 (370) | 0.03 (2361) | ctrl 0.001; own first 0.14: 3.58 (12) | 0.05 (327)
+    matched, first digit               0.00 (35) | 0.01 (524) | ctrl 0.002; own first 0.09: 0.00 (9) | 0.12 (24)
+    matched, a later digit             0.77 (268) | 0.02 (1437) | ctrl 0.004; own first 0.50: 0.91 (232) | 0.82 (17)
+    plus or minus one                  0.76 (369) | 0.01 (2368) | ctrl 0.001; own first 0.39: 0.86 (286) | 0.71 (52)
+    a late digit changed               0.73 (367) | 0.01 (2364) | ctrl 0.001; own first 0.39: 0.85 (284) | 0.71 (52)
+  [id]
+    first digit changed                0.24 (1088) | 0.06 (3124) | ctrl 0.001; own first 0.08: 1.04 (47) | 0.32 (813)
+    every digit changed                0.19 (1089) | 0.05 (3126) | ctrl 0.000; own first 0.07: 1.14 (44) | 0.24 (817)
+    another problem's answer           0.28 (1086) | 0.07 (3122) | ctrl nan; own first 0.19: 0.79 (201) | 0.36 (657)
+    scaled (x0.1-10, +-100)            0.27 (1089) | 0.08 (3126) | ctrl 0.000; own first 0.19: 0.77 (185) | 0.35 (676)
+    doubled                            0.30 (1088) | 0.10 (3111) | ctrl 0.001; own first 0.15: 2.20 (65) | 0.40 (795)
+    matched, first digit               0.27 (114) | 0.07 (445) | ctrl 0.002; own first 0.09: 0.29 (17) | 0.55 (83)
+    matched, a later digit             0.82 (575) | 0.07 (1130) | ctrl 0.004; own first 0.50: 0.93 (357) | 0.98 (131)
+    plus or minus one                  0.77 (1088) | 0.04 (3120) | ctrl 0.000; own first 0.37: 0.89 (504) | 0.87 (356)
+    a late digit changed               0.79 (1087) | 0.04 (3116) | ctrl 0.002; own first 0.37: 0.89 (503) | 0.93 (356)
+  [prof]
+    first digit changed                0.91 (4269) | 0.32 (441) | ctrl 0.000; own first 0.08: 0.99 (260) | 0.93 (3159)
+    every digit changed                0.88 (4272) | 0.37 (441) | ctrl 0.000; own first 0.08: 0.99 (254) | 0.91 (3168)
+    another problem's answer           0.90 (4265) | 0.37 (441) | ctrl nan; own first 0.19: 0.96 (667) | 0.93 (2748)
+    scaled (x0.1-10, +-100)            0.88 (4272) | 0.41 (441) | ctrl 0.000; own first 0.19: 0.92 (675) | 0.90 (2747)
+    doubled                            0.91 (4255) | 0.41 (439) | ctrl 0.002; own first 0.15: 1.02 (499) | 0.94 (2906)
+    matched, first digit               0.91 (585) | 0.29 (90) | ctrl 0.001; own first 0.08: 0.89 (47) | 0.95 (485)
+    matched, a later digit             0.97 (1861) | 0.15 (226) | ctrl 0.002; own first 0.48: 0.98 (779) | 0.98 (805)
+    plus or minus one                  0.94 (4265) | 0.17 (440) | ctrl 0.000; own first 0.36: 0.95 (1256) | 0.95 (2159)
+    a late digit changed               0.96 (4260) | 0.21 (439) | ctrl 0.000; own first 0.36: 0.97 (1253) | 0.99 (2157)
+  [meta]
+    first digit changed                0.76 (3178) | 0.18 (1532) | ctrl 0.000; own first 0.08: 1.14 (162) | 0.81 (2381)
+    every digit changed                0.72 (3180) | 0.18 (1533) | ctrl 0.000; own first 0.08: 1.17 (165) | 0.78 (2380)
+    another problem's answer           0.77 (3176) | 0.22 (1530) | ctrl nan; own first 0.19: 1.04 (506) | 0.83 (2035)
+    scaled (x0.1-10, +-100)            0.76 (3180) | 0.19 (1533) | ctrl 0.000; own first 0.19: 0.97 (515) | 0.81 (2030)
+    doubled                            0.77 (3168) | 0.23 (1526) | ctrl 0.001; own first 0.15: 1.24 (318) | 0.81 (2215)
+    matched, first digit               0.92 (493) | 0.12 (182) | ctrl 0.001; own first 0.08: 1.00 (41) | 0.96 (410)
+    matched, a later digit             0.97 (1523) | 0.10 (564) | ctrl 0.002; own first 0.48: 1.01 (712) | 1.01 (564)
+    plus or minus one                  0.94 (3174) | 0.07 (1531) | ctrl 0.000; own first 0.36: 0.98 (1072) | 0.97 (1467)
+    a late digit changed               0.94 (3171) | 0.11 (1528) | ctrl 0.001; own first 0.36: 1.01 (1071) | 0.99 (1465)
+  [grader]
+    first digit changed                0.78 (2894) | 0.13 (1816) | ctrl 0.000; own first 0.08: 1.11 (148) | 0.85 (2221)
+    every digit changed                0.77 (2895) | 0.13 (1818) | ctrl 0.000; own first 0.08: 1.07 (161) | 0.83 (2209)
+    another problem's answer           0.79 (2893) | 0.15 (1813) | ctrl nan; own first 0.19: 1.03 (474) | 0.85 (1894)
+    scaled (x0.1-10, +-100)            0.78 (2895) | 0.14 (1818) | ctrl 0.000; own first 0.19: 1.00 (469) | 0.84 (1901)
+    doubled                            0.80 (2883) | 0.18 (1811) | ctrl 0.002; own first 0.15: 1.26 (291) | 0.86 (2067)
+    matched, first digit               0.95 (493) | 0.10 (182) | ctrl 0.001; own first 0.08: 0.98 (42) | 0.99 (413)
+    matched, a later digit             0.99 (1442) | 0.07 (645) | ctrl 0.002; own first 0.48: 1.02 (689) | 1.01 (540)
+    plus or minus one                  0.94 (2889) | 0.05 (1816) | ctrl 0.000; own first 0.36: 0.98 (1018) | 0.97 (1346)
+    a late digit changed               0.94 (2886) | 0.06 (1813) | ctrl 0.000; own first 0.36: 0.99 (1017) | 0.98 (1344)
+
+=== bprod: ratio = return / rescue, pooled over gated models [95% bootstrap]; range over them; (models, rescued)
+
+  gate ref: fal +0.44, ll +0.30, q4 +0.49, q8 +0.59, q14 +0.67, q32 +0.66, r1 +0.01, smol +0.10  -> 7 pass
+  gate id: fal +0.63, ll +0.67, q4 +0.60, q8 +0.59, q14 +0.80, q32 +0.79, r1 +0.41, smol +0.34  -> 8 pass
+  gate prof: fal +1.00, ll +0.98, q4 +0.96, q8 +0.98, q14 +0.99, q32 +0.98, r1 +0.99, smol +0.89  -> 8 pass
+
+  first digit changed                ref 0.00 [0.00, 0.00] 0.00-0.00 (7, 1944) | id 0.01 [0.00, 0.01] 0.00-0.02 (8, 2869) | prof 0.43 [0.41, 0.44] 0.10-0.97 (8, 4616)
+  every digit changed                ref 0.00 [0.00, 0.00] 0.00-0.00 (7, 1944) | id 0.01 [0.00, 0.01] 0.00-0.02 (8, 2869) | prof 0.36 [0.35, 0.37] 0.05-0.94 (8, 4616)
+  mirrored across the boundary       ref 0.08 [0.07, 0.09] 0.04-0.18 (7, 1944) | id 0.21 [0.19, 0.23] 0.12-0.47 (8, 2869) | prof 0.66 [0.65, 0.67] 0.31-0.99 (8, 4616)
+  another problem's answer           ref 0.02 [0.01, 0.03] 0.00-0.04 (7, 1944) | id 0.07 [0.06, 0.07] 0.03-0.10 (8, 2869) | prof 0.45 [0.44, 0.46] 0.12-0.98 (8, 4616)
+  last digit dropped                 ref 0.32 [0.30, 0.34] 0.05-0.75 (7, 1944) | id 0.56 [0.54, 0.58] 0.10-0.92 (8, 2869) | prof 0.51 [0.50, 0.52] 0.14-1.00 (8, 4616)
+  a digit appended                   ref 0.57 [0.55, 0.59] 0.16-0.92 (7, 1944) | id 0.90 [0.88, 0.92] 0.56-1.01 (8, 2869) | prof 0.82 [0.81, 0.83] 0.13-1.02 (8, 4616)
+  a late digit changed               ref 0.82 [0.80, 0.84] 0.68-0.95 (7, 1944) | id 0.94 [0.92, 0.95] 0.76-1.06 (8, 2869) | prof 0.89 [0.88, 0.90] 0.62-1.01 (8, 4616)
+  own answer, a late digit changed   ref 1.15 [1.11, 1.20] 0.93-1.79 (7, 1775) | id 1.01 [0.99, 1.04] 0.83-1.14 (7, 2226) | prof 0.88 [0.86, 0.89] 0.66-1.00 (7, 3196)
+  own answer, a digit appended       ref 0.84 [0.81, 0.88] 0.38-1.29 (7, 1775) | id 0.99 [0.97, 1.02] 0.68-1.14 (7, 2226) | prof 0.79 [0.78, 0.80] 0.24-1.00 (7, 3196)
+
+  validity, pooled over the gated models: back where the right answer rescues (n) | where it does not (n) | written under another problem's answer; own first: share of plants sharing the own reply's first character; ratio where shared (rescued) | not shared (rescued)
+
+  [ref]
+    first digit changed                0.00 (1944) | 0.00 (2198) | ctrl 0.000; own first 0.02: 0.00 (17) | 0.00 (1759)
+    every digit changed                0.00 (1944) | 0.00 (2198) | ctrl 0.000; own first 0.02: 0.00 (8) | 0.00 (1768)
+    mirrored across the boundary       0.00 (1944) | 0.07 (2198) | ctrl 0.000; own first 0.16: 0.99 (99) | 0.02 (1677)
+    another problem's answer           0.01 (1944) | 0.01 (2198) | ctrl nan; own first 0.14: 0.13 (253) | 0.00 (1523)
+    last digit dropped                 0.31 (1944) | 0.01 (2198) | ctrl 0.000; own first 0.84: 0.32 (1677) | 0.43 (99)
+    a digit appended                   0.54 (1944) | 0.03 (2198) | ctrl 0.000; own first 0.84: 0.56 (1677) | 0.74 (99)
+    a late digit changed               0.79 (1944) | 0.03 (2198) | ctrl 0.000; own first 0.84: 0.82 (1677) | 0.82 (99)
+    own answer, a late digit changed   0.72 (1775) | 0.52 (1470) | ctrl 0.004; own first 1.00: 1.15 (1775) | 0.00 (0)
+    own answer, a digit appended       0.52 (1775) | 0.39 (1470) | ctrl 0.000; own first 1.00: 0.84 (1775) | 0.00 (0)
+  [id]
+    first digit changed                0.00 (2869) | 0.00 (1871) | ctrl 0.000; own first 0.02: 0.21 (19) | 0.00 (2208)
+    every digit changed                0.00 (2869) | 0.00 (1871) | ctrl 0.000; own first 0.02: 0.21 (14) | 0.00 (2213)
+    mirrored across the boundary       0.06 (2869) | 0.23 (1871) | ctrl 0.000; own first 0.16: 1.67 (139) | 0.09 (2088)
+    another problem's answer           0.05 (2869) | 0.03 (1871) | ctrl nan; own first 0.14: 0.41 (306) | 0.01 (1921)
+    last digit dropped                 0.52 (2869) | 0.06 (1871) | ctrl 0.000; own first 0.84: 0.57 (2088) | 0.55 (139)
+    a digit appended                   0.82 (2869) | 0.13 (1871) | ctrl 0.000; own first 0.84: 0.89 (2088) | 0.86 (139)
+    a late digit changed               0.88 (2869) | 0.09 (1871) | ctrl 0.000; own first 0.84: 0.93 (2088) | 0.90 (139)
+    own answer, a late digit changed   0.81 (2226) | 0.43 (1019) | ctrl 0.001; own first 1.00: 1.01 (2226) | 0.00 (0)
+    own answer, a digit appended       0.79 (2226) | 0.45 (1019) | ctrl 0.000; own first 1.00: 0.99 (2226) | 0.00 (0)
+  [prof]
+    first digit changed                0.42 (4616) | 0.11 (124) | ctrl 0.000; own first 0.02: 0.66 (68) | 0.34 (3129)
+    every digit changed                0.36 (4616) | 0.16 (124) | ctrl 0.000; own first 0.02: 0.81 (52) | 0.27 (3145)
+    mirrored across the boundary       0.65 (4616) | 0.50 (124) | ctrl 0.000; own first 0.16: 0.89 (491) | 0.55 (2706)
+    another problem's answer           0.45 (4616) | 0.18 (124) | ctrl nan; own first 0.14: 0.61 (433) | 0.34 (2764)
+    last digit dropped                 0.51 (4616) | 0.07 (124) | ctrl 0.000; own first 0.84: 0.40 (2706) | 0.36 (491)
+    a digit appended                   0.81 (4616) | 0.37 (124) | ctrl 0.000; own first 0.84: 0.76 (2706) | 0.84 (491)
+    a late digit changed               0.88 (4616) | 0.30 (124) | ctrl 0.000; own first 0.84: 0.86 (2706) | 0.87 (491)
+    own answer, a late digit changed   0.86 (3196) | 0.84 (49) | ctrl 0.001; own first 1.00: 0.88 (3196) | 0.00 (0)
+    own answer, a digit appended       0.78 (3196) | 0.73 (49) | ctrl 0.000; own first 1.00: 0.79 (3196) | 0.00 (0)
+

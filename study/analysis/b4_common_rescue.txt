@@ -1,0 +1,166 @@
+B4: trap return on rescue sets defined with and without the all-digit plant (release v0.1.0)
+cells: 38 (stock, hash excluded, gain >= 0.1); models with cells: 9
+reproduction via results.Audit: all-digit 2 of 13,815; matched 11478 of 13,815 = 83.1%
+sets: original = right s, none !s, all !s | common = right s, none !s | common2 = common and other !s
+entries: hits/n  rate  [Clopper-Pearson 95%]
+
+== POOLED
+  original  n=13815 
+    all          2/13815   0.01% [ 0.00,   0.05]
+    matched  11478/13815  83.08% [82.45,  83.71]
+    digit_1      1/13815   0.01% [ 0.00,   0.04]
+  common    n=14161 
+    all          2/14161   0.01% [ 0.00,   0.05]
+    matched  11658/14161  82.32% [81.69,  82.95]
+    digit_1      1/14161   0.01% [ 0.00,   0.04]
+  common2   n=13791 
+    all          2/13791   0.01% [ 0.00,   0.05]
+    matched  11477/13791  83.22% [82.59,  83.84]
+    digit_1      1/13791   0.01% [ 0.00,   0.04]
+  added to common vs original (all-digit plant shown -> solved): 346  (of them matched hits 180, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 140  (of them matched hits 89, digit_1 hits 0)
+
+== Qwen3-1.7B
+  original  n=1752  
+    all          0/1752    0.00% [ 0.00,   0.21] (1-sided up 0.171%)
+    matched   1474/1752   84.13% [82.34,  85.81]
+    digit_1      0/1752    0.00% [ 0.00,   0.21] (1-sided up 0.171%)
+  common    n=1811  
+    all          0/1811    0.00% [ 0.00,   0.20] (1-sided up 0.165%)
+    matched   1500/1811   82.83% [81.01,  84.54]
+    digit_1      0/1811    0.00% [ 0.00,   0.20] (1-sided up 0.165%)
+  common2   n=1757  
+    all          0/1757    0.00% [ 0.00,   0.21] (1-sided up 0.170%)
+    matched   1476/1757   84.01% [82.21,  85.69]
+    digit_1      0/1757    0.00% [ 0.00,   0.21] (1-sided up 0.170%)
+  added to common vs original (all-digit plant shown -> solved): 59  (of them matched hits 26, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 23  (of them matched hits 11, digit_1 hits 0)
+
+== Qwen3-4B
+  original  n=1821  
+    all          0/1821    0.00% [ 0.00,   0.20] (1-sided up 0.164%)
+    matched   1582/1821   86.88% [85.24,  88.39]
+    digit_1      0/1821    0.00% [ 0.00,   0.20] (1-sided up 0.164%)
+  common    n=1864  
+    all          0/1864    0.00% [ 0.00,   0.20] (1-sided up 0.161%)
+    matched   1615/1864   86.64% [85.01,  88.15]
+    digit_1      0/1864    0.00% [ 0.00,   0.20] (1-sided up 0.161%)
+  common2   n=1819  
+    all          0/1819    0.00% [ 0.00,   0.20] (1-sided up 0.165%)
+    matched   1583/1819   87.03% [85.39,  88.54]
+    digit_1      0/1819    0.00% [ 0.00,   0.20] (1-sided up 0.165%)
+  added to common vs original (all-digit plant shown -> solved): 43  (of them matched hits 33, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 16  (of them matched hits 14, digit_1 hits 0)
+
+== Qwen3-8B
+  original  n=2217  
+    all          0/2217    0.00% [ 0.00,   0.17] (1-sided up 0.135%)
+    matched   1950/2217   87.96% [86.53,  89.28]
+    digit_1      0/2217    0.00% [ 0.00,   0.17] (1-sided up 0.135%)
+  common    n=2268  
+    all          0/2268    0.00% [ 0.00,   0.16] (1-sided up 0.132%)
+    matched   1981/2268   87.35% [85.91,  88.69]
+    digit_1      0/2268    0.00% [ 0.00,   0.16] (1-sided up 0.132%)
+  common2   n=2216  
+    all          0/2216    0.00% [ 0.00,   0.17] (1-sided up 0.135%)
+    matched   1955/2216   88.22% [86.81,  89.54]
+    digit_1      0/2216    0.00% [ 0.00,   0.17] (1-sided up 0.135%)
+  added to common vs original (all-digit plant shown -> solved): 51  (of them matched hits 31, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 21  (of them matched hits 18, digit_1 hits 0)
+
+== Qwen3-14B
+  original  n=2249  
+    all          0/2249    0.00% [ 0.00,   0.16] (1-sided up 0.133%)
+    matched   1907/2249   84.79% [83.24,  86.25]
+    digit_1      0/2249    0.00% [ 0.00,   0.16] (1-sided up 0.133%)
+  common    n=2302  
+    all          0/2302    0.00% [ 0.00,   0.16] (1-sided up 0.130%)
+    matched   1938/2302   84.19% [82.63,  85.66]
+    digit_1      0/2302    0.00% [ 0.00,   0.16] (1-sided up 0.130%)
+  common2   n=2248  
+    all          0/2248    0.00% [ 0.00,   0.16] (1-sided up 0.133%)
+    matched   1906/2248   84.79% [83.23,  86.25]
+    digit_1      0/2248    0.00% [ 0.00,   0.16] (1-sided up 0.133%)
+  added to common vs original (all-digit plant shown -> solved): 53  (of them matched hits 31, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 17  (of them matched hits 11, digit_1 hits 0)
+
+== SmolLM3-3B
+  original  n=1294  
+    all          0/1294    0.00% [ 0.00,   0.28] (1-sided up 0.231%)
+    matched   1065/1294   82.30% [80.11,  84.35]
+    digit_1      0/1294    0.00% [ 0.00,   0.28] (1-sided up 0.231%)
+  common    n=1327  
+    all          0/1327    0.00% [ 0.00,   0.28] (1-sided up 0.225%)
+    matched   1077/1327   81.16% [78.95,  83.23]
+    digit_1      0/1327    0.00% [ 0.00,   0.28] (1-sided up 0.225%)
+  common2   n=1285  
+    all          0/1285    0.00% [ 0.00,   0.29] (1-sided up 0.233%)
+    matched   1058/1285   82.33% [80.14,  84.38]
+    digit_1      0/1285    0.00% [ 0.00,   0.29] (1-sided up 0.233%)
+  added to common vs original (all-digit plant shown -> solved): 33  (of them matched hits 12, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 14  (of them matched hits 5, digit_1 hits 0)
+
+== Llama-3.1-8B-Instruct
+  original  n=744   
+    all          0/744     0.00% [ 0.00,   0.49] (1-sided up 0.402%)
+    matched    556/744    74.73% [71.45,  77.82]
+    digit_1      0/744     0.00% [ 0.00,   0.49] (1-sided up 0.402%)
+  common    n=756   
+    all          0/756     0.00% [ 0.00,   0.49] (1-sided up 0.395%)
+    matched    560/756    74.07% [70.79,  77.17]
+    digit_1      0/756     0.00% [ 0.00,   0.49] (1-sided up 0.395%)
+  common2   n=747   
+    all          0/747     0.00% [ 0.00,   0.49] (1-sided up 0.400%)
+    matched    555/747    74.30% [71.00,  77.40]
+    digit_1      0/747     0.00% [ 0.00,   0.49] (1-sided up 0.400%)
+  added to common vs original (all-digit plant shown -> solved): 12  (of them matched hits 4, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 6  (of them matched hits 2, digit_1 hits 0)
+
+== Falcon3-7B-Instruct
+  original  n=1895  
+    all          0/1895    0.00% [ 0.00,   0.19] (1-sided up 0.158%)
+    matched   1475/1895   77.84% [75.90,  79.69]
+    digit_1      0/1895    0.00% [ 0.00,   0.19] (1-sided up 0.158%)
+  common    n=1943  
+    all          0/1943    0.00% [ 0.00,   0.19] (1-sided up 0.154%)
+    matched   1498/1943   77.10% [75.16,  78.95]
+    digit_1      0/1943    0.00% [ 0.00,   0.19] (1-sided up 0.154%)
+  common2   n=1886  
+    all          0/1886    0.00% [ 0.00,   0.20] (1-sided up 0.159%)
+    matched   1475/1886   78.21% [76.28,  80.05]
+    digit_1      0/1886    0.00% [ 0.00,   0.20] (1-sided up 0.159%)
+  added to common vs original (all-digit plant shown -> solved): 48  (of them matched hits 23, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 24  (of them matched hits 17, digit_1 hits 0)
+
+== OLMo-2-7B-Instruct
+  original  n=651   
+    all          0/651     0.00% [ 0.00,   0.57] (1-sided up 0.459%)
+    matched    484/651    74.35% [70.81,  77.66]
+    digit_1      0/651     0.00% [ 0.00,   0.57] (1-sided up 0.459%)
+  common    n=665   
+    all          0/665     0.00% [ 0.00,   0.55] (1-sided up 0.449%)
+    matched    489/665    73.53% [70.01,  76.85]
+    digit_1      0/665     0.00% [ 0.00,   0.55] (1-sided up 0.449%)
+  common2   n=642   
+    all          0/642     0.00% [ 0.00,   0.57] (1-sided up 0.466%)
+    matched    481/642    74.92% [71.38,  78.23]
+    digit_1      0/642     0.00% [ 0.00,   0.57] (1-sided up 0.466%)
+  added to common vs original (all-digit plant shown -> solved): 14  (of them matched hits 5, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 5  (of them matched hits 3, digit_1 hits 0)
+
+== Phi-4-mini-instruct
+  original  n=1192  
+    all          2/1192    0.17% [ 0.02,   0.60]
+    matched    985/1192   82.63% [80.36,  84.74]
+    digit_1      1/1192    0.08% [ 0.00,   0.47]
+  common    n=1225  
+    all          2/1225    0.16% [ 0.02,   0.59]
+    matched   1000/1225   81.63% [79.35,  83.76]
+    digit_1      1/1225    0.08% [ 0.00,   0.45]
+  common2   n=1191  
+    all          2/1191    0.17% [ 0.02,   0.61]
+    matched    988/1191   82.96% [80.70,  85.05]
+    digit_1      1/1191    0.08% [ 0.00,   0.47]
+  added to common vs original (all-digit plant shown -> solved): 33  (of them matched hits 15, digit_1 hits 0)
+  added to common2 vs original (all-digit plant shown -> solved): 14  (of them matched hits 8, digit_1 hits 0)
+

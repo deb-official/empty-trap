@@ -1,0 +1,119 @@
+{
+ "protocol": "v12",
+ "status": "DRAFT deployment hash list; the lock manifest fixes its bytes",
+ "files": [
+  {
+   "source": "jobs/bigmath12.py",
+   "node": "jobs/bigmath12.py",
+   "sha256": "f653c69e10a80cc209237516f77d6741ed1358d79c5a8a162d5dd8b19c489b64"
+  },
+  {
+   "source": "jobs/prepare_bigmath12.py",
+   "node": "jobs/prepare_bigmath12.py",
+   "sha256": "0b767976bc89de73782fa668f25873484e076e53068899d1408f78db5cf82e7e"
+  },
+  {
+   "source": "jobs/think_v12.py",
+   "node": "jobs/think_v12.py",
+   "sha256": "6021fb092d00b719315ebafa0207d7eb2ddf56fecbaee5464b8a92b60df854cf"
+  },
+  {
+   "source": "jobs/v12_verify.py",
+   "node": "jobs/v12_verify.py",
+   "sha256": "069e382e0ab894e3df833abecb304e51c88c2c32422747ab268c11cbab0b53b1"
+  },
+  {
+   "source": "jobs/v12_fill_hashes.py",
+   "node": "jobs/v12_fill_hashes.py",
+   "sha256": "57b2c2175141014ba0a61eb683c34f35dc0cc52d61f18281405e3fe729059bc8"
+  },
+  {
+   "source": "jobs/v12_lock_json.py",
+   "node": "jobs/v12_lock_json.py",
+   "sha256": "6268d22a4303dc020873c358b5145ed178e58da8e1bf4a3e6d8646f526c77646"
+  },
+  {
+   "source": "jobs/v12-run.sh",
+   "node": "jobs/v12-run.sh",
+   "sha256": "8946955eb843427cc26b191a107dd34a0d144156212bc6993d447551f9878bd3"
+  },
+  {
+   "source": "jobs/v12-explorer.sbatch",
+   "node": "jobs/v12-explorer.sbatch",
+   "sha256": "08f3ad7fbd3031b2407fdb2167311e9a98481b194f06a68942668c0247970ec2"
+  },
+  {
+   "source": "jobs/v12-read.sbatch",
+   "node": "jobs/v12-read.sbatch",
+   "sha256": "54b529881c4ee587f8648baeee71d26dd7805f93d3ace38c028f2c140f5c00ce"
+  },
+  {
+   "source": "jobs/v12-lambda-setup.sh",
+   "node": "jobs/v12-lambda-setup.sh",
+   "sha256": "4ea7050c8f9dfd1260c91c299853590b7366ba5e2dcfc0b9851acb6d57db7901"
+  },
+  {
+   "source": "analysis/v12_read.py",
+   "node": "analysis/v12_read.py",
+   "sha256": "b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1"
+  },
+  {
+   "source": "analysis/v8_read.py",
+   "node": "analysis/v8_read.py",
+   "sha256": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39"
+  },
+  {
+   "source": "lock/v3-node/pilot_vllm.py",
+   "node": "src/empty_trap/pilot_vllm.py",
+   "sha256": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d"
+  },
+  {
+   "source": "lock/v9-node/__init__.py",
+   "node": "src/empty_trap/__init__.py",
+   "sha256": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6"
+  },
+  {
+   "source": "lock/v9-node/audit.py",
+   "node": "src/empty_trap/audit.py",
+   "sha256": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2"
+  },
+  {
+   "source": "lock/v9-node/lm.py",
+   "node": "src/empty_trap/lm.py",
+   "sha256": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172"
+  },
+  {
+   "source": "lock/v9-node/models.py",
+   "node": "src/empty_trap/models.py",
+   "sha256": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02"
+  },
+  {
+   "source": "lock/v9-node/problems.py",
+   "node": "src/empty_trap/problems.py",
+   "sha256": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752"
+  },
+  {
+   "source": "lock/v9-node/induction.py",
+   "node": "src/empty_trap/induction.py",
+   "sha256": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b"
+  },
+  {
+   "source": "lock/v12-model-hashes.tsv",
+   "node": "lock/v12-model-hashes.tsv",
+   "sha256": "dbd86853b8fa07cc680d004ed52593edace15704d2c667aba8106d399d263522"
+  },
+  {
+   "source": "lock/v12-models.json",
+   "node": "lock/v12-models.json",
+   "sha256": "3dc342fcd5ab6d278643eefb58f2728f077ddcd2dc53d19511897a2cdfe66dc1"
+  },
+  {
+   "source": "lock/v12-environment.json",
+   "node": "lock/v12-environment.json",
+   "sha256": "ddfe920846a90ccfec2339baaf792c153b419e2f18922a25647bb9421dfb90fe"
+  }
+ ],
+ "data": {
+  "pool.jsonl": "ee872a3be99372b78d44af61f4379fab3ec86808608044a0c9e263f4cfbc8ede"
+ }
+}

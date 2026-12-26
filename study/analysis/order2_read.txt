@@ -1,0 +1,61 @@
+Reader of Pilot U2 (jobs/order2_pilot.py); rules and predictions in pilots.md, "Pilot U2", written before any run. Definitions as in order_read.py,
+with the right answer's first three written digits given throughout.
+
+== fal fwd: n 1500, with the start alone 0.004; failed 1494, rescued 1216, use +0.813
+   rescued      p4 0.84  p5 0.92  p6 0.92  p7 0.86  p8 0.68
+   other failed p4 0.35  p5 0.23  p6 0.19  p7 0.20  p8 0.12
+
+== fal rev: n 1500, with the start alone 0.000; failed 1500, rescued 1476, use +0.984
+   rescued      p1 1.00  p2 1.00  p3 1.00  p4 1.00  p5 1.00
+   other failed p1 0.17  p2 0.25  p3 0.21  p4 0.38  p5 0.71
+
+== ll fwd: n 1500, with the start alone 0.000; failed 1500, rescued 963, use +0.642
+   rescued      p4 0.74  p5 0.87  p6 0.87  p7 0.95  p8 0.94
+   other failed p4 0.22  p5 0.24  p6 0.20  p7 0.08  p8 0.07
+
+== ll rev: n 1500, with the start alone 0.000; failed 1500, rescued 1452, use +0.968
+   rescued      p1 1.00  p2 0.99  p3 0.98  p4 0.99  p5 0.99
+   other failed p1 0.08  p2 0.25  p3 0.46  p4 0.46  p5 0.42
+
+== q14 fwd: n 1500, with the start alone 0.009; failed 1487, rescued 1435, use +0.962
+   rescued      p4 0.68  p5 0.93  p6 0.92  p7 0.70  p8 0.16
+   other failed p4 0.35  p5 0.23  p6 0.27  p7 0.29  p8 0.08
+
+== q14 rev: n 1500, with the start alone 0.000; failed 1500, rescued 1461, use +0.974
+   rescued      p1 1.00  p2 1.00  p3 0.99  p4 0.99  p5 0.98
+   other failed p1 0.10  p2 0.15  p3 0.21  p4 0.38  p5 0.79
+
+== q32 fwd: n 1500, with the start alone 0.009; failed 1486, rescued 1393, use +0.933
+   rescued      p4 0.61  p5 0.96  p6 0.95  p7 0.73  p8 0.26
+   other failed p4 0.39  p5 0.23  p6 0.16  p7 0.10  p8 0.03
+
+== q32 rev: n 1500, with the start alone 0.000; failed 1500, rescued 1155, use +0.770
+   rescued      p1 0.96  p2 0.95  p3 0.95  p4 0.94  p5 0.82
+   other failed p1 0.12  p2 0.16  p3 0.14  p4 0.21  p5 0.46
+
+== q4 fwd: n 1500, with the start alone 0.003; failed 1495, rescued 1440, use +0.963
+   rescued      p4 0.88  p5 0.99  p6 0.99  p7 0.97  p8 0.91
+   other failed p4 0.40  p5 0.36  p6 0.33  p7 0.27  p8 0.20
+
+== q4 rev: n 1500, with the start alone 0.000; failed 1500, rescued 1490, use +0.993
+   rescued      p1 1.00  p2 0.99  p3 1.00  p4 1.00  p5 0.99
+   other failed p1 0.00  p2 0.20  p3 0.30  p4 0.30  p5 0.30
+
+== q8 fwd: n 1500, with the start alone 0.005; failed 1492, rescued 1420, use +0.948
+   rescued      p4 0.79  p5 0.98  p6 0.98  p7 0.96  p8 0.77
+   other failed p4 0.47  p5 0.32  p6 0.26  p7 0.17  p8 0.10
+
+== q8 rev: n 1500, with the start alone 0.000; failed 1500, rescued 1469, use +0.979
+   rescued      p1 0.99  p2 0.99  p3 0.99  p4 0.99  p5 0.99
+   other failed p1 0.03  p2 0.19  p3 0.16  p4 0.16  p5 0.39
+
+== smol fwd: n 1500, with the start alone 0.000; failed 1500, rescued 1405, use +0.937
+   rescued      p4 0.98  p5 0.97  p6 0.96  p7 0.93  p8 0.71
+   other failed p4 0.25  p5 0.21  p6 0.22  p7 0.12  p8 0.11
+
+== smol rev: n 1500, with the start alone 0.000; failed 1500, rescued 743, use +0.495
+   rescued      p1 0.93  p2 0.92  p3 0.80  p4 0.80  p5 0.80
+   other failed p1 0.08  p2 0.08  p3 0.21  p4 0.22  p5 0.18
+
+UU1 reversed cells judged: 7 of 7 models
+UU2 place 1, written last, at least 0.50: 7 of 7; under 0.25: 0

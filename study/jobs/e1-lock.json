@@ -1,0 +1,47 @@
+{
+ "_about": "E1 protocol v1.1: what jobs/e1_precheck.py checks before any run (section 2.7). Copied into the lock commit as e1/e1-lock.json. The models' config.json sha256 were read on AICR with hash-models on 2026-12-14 at 14:35 EST; every download record named its pinned revision.",
+ "protocol": "e1-protocol-v1.1.md",
+ "base_commit": "98ff3cb10e6d0d44a8272741c4a6cb9311c60654",
+ "md5": {
+  "src/empty_trap/train.py": "5a3ee858c47e7f2f5a6729b5c8443c96",
+  "src/empty_trap/results.py": "c33a5bce829340fe326e4238afd25ffb",
+  "tests/test_train_penalty.py": "4b7f35efb420e69c08835277b5bc2946",
+  "slurm/runs.sbatch": "54c6471a642e906c73bd62f341dadec2"
+ },
+ "code_id": "1c436c7072e0dc5d",
+ "versions": {
+  "python": "3.11.16",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.17.0"
+ },
+ "run_lists": {
+  "e1tier1.tsv": "060389a412f3d77f555f9a910e83bff8",
+  "e1tier2.tsv": "0aaf5852f759283af4b3dcbd0be42341"
+ },
+ "models": {
+  "Qwen3-0.6B": {
+   "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+   "config_sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"
+  },
+  "Qwen3-1.7B": {
+   "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+   "config_sha256": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+  },
+  "Qwen3-4B": {
+   "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "config_sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a"
+  },
+  "SmolLM3-3B": {
+   "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+   "config_sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1"
+  },
+  "Falcon3-7B-Instruct": {
+   "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+   "config_sha256": "7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7"
+  },
+  "Llama-3.1-8B-Instruct": {
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e"
+  }
+ }
+}

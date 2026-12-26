@@ -1,0 +1,7 @@
+Exploratory, after every locked read: the late-digit plant's penalty (PL) against the same plant without one (PLz), Tier 1, from the
+last audits printed in analysis/exposure.txt; read as statement Z5 reads PF against PFz (a t-interval over four model means, 3 df), with
+the model means beside it. The runs of both arms, and the interval, were fixed before they ran; this comparison was not.
+
+use, PL less PLz, by model: 0.6B -0.567, 1.7B -0.417, 4B -0.004, SmolLM3 -0.951
+mean -0.485, 95% t-interval -1.107 to +0.138
+seed pairs with lower use under PL: 10 of 12

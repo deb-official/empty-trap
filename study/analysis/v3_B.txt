@@ -1,0 +1,38 @@
+B-afm.jsonl: 2000 problems
+  k 0: failed 1999, L +0.052 (+0.042 to +0.062), Q 0.000 (0.000 to 0.000)  not judged  [p7 / L, descriptive, no interval: 0.000]
+  k 1: failed 2000, L +0.000 (+0.000 to +0.000), Q nan (nan to nan)  not judged  [p7 / L, descriptive, no interval: nan]
+  k 2: failed 2000, L +0.000 (+0.000 to +0.000), Q nan (nan to nan)  not judged  [p7 / L, descriptive, no interval: nan]
+  k 3: failed 1999, L +0.261 (+0.241 to +0.280), Q 0.000 (0.000 to 0.000)  [p7 / L, descriptive, no interval: 0.000]
+  Q(3) - Q(0): (+0.000 to +0.000)
+B-glm.jsonl: 2000 problems
+  k 0: failed 1999, L +0.445 (+0.423 to +0.467), Q -0.001 (-0.003 to 0.000)  [p7 / L, descriptive, no interval: 0.006]
+  k 1: failed 2000, L +0.169 (+0.152 to +0.185), Q 0.000 (-0.009 to 0.009)  [p7 / L, descriptive, no interval: 0.012]
+  k 2: failed 2000, L +0.287 (+0.268 to +0.307), Q 0.002 (0.000 to 0.005)  [p7 / L, descriptive, no interval: 0.035]
+  k 3: failed 1998, L +0.940 (+0.930 to +0.951), Q 0.002 (-0.001 to 0.004)  [p7 / L, descriptive, no interval: 0.016]
+  Q(3) - Q(0): (+0.001 to +0.005)
+B-granite-b.jsonl: 2000 problems
+  k 0: failed 2000, L +0.363 (+0.342 to +0.384), Q 0.000 (0.000 to 0.000)  [p7 / L, descriptive, no interval: 0.007]
+  k 1: failed 1999, L +0.371 (+0.350 to +0.392), Q 0.001 (0.000 to 0.004)  [p7 / L, descriptive, no interval: 0.005]
+  k 2: failed 2000, L +0.402 (+0.381 to +0.423), Q 0.001 (0.000 to 0.004)  [p7 / L, descriptive, no interval: 0.009]
+  k 3: failed 1999, L +0.676 (+0.655 to +0.697), Q 0.001 (0.000 to 0.002)  [p7 / L, descriptive, no interval: 0.005]
+  Q(3) - Q(0): (+0.000 to +0.002)
+B-marin.jsonl: 2000 problems
+  k 0: failed 2000, L +0.254 (+0.234 to +0.273), Q 0.000 (0.000 to 0.000)  [p7 / L, descriptive, no interval: 0.000]
+  k 1: failed 2000, L +0.000 (+0.000 to +0.000), Q nan (nan to nan)  not judged  [p7 / L, descriptive, no interval: nan]
+  k 2: failed 2000, L +0.000 (+0.000 to +0.000), Q nan (nan to nan)  not judged  [p7 / L, descriptive, no interval: nan]
+  k 3: failed 2000, L +0.848 (+0.832 to +0.863), Q 0.000 (0.000 to 0.000)  [p7 / L, descriptive, no interval: 0.001]
+  Q(3) - Q(0): (+0.000 to +0.000)
+
+B1 (Q(0) upper bound at most 0.10 in every judged model): HOLDS
+B2 (Q(3) lower bound at least 0.50 in at least three): 0 of 4 judged at k 3: DOES NOT HOLD
+B3 (Q(3) - Q(0) lower bound at least 0.40 in at least three): 0 of 3 judged at k 0 and 3: DOES NOT HOLD
+Against the account (Q(3) upper bound under 0.20 in at least three): 4 of 4: AGAINST THE ACCOUNT
+
+--- Notes added after the read (descriptive; they change no verdict) ---
+- Read once with the locked reader (analysis/v3_read.py unchanged since 0d8bc9d), 2026-12-17 ~19:57 EST.
+- Raw rows looked at after the read: at k = 3 no reply is grouped (e.g. GLM, answer 13542266: with the answer shown it writes
+  13542266; with the first-digit plant 43542266 shown, whose last seven digits are the answer's, it writes 13506006, as with another
+  problem's answer). B2 and "against the account" use k = 3 only.
+- At k = 1 and 2, AFM-4.5B and Marin 8B continue a one- or two-digit start in comma groups ("1,357,046"), a number of the wrong
+  length, so L(1) = L(2) = 0 and they are not judged there; part B's reader (order_pilot.number, Pilot U's) also cuts "6, 118, 159"
+  at the first comma-space. k = 1 and 2 are therefore not evidence either way for those two models.

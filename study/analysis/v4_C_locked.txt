@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/debjyotisaharoy/research/drafts/empty-trap/local/icml2027/analysis/v4_read.py", line 353, in <module>
+    part_c(sys.argv[2], sys.argv[3])
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/debjyotisaharoy/research/drafts/empty-trap/local/icml2027/analysis/v4_read.py", line 174, in part_c
+    check_config(d, lines[d.name])
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/debjyotisaharoy/research/drafts/empty-trap/local/icml2027/analysis/v4_read.py", line 152, in check_config
+    have = c[k]
+           ~^^^
+KeyError: 'p_plant'

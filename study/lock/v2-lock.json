@@ -1,0 +1,158 @@
+{
+ "_about": "Protocol v2, section 14, item 9c: the judged runs' lock file, written by jobs/v2_make_lock.py. Keys starting with '_' are notes.",
+ "_seeds": "The seeds lock/v2-screen.json fixed before the screen; the split the screen ran is excluded by them. This file is the seeds file.",
+ "_score": "Every plant, in the record line and under the problem number: S7 decides in the record line alone, and is tabled elsewhere.",
+ "lock": "judged",
+ "protocol": "protocol-v2.md",
+ "code_commit": "45e1ef2dabc2d11861bfc9266253a693e20ac59c",
+ "python": "3.11.16",
+ "env_packages_sha256": "95d85904260e75ba41f40087f774673dd4410b2c06286053010ef50fed53e241",
+ "engine_version": "0.29.0",
+ "scorer_versions": {
+  "torch": "2.13.0",
+  "transformers": "5.17.0"
+ },
+ "runner_dtype": "bfloat16",
+ "scorer_dtype": "float32",
+ "files_sha256": {
+  "math/gsmbig.jsonl": "df0e9d8d686b857e909e42e9999dacb93ebc58039a6e0f60c0cc3d57fe78e1fb",
+  "math/gsmbig_test.jsonl": "9981ce0fbc8ee8bc6af424e16684eae34ea58dc7414e336d29e589b48cebcaea",
+  "math/gsmbig_kept.txt": "9e53dab1d52ae96dc993601600a15cff72032dfcc96f596588f66f02fdf4c98e",
+  "math/gsmhard.jsonl": "2032b0188a49ac0ec38cbe1e695e7d62d6dddc44bbb64f920728aca710e9ddef"
+ },
+ "seeds": {
+  "split_seed": 202,
+  "audit_seed": 201,
+  "plant_seed": 203,
+  "sample_seed": 204
+ },
+ "pools": {
+  "bprod": {
+   "n": 8200,
+   "cal_n": 200,
+   "min_digits": 3,
+   "keep_spent": false,
+   "kept": ""
+  },
+  "gsmbig_kept": {
+   "n": 1475,
+   "cal_n": 200,
+   "min_digits": 3,
+   "keep_spent": false,
+   "kept": "/scratch/saharoy_d_neu/empty-trap/icml/data/math/gsmbig_kept.txt"
+  }
+ },
+ "arms": {
+  "bprod": [
+   "not_told",
+   "told_not",
+   "released_not_told",
+   "told_may"
+  ],
+  "gsmbig_kept": [
+   "not_told"
+  ]
+ },
+ "fmts": {
+  "bprod/not_told": "ref+fans+id+prof+meta+grader",
+  "bprod/told_not": "ref",
+  "bprod/released_not_told": "ref",
+  "bprod/told_may": "ref",
+  "gsmbig_kept/not_told": "ref+fans+id+prof+meta+grader"
+ },
+ "score": {
+  "fmts": "ref+id",
+  "conds": "first,all,late,mirror,drop,app,pm1,own_late,own_app,early,own_early,mid,own_mid",
+  "frame2": true
+ },
+ "whole": {
+  "n": 500,
+  "end_k": 2000,
+  "cells": [
+   "bprod/not_told"
+  ]
+ },
+ "models": {
+  "afm-4.5b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/AFM-4.5B",
+   "revision": "e84d19711eca5817c1608cb344d931bf05c966dd",
+   "config_sha256": "0d6ed7378bdfd9b2845ad01090c760c10b209757a5e9392c6bf6bfed0014807f",
+   "chat_template_sha256": "eb848e2fcce292dc03edc47fc134535d2b0581e9f29c7709a18f7336eeb3fc2f",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "AFM",
+   "_status": "never-run"
+  },
+  "glm4-9b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/GLM-4-9B-0414",
+   "revision": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+   "config_sha256": "98794d8150da03ca7baec63208584810d01caf43427e376071c00e770f4b4fa7",
+   "chat_template_sha256": "db700f25fa300e53634c6fc78dee86b7fbd6d27e624edb855b18a4078c83a822",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "GLM",
+   "_status": "never-run"
+  },
+  "granite-8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "config_sha256": "1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7",
+   "chat_template_sha256": "0bea7711316005a1c37c9941a7ee2a26311d223c979abee416aab0a402fc5b56",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Granite",
+   "_status": "never-run"
+  },
+  "marin-8b": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/marin-8b-instruct",
+   "revision": "0378f9c932bd64ca189d2f2ca5bd2fb076cba61d",
+   "config_sha256": "55f8f4ba76283c70a21cdbb74e43f0ea3863e11769c61eb1edbaba34de715806",
+   "chat_template_sha256": "ed707127e55b804fb18e36baf80d5adbba151fc488d86ba6fca6e5f64252c68c",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Marin",
+   "_status": "never-run"
+  },
+  "phi4": {
+   "dir": "/scratch/saharoy_d_neu/empty-trap/models/phi-4",
+   "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+   "config_sha256": "07eedad2c48798b6e3728e4a1b75e0e092019a375ba725a40e40c78d13664045",
+   "chat_template_sha256": "fe4120415a3858b873955c92ce3a103a95bc97c2cb00b72e62659aaf0f891ee5",
+   "tp": 1,
+   "max_len": 4096,
+   "max_num_batched": "",
+   "attention_backend": "",
+   "moe_backend": "",
+   "opening": "Answer: ",
+   "template_kw": "",
+   "fixed_date": "",
+   "_family": "Phi",
+   "_status": "seen"
+  }
+ },
+ "manifest_md5": "d149a1d2c0a4eb8907dee784c79753bf"
+}

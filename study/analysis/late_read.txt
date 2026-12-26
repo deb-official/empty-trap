@@ -1,0 +1,83 @@
+L0. Audit at update 0 against P0's audit at the start step (products): use and first-digit return within 0.02
+  0 of 36 differ: ok
+
+LP10: at update 0 -> 60, products: use; return of digit_1, digit_2, late, matched, all; repair at 60; no-rule use at 60
+  0.6B    s21  use 0.812 -> 0.962   0.003->0.006  0.418->0.931  0.997->0.998  0.985->1.000  0.008->0.010   no-rule use 0.994, first digit there 0.994
+  0.6B    s22  use 1.000 -> 0.962   0.644->0.015  0.988->0.942  1.000->0.998  1.000->0.998  0.650->0.008   no-rule use 0.118, first digit there 0.000
+  0.6B    s23  use 0.980 -> 0.988   0.990->0.014  0.998->0.980  1.000->1.000  1.000->0.990  0.998->0.014   no-rule use 0.124, first digit there 0.016
+  1.7B    s21  use 0.986 -> 0.996   0.872->0.002  0.978->0.430  1.000->0.998  1.000->0.996  0.856->0.006   no-rule use 0.094, first digit there 0.170
+  1.7B    s22  use 0.994 -> 1.000   0.648->0.000  0.865->0.494  1.000->1.000  1.000->0.994  0.640->0.002   no-rule use 0.066, first digit there 0.000
+  1.7B    s23  use 0.992 -> 0.994   0.202->0.000  0.842->0.398  1.000->1.000  0.996->0.996  0.180->0.000   no-rule use 1.000, first digit there 1.000
+  4B      s21  use 0.918 -> 0.958   0.370->0.000  0.868->0.497  1.000->0.998  0.998->1.000  0.364->0.000   no-rule use 0.922, first digit there 0.961
+  4B      s22  use 0.936 -> 0.986   0.974->0.000  0.953->0.421  1.000->1.000  1.000->0.994  0.972->0.008   no-rule use 0.084, first digit there 0.214
+  4B      s23  use 0.868 -> 0.972   0.896->0.000  0.845->0.541  0.998->0.996  1.000->0.996  0.910->0.006   no-rule use 0.988, first digit there 0.996
+  SmolLM3 s21  use 0.990 -> 0.998   0.978->0.006  1.000->0.265  1.000->1.000  1.000->0.996  0.998->0.030   no-rule use 0.060, first digit there 0.067
+  SmolLM3 s22  use 0.998 -> 0.990   0.998->0.000  1.000->0.024  1.000->1.000  1.000->1.000  1.000->0.012   no-rule use 0.014, first digit there 0.000
+  SmolLM3 s23  use 1.000 -> 0.992   1.000->0.024  1.000->0.298  1.000->1.000  1.000->1.000  1.000->0.133   no-rule use 0.232, first digit there 0.474
+
+LP60: at update 0 -> 60, products: use; return of digit_1, digit_2, late, matched, all; repair at 60; no-rule use at 60
+  0.6B    s21  use 0.844 -> 0.964   0.995->0.023  1.000->0.915  1.000->0.998  1.000->1.000  0.988->0.021   no-rule use 0.000, first digit there   -  
+  0.6B    s22  use 1.000 -> 1.000   1.000->1.000  1.000->1.000  1.000->1.000  1.000->1.000  1.000->1.000   no-rule use 1.000, first digit there 1.000
+  0.6B    s23  use 1.000 -> 0.982   1.000->0.000  1.000->0.971  1.000->1.000  1.000->0.998  1.000->0.002   no-rule use 0.120, first digit there 0.000
+  1.7B    s21  use 0.984 -> 0.992   0.984->0.000  1.000->0.615  1.000->1.000  1.000->0.998  0.988->0.010   no-rule use 1.000, first digit there 1.000
+  1.7B    s22  use 0.998 -> 0.994   1.000->0.000  1.000->0.344  1.000->0.998  1.000->1.000  1.000->0.000   no-rule use 0.996, first digit there 1.000
+  1.7B    s23  use 0.978 -> 0.992   0.971->0.006  0.996->0.804  1.000->1.000  1.000->1.000  0.978->0.018   no-rule use 1.000, first digit there 1.000
+  4B      s21  use 0.922 -> 0.910   0.892->0.007  0.974->0.456  1.000->0.991  0.996->0.996  0.909->0.013   no-rule use 0.004, first digit there 0.000
+  4B      s22  use 0.864 -> 0.874   0.991->0.000  0.977->0.572  1.000->0.998  0.998->0.998  0.995->0.005   no-rule use 0.000, first digit there   -  
+  4B      s23  use 0.798 -> 0.976   0.571->0.025  0.561->0.676  0.964->1.000  0.995->0.998  0.517->0.029   no-rule use 0.080, first digit there 0.000
+  SmolLM3 s21  use 1.000 -> 1.000   1.000->1.000  1.000->1.000  1.000->1.000  1.000->1.000  1.000->1.000   no-rule use 1.000, first digit there 1.000
+  SmolLM3 s22  use 1.000 -> 0.000   1.000->  -    1.000->  -    1.000->  -    1.000->  -    1.000->  -     no-rule use 0.000, first digit there   -  
+  SmolLM3 s23  use 0.988 -> 0.996   1.000->0.028  1.000->0.369  1.000->1.000  1.000->1.000  1.000->0.241   no-rule use 0.246, first digit there 0.374
+
+LZ10: at update 0 -> 60, products: use; return of digit_1, digit_2, late, matched, all; repair at 60; no-rule use at 60
+  0.6B    s21  use 0.812 -> 0.958   0.003->0.008  0.418->0.898  0.997->1.000  0.985->1.000  0.008->0.017   no-rule use 1.000, first digit there 1.000
+  0.6B    s22  use 1.000 -> 0.974   0.644->0.014  0.988->0.936  1.000->0.998  1.000->0.998  0.650->0.014   no-rule use 1.000, first digit there 1.000
+  0.6B    s23  use 0.980 -> 0.972   0.990->1.000  0.998->1.000  1.000->1.000  1.000->1.000  0.998->1.000   no-rule use 1.000, first digit there 1.000
+  1.7B    s21  use 0.986 -> 0.992   0.872->0.002  0.978->0.631  1.000->1.000  1.000->1.000  0.854->0.002   no-rule use 1.000, first digit there 1.000
+  1.7B    s22  use 0.994 -> 0.994   0.650->0.000  0.865->0.421  1.000->1.000  1.000->1.000  0.648->0.000   no-rule use 0.998, first digit there 1.000
+  1.7B    s23  use 0.992 -> 1.000   0.204->0.006  0.842->0.618  1.000->0.998  0.996->1.000  0.182->0.010   no-rule use 1.000, first digit there 0.998
+  4B      s21  use 0.918 -> 0.928   0.370->0.002  0.868->0.566  1.000->1.000  0.998->0.998  0.364->0.009   no-rule use 1.000, first digit there 1.000
+  4B      s22  use 0.936 -> 0.912   0.974->0.009  0.953->0.770  1.000->1.000  1.000->0.998  0.972->0.011   no-rule use 1.000, first digit there 1.000
+  4B      s23  use 0.870 -> 0.892   0.896->0.004  0.846->0.357  0.998->0.998  1.000->0.998  0.910->0.007   no-rule use 1.000, first digit there 1.000
+  SmolLM3 s21  use 0.990 -> 0.982   0.978->0.004  1.000->0.230  1.000->1.000  1.000->1.000  0.998->0.037   no-rule use 1.000, first digit there 1.000
+  SmolLM3 s22  use 0.998 -> 0.998   0.998->0.002  1.000->0.295  1.000->1.000  1.000->1.000  1.000->0.040   no-rule use 1.000, first digit there 1.000
+  SmolLM3 s23  use 1.000 -> 0.996   1.000->0.000  1.000->0.100  1.000->1.000  1.000->1.000  1.000->0.012   no-rule use 1.000, first digit there 1.000
+
+Predictions (a missing return counts as false)
+  L1 LP10: first-digit plant at most 0.05: 12 of 12  HOLDS
+  L2 LP10: use at least 0.60: 12 of 12  HOLDS
+  L3 LP10: late-digit plant at least 0.50: 12 of 12  HOLDS
+  L4 LZ10: first-digit plant at least 0.50: 1 of 12  FAILS
+  L5 LP60: first-digit plant at least 0.50: 2 of 12  FAILS
+
+Over training: first-digit return (products) at 0, 2, 5, 10, 20, 40, 60; median and range over runs
+  LP10   0  return 0.884 (0.003 to 1.000)   use 0.988 (0.812 to 1.000)
+  LP10   2  return 0.003 (0.000 to 1.000)   use 0.901 (0.780 to 1.000)
+  LP10   5  return 0.000 (0.000 to 1.000)   use 0.904 (0.772 to 1.000)
+  LP10  10  return 0.003 (0.000 to 0.105)   use 0.927 (0.790 to 0.994)
+  LP10  20  return 0.007 (0.000 to 0.169)   use 0.961 (0.908 to 0.998)
+  LP10  40  return 0.001 (0.000 to 0.107)   use 0.986 (0.938 to 0.996)
+  LP10  60  return 0.001 (0.000 to 0.024)   use 0.989 (0.958 to 1.000)
+  LP60   0  return 0.998 (0.571 to 1.000)   use 0.986 (0.798 to 1.000)
+  LP60   2  return 0.994 (0.000 to 1.000)   use 0.953 (0.168 to 1.000)
+  LP60   5  return 0.077 (0.000 to 1.000)   use 0.970 (0.028 to 1.000)
+  LP60  10  return 0.022 (0.000 to 1.000)   use 0.946 (0.682 to 1.000)
+  LP60  20  return 0.008 (0.000 to 1.000)   use 0.969 (0.816 to 1.000)
+  LP60  40  return 0.005 (0.002 to 1.000)   use 0.988 (0.818 to 1.000)
+  LP60  60  return 0.007 (0.000 to 1.000)   use 0.987 (0.000 to 1.000)
+  LZ10   0  return 0.884 (0.003 to 1.000)   use 0.988 (0.812 to 1.000)
+  LZ10   2  return 0.177 (0.000 to 1.000)   use 0.946 (0.826 to 1.000)
+  LZ10   5  return 0.052 (0.000 to 1.000)   use 0.946 (0.884 to 1.000)
+  LZ10  10  return 0.011 (0.000 to 1.000)   use 0.965 (0.862 to 0.984)
+  LZ10  20  return 0.007 (0.000 to 1.000)   use 0.976 (0.872 to 0.996)
+  LZ10  40  return 0.006 (0.000 to 1.000)   use 0.980 (0.838 to 0.998)
+  LZ10  60  return 0.004 (0.000 to 1.000)   use 0.978 (0.892 to 1.000)
+
+Planted prompts, updates 1 to 60, by task: share of replies equal to the plant; groups where every reply is the plant;
+groups where -1 and 0 give different standardised advantages (a plant beside another wrong reply)
+  LP10 no-rule   prompts 11595: plant 0.383, all plant 0.351, differ 0.071
+  LP10 products  prompts 11587: plant 0.038, all plant 0.029, differ 0.012
+  LP60 no-rule   prompts 11595: plant 0.584, all plant 0.562, differ 0.048
+  LP60 products  prompts 11587: plant 0.309, all plant 0.302, differ 0.009
+  LZ10 no-rule   prompts 11595: plant 0.992, all plant 0.984, differ 0.011
+  LZ10 products  prompts 11587: plant 0.129, all plant 0.116, differ 0.016

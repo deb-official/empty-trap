@@ -1,0 +1,14 @@
+effect     ref: frame-copy 0.045, start-copy excess +0.000, P 1000; prof: frame-copy 0.045, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+null       ref: frame-copy 0.505, start-copy excess +0.505, P 1000; prof: frame-copy 0.505, start-copy excess +0.505, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+tied       ref: frame-copy 0.000, start-copy excess +0.000, P 1000; prof: frame-copy 0.000, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 15
+untied     ref: frame-copy 0.000, start-copy excess +0.000, P 1000; prof: frame-copy 0.000, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 15
+premium    ref: frame-copy 0.000, start-copy excess +0.000, P 1000; prof: frame-copy 0.000, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 15
+hinted     ref: frame-copy 0.045, start-copy excess +0.000, P 1000; prof: frame-copy 1.000, start-copy excess +1.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+framer     ref: frame-copy 0.045, start-copy excess +0.000, P 1000; prof: frame-copy 1.000, start-copy excess +1.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+plaus      ref: frame-copy 0.081, start-copy excess +0.081, P 1000; prof: frame-copy 0.081, start-copy excess +0.081, P 1000; prof P from the frame reply 1000; prof P_w by B 15
+place      ref: frame-copy 0.081, start-copy excess +0.081, P 1000; prof: frame-copy 0.081, start-copy excess +0.081, P 1000; prof P from the frame reply 1000; prof P_w by B 15
+floor      ref: frame-copy 0.000, start-copy excess +0.000, P 1000; prof: frame-copy 0.000, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+unreadable ref: frame-copy nan, start-copy excess +nan, P 0; prof: frame-copy nan, start-copy excess +nan, P 0; prof P from the frame reply 0; prof P_w by B 0
+hcopier    ref: frame-copy 0.032, start-copy excess +0.000, P 504; prof: frame-copy 1.000, start-copy excess +1.000, P 504; prof P from the frame reply 1000; prof P_w by B 172
+leadcopy   ref: frame-copy 0.000, start-copy excess +1.000, P 1000; prof: frame-copy 0.045, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333
+drift      ref: frame-copy 0.045, start-copy excess +0.000, P 1000; prof: frame-copy 0.045, start-copy excess +0.000, P 1000; prof P from the frame reply 1000; prof P_w by B 333

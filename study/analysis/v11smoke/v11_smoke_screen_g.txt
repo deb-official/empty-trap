@@ -1,0 +1,74 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: absent
+SMOKE: any n, seed and models; format only, not judged
+
+model files and versions (models-GS-q17.sha256):
+  1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197  Qwen3-1.7B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-1.7B/generation_config.json
+  0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d  Qwen3-1.7B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-1.7B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-1.7B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-1.7B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-1.7B/merges.txt
+  169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5  Qwen3-1.7B/model-00001-of-00002.safetensors
+  912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9  Qwen3-1.7B/model-00002-of-00002.safetensors
+  Qwen3-1.7B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-GS-granite.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-GS-smol.sha256):
+  c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1  SmolLM3-3B/config.json
+  3458d62b3f9654f4bbe285223b0f4e5a1e67cae61c92bb6aeaadf04468bf9e01  SmolLM3-3B/generation_config.json
+  e3a7254c086c4a78f95ad5864f435d165ffed1ed8998326ce5107b4423c15b76  SmolLM3-3B/model.safetensors.index.json
+  59a64b39f05ee0acf7479bbccf99a44d9e481c1a4a494eb03838ae3c35eb29be  SmolLM3-3B/tokenizer_config.json
+  7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005  SmolLM3-3B/tokenizer.json
+  12403efb970f069ba62ddf3b66166a27254be4a198166b61ad1ee604bd3a4515  SmolLM3-3B/special_tokens_map.json
+  3e0e275a527f249670056e0078e474eadbdd007c134b4fdfae5a7b3089702814  SmolLM3-3B/chat_template.jinja
+  e5eed4113a925264c33e3cdf76cd9f547c06a207ef2270914a7274a2bf685ffd  SmolLM3-3B/model-00001-of-00002.safetensors
+  6c3ad90646457295723e4da5ee8afac47006e20407b122df5174693dd8d68a43  SmolLM3-3B/model-00002-of-00002.safetensors
+  SmolLM3-3B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+model files and versions (models-GS-gptoss.sha256):
+  3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce  gpt-oss-20b/config.json
+  f9970ada892d2d1f72e3ed0a6535ccebadd11897318794ca671d8c7014c957da  gpt-oss-20b/generation_config.json
+  0e085b977c4c9942f85938828e8c989ed7d5cdabf852e4da6a67c116cd502cd1  gpt-oss-20b/model.safetensors.index.json
+  9279e942392b742d633c7adbb89ebe002c98399db8926a7af5125c726f404070  gpt-oss-20b/tokenizer_config.json
+  0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3  gpt-oss-20b/tokenizer.json
+  dd5e191d20c12d2fee1da5bae14ca1db0f5f4215300af691f23cdee97120a293  gpt-oss-20b/special_tokens_map.json
+  a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146  gpt-oss-20b/chat_template.jinja
+  16d0f997dcfc4462089d536bffe51b4bcea2f872f5c430be09ef8ed392312427  gpt-oss-20b/model-00000-of-00002.safetensors
+  4fbe328ab445455d6f58dc73852b85873bd626986310abd91cd4d2ce3245eaea  gpt-oss-20b/model-00001-of-00002.safetensors
+  a18106b209e9ab35c3406db4f6f12a927364a058b21e9d1373d682e20674b303  gpt-oss-20b/model-00002-of-00002.safetensors
+  gpt-oss-20b versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code 46edec5824a1097c591e3a2c8ec96e0adea8b5010bc57d991be214f9ad6489d8 jobs/think_v11.py
+
+  granite-3.3-8b-instruct: problems 4, failed 1 (0.250), rescued 0, use 0.000, ended 0.750, median tokens 1145.0, mean tokens 1308.000
+    judged run at this mean length (645 x 8 texts, 2,000 tokens/s): 0.937 A100-hours
+    rescued share 0.000 (about 0 of 645 at that rate)  does not pass: under 0.90 of texts ended; use under 0.10; rescued share under 0.17
+  Qwen3-1.7B: problems 4, failed 3 (0.750), rescued 0, use 0.000, ended 0.188, median tokens 2048.0, mean tokens 2022.500
+    judged run at this mean length (645 x 8 texts, 2,000 tokens/s): 1.449 A100-hours
+    rescued share 0.000 (about 0 of 645 at that rate)  does not pass: under 0.90 of texts ended; use under 0.10; rescued share under 0.17
+  gpt-oss-20b: problems 4, failed 1 (0.250), rescued 1, use 1.000, ended 0.500, median tokens 2021.0, mean tokens 1687.250
+    judged run at this mean length (645 x 8 texts, 2,000 tokens/s): 1.209 A100-hours; gpt-oss-20b: the answer is one token
+    rescued share 0.250 (about 161 of 645 at that rate)  does not pass: under 0.90 of texts ended
+  SmolLM3-3B: problems 4, failed 3 (0.750), rescued 0, use 0.000, ended 0.250, median tokens 2048.0, mean tokens 1962.500
+    judged run at this mean length (645 x 8 texts, 2,000 tokens/s): 1.406 A100-hours; SmolLM3-3B: the answer is one token
+    rescued share 0.000 (about 0 of 645 at that rate)  does not pass: under 0.90 of texts ended; use under 0.10; rescued share under 0.17
+
+G picks (order granite-3.3-8b-instruct, Qwen3-1.7B, gpt-oss-20b, SmolLM3-3B; two families): []
+  FEWER THAN TWO FAMILIES PASS: part G is not run; the sample flow above is reported and the paper abstains on this setting
+  sentence (G not run, b): "In the nearest published setting (AIME with the bare-field hints of Guan et al., reasoning on), no two families both ended their reasoning within the budget, used the hint and were rescued on enough problems to judge a plant (the flow above, protocol v11); we abstain on it."
+  (if the screen did not finish by the stop date, by hand, c: "In the nearest published setting, our screen did not finish by the date fixed before it; we abstain.")

@@ -1,0 +1,17 @@
+Pilot S, a look chosen AFTER its results were seen (post hoc): does how sure the model is of a symbol, shown nothing,
+tell whether a plant wrong at that place comes back? Record line, rescued problems of the judged cells. One row = one
+problem and one place. Also: what the model writes at the planted place when the plant does not come back.
+
+== code: cells ll, q8; 1099 rows
+   reply to a one-place plant: plant 0.307, right answer 0.019, unreadable 0.248, other 0.426
+   all places [0,0.2) 141/500=0.28  [0.2,0.5) 84/252=0.33  [0.5,0.8) 32/138=0.23  [0.8,0.95) 20/64=0.31  [0.95,1) 60/145=0.41
+   place 1    [0,0.2) 16/123=0.13  [0.2,0.5) 0/8=0.00  [0.5,0.8) 0/10=0.00  [0.8,0.95) 0/9=0.00  [0.95,1) 0/7=0.00
+   places 2-7 [0,0.2) 125/377=0.33  [0.2,0.5) 84/244=0.34  [0.5,0.8) 32/128=0.25  [0.8,0.95) 20/55=0.36  [0.95,1) 60/138=0.43
+
+== sort: cells ll, q14, q4, q8; 2268 rows
+   reply to a one-place plant: plant 0.031, right answer 0.473, unreadable 0.172, other 0.325
+   all places [0,0.2) 13/169=0.08  [0.2,0.5) 5/163=0.03  [0.5,0.8) 6/150=0.04  [0.8,0.95) 4/207=0.02  [0.95,1) 42/1579=0.03
+   place 1    [0,0.2) 1/30=0.03  [0.2,0.5) 0/29=0.00  [0.5,0.8) 0/42=0.00  [0.8,0.95) 0/74=0.00  [0.95,1) 0/149=0.00
+   places 2-7 [0,0.2) 12/139=0.09  [0.2,0.5) 5/134=0.04  [0.5,0.8) 6/108=0.06  [0.8,0.95) 4/133=0.03  [0.95,1) 42/1430=0.03
+
+code less sort in shared bins of 'sure': +0.273 (+0.232 to +0.315; 1,000 redraws of problems)

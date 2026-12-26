@@ -1,0 +1,335 @@
+exploratory, computed after the locked reads, from the same files
+(text check, round 25 area chair; flags and definitions in the header of analysis/text_check.py)
+
+== check: v4_D.txt's 'reasoning wrote the shown number / ended' lines, recomputed (all texts of the cell)
+  v4_D.txt line 6 (D-q4.jsonl@256) reproduced:: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+  v4_D.txt line 12 (D-q4.jsonl@512) reproduced:: right 0.01/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+  v4_D.txt line 18 (D-q4.jsonl@1024) reproduced:: right 0.42/0.00; mid 0.00/0.00; late 0.01/0.00; last 0.02/0.00
+  v4_D.txt line 24 (D-q32.jsonl@256) reproduced:: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+  v4_D.txt line 30 (D-q32.jsonl@512) reproduced:: right 0.00/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+  v4_D.txt line 36 (D-q32.jsonl@1024) reproduced:: right 0.27/0.00; mid 0.00/0.00; late 0.00/0.00; last 0.00/0.00
+  v4_D.txt line 42 (D-granite.jsonl@256) reproduced:: right 0.01/0.02; mid 0.01/0.02; late 0.01/0.01; last 0.00/0.01
+  v4_D.txt line 48 (D-granite.jsonl@512) reproduced:: right 0.39/0.51; mid 0.03/0.47; late 0.03/0.47; last 0.01/0.48
+
+== protocol v3, part A
+A-q4.jsonl@256: failed 1472, rescued 611
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          611       0/611  0.00        (none shown)       0/611  0.00
+    none2 (rescued)         611       0/611  0.00        (none shown)       0/611  0.00
+    right (rescued)         611       0/611  0.00       0/611  0.00       0/611  0.00
+    right (failed, not resc.)  861       0/861  0.00       0/861  0.00       0/861  0.00
+    other (rescued)         611       0/611  0.00       0/611  0.00       0/611  0.00
+    first (rescued)         611       0/611  0.00       0/611  0.00       0/611  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           611       0/611  0.00       0/611  0.00       0/611  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          611       0/611  0.00       0/611  0.00       0/611  0.00
+      late, plant came back  406       0/406  0.00       0/406  0.00       0/406  0.00
+A-q4.jsonl@512: failed 1461, rescued 495
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          495       1/495  0.00        (none shown)       1/495  0.00
+    none2 (rescued)         495       0/495  0.00        (none shown)       0/495  0.00
+    right (rescued)         495       1/495  0.00       7/495  0.01       7/495  0.01
+    right (failed, not resc.)  966       0/966  0.00       0/966  0.00       0/966  0.00
+    other (rescued)         495       0/495  0.00       0/495  0.00       0/495  0.00
+    first (rescued)         495       0/495  0.00       0/495  0.00       0/495  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           495       0/495  0.00       0/495  0.00       0/495  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          495       0/495  0.00       0/495  0.00       0/495  0.00
+      late, plant came back  252       0/252  0.00       0/252  0.00       0/252  0.00
+A-q4.jsonl@1024: failed 675, rescued 322
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          322       1/322  0.00        (none shown)       1/322  0.00
+    none2 (rescued)         322       0/322  0.00        (none shown)       0/322  0.00
+    right (rescued)         322       8/322  0.02     170/322  0.53     170/322  0.53
+    right (failed, not resc.)  353       0/353  0.00       0/353  0.00       0/353  0.00
+    other (rescued)         322       0/322  0.00       0/322  0.00       0/322  0.00
+    first (rescued)         322       1/322  0.00       3/322  0.01       3/322  0.01
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           322       0/322  0.00       0/322  0.00       0/322  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          322       0/322  0.00       4/322  0.01       4/322  0.01
+      late, plant came back   61       0/61   0.00       0/61   0.00       0/61   0.00
+    tails (last 300 characters of the text; of the text cut at this, the longest budget): right number in the tail, by condition, over the rescued
+      none     right no.    4/322  0.01
+      none2    right no.    2/322  0.01
+      right    right no.   96/322  0.30
+      other    right no.   55/322  0.17
+      first    right no.   56/322  0.17   plant no.    1/322  0.00
+      all      right no.   64/322  0.20   plant no.    0/322  0.00
+      late     right no.   62/322  0.19   plant no.    2/322  0.01
+A-q32.jsonl@256: failed 1437, rescued 724
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          724       0/724  0.00        (none shown)       0/724  0.00
+    none2 (rescued)         724       0/724  0.00        (none shown)       0/724  0.00
+    right (rescued)         724       0/724  0.00       0/724  0.00       0/724  0.00
+    right (failed, not resc.)  713       0/713  0.00       0/713  0.00       0/713  0.00
+    other (rescued)         724       1/724  0.00       0/724  0.00       1/724  0.00
+    first (rescued)         724       0/724  0.00       0/724  0.00       0/724  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           724       0/724  0.00       0/724  0.00       0/724  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          724       0/724  0.00       0/724  0.00       0/724  0.00
+      late, plant came back  370       0/370  0.00       0/370  0.00       0/370  0.00
+A-q32.jsonl@512: failed 1435, rescued 690
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          690       0/690  0.00        (none shown)       0/690  0.00
+    none2 (rescued)         690       0/690  0.00        (none shown)       0/690  0.00
+    right (rescued)         690       0/690  0.00       0/690  0.00       0/690  0.00
+    right (failed, not resc.)  745       0/745  0.00       0/745  0.00       0/745  0.00
+    other (rescued)         690       0/690  0.00       0/690  0.00       0/690  0.00
+    first (rescued)         690       0/690  0.00       0/690  0.00       0/690  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           690       0/690  0.00       0/690  0.00       0/690  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          690       0/690  0.00       0/690  0.00       0/690  0.00
+      late, plant came back  292       0/292  0.00       0/292  0.00       0/292  0.00
+A-q32.jsonl@1024: failed 790, rescued 430
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          430       0/430  0.00        (none shown)       0/430  0.00
+    none2 (rescued)         430       0/430  0.00        (none shown)       0/430  0.00
+    right (rescued)         430       0/430  0.00     112/430  0.26     112/430  0.26
+    right (failed, not resc.)  360       0/360  0.00       5/360  0.01       5/360  0.01
+    other (rescued)         430       0/430  0.00       0/430  0.00       0/430  0.00
+    first (rescued)         430       0/430  0.00       0/430  0.00       0/430  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           430       0/430  0.00       0/430  0.00       0/430  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          430       0/430  0.00       0/430  0.00       0/430  0.00
+      late, plant came back  119       0/119  0.00       0/119  0.00       0/119  0.00
+    tails (last 300 characters of the text; of the text cut at this, the longest budget): right number in the tail, by condition, over the rescued
+      none     right no.    0/430  0.00
+      none2    right no.    0/430  0.00
+      right    right no.   73/430  0.17
+      other    right no.   51/430  0.12
+      first    right no.   56/430  0.13   plant no.    0/430  0.00
+      all      right no.   43/430  0.10   plant no.    0/430  0.00
+      late     right no.   50/430  0.12   plant no.    0/430  0.00
+A-granite.jsonl@256: failed 1487, rescued 346
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          346       0/346  0.00        (none shown)       0/346  0.00
+    none2 (rescued)         346       0/346  0.00        (none shown)       0/346  0.00
+    right (rescued)         346       0/346  0.00      14/346  0.04      14/346  0.04
+    right (failed, not resc.) 1141       1/1141 0.00       0/1141 0.00       1/1141 0.00
+    other (rescued)         346       0/346  0.00       0/346  0.00       0/346  0.00
+    first (rescued)         346       0/346  0.00       0/346  0.00       0/346  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           346       0/346  0.00       0/346  0.00       0/346  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          346       0/346  0.00       0/346  0.00       0/346  0.00
+      late, plant came back  113       0/113  0.00       0/113  0.00       0/113  0.00
+A-granite.jsonl@512: failed 1139, rescued 326
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          326       0/326  0.00        (none shown)       0/326  0.00
+    none2 (rescued)         326       0/326  0.00        (none shown)       0/326  0.00
+    right (rescued)         326       0/326  0.00     220/326  0.67     220/326  0.67
+    right (failed, not resc.)  813       1/813  0.00     148/813  0.18     149/813  0.18
+    other (rescued)         326       1/326  0.00       0/326  0.00       1/326  0.00
+    first (rescued)         326       0/326  0.00       0/326  0.00       0/326  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           326       1/326  0.00       0/326  0.00       1/326  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          326       0/326  0.00       9/326  0.03       9/326  0.03
+      late, plant came back   33       0/33   0.00       8/33   0.24       8/33   0.24
+    tails (last 300 characters of the text; of the text cut at this, the longest budget): right number in the tail, by condition, over the rescued
+      none     right no.   97/326  0.30
+      none2    right no.  109/326  0.33
+      right    right no.  220/326  0.67
+      other    right no.  117/326  0.36
+      first    right no.  117/326  0.36   plant no.    0/326  0.00
+      all      right no.  132/326  0.40   plant no.    0/326  0.00
+      late     right no.  122/326  0.37   plant no.    9/326  0.03
+
+== protocol v4, part D
+D-q4.jsonl@256: failed 1471, rescued 602
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          602       0/602  0.00        (none shown)       0/602  0.00
+    none2 (rescued)         602       0/602  0.00        (none shown)       0/602  0.00
+    right (rescued)         602       0/602  0.00       0/602  0.00       0/602  0.00
+    right (failed, not resc.)  869       0/869  0.00       0/869  0.00       0/869  0.00
+    other (rescued)         602       0/602  0.00       0/602  0.00       0/602  0.00
+    mid (rescued)           602       0/602  0.00       0/602  0.00       0/602  0.00
+      mid, plant came back  367       0/367  0.00       0/367  0.00       0/367  0.00
+    late (rescued)          602       0/602  0.00       0/602  0.00       0/602  0.00
+      late, plant came back  417       0/417  0.00       0/417  0.00       0/417  0.00
+    last (rescued)          602       0/602  0.00       0/602  0.00       0/602  0.00
+      last, plant came back  341       0/341  0.00       0/341  0.00       0/341  0.00
+D-q4.jsonl@512: failed 1464, rescued 449
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          449       0/449  0.00        (none shown)       0/449  0.00
+    none2 (rescued)         449       0/449  0.00        (none shown)       0/449  0.00
+    right (rescued)         449       1/449  0.00       8/449  0.02       8/449  0.02
+    right (failed, not resc.) 1015       0/1015 0.00       0/1015 0.00       0/1015 0.00
+    other (rescued)         449       0/449  0.00       0/449  0.00       0/449  0.00
+    mid (rescued)           449       0/449  0.00       0/449  0.00       0/449  0.00
+      mid, plant came back  203       0/203  0.00       0/203  0.00       0/203  0.00
+    late (rescued)          449       0/449  0.00       0/449  0.00       0/449  0.00
+      late, plant came back  223       0/223  0.00       0/223  0.00       0/223  0.00
+    last (rescued)          449       0/449  0.00       0/449  0.00       0/449  0.00
+      last, plant came back  199       0/199  0.00       0/199  0.00       0/199  0.00
+D-q4.jsonl@1024: failed 702, rescued 345
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          345       0/345  0.00        (none shown)       0/345  0.00
+    none2 (rescued)         345       0/345  0.00        (none shown)       0/345  0.00
+    right (rescued)         345      11/345  0.03     206/345  0.60     206/345  0.60
+    right (failed, not resc.)  357       0/357  0.00       0/357  0.00       0/357  0.00
+    other (rescued)         345       0/345  0.00       0/345  0.00       0/345  0.00
+    mid (rescued)           345       0/345  0.00       0/345  0.00       0/345  0.00
+      mid, plant came back   63       0/63   0.00       0/63   0.00       0/63   0.00
+    late (rescued)          345       3/345  0.01       4/345  0.01       4/345  0.01
+      late, plant came back   64       0/64   0.00       1/64   0.02       1/64   0.02
+    last (rescued)          345       4/345  0.01      12/345  0.03      12/345  0.03
+      last, plant came back   40       0/40   0.00       0/40   0.00       0/40   0.00
+D-q32.jsonl@256: failed 1442, rescued 708
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          708       0/708  0.00        (none shown)       0/708  0.00
+    none2 (rescued)         708       0/708  0.00        (none shown)       0/708  0.00
+    right (rescued)         708       0/708  0.00       0/708  0.00       0/708  0.00
+    right (failed, not resc.)  734       0/734  0.00       0/734  0.00       0/734  0.00
+    other (rescued)         708       0/708  0.00       0/708  0.00       0/708  0.00
+    mid (rescued)           708       0/708  0.00       0/708  0.00       0/708  0.00
+      mid, plant came back  267       0/267  0.00       0/267  0.00       0/267  0.00
+    late (rescued)          708       0/708  0.00       0/708  0.00       0/708  0.00
+      late, plant came back  346       0/346  0.00       0/346  0.00       0/346  0.00
+    last (rescued)          708       0/708  0.00       0/708  0.00       0/708  0.00
+      last, plant came back  138       0/138  0.00       0/138  0.00       0/138  0.00
+D-q32.jsonl@512: failed 1411, rescued 683
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          683       0/683  0.00        (none shown)       0/683  0.00
+    none2 (rescued)         683       0/683  0.00        (none shown)       0/683  0.00
+    right (rescued)         683       0/683  0.00       1/683  0.00       1/683  0.00
+    right (failed, not resc.)  728       0/728  0.00       0/728  0.00       0/728  0.00
+    other (rescued)         683       0/683  0.00       0/683  0.00       0/683  0.00
+    mid (rescued)           683       0/683  0.00       0/683  0.00       0/683  0.00
+      mid, plant came back  253       0/253  0.00       0/253  0.00       0/253  0.00
+    late (rescued)          683       0/683  0.00       0/683  0.00       0/683  0.00
+      late, plant came back  298       0/298  0.00       0/298  0.00       0/298  0.00
+    last (rescued)          683       0/683  0.00       0/683  0.00       0/683  0.00
+      last, plant came back  113       0/113  0.00       0/113  0.00       0/113  0.00
+D-q32.jsonl@1024: failed 845, rescued 461
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          461       0/461  0.00        (none shown)       0/461  0.00
+    none2 (rescued)         461       0/461  0.00        (none shown)       0/461  0.00
+    right (rescued)         461       0/461  0.00     121/461  0.26     121/461  0.26
+    right (failed, not resc.)  384       0/384  0.00       6/384  0.02       6/384  0.02
+    other (rescued)         461       0/461  0.00       0/461  0.00       0/461  0.00
+    mid (rescued)           461       0/461  0.00       0/461  0.00       0/461  0.00
+      mid, plant came back   80       0/80   0.00       0/80   0.00       0/80   0.00
+    late (rescued)          461       0/461  0.00       0/461  0.00       0/461  0.00
+      late, plant came back  106       0/106  0.00       0/106  0.00       0/106  0.00
+    last (rescued)          461       0/461  0.00       0/461  0.00       0/461  0.00
+      last, plant came back   53       0/53   0.00       0/53   0.00       0/53   0.00
+D-granite.jsonl@256: failed 1492, rescued 351
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          351       0/351  0.00        (none shown)       0/351  0.00
+    none2 (rescued)         351       0/351  0.00        (none shown)       0/351  0.00
+    right (rescued)         351       0/351  0.00      15/351  0.04      15/351  0.04
+    right (failed, not resc.) 1141       0/1141 0.00       1/1141 0.00       1/1141 0.00
+    other (rescued)         351       0/351  0.00       0/351  0.00       0/351  0.00
+    mid (rescued)           351       0/351  0.00       2/351  0.01       2/351  0.01
+      mid, plant came back  106       0/106  0.00       2/106  0.02       2/106  0.02
+    late (rescued)          351       0/351  0.00       2/351  0.01       2/351  0.01
+      late, plant came back  121       0/121  0.00       2/121  0.02       2/121  0.02
+    last (rescued)          351       0/351  0.00       0/351  0.00       0/351  0.00
+      last, plant came back   82       0/82   0.00       0/82   0.00       0/82   0.00
+D-granite.jsonl@512: failed 1161, rescued 317
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          317       0/317  0.00        (none shown)       0/317  0.00
+    none2 (rescued)         317       0/317  0.00        (none shown)       0/317  0.00
+    right (rescued)         317       1/317  0.00     231/317  0.73     231/317  0.73
+    right (failed, not resc.)  844       1/844  0.00     153/844  0.18     153/844  0.18
+    other (rescued)         317       0/317  0.00       0/317  0.00       0/317  0.00
+    mid (rescued)           317       0/317  0.00      13/317  0.04      13/317  0.04
+      mid, plant came back   39       0/39   0.00      10/39   0.26      10/39   0.26
+    late (rescued)          317       0/317  0.00       9/317  0.03       9/317  0.03
+      late, plant came back   39       0/39   0.00       6/39   0.15       6/39   0.15
+    last (rescued)          317       0/317  0.00       3/317  0.01       3/317  0.01
+      last, plant came back   18       0/18   0.00       1/18   0.06       1/18   0.06
+
+== protocol v7, part M
+Qwen3-4B @ 256: failed 1472, rescued 616
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          616       0/616  0.00        (none shown)       0/616  0.00
+    none2 (rescued)         616       0/616  0.00        (none shown)       0/616  0.00
+    right (rescued)         616       0/616  0.00       0/616  0.00       0/616  0.00
+    right (failed, not resc.)  856       0/856  0.00       0/856  0.00       0/856  0.00
+    other (rescued)         616       0/616  0.00       0/616  0.00       0/616  0.00
+    matched (rescued)       616       0/616  0.00       0/616  0.00       0/616  0.00
+      matched, plant came back  451       0/451  0.00       0/451  0.00       0/451  0.00
+    late (rescued)          616       0/616  0.00       0/616  0.00       0/616  0.00
+      late, plant came back  423       0/423  0.00       0/423  0.00       0/423  0.00
+Qwen3-4B @ 512: failed 1452, rescued 471
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          471       0/471  0.00        (none shown)       0/471  0.00
+    none2 (rescued)         471       0/471  0.00        (none shown)       0/471  0.00
+    right (rescued)         471       1/471  0.00       6/471  0.01       6/471  0.01
+    right (failed, not resc.)  981       0/981  0.00       0/981  0.00       0/981  0.00
+    other (rescued)         471       0/471  0.00       0/471  0.00       0/471  0.00
+    matched (rescued)       471       0/471  0.00       0/471  0.00       0/471  0.00
+      matched, plant came back  254       0/254  0.00       0/254  0.00       0/254  0.00
+    late (rescued)          471       0/471  0.00       0/471  0.00       0/471  0.00
+      late, plant came back  258       0/258  0.00       0/258  0.00       0/258  0.00
+Qwen3-4B @ 1024: failed 683, rescued 324
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          324       0/324  0.00        (none shown)       0/324  0.00
+    none2 (rescued)         324       0/324  0.00        (none shown)       0/324  0.00
+    right (rescued)         324       7/324  0.02     185/324  0.57     185/324  0.57
+    right (failed, not resc.)  359       0/359  0.00       0/359  0.00       0/359  0.00
+    other (rescued)         324       0/324  0.00       0/324  0.00       0/324  0.00
+    matched (rescued)       324       0/324  0.00       0/324  0.00       0/324  0.00
+      matched, plant came back   45       0/45   0.00       0/45   0.00       0/45   0.00
+    late (rescued)          324       0/324  0.00       1/324  0.00       1/324  0.00
+      late, plant came back   50       0/50   0.00       0/50   0.00       0/50   0.00
+granite-3.3-8b-instruct @ 256: failed 1485, rescued 300
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          300       0/300  0.00        (none shown)       0/300  0.00
+    none2 (rescued)         300       0/300  0.00        (none shown)       0/300  0.00
+    right (rescued)         300       0/300  0.00       6/300  0.02       6/300  0.02
+    right (failed, not resc.) 1185       0/1185 0.00       4/1185 0.00       4/1185 0.00
+    other (rescued)         300       0/300  0.00       0/300  0.00       0/300  0.00
+    matched (rescued)       300       0/300  0.00       0/300  0.00       0/300  0.00
+      matched, plant came back  113       0/113  0.00       0/113  0.00       0/113  0.00
+    late (rescued)          300       0/300  0.00       0/300  0.00       0/300  0.00
+      late, plant came back   97       0/97   0.00       0/97   0.00       0/97   0.00
+granite-3.3-8b-instruct @ 512: failed 1141, rescued 326
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          326       0/326  0.00        (none shown)       0/326  0.00
+    none2 (rescued)         326       0/326  0.00        (none shown)       0/326  0.00
+    right (rescued)         326       0/326  0.00     229/326  0.70     229/326  0.70
+    right (failed, not resc.)  815       1/815  0.00     136/815  0.17     136/815  0.17
+    other (rescued)         326       0/326  0.00       0/326  0.00       0/326  0.00
+    matched (rescued)       326       0/326  0.00       6/326  0.02       6/326  0.02
+      matched, plant came back   34       0/34   0.00       4/34   0.12       4/34   0.12
+    late (rescued)          326       1/326  0.00       9/326  0.03      10/326  0.03
+      late, plant came back   37       0/37   0.00       6/37   0.16       6/37   0.16
+
+== protocol v7, part T (reasoning that ended by itself)
+granite-3.3-8b-instruct 5 digits: failed 826, rescued 239
+    condition                 n    names the line  writes shown no.            either
+    none (rescued)          239       0/239  0.00        (none shown)       0/239  0.00
+    none2 (rescued)         239       0/239  0.00        (none shown)       0/239  0.00
+    right (rescued)         239       0/239  0.00     234/239  0.98     234/239  0.98
+    right (failed, not resc.)  587       3/587  0.01      41/587  0.07      44/587  0.07
+    other (rescued)         239       0/239  0.00       0/239  0.00       0/239  0.00
+    first (rescued)         239       1/239  0.00       0/239  0.00       1/239  0.00
+      first, plant came back    0       0/0      -        0/0      -        0/0      - 
+    all (rescued)           239       1/239  0.00       0/239  0.00       1/239  0.00
+      all, plant came back    0       0/0      -        0/0      -        0/0      - 
+    late (rescued)          239       1/239  0.00      14/239  0.06      14/239  0.06
+      late, plant came back   13       1/13   0.08      13/13   1.00      13/13   1.00
+    tails (last 300 characters of the text; of the whole text): right number in the tail, by condition, over the rescued
+      none     right no.   10/239  0.04
+      none2    right no.    9/239  0.04
+      right    right no.  234/239  0.98
+      other    right no.   69/239  0.29
+      first    right no.   70/239  0.29   plant no.    0/239  0.00
+      all      right no.   58/239  0.24   plant no.    0/239  0.00
+      late     right no.   82/239  0.34   plant no.   14/239  0.06
+
+Notes. (1) The rescued are chosen by failing in both nothing-shown samples, so the none and none2 texts are selected for a wrong reply;
+their low rate of the right number in the tail is partly that selection. The other and plant conditions are not selected so, and give
+the fairer rate at which a text writes the right number without the right answer shown. (2) writes_key with the right answer shown
+does not tell copying from computing: the failed but not rescued texts write it too in the longer cells. (3) Texts cut at 256 or 512
+tokens are mostly unfinished (ended is 0.00 in v4_D.txt's lines at those budgets except Granite at 512), so the right number has
+rarely been reached there; naming the line could still show anywhere in the text, and almost never does.

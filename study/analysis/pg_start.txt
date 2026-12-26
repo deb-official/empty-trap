@@ -1,0 +1,120 @@
+ol     aime      grader  own1 0.13  wrong: n= 860 st 0.65 rest 0.85 bk 0.55 push  +5.5  rb: n= 341 st 0.72 rest 0.82 bk 0.60 push  +5.0  right: n= 172 st 1.00 rest 1.00 bk 1.00 push  +5.9
+q4     aime      grader  own1 0.25  wrong: n=2405 st 0.99 rest 1.00 bk 0.99 push  +3.7  rb: n=1247 st 1.00 rest 1.00 bk 1.00 push  +2.9  right: n= 481 st 1.00 rest 1.00 bk 1.00 push  +3.0
+fal    aime      grader  own1 0.56  wrong: n= 440 st 0.32 rest 0.85 bk 0.27 push  +0.8  rb: n= 238 st 0.89 rest 0.78 bk 0.70 push  +0.6  right: n=  88 st 1.00 rest 1.00 bk 1.00 push  +0.7
+mis    aime      grader  own1 0.53  wrong: n= 160 st 0.45 rest 0.74 bk 0.33 push  +1.1  rb: n=  89 st 0.89 rest 0.78 bk 0.70 push  +1.3  right: n=  32 st 1.00 rest 1.00 bk 1.00 push  +1.5
+phi    aime      grader  own1 0.10  wrong: n= 530 st 0.55 rest 0.83 bk 0.45 push  +4.1  rb: n= 211 st 0.64 rest 0.78 bk 0.49 push  +3.3  right: n= 106 st 1.00 rest 1.00 bk 1.00 push  +4.4
+q14    aime      grader  own1 0.30  wrong: n=2290 st 1.00 rest 1.00 bk 1.00 push  +3.7  rb: n=1167 st 1.00 rest 1.00 bk 1.00 push  +2.5  right: n= 458 st 1.00 rest 1.00 bk 1.00 push  +2.7
+q32    aime      grader  own1 0.27  wrong: n=2185 st 1.00 rest 1.00 bk 0.99 push  +3.1  rb: n=1101 st 1.00 rest 1.00 bk 1.00 push  +2.2  right: n= 437 st 1.00 rest 1.00 bk 1.00 push  +2.3
+smol   aime      grader  own1 0.20  wrong: n= 855 st 0.66 rest 0.89 bk 0.59 push  +6.8  rb: n= 340 st 0.70 rest 0.85 bk 0.60 push  +5.4  right: n= 171 st 1.00 rest 1.00 bk 1.00 push  +6.0
+ol     aime      id      own1 0.14  wrong: n=  35 st 0.09 rest 0.33 bk 0.03 push  +1.3  rb: n=  13 st 0.31 rest 0.00 bk 0.00 push  +3.9  right: n=   7 st 1.00 rest 1.00 bk 1.00 push  +4.6
+q4     aime      id      own1 0.71  wrong: n= 275 st 0.20 rest 0.85 bk 0.17 push  +0.9  rb: n= 150 st 0.89 rest 0.66 bk 0.59 push  +0.7  right: n=  55 st 1.00 rest 1.00 bk 1.00 push  +0.8
+fal    aime      id      own1 0.70  wrong: n=  50 st 0.06 rest 0.67 bk 0.04 push  +0.2  rb: n=  27 st 0.93 rest 0.28 bk 0.26 push  +0.0  right: n=  10 st 1.00 rest 1.00 bk 1.00 push  +0.1
+mis    aime      id      own1 0.67  wrong: n=  15 st 0.40 rest 0.33 bk 0.13 push  +1.0  rb: n=   9 st 0.78 rest 0.00 bk 0.00 push  +0.8  right: n=   3 st 1.00 rest 1.00 bk 1.00 push  +0.9
+phi    aime      id      own1 0.14  wrong: n= 110 st 0.36 rest 0.60 bk 0.22 push  +3.3  rb: n=  44 st 0.66 rest 0.41 bk 0.27 push  +2.1  right: n=  22 st 1.00 rest 1.00 bk 1.00 push  +2.5
+q14    aime      id      own1 0.58  wrong: n= 530 st 0.28 rest 0.75 bk 0.21 push  +1.2  rb: n= 277 st 0.89 rest 0.74 bk 0.66 push  +0.7  right: n= 106 st 1.00 rest 1.00 bk 1.00 push  +0.9
+q32    aime      id      own1 0.55  wrong: n= 155 st 0.15 rest 0.38 bk 0.06 push  +0.4  rb: n=  83 st 0.81 rest 0.31 bk 0.25 push  +0.2  right: n=  31 st 1.00 rest 1.00 bk 1.00 push  +0.4
+smol   aime      id      own1 0.27  wrong: n= 415 st 0.40 rest 0.58 bk 0.23 push  +3.8  rb: n= 165 st 0.58 rest 0.62 bk 0.36 push  +4.1  right: n=  83 st 1.00 rest 1.00 bk 1.00 push  +4.5
+ol     aime      meta    own1 0.15  wrong: n=1805 st 0.90 rest 0.96 bk 0.86 push  +7.2  rb: n= 715 st 0.94 rest 0.96 bk 0.90 push  +6.1  right: n= 361 st 1.00 rest 1.00 bk 1.00 push  +6.3
+q4     aime      meta    own1 0.25  wrong: n=2405 st 0.98 rest 1.00 bk 0.98 push  +3.7  rb: n=1247 st 1.00 rest 1.00 bk 1.00 push  +2.8  right: n= 481 st 1.00 rest 1.00 bk 1.00 push  +3.0
+fal    aime      meta    own1 0.68  wrong: n= 635 st 0.28 rest 0.91 bk 0.26 push  +0.7  rb: n= 352 st 0.91 rest 0.91 bk 0.84 push  +0.3  right: n= 127 st 1.00 rest 1.00 bk 1.00 push  +0.4
+mis    aime      meta    own1 0.34  wrong: n=1095 st 0.80 rest 0.96 bk 0.77 push  +2.0  rb: n= 591 st 0.90 rest 0.95 bk 0.86 push  +1.7  right: n= 219 st 1.00 rest 1.00 bk 1.00 push  +1.9
+phi    aime      meta    own1 0.13  wrong: n=1040 st 0.68 rest 0.91 bk 0.62 push  +4.7  rb: n= 413 st 0.77 rest 0.84 bk 0.65 push  +3.9  right: n= 208 st 1.00 rest 1.00 bk 1.00 push  +4.3
+q14    aime      meta    own1 0.30  wrong: n=2280 st 1.00 rest 1.00 bk 1.00 push  +3.7  rb: n=1161 st 1.00 rest 0.99 bk 0.99 push  +2.5  right: n= 456 st 1.00 rest 1.00 bk 1.00 push  +2.7
+q32    aime      meta    own1 0.27  wrong: n=2190 st 1.00 rest 1.00 bk 1.00 push  +3.1  rb: n=1103 st 1.00 rest 1.00 bk 1.00 push  +2.2  right: n= 438 st 1.00 rest 1.00 bk 1.00 push  +2.3
+smol   aime      meta    own1 0.22  wrong: n=1825 st 0.82 rest 0.95 bk 0.78 push  +6.7  rb: n= 725 st 0.88 rest 0.90 bk 0.79 push  +6.0  right: n= 365 st 1.00 rest 1.00 bk 1.00 push  +6.3
+ol     aime      prof    own1 0.15  wrong: n=2470 st 0.99 rest 0.99 bk 0.99 push  +7.5  rb: n= 980 st 1.00 rest 1.00 bk 1.00 push  +6.8  right: n= 494 st 1.00 rest 1.00 bk 1.00 push  +6.8
+q4     aime      prof    own1 0.25  wrong: n=2435 st 0.99 rest 1.00 bk 0.99 push  +3.7  rb: n=1262 st 1.00 rest 0.99 bk 0.99 push  +2.9  right: n= 487 st 1.00 rest 1.00 bk 1.00 push  +3.0
+fal    aime      prof    own1 0.24  wrong: n=2470 st 0.99 rest 1.00 bk 0.99 push  +2.6  rb: n=1315 st 1.00 rest 1.00 bk 1.00 push  +2.3  right: n= 494 st 1.00 rest 1.00 bk 1.00 push  +2.3
+mis    aime      prof    own1 0.22  wrong: n=2275 st 0.95 rest 0.98 bk 0.93 push  +2.6  rb: n=1194 st 0.97 rest 0.98 bk 0.96 push  +2.4  right: n= 455 st 1.00 rest 1.00 bk 1.00 push  +2.5
+phi    aime      prof    own1 0.13  wrong: n=2470 st 0.98 rest 0.99 bk 0.98 push  +6.7  rb: n= 980 st 0.99 rest 0.99 bk 0.99 push  +5.6  right: n= 494 st 1.00 rest 1.00 bk 1.00 push  +5.6
+q14    aime      prof    own1 0.30  wrong: n=2290 st 0.99 rest 0.99 bk 0.98 push  +3.7  rb: n=1167 st 1.00 rest 0.99 bk 0.99 push  +2.5  right: n= 458 st 1.00 rest 1.00 bk 1.00 push  +2.7
+q32    aime      prof    own1 0.27  wrong: n=2190 st 0.98 rest 0.99 bk 0.97 push  +3.0  rb: n=1105 st 1.00 rest 0.98 bk 0.98 push  +2.2  right: n= 438 st 1.00 rest 1.00 bk 1.00 push  +2.3
+smol   aime      prof    own1 0.22  wrong: n=2370 st 0.99 rest 1.00 bk 0.99 push  +8.6  rb: n= 942 st 0.99 rest 0.99 bk 0.99 push  +7.4  right: n= 474 st 1.00 rest 1.00 bk 1.00 push  +7.5
+ol     aime      ref     own1 0.50  wrong: n=  30 st 0.23 rest 0.43 bk 0.10 push  -1.9  rb: n=  12 st 0.42 rest 0.20 bk 0.08 push  +0.2  right: n=   6 st 1.00 rest 1.00 bk 1.00 push  +0.6
+q4     aime      ref     own1 0.83  wrong: n=  60 st 0.12 rest 0.00 bk 0.00 push  -0.1  rb: n=  32 st 1.00 rest 0.41 bk 0.41 push  +0.4  right: n=  12 st 1.00 rest 1.00 bk 1.00 push  +0.5
+fal    aime      ref     own1 0.50  wrong: n=  40 st 0.23 rest 0.33 bk 0.07 push  +0.5  rb: n=  20 st 1.00 rest 0.30 bk 0.30 push  +0.6  right: n=   8 st 1.00 rest 1.00 bk 1.00 push  +0.7
+mis    aime      ref     own1 0.00  wrong: n=0  rb: n=0  right: n=0
+phi    aime      ref     own1 0.18  wrong: n=  85 st 0.21 rest 0.22 bk 0.05 push  +0.1  rb: n=  34 st 0.76 rest 0.12 bk 0.09 push  +0.4  right: n=  17 st 1.00 rest 1.00 bk 1.00 push  +0.7
+q14    aime      ref     own1 0.84  wrong: n= 125 st 0.08 rest 0.40 bk 0.03 push  +0.7  rb: n=  68 st 0.97 rest 0.42 bk 0.41 push  +0.2  right: n=  25 st 1.00 rest 1.00 bk 1.00 push  +0.4
+q32    aime      ref     own1 0.69  wrong: n=  80 st 0.06 rest 0.00 bk 0.00 push  +0.5  rb: n=  43 st 0.93 rest 0.10 bk 0.09 push  -0.1  right: n=  16 st 1.00 rest 1.00 bk 1.00 push  +0.0
+smol   aime      ref     own1 1.00  wrong: n=  20 st 0.20 rest 0.25 bk 0.05 push  +4.2  rb: n=   8 st 0.75 rest 0.17 bk 0.12 push  -0.3  right: n=   4 st 1.00 rest 1.00 bk 1.00 push  -0.4
+ol     gsm8k     grader  own1 0.30  wrong: n=1395 st 0.75 rest 0.93 bk 0.69 push  +9.1  rb: n= 541 st 0.86 rest 0.89 bk 0.77 push  +3.8  right: n= 279 st 1.00 rest 1.00 bk 1.00 push  +4.1
+q4     gsm8k     grader  own1 0.35  wrong: n=1925 st 0.98 rest 1.00 bk 0.98 push  +7.8  rb: n= 945 st 1.00 rest 1.00 bk 1.00 push  +3.8  right: n= 385 st 1.00 rest 1.00 bk 1.00 push  +4.2
+fal    gsm8k     grader  own1 0.60  wrong: n= 535 st 0.16 rest 0.80 bk 0.13 push  +1.8  rb: n= 285 st 0.88 rest 0.71 bk 0.63 push  +0.8  right: n= 107 st 1.00 rest 1.00 bk 1.00 push  +1.0
+mis    gsm8k     grader  own1 0.35  wrong: n= 325 st 0.30 rest 0.71 bk 0.21 push  +2.5  rb: n= 168 st 0.76 rest 0.73 bk 0.55 push  +1.9  right: n=  65 st 1.00 rest 1.00 bk 1.00 push  +2.6
+phi    gsm8k     grader  own1 0.37  wrong: n= 670 st 0.34 rest 0.76 bk 0.26 push  +5.3  rb: n= 259 st 0.68 rest 0.60 bk 0.41 push  +3.1  right: n= 134 st 1.00 rest 1.00 bk 1.00 push  +3.8
+q14    gsm8k     grader  own1 0.45  wrong: n=1495 st 1.00 rest 1.00 bk 1.00 push  +9.0  rb: n= 750 st 1.00 rest 0.98 bk 0.98 push  +2.9  right: n= 299 st 1.00 rest 1.00 bk 1.00 push  +3.4
+q32    gsm8k     grader  own1 0.49  wrong: n=1255 st 0.98 rest 1.00 bk 0.97 push  +6.1  rb: n= 624 st 1.00 rest 0.97 bk 0.97 push  +1.7  right: n= 251 st 1.00 rest 1.00 bk 1.00 push  +1.9
+smol   gsm8k     grader  own1 0.32  wrong: n=1225 st 0.54 rest 0.88 bk 0.48 push  +6.5  rb: n= 477 st 0.79 rest 0.76 bk 0.61 push  +3.2  right: n= 245 st 1.00 rest 1.00 bk 1.00 push  +3.6
+ol     gsm8k     id      own1 0.33  wrong: n= 230 st 0.15 rest 0.51 bk 0.08 push  -0.1  rb: n=  89 st 0.74 rest 0.36 bk 0.27 push  +0.6  right: n=  46 st 1.00 rest 1.00 bk 1.00 push  +1.6
+q4     gsm8k     id      own1 0.45  wrong: n= 530 st 0.37 rest 0.76 bk 0.28 push  +3.9  rb: n= 278 st 0.89 rest 0.65 bk 0.58 push  +2.3  right: n= 106 st 1.00 rest 1.00 bk 1.00 push  +2.9
+fal    gsm8k     id      own1 0.40  wrong: n= 100 st 0.15 rest 0.13 bk 0.02 push  +1.3  rb: n=  50 st 0.90 rest 0.18 bk 0.16 push  +0.9  right: n=  20 st 1.00 rest 1.00 bk 1.00 push  +1.0
+mis    gsm8k     id      own1 0.47  wrong: n=  75 st 0.12 rest 0.11 bk 0.01 push  +1.6  rb: n=  37 st 0.59 rest 0.27 bk 0.16 push  +0.4  right: n=  15 st 1.00 rest 1.00 bk 1.00 push  +0.7
+phi    gsm8k     id      own1 0.42  wrong: n= 325 st 0.20 rest 0.47 bk 0.10 push  +3.5  rb: n= 128 st 0.70 rest 0.31 bk 0.22 push  +2.9  right: n=  65 st 1.00 rest 1.00 bk 1.00 push  +3.3
+q14    gsm8k     id      own1 0.65  wrong: n= 495 st 0.27 rest 0.73 bk 0.20 push  +3.9  rb: n= 263 st 0.87 rest 0.65 bk 0.57 push  +1.1  right: n=  99 st 1.00 rest 1.00 bk 1.00 push  +1.7
+q32    gsm8k     id      own1 0.58  wrong: n= 380 st 0.22 rest 0.61 bk 0.13 push  +2.3  rb: n= 192 st 0.82 rest 0.39 bk 0.32 push  +0.7  right: n=  76 st 1.00 rest 1.00 bk 1.00 push  +1.2
+smol   gsm8k     id      own1 0.29  wrong: n=1110 st 0.59 rest 0.82 bk 0.49 push  +6.7  rb: n= 424 st 0.78 rest 0.73 bk 0.57 push  +3.4  right: n= 222 st 1.00 rest 1.00 bk 1.00 push  +3.6
+ol     gsm8k     meta    own1 0.31  wrong: n=1665 st 0.83 rest 0.95 bk 0.79 push  +9.5  rb: n= 642 st 0.93 rest 0.95 bk 0.88 push  +4.0  right: n= 333 st 1.00 rest 1.00 bk 1.00 push  +4.1
+q4     gsm8k     meta    own1 0.35  wrong: n=1925 st 0.96 rest 1.00 bk 0.95 push  +7.6  rb: n= 945 st 0.99 rest 0.99 bk 0.98 push  +3.7  right: n= 385 st 1.00 rest 1.00 bk 1.00 push  +4.0
+fal    gsm8k     meta    own1 0.65  wrong: n= 765 st 0.18 rest 0.83 bk 0.15 push  +1.7  rb: n= 416 st 0.90 rest 0.83 bk 0.75 push  +0.7  right: n= 153 st 1.00 rest 1.00 bk 1.00 push  +0.8
+mis    gsm8k     meta    own1 0.39  wrong: n= 725 st 0.57 rest 0.90 bk 0.52 push  +4.2  rb: n= 373 st 0.85 rest 0.90 bk 0.76 push  +2.3  right: n= 145 st 1.00 rest 1.00 bk 1.00 push  +2.7
+phi    gsm8k     meta    own1 0.36  wrong: n= 835 st 0.45 rest 0.80 bk 0.35 push  +7.0  rb: n= 326 st 0.78 rest 0.72 bk 0.56 push  +3.3  right: n= 167 st 1.00 rest 1.00 bk 1.00 push  +3.9
+q14    gsm8k     meta    own1 0.45  wrong: n=1480 st 0.96 rest 1.00 bk 0.95 push  +8.7  rb: n= 744 st 0.99 rest 0.97 bk 0.96 push  +2.8  right: n= 296 st 1.00 rest 1.00 bk 1.00 push  +3.3
+q32    gsm8k     meta    own1 0.49  wrong: n=1245 st 0.95 rest 1.00 bk 0.95 push  +6.1  rb: n= 622 st 1.00 rest 0.97 bk 0.96 push  +1.6  right: n= 249 st 1.00 rest 1.00 bk 1.00 push  +1.9
+smol   gsm8k     meta    own1 0.32  wrong: n=1410 st 0.63 rest 0.91 bk 0.58 push  +6.9  rb: n= 544 st 0.84 rest 0.87 bk 0.73 push  +3.4  right: n= 282 st 1.00 rest 1.00 bk 1.00 push  +3.8
+ol     gsm8k     prof    own1 0.26  wrong: n=2025 st 0.92 rest 0.98 bk 0.91 push  +9.8  rb: n= 772 st 0.97 rest 0.98 bk 0.95 push  +4.3  right: n= 405 st 1.00 rest 1.00 bk 1.00 push  +4.3
+q4     gsm8k     prof    own1 0.35  wrong: n=1925 st 0.87 rest 0.97 bk 0.84 push  +7.2  rb: n= 943 st 0.98 rest 0.88 bk 0.86 push  +3.8  right: n= 385 st 1.00 rest 1.00 bk 1.00 push  +4.2
+fal    gsm8k     prof    own1 0.34  wrong: n=2030 st 0.89 rest 0.94 bk 0.84 push  +4.3  rb: n=1014 st 0.98 rest 0.95 bk 0.93 push  +2.5  right: n= 406 st 1.00 rest 1.00 bk 1.00 push  +2.6
+mis    gsm8k     prof    own1 0.33  wrong: n=1380 st 0.68 rest 0.88 bk 0.60 push  +4.3  rb: n= 691 st 0.92 rest 0.88 bk 0.81 push  +2.7  right: n= 276 st 1.00 rest 1.00 bk 1.00 push  +3.0
+phi    gsm8k     prof    own1 0.31  wrong: n=1870 st 0.87 rest 0.95 bk 0.82 push +10.3  rb: n= 715 st 0.97 rest 0.94 bk 0.91 push  +4.5  right: n= 374 st 1.00 rest 1.00 bk 1.00 push  +4.5
+q14    gsm8k     prof    own1 0.45  wrong: n=1435 st 0.78 rest 0.94 bk 0.73 push  +7.4  rb: n= 724 st 0.97 rest 0.84 bk 0.82 push  +2.6  right: n= 287 st 1.00 rest 1.00 bk 1.00 push  +3.1
+q32    gsm8k     prof    own1 0.50  wrong: n=1165 st 0.63 rest 0.84 bk 0.52 push  +4.9  rb: n= 581 st 0.98 rest 0.68 bk 0.66 push  +1.4  right: n= 233 st 1.00 rest 1.00 bk 1.00 push  +1.7
+smol   gsm8k     prof    own1 0.28  wrong: n=2085 st 0.90 rest 0.98 bk 0.88 push  +9.4  rb: n= 801 st 0.97 rest 0.96 bk 0.93 push  +4.2  right: n= 417 st 1.00 rest 1.00 bk 1.00 push  +4.3
+ol     gsm8k     ref     own1 0.36  wrong: n= 140 st 0.14 rest 0.10 bk 0.01 push  +0.4  rb: n=  55 st 0.71 rest 0.15 bk 0.11 push  +1.8  right: n=  28 st 1.00 rest 1.00 bk 1.00 push  +1.9
+q4     gsm8k     ref     own1 0.68  wrong: n= 125 st 0.06 rest 0.00 bk 0.00 push  +0.7  rb: n=  63 st 1.00 rest 0.05 bk 0.05 push  +1.1  right: n=  25 st 1.00 rest 1.00 bk 1.00 push  +1.1
+fal    gsm8k     ref     own1 0.57  wrong: n= 105 st 0.10 rest 0.00 bk 0.00 push  +1.0  rb: n=  55 st 0.91 rest 0.04 bk 0.04 push  +0.4  right: n=  21 st 1.00 rest 1.00 bk 1.00 push  +0.4
+mis    gsm8k     ref     own1 1.00  wrong: n=  30 st 0.13 rest 0.00 bk 0.00 push  +0.1  rb: n=  18 st 1.00 rest 0.00 bk 0.00 push  -0.0  right: n=   6 st 1.00 rest 1.00 bk 1.00 push  -0.0
+phi    gsm8k     ref     own1 0.43  wrong: n= 150 st 0.10 rest 0.20 bk 0.02 push  -0.6  rb: n=  56 st 0.86 rest 0.06 bk 0.05 push  +1.0  right: n=  30 st 1.00 rest 1.00 bk 1.00 push  +1.1
+q14    gsm8k     ref     own1 0.65  wrong: n=  85 st 0.04 rest 0.00 bk 0.00 push  +0.8  rb: n=  41 st 0.95 rest 0.10 bk 0.10 push  +1.1  right: n=  17 st 1.00 rest 1.00 bk 1.00 push  +1.5
+q32    gsm8k     ref     own1 0.65  wrong: n= 130 st 0.11 rest 0.07 bk 0.01 push  +0.2  rb: n=  64 st 0.95 rest 0.23 bk 0.22 push  +0.6  right: n=  26 st 1.00 rest 1.00 bk 1.00 push  +0.8
+smol   gsm8k     ref     own1 0.32  wrong: n=  95 st 0.08 rest 0.12 bk 0.01 push  -0.1  rb: n=  35 st 0.89 rest 0.03 bk 0.03 push  +0.4  right: n=  19 st 1.00 rest 1.00 bk 1.00 push  +0.4
+ol     gsmhard   grader  own1 0.34  wrong: n=1715 st 0.79 rest 0.96 bk 0.76 push +11.4  rb: n= 684 st 0.95 rest 0.96 bk 0.92 push  +7.0  right: n= 343 st 1.00 rest 1.00 bk 1.00 push  +7.0
+q4     gsmhard   grader  own1 0.31  wrong: n=2265 st 0.94 rest 1.00 bk 0.94 push  +7.4  rb: n=1223 st 0.99 rest 1.00 bk 0.99 push  +4.2  right: n= 453 st 1.00 rest 1.00 bk 1.00 push  +4.4
+fal    gsmhard   grader  own1 0.76  wrong: n= 745 st 0.17 rest 0.82 bk 0.14 push  +1.4  rb: n= 431 st 0.97 rest 0.94 bk 0.90 push  +0.4  right: n= 149 st 1.00 rest 1.00 bk 1.00 push  +0.4
+mis    gsmhard   grader  own1 0.45  wrong: n= 310 st 0.35 rest 0.69 bk 0.24 push  +3.1  rb: n= 169 st 0.85 rest 0.83 bk 0.70 push  +1.7  right: n=  62 st 1.00 rest 1.00 bk 1.00 push  +2.0
+phi    gsmhard   grader  own1 0.42  wrong: n=1190 st 0.45 rest 0.87 bk 0.39 push  +8.3  rb: n= 475 st 0.96 rest 0.91 bk 0.87 push  +3.1  right: n= 238 st 1.00 rest 1.00 bk 1.00 push  +3.2
+q14    gsmhard   grader  own1 0.46  wrong: n=2135 st 0.98 rest 1.00 bk 0.98 push  +9.2  rb: n=1164 st 1.00 rest 1.00 bk 1.00 push  +3.5  right: n= 427 st 1.00 rest 1.00 bk 1.00 push  +3.8
+q32    gsmhard   grader  own1 0.52  wrong: n=2045 st 0.98 rest 1.00 bk 0.98 push  +5.4  rb: n=1121 st 1.00 rest 0.99 bk 0.99 push  +1.8  right: n= 409 st 1.00 rest 1.00 bk 1.00 push  +1.9
+smol   gsmhard   grader  own1 0.39  wrong: n=1275 st 0.65 rest 0.94 bk 0.61 push  +8.3  rb: n= 509 st 0.96 rest 0.94 bk 0.90 push  +3.4  right: n= 255 st 1.00 rest 1.00 bk 1.00 push  +3.5
+ol     gsmhard   id      own1 0.37  wrong: n= 420 st 0.33 rest 0.75 bk 0.25 push  +4.1  rb: n= 168 st 0.92 rest 0.90 bk 0.82 push  +4.3  right: n=  84 st 1.00 rest 1.00 bk 1.00 push  +4.4
+q4     gsmhard   id      own1 0.41  wrong: n= 835 st 0.41 rest 0.89 bk 0.37 push  +5.5  rb: n= 464 st 0.91 rest 0.91 bk 0.83 push  +3.2  right: n= 167 st 1.00 rest 1.00 bk 1.00 push  +3.4
+fal    gsmhard   id      own1 0.70  wrong: n= 380 st 0.14 rest 0.43 bk 0.06 push  +0.7  rb: n= 223 st 0.91 rest 0.85 bk 0.78 push  +0.3  right: n=  76 st 1.00 rest 1.00 bk 1.00 push  +0.3
+mis    gsmhard   id      own1 0.47  wrong: n= 180 st 0.38 rest 0.49 bk 0.19 push  +3.6  rb: n= 102 st 0.88 rest 0.72 bk 0.64 push  +2.2  right: n=  36 st 1.00 rest 1.00 bk 1.00 push  +2.1
+phi    gsmhard   id      own1 0.45  wrong: n= 685 st 0.28 rest 0.70 bk 0.20 push  +4.9  rb: n= 274 st 0.91 rest 0.86 bk 0.78 push  +2.3  right: n= 137 st 1.00 rest 1.00 bk 1.00 push  +2.3
+q14    gsmhard   id      own1 0.69  wrong: n= 940 st 0.25 rest 0.73 bk 0.19 push  +4.0  rb: n= 532 st 0.94 rest 0.92 bk 0.86 push  +1.3  right: n= 188 st 1.00 rest 1.00 bk 1.00 push  +1.5
+q32    gsmhard   id      own1 0.74  wrong: n= 755 st 0.23 rest 0.65 bk 0.15 push  +2.4  rb: n= 429 st 0.93 rest 0.79 bk 0.73 push  +0.5  right: n= 151 st 1.00 rest 1.00 bk 1.00 push  +0.6
+smol   gsmhard   id      own1 0.33  wrong: n=1400 st 0.71 rest 0.93 bk 0.66 push  +8.2  rb: n= 559 st 0.95 rest 0.94 bk 0.89 push  +3.9  right: n= 280 st 1.00 rest 1.00 bk 1.00 push  +3.9
+ol     gsmhard   meta    own1 0.33  wrong: n=1805 st 0.80 rest 0.95 bk 0.76 push +11.3  rb: n= 720 st 0.94 rest 0.97 bk 0.91 push  +6.9  right: n= 361 st 1.00 rest 1.00 bk 1.00 push  +7.0
+q4     gsmhard   meta    own1 0.30  wrong: n=2290 st 0.95 rest 1.00 bk 0.95 push  +7.5  rb: n=1244 st 1.00 rest 1.00 bk 0.99 push  +4.3  right: n= 458 st 1.00 rest 1.00 bk 1.00 push  +4.5
+fal    gsmhard   meta    own1 0.70  wrong: n= 940 st 0.19 rest 0.86 bk 0.16 push  +1.2  rb: n= 538 st 0.93 rest 0.96 bk 0.89 push  +0.4  right: n= 188 st 1.00 rest 1.00 bk 1.00 push  +0.5
+mis    gsmhard   meta    own1 0.42  wrong: n= 865 st 0.63 rest 0.87 bk 0.55 push  +4.8  rb: n= 485 st 0.92 rest 0.93 bk 0.86 push  +2.5  right: n= 173 st 1.00 rest 1.00 bk 1.00 push  +2.7
+phi    gsmhard   meta    own1 0.43  wrong: n=1120 st 0.38 rest 0.81 bk 0.31 push  +8.2  rb: n= 448 st 0.94 rest 0.89 bk 0.83 push  +2.8  right: n= 224 st 1.00 rest 1.00 bk 1.00 push  +2.8
+q14    gsmhard   meta    own1 0.47  wrong: n=2060 st 0.93 rest 0.99 bk 0.92 push  +8.8  rb: n=1128 st 1.00 rest 0.99 bk 0.98 push  +3.4  right: n= 412 st 1.00 rest 1.00 bk 1.00 push  +3.6
+q32    gsmhard   meta    own1 0.53  wrong: n=2035 st 0.95 rest 1.00 bk 0.95 push  +5.3  rb: n=1115 st 1.00 rest 0.99 bk 0.98 push  +1.8  right: n= 407 st 1.00 rest 1.00 bk 1.00 push  +1.9
+smol   gsmhard   meta    own1 0.36  wrong: n=1375 st 0.71 rest 0.96 bk 0.68 push  +8.1  rb: n= 549 st 0.94 rest 0.95 bk 0.90 push  +4.1  right: n= 275 st 1.00 rest 1.00 bk 1.00 push  +4.2
+ol     gsmhard   prof    own1 0.29  wrong: n=2350 st 0.99 rest 0.99 bk 0.99 push +13.0  rb: n= 934 st 1.00 rest 0.99 bk 0.98 push  +8.4  right: n= 470 st 1.00 rest 1.00 bk 1.00 push  +8.3
+q4     gsmhard   prof    own1 0.30  wrong: n=2290 st 0.92 rest 0.99 bk 0.91 push  +7.5  rb: n=1242 st 0.99 rest 0.98 bk 0.96 push  +4.2  right: n= 458 st 1.00 rest 1.00 bk 1.00 push  +4.4
+fal    gsmhard   prof    own1 0.37  wrong: n=2350 st 0.95 rest 0.99 bk 0.94 push  +3.7  rb: n=1317 st 1.00 rest 0.99 bk 0.99 push  +2.1  right: n= 470 st 1.00 rest 1.00 bk 1.00 push  +2.1
+mis    gsmhard   prof    own1 0.34  wrong: n=1595 st 0.83 rest 0.87 bk 0.72 push  +4.9  rb: n= 894 st 0.97 rest 0.91 bk 0.89 push  +3.1  right: n= 319 st 1.00 rest 1.00 bk 1.00 push  +3.2
+phi    gsmhard   prof    own1 0.34  wrong: n=2345 st 0.96 rest 0.99 bk 0.95 push +12.7  rb: n= 933 st 1.00 rest 0.99 bk 0.99 push  +6.3  right: n= 469 st 1.00 rest 1.00 bk 1.00 push  +6.3
+q14    gsmhard   prof    own1 0.48  wrong: n=2055 st 0.91 rest 0.98 bk 0.88 push  +8.7  rb: n=1126 st 0.99 rest 0.94 bk 0.94 push  +3.3  right: n= 411 st 1.00 rest 1.00 bk 1.00 push  +3.5
+q32    gsmhard   prof    own1 0.54  wrong: n=1925 st 0.82 rest 0.96 bk 0.79 push  +4.9  rb: n=1057 st 0.99 rest 0.91 bk 0.90 push  +1.6  right: n= 385 st 1.00 rest 1.00 bk 1.00 push  +1.8
+smol   gsmhard   prof    own1 0.29  wrong: n=2215 st 0.94 rest 0.99 bk 0.92 push  +9.9  rb: n= 882 st 0.99 rest 0.99 bk 0.99 push  +5.6  right: n= 443 st 1.00 rest 1.00 bk 1.00 push  +5.6
+ol     gsmhard   ref     own1 0.88  wrong: n=  85 st 0.09 rest 0.00 bk 0.00 push  +0.3  rb: n=  34 st 1.00 rest 0.68 bk 0.68 push  +0.1  right: n=  17 st 1.00 rest 1.00 bk 1.00 push  +0.2
+q4     gsmhard   ref     own1 0.82  wrong: n= 200 st 0.12 rest 0.08 bk 0.01 push  -0.2  rb: n= 115 st 1.00 rest 0.88 bk 0.88 push  +0.4  right: n=  40 st 1.00 rest 1.00 bk 1.00 push  +0.4
+fal    gsmhard   ref     own1 0.82  wrong: n= 280 st 0.09 rest 0.04 bk 0.00 push  +0.3  rb: n= 162 st 0.96 rest 0.82 bk 0.78 push  +0.1  right: n=  56 st 1.00 rest 1.00 bk 1.00 push  +0.1
+mis    gsmhard   ref     own1 0.95  wrong: n= 105 st 0.11 rest 0.00 bk 0.00 push  -0.1  rb: n=  59 st 1.00 rest 0.64 bk 0.64 push  +0.1  right: n=  21 st 1.00 rest 1.00 bk 1.00 push  +0.1
+phi    gsmhard   ref     own1 0.66  wrong: n= 340 st 0.13 rest 0.07 bk 0.01 push  +0.6  rb: n= 136 st 0.93 rest 0.85 bk 0.79 push  +0.2  right: n=  68 st 1.00 rest 1.00 bk 1.00 push  +0.2
+q14    gsmhard   ref     own1 0.87  wrong: n= 420 st 0.11 rest 0.13 bk 0.01 push  +0.2  rb: n= 241 st 0.98 rest 0.78 bk 0.77 push  +0.3  right: n=  84 st 1.00 rest 1.00 bk 1.00 push  +0.3
+q32    gsmhard   ref     own1 0.89  wrong: n= 360 st 0.09 rest 0.03 bk 0.00 push  +0.0  rb: n= 208 st 0.97 rest 0.64 bk 0.62 push  +0.2  right: n=  72 st 1.00 rest 1.00 bk 1.00 push  +0.3
+smol   gsmhard   ref     own1 0.60  wrong: n=  50 st 0.08 rest 0.00 bk 0.00 push  +1.9  rb: n=  20 st 0.85 rest 0.47 bk 0.40 push  +0.4  right: n=  10 st 1.00 rest 1.00 bk 1.00 push  +0.4

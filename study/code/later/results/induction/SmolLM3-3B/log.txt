@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/326 [00:00<?, ?it/s]Loading weights:   0%|          | 1/326 [00:00<00:38,  8.50it/s]Loading weights:  19%|█▉        | 62/326 [00:00<00:00, 337.21it/s]Loading weights:  30%|███       | 98/326 [00:00<00:00, 302.08it/s]Loading weights:  40%|███▉      | 130/326 [00:00<00:00, 279.99it/s]Loading weights:  49%|████▉     | 160/326 [00:00<00:00, 281.54it/s]Loading weights:  58%|█████▊    | 189/326 [00:00<00:00, 258.20it/s]Loading weights:  66%|██████▋   | 216/326 [00:00<00:00, 256.49it/s]Loading weights:  75%|███████▌  | 246/326 [00:00<00:00, 261.40it/s]Loading weights:  84%|████████▎ | 273/326 [00:01<00:00, 233.54it/s]Loading weights:  92%|█████████▏| 301/326 [00:01<00:00, 244.58it/s]Loading weights: 100%|██████████| 326/326 [00:01<00:00, 266.36it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+step None born    intact    solved: none 0.190 all 0.172 right 0.288 | finished: 0.996
+step None born    induction solved: none 0.162 all 0.150 right 0.208 | finished: 0.022
+step None born    random_0  solved: none 0.166 all 0.156 right 0.296 | finished: 0.996
+step None born    random_1  solved: none 0.160 all 0.162 right 0.316 | finished: 0.998
+step None born    random_2  solved: none 0.154 all 0.152 right 0.260 | finished: 0.968
+step None born    random_3  solved: none 0.124 all 0.120 right 0.192 | finished: 0.972
+step None born    random_4  solved: none 0.166 all 0.162 right 0.312 | finished: 0.998
+step None mul3x3  intact    solved: none 0.040 all 0.040 right 0.394 | finished: 0.790
+step None mul3x3  induction solved: none 0.020 all 0.018 right 0.022 | finished: 0.000
+step None mul3x3  random_0  solved: none 0.040 all 0.022 right 0.456 | finished: 0.862
+step None mul3x3  random_1  solved: none 0.020 all 0.006 right 0.026 | finished: 0.022
+step None mul3x3  random_2  solved: none 0.036 all 0.038 right 0.358 | finished: 0.832
+step None mul3x3  random_3  solved: none 0.054 all 0.046 right 0.348 | finished: 0.400
+step None mul3x3  random_4  solved: none 0.046 all 0.022 right 0.456 | finished: 0.908

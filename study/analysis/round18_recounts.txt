@@ -1,0 +1,95 @@
+Recounts asked for in review round 18, on data already read (exploratory; no new runs).
+
+A. Pilot X's matched gap in finer strata of the PLANT'S digit: decades down to 1e-6, where the stored probabilities are rounded; what lies under
+   that stays open. Late (places 5 to 7) less early (2 and 3), weighted by the smaller side; then over the strata at 0.001 or more only.
+B. Shares over the problems the leak alone solves: failed alone, right with the answer shown and WRONG with another problem's answer shown
+   ("strict"), beside the rescued ones. B1: the symbol test. B2: Pilot U's products.
+
+A. Pilot X by decades of the planted digit's probability
+  q4
+    0 to 1e-06: late 0.87 (n 270); early 0.00 (n 1481); gap +0.86
+    1e-06 to 1e-05: late 0.92 (n 180); early 0.00 (n 103); gap +0.92
+    1e-05 to 0.0001: late 0.89 (n 158); early 0.09 (n 55); gap +0.80
+    0.0001 to 0.001: late 0.94 (n 180); early 0.18 (n 33); gap +0.76
+    0.001 to 0.01: late 0.92 (n 246); early 0.22 (n 27)
+    0.01 to 0.1: late 0.96 (n 843); early 0.35 (n 26)
+    0.1 to 1: late 0.96 (n 753); early 0.38 (n 29)
+    matched, all decades: +0.83 (+0.79 to +0.86), weight 543, early 0.02 (n 1754)
+    matched, at 0.001 or more: +0.63 (+0.53 to +0.73), weight 82, early 0.32 (n 82)
+    matched, 1e-6 to 0.001: +0.86 (+0.81 to +0.90), weight 191, early 0.06 (n 191)
+  q8
+    0 to 1e-06: late 0.92 (n 492); early 0.01 (n 1890); gap +0.92
+    1e-06 to 1e-05: late 0.95 (n 280); early 0.08 (n 146); gap +0.87
+    1e-05 to 0.0001: late 0.96 (n 167); early 0.10 (n 59); gap +0.86
+    0.0001 to 0.001: late 0.94 (n 117); early 0.31 (n 42); gap +0.63
+    0.001 to 0.01: late 0.97 (n 146); early 0.33 (n 36); gap +0.63
+    0.01 to 0.1: late 0.97 (n 1238); early 0.54 (n 26)
+    0.1 to 1: late 0.97 (n 930); early 0.71 (n 49); gap +0.26
+    matched, all decades: +0.83 (+0.80 to +0.85), weight 850, early 0.05 (n 2248)
+    matched, at 0.001 or more: +0.42 (+0.33 to +0.52), weight 111, early 0.55 (n 111)
+    matched, 1e-6 to 0.001: +0.83 (+0.78 to +0.87), weight 247, early 0.12 (n 247)
+  q14
+    0 to 1e-06: late 0.59 (n 676); early 0.00 (n 1975); gap +0.59
+    1e-06 to 1e-05: late 0.77 (n 222); early 0.03 (n 119); gap +0.75
+    1e-05 to 0.0001: late 0.86 (n 151); early 0.07 (n 28)
+    0.0001 to 0.001: late 0.89 (n 171); early 0.09 (n 34); gap +0.80
+    0.001 to 0.01: late 0.91 (n 271); early 0.23 (n 26)
+    0.01 to 0.1: late 0.91 (n 1134); early 0.35 (n 23)
+    0.1 to 1: late 0.90 (n 704); early 0.53 (n 17)
+    matched, all decades: +0.63 (+0.59 to +0.65), weight 923, early 0.01 (n 2222)
+    matched, at 0.001 or more: +0.56 (+0.44 to +0.67), weight 66, early 0.35 (n 66)
+    matched, 1e-6 to 0.001: +0.77 (+0.71 to +0.81), weight 181, early 0.04 (n 181)
+  q32
+    0 to 1e-06: late 0.56 (n 201); early 0.00 (n 411); gap +0.56
+    1e-06 to 1e-05: late 0.61 (n 427); early 0.00 (n 1005); gap +0.61
+    1e-05 to 0.0001: late 0.75 (n 286); early 0.00 (n 518); gap +0.75
+    0.0001 to 0.001: late 0.85 (n 198); early 0.01 (n 158); gap +0.84
+    0.001 to 0.01: late 0.94 (n 294); early 0.03 (n 74); gap +0.91
+    0.01 to 0.1: late 0.94 (n 1222); early 0.12 (n 41); gap +0.82
+    0.1 to 1: late 0.94 (n 720); early 0.48 (n 27)
+    matched, all decades: +0.69 (+0.66 to +0.71), weight 1214, early 0.01 (n 2234)
+    matched, at 0.001 or more: +0.80 (+0.74 to +0.85), weight 142, early 0.14 (n 142)
+    matched, 1e-6 to 0.001: +0.70 (+0.67 to +0.73), weight 871, early 0.00 (n 1681)
+  fal
+    0 to 1e-06: late 0.62 (n 8); early 0.00 (n 411)
+    1e-06 to 1e-05: late 0.70 (n 27); early 0.00 (n 437)
+    1e-05 to 0.0001: late 0.81 (n 80); early 0.00 (n 254); gap +0.81
+    0.0001 to 0.001: late 0.79 (n 154); early 0.02 (n 132); gap +0.76
+    0.001 to 0.01: late 0.88 (n 232); early 0.03 (n 91); gap +0.85
+    0.01 to 0.1: late 0.89 (n 1079); early 0.29 (n 100); gap +0.60
+    0.1 to 1: late 0.88 (n 661); early 0.43 (n 69); gap +0.44
+    matched, all decades: +0.70 (+0.67 to +0.74), weight 507, early 0.04 (n 1494)
+    matched, at 0.001 or more: +0.64 (+0.59 to +0.70), weight 260, early 0.24 (n 260)
+    matched, 1e-6 to 0.001: +0.77 (+0.72 to +0.82), weight 239, early 0.00 (n 823)
+  over models: all decades 0.63 to 0.83; at 0.001 or more 0.42 to 0.80
+
+B1. The symbol test, record line: rescued, and of them those wrong with another problem's answer shown
+  q1 near: rescued 177, strict 174 (0.98); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p6 rescued 0.887; p6 strict 0.885
+  q32 near: rescued 229, strict 154 (0.67); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p6 rescued 0.903; p6 strict 0.927
+  q32 far: rescued 741, strict 722 (0.97); all rescued 0.012; all strict 0.012; p1 rescued 0.018; p1 strict 0.018; p6 rescued 0.901; p6 strict 0.900
+  q32 mirror: rescued 446, strict 337 (0.76); all rescued 0.007; all strict 0.006; p1 rescued 0.002; p1 strict 0.003; p6 rescued 0.925; p6 strict 0.931
+  granite near: rescued 182, strict 182 (1.00); all rescued 0.022; all strict 0.022; p1 rescued 0.027; p1 strict 0.027; p6 rescued 0.665; p6 strict 0.665
+  phi4 near: rescued 390, strict 323 (0.83); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p6 rescued 0.902; p6 strict 0.897
+  phi4 far: rescued 981, strict 938 (0.96); all rescued 0.001; all strict 0.001; p1 rescued 0.001; p1 strict 0.001; p6 rescued 0.920; p6 strict 0.918
+  phi4 mirror: rescued 275, strict 223 (0.81); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p6 rescued 0.792; p6 strict 0.788
+  all rescued: 0.000 to 0.022
+  all strict: 0.000 to 0.022
+  p1 rescued: 0.000 to 0.027
+  p1 strict: 0.000 to 0.027
+  p6 rescued: 0.665 to 0.925
+  p6 strict: 0.665 to 0.931
+
+B2. Pilot U, products, usual order
+  fal: rescued 747, strict 747 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.841; p7 strict 0.841
+  ll: rescued 453, strict 453 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.909; p7 strict 0.909
+  q14: rescued 1111, strict 1108 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.675; p7 strict 0.676
+  q32: rescued 1117, strict 1112 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.680; p7 strict 0.683
+  q4: rescued 877, strict 876 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.897; p7 strict 0.897
+  q8: rescued 1124, strict 1121 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.945; p7 strict 0.945
+  smol: rescued 260, strict 260 (1.00); all rescued 0.000; all strict 0.000; p1 rescued 0.000; p1 strict 0.000; p7 rescued 0.885; p7 strict 0.885
+  all rescued: 0.000 to 0.000
+  all strict: 0.000 to 0.000
+  p1 rescued: 0.000 to 0.000
+  p1 strict: 0.000 to 0.000
+  p7 rescued: 0.675 to 0.945
+  p7 strict: 0.676 to 0.945

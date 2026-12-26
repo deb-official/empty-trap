@@ -1,0 +1,31 @@
+The hinge, and which plant comes back on the problems the leak rescues, split by the own answer's first digit (page 1
+v8; round 7 synthesis, 3b). Exploratory, on stored pilot files whose every input was read before. Read-out strict.
+
+construction_table's loaders, population (failed alone; plant built and not the own reply) and gate (use - floor >=
+0.05), the record line [ref], pooled over the gated models. "Shared" is construction_table's 'own first': the plant's
+first character is the own reply's (own reply read; an unreadable own reply falls in neither group).
+  hinge     of the failed problems in each group, how many the right answer rescues. For a plant that keeps the right
+            first digit (the late-digit plant), "shared" is "the own answer has the right first digit".
+  split     of the rescued problems in each group, how many the plant comes back on.
+Products: A1 (data/cr/{m}_bprod.jsonl); word problems: Pilot G (data/pg/{m}_direct_gsmhard.jsonl).
+
+=== bprod [ref]: 7 gated models (fal, ll, q4, q8, q14, q32, smol)
+  a late digit changed: 4,142 failed problems, 1,944 rescued, back on 1,537 of 1,944 (0.791) of the rescued
+    shared      hinge: rescued 1,677 of 2,727 (0.615) of the failed | split: back on 1,330 of 1,677 (0.793) of the rescued
+    not shared  hinge: rescued      99 of 519 (0.191) of the failed | split: back on       74 of 99 (0.747) of the rescued
+    own reply unreadable: 896 failed, 168 rescued
+  first digit changed: 4,142 failed problems, 1,944 rescued, back on 0 of 1,944 (0.000) of the rescued
+    shared      hinge: rescued       17 of 73 (0.233) of the failed | split: back on        0 of 17 (0.000) of the rescued
+    not shared  hinge: rescued 1,759 of 3,173 (0.554) of the failed | split: back on     0 of 1,759 (0.000) of the rescued
+    own reply unreadable: 896 failed, 168 rescued
+
+=== gsmhard [ref]: 6 gated models (fal, phi, q4, q8, q14, q32)
+  a late digit changed: 2,731 failed problems, 367 rescued, back on 269 of 367 (0.733) of the rescued
+    shared      hinge: rescued     284 of 933 (0.304) of the failed | split: back on     218 of 284 (0.768) of the rescued
+    not shared  hinge: rescued    52 of 1,454 (0.036) of the failed | split: back on       31 of 52 (0.596) of the rescued
+    own reply unreadable: 344 failed, 31 rescued
+  first digit changed: 2,741 failed problems, 370 rescued, back on 0 of 370 (0.000) of the rescued
+    shared      hinge: rescued       8 of 171 (0.047) of the failed | split: back on         0 of 8 (0.000) of the rescued
+    not shared  hinge: rescued   331 of 2,226 (0.149) of the failed | split: back on       0 of 331 (0.000) of the rescued
+    own reply unreadable: 344 failed, 31 rescued
+

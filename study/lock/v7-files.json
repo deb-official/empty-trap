@@ -1,0 +1,34 @@
+{
+ "protocol": "v7",
+ "written": "2026-12-19 EST, before any judged run",
+ "files_sha256": {
+  "jobs/think_v7m.py": "ac3cdf4a0b289fefa287f5e57964c9b0442c3d92ad94b6c0c013bd177fdb2a53",
+  "jobs/think_v7t.py": "c2a6f48f6899cacd76efc3921a208e8f5d9a65942a9d9100a21745541a05f284",
+  "jobs/think_screen.py": "d114655a19884f24d77ab3b5137d50ebc5fe90550becb6a387e0747b92143a4f",
+  "jobs/think_pilot.py": "7b1f55898ebe8c1d00911fc59f21166ff9da3b68169893096a87503c4a355dd5",
+  "jobs/think_long2.py": "8ab795e0602bde1ee206f602be82322ab3f1bef217955d54cbe16973fd1d09ce",
+  "jobs/v7-run.sh": "32ca6b1799fdd3bf3163827f1f5aa965298c197db0486304a627df283d00c11c",
+  "analysis/v7_read.py": "e668c5e9b79e1ff295fea8920b4f8f54eb241ed03a64162d4746011d16ebf7d1",
+  "lock/v3-node/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d"
+ },
+ "code": {
+  "repository": "deb-official/empty-trap (local branch explore/v6, not pushed)",
+  "commit": "090286dbcdc3c5e11f2ef9bfb0464803b23c50b8",
+  "code_id": "b6de060520f6285b",
+  "node_layout": "~/code-v7: src/ from the commit's archive, src/empty_trap/pilot_vllm.py = lock/v3-node/pilot_vllm.py, jobs/ and analysis/ as listed",
+  "imported_files_sha256": {
+   "src/empty_trap/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+   "src/empty_trap/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+   "src/empty_trap/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752"
+  }
+ },
+ "models": {
+  "Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "granite-3.3-8b-instruct": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218"
+ },
+ "env": {
+  "node": "Lambda 8x A100-SXM4-80GB, driver 570.148.08, Python 3.11.18",
+  "vllm": "vllm 0.29.0+cu129, torch 2.13.0+cu129, transformers 5.17.0; uv pip freeze sha256 d6a61e7e0eb8bab5932efa63f2814781c343124bac7f31a621922d969c766fc2 (lock/v7-freeze-envv.txt)"
+ }
+}

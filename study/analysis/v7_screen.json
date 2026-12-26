@@ -1,0 +1,12 @@
+{
+ "Qwen3-8B": {
+  "digits": null,
+  "model": "/home/ubuntu/models/Qwen3-8B",
+  "style": "qwen"
+ },
+ "granite-3.3-8b-instruct": {
+  "digits": 5,
+  "model": "/home/ubuntu/models/granite-3.3-8b-instruct",
+  "style": "granite"
+ }
+}

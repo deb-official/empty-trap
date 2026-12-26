@@ -1,0 +1,15 @@
+Protocol v2 draft 6.6, item 9b's comparison on control prompts (analysis/v2_paths.py; section 14, item 9b; 9.3): comparison (1), the scorer against the runner at the first token, above and at or below -1 nat, on each model's screen files (products, the calibration split, 'ref', no plant); the agreement line not given: no path is judged; at least 100 comparisons above -1 nat [author].
+
+  afm-4.5b                : (1) above SD 0.058 (mean +0.000, 63), at or below SD 0.115 (mean -0.002, 225); scored numbers 158; configuration rows checked: scorer files 1, under the draw-2 frame 1, whole-number files 0; closing rows: 4 of 4 files, their counts the files' own
+      not checked (63 comparisons above -1 nat < 100); path_checked false
+  glm4-9b                 : (1) above SD 0.033 (mean +0.001, 202), at or below SD 0.113 (mean +0.004, 63); scored numbers 200; configuration rows checked: scorer files 1, under the draw-2 frame 1, whole-number files 0; closing rows: 4 of 4 files, their counts the files' own
+      not judged (no agreement line given); path_checked not set
+  granite-8b              : (1) above SD 0.020 (mean -0.001, 205), at or below SD 0.098 (mean -0.022, 33); scored numbers 199; configuration rows checked: scorer files 1, under the draw-2 frame 1, whole-number files 0; closing rows: 4 of 4 files, their counts the files' own
+      not judged (no agreement line given); path_checked not set
+  marin-8b                : (1) above SD 0.017 (mean -0.001, 48), at or below SD 0.039 (mean +0.000, 297); scored numbers 194; configuration rows checked: scorer files 1, under the draw-2 frame 1, whole-number files 0; closing rows: 4 of 4 files, their counts the files' own
+      not checked (48 comparisons above -1 nat < 100); path_checked false
+  oss20                   : no scorer files: not checked (the path has not run); path_checked false
+  phi4                    : (1) above SD 0.026 (mean +0.001, 203), at or below SD 0.063 (mean -0.005, 48); scored numbers 200; configuration rows checked: scorer files 1, under the draw-2 frame 1, whole-number files 0; closing rows: 4 of 4 files, their counts the files' own
+      not judged (no agreement line given); path_checked not set
+
+  for the judged manifest (path_checked, 9.3): {"afm-4.5b": false, "marin-8b": false, "oss20": false}

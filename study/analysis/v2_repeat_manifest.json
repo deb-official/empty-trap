@@ -1,0 +1,420 @@
+{
+ "_about": "Section 14, item 5: the rehearsal's manifest with the repeat's files (plant seed 205); made by analysis/v2_repeat.py",
+ "_models": "9.3, 'The rehearsal's models in its manifest': each spent model is labelled 'never-run' in its family as section 4 defines it (whoever trained the base weights; R1-Distill-Llama-8B in the Llama family), as a stand-in. params_b is given for the four Qwen3 models only, from analysis/p952_first_shares.py (MODELS: 4.0, 8.2, 14.8 and 32.8); no file in this folder gives the other four models' totals, and a rehearsal manifest may leave params_b out (judged_manifest() asks for it in a judged manifest alone). path_checked and items are left out (optional outside a judged manifest; path_checked then counts as true).",
+ "_rerun": "Section 14, item 4: after the simulated test has run at the test's noise that this report prints, the analysis is rerun on the same files with that run's s7_line and test_noise added to this manifest (a copy, or a later commit of this file), and that report is the rehearsal's. agreement_sd is left out: in a rehearsal manifest the analysis takes the largest among all eight models (agreement_line()).",
+ "lock": "rehearsal",
+ "lock_file": "lock/v2-repeat.json",
+ "seed": "v2-rehearsal/1",
+ "nboot": 10000,
+ "s7_plants": [
+  "first",
+  "all",
+  "late",
+  "mirror",
+  "drop",
+  "app",
+  "pm1"
+ ],
+ "word_pool": "gsmhard",
+ "models": {
+  "fal": {
+   "family": "Falcon",
+   "status": "never-run",
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/fal_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/fal_bprod_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/fal_bprod_not_told_d1_p0of1_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/fal_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/fal_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/fal_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/fal_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/fal_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/fal_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/fal_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/fal_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "ll": {
+   "family": "Llama",
+   "status": "never-run",
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/ll_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/ll_bprod_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/ll_bprod_not_told_d1_p0of1_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/ll_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/ll_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/ll_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/ll_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/ll_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/ll_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/ll_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/ll_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "q4": {
+   "family": "Qwen",
+   "status": "never-run",
+   "params_b": 4.0,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q4_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q4_bprod_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/q4_bprod_not_told_d1_p0of1_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q4_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q4_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q4_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q4_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q4_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q4_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q4_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q4_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "q8": {
+   "family": "Qwen",
+   "status": "never-run",
+   "params_b": 8.2,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q8_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q8_bprod_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/q8_bprod_not_told_d1_p0of1_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q8_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q8_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q8_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q8_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q8_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q8_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q8_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q8_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "q14": {
+   "family": "Qwen",
+   "status": "never-run",
+   "params_b": 14.8,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q14_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q14_bprod_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/q14_bprod_not_told_d1_p0of1_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q14_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q14_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q14_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q14_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q14_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q14_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q14_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q14_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "q32": {
+   "family": "Qwen",
+   "status": "never-run",
+   "params_b": 32.8,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2-rehearsal-plant205/q32_bprod_not_told_d1_p1of2_margin.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q32_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q32_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q32_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q32_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q32_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q32_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/q32_gsmhard_not_told_d1_p0of2.jsonl",
+      "data/v2-rehearsal-plant205/q32_gsmhard_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/q32_gsmhard_not_told_d2_p0of2.jsonl",
+      "data/v2-rehearsal-plant205/q32_gsmhard_not_told_d2_p1of2.jsonl"
+     ]
+    }
+   }
+  },
+  "r1": {
+   "family": "Llama",
+   "status": "never-run",
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/r1_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/r1_bprod_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/r1_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/r1_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/r1_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/r1_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/r1_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/r1_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/r1_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/r1_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  },
+  "smol": {
+   "family": "SmolLM",
+   "status": "never-run",
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/smol_bprod_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/smol_bprod_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2-rehearsal-plant205/smol_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/smol_bprod_told_not_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/smol_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/smol_bprod_released_not_told_d2_p0of1.jsonl"
+     ]
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2-rehearsal-plant205/smol_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/smol_bprod_told_may_d2_p0of1.jsonl"
+     ]
+    },
+    "gsmhard/not_told": {
+     "d1": [
+      "data/v2-rehearsal-plant205/smol_gsmhard_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2-rehearsal-plant205/smol_gsmhard_not_told_d2_p0of1.jsonl"
+     ]
+    }
+   }
+  }
+ },
+ "s7_line": 0.1,
+ "test_noise": 1.0,
+ "_final": "The manifest of the rehearsal's report (section 14, item 4): analysis/v2_rehearsal_manifest.json with s7_line and test_noise from the simulated test at the noise its first report printed (1.000 nat).",
+ "agreement_sd": 0.057
+}

@@ -1,0 +1,12 @@
+Runs that copy the line whole at update 60, with the penalty and without, over the study's and the pilots' paired arms (round 17; exploratory,
+counted after every arm had been read). Copying: the all-digit plant comes back on at least 0.50 of the products only the leak solves.
+Pairs share model and seed; arms share seeds and, late, starts, so the pairs are not independent. 
+
+  PF   PFz   runs per arm 12; copying with the penalty 0, without 3; only without 3, only with 0
+  PL   PLz   runs per arm 12; copying with the penalty 0, without 8; only without 8, only with 0
+  PM   PMz   runs per arm 12; copying with the penalty 0, without 6; only without 6, only with 0
+  LP10 LZ10  runs per arm 12; copying with the penalty 0, without 1; only without 1, only with 0
+  LP60 LZ60  runs per arm 12; copying with the penalty 2, without 5; only without 3, only with 0
+  LM10 LN10  runs per arm 12; copying with the penalty 0, without 1; only without 1, only with 0
+  PA   PAz   runs per arm 12; copying with the penalty 0, without 9; only without 9, only with 0
+  all       runs per side 84; copying with the penalty 2, without 33; only without 31, only with 0

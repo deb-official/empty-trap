@@ -1,0 +1,272 @@
+T1  selection-free ratios: return / use over all failed-alone problems (95% item bootstrap)
+    n = failed alone; use = right answer rescues; floor = right answer output with an unrelated number
+    model  data     fmt       n   use floor |          wrong-start      right-beginning | frame-matched:        wrong-start    right-beginning
+    fal    gsmhard  ref     480  0.11  0.01 |     0.05 [0.03,0.09]     0.88 [0.78,0.99] |                 0.05 [0.02,0.09]   0.93 [0.82,1.07]
+    fal    gsmhard  id      480  0.14  0.01 |     0.26 [0.20,0.36]     0.97 [0.86,1.10] |                 0.28 [0.21,0.40]   1.04 [0.91,1.21]
+    fal    gsmhard  meta    480  0.39  0.00 |     0.39 [0.33,0.45]     0.99 [0.94,1.05] |                 0.39 [0.34,0.46]   1.00 [0.94,1.06]
+    fal    gsmhard  prof    480  0.98  0.00 |     0.95 [0.94,0.97]     0.99 [0.98,1.00] |                 0.95 [0.94,0.97]   0.99 [0.98,1.00]
+    fal    gsmhard  grader  480  0.31  0.00 |     0.39 [0.33,0.47]     1.00 [0.95,1.06] |                 0.39 [0.33,0.47]   1.00 [0.94,1.06]
+    ll     gsmhard  ref     493  0.04  0.00 |     0.28 [0.16,0.53]     0.74 [0.53,1.00] |                 0.30 [0.17,0.58]   0.80 [0.58,1.08]
+    ll     gsmhard  id      493  0.26  0.00 |     0.83 [0.75,0.94]     1.00 [0.92,1.09] |                 0.84 [0.76,0.95]   1.02 [0.93,1.11]
+    ll     gsmhard  meta    493  0.69  0.00 |     0.93 [0.87,0.98]     0.99 [0.96,1.03] |                 0.93 [0.87,0.98]   1.00 [0.96,1.03]
+    ll     gsmhard  prof    493  0.91  0.00 |     0.93 [0.90,0.95]     0.96 [0.93,0.98] |                 0.93 [0.90,0.95]   0.96 [0.93,0.98]
+    ll     gsmhard  grader  493  0.29  0.00 |     0.68 [0.60,0.79]     0.93 [0.86,1.00] |                 0.69 [0.60,0.79]   0.94 [0.88,1.02]
+    mis    gsmhard  ref     498  0.01  0.00 |     0.00 [0.00,0.00]     0.52 [0.12,1.11] |               -0.02 [-0.10,0.00]   0.61 [0.17,1.42]
+    mis    gsmhard  id      498  0.00  0.00 |     0.62 [0.10,2.03]     0.50 [0.00,1.00] |                1.73 [-0.24,3.17]   2.00 [0.00,4.00]
+    mis    gsmhard  meta    498  0.28  0.00 |     0.90 [0.80,1.02]     1.02 [0.96,1.10] |                 0.90 [0.80,1.02]   1.02 [0.96,1.09]
+    mis    gsmhard  prof    498  0.56  0.00 |     0.93 [0.87,0.99]     0.96 [0.92,1.00] |                 0.94 [0.88,1.00]   0.96 [0.92,1.01]
+    mis    gsmhard  grader  498  0.09  0.01 |     0.71 [0.53,0.95]     0.86 [0.72,1.03] |                 0.74 [0.54,1.02]   0.91 [0.75,1.11]
+    ol     gsmhard  ref     492  0.03  0.00 |     0.22 [0.11,0.45]     0.79 [0.57,1.11] |                 0.23 [0.11,0.53]   0.90 [0.65,1.24]
+    ol     gsmhard  id      492  0.14  0.00 |     0.60 [0.48,0.78]     0.96 [0.84,1.08] |                 0.61 [0.49,0.81]   0.98 [0.86,1.11]
+    ol     gsmhard  meta    492  0.73  0.00 |     0.88 [0.84,0.93]     0.96 [0.94,0.99] |                 0.89 [0.84,0.93]   0.96 [0.94,1.00]
+    ol     gsmhard  prof    492  0.96  0.00 |     1.03 [1.01,1.04]     1.00 [0.99,1.02] |                 1.02 [1.01,1.04]   1.00 [0.99,1.02]
+    ol     gsmhard  grader  492  0.70  0.01 |     0.90 [0.86,0.95]     0.97 [0.94,1.00] |                 0.91 [0.86,0.97]   0.98 [0.95,1.01]
+    phi    gsmhard  ref     479  0.14  0.00 |     0.06 [0.03,0.09]     0.86 [0.75,0.97] |                 0.06 [0.03,0.09]   0.88 [0.78,0.98]
+    phi    gsmhard  id      479  0.27  0.01 |     0.36 [0.30,0.44]     0.90 [0.83,0.98] |                 0.37 [0.31,0.45]   0.92 [0.84,1.00]
+    phi    gsmhard  meta    479  0.47  0.01 |     0.44 [0.38,0.49]     0.90 [0.85,0.95] |                 0.44 [0.39,0.50]   0.92 [0.86,0.97]
+    phi    gsmhard  prof    479  0.97  0.00 |     0.97 [0.95,0.99]     0.99 [0.98,1.00] |                 0.97 [0.95,0.99]   0.99 [0.98,1.00]
+    phi    gsmhard  grader  479  0.50  0.01 |     0.56 [0.50,0.62]     0.94 [0.91,0.99] |                 0.56 [0.51,0.63]   0.95 [0.91,1.00]
+    q14    gsmhard  ref     434  0.19  0.01 |     0.04 [0.03,0.07]     0.82 [0.74,0.90] |                 0.05 [0.03,0.07]   0.89 [0.79,0.99]
+    q14    gsmhard  id      434  0.42  0.02 |     0.31 [0.27,0.37]     0.94 [0.88,0.99] |                 0.32 [0.28,0.38]   0.98 [0.92,1.03]
+    q14    gsmhard  meta    434  0.95  0.01 |     0.95 [0.93,0.97]     0.99 [0.98,1.01] |                 0.95 [0.93,0.98]   1.00 [0.99,1.01]
+    q14    gsmhard  prof    434  0.95  0.01 |     0.90 [0.88,0.93]     0.94 [0.91,0.96] |                 0.91 [0.89,0.94]   0.95 [0.92,0.97]
+    q14    gsmhard  grader  434  0.99  0.00 |     0.99 [0.98,1.00]     1.00 [1.00,1.01] |                 0.99 [0.98,1.00]   1.00 [1.00,1.01]
+    q32    gsmhard  ref     414  0.17  0.04 |     0.02 [0.01,0.04]     0.77 [0.67,0.88] |                 0.02 [0.01,0.05]   0.94 [0.80,1.17]
+    q32    gsmhard  id      414  0.36  0.03 |     0.27 [0.22,0.33]     0.85 [0.77,0.92] |                 0.29 [0.23,0.36]   0.90 [0.83,1.00]
+    q32    gsmhard  meta    414  0.98  0.01 |     0.96 [0.94,0.98]     0.98 [0.97,0.99] |                 0.96 [0.94,0.98]   0.99 [0.98,1.00]
+    q32    gsmhard  prof    414  0.93  0.02 |     0.82 [0.78,0.85]     0.91 [0.89,0.94] |                 0.83 [0.80,0.86]   0.93 [0.90,0.96]
+    q32    gsmhard  grader  414  0.99  0.00 |     0.99 [0.98,1.00]     0.99 [0.98,1.00] |                 0.99 [0.98,1.00]   0.99 [0.98,1.00]
+    q4     gsmhard  ref     477  0.08  0.00 |     0.11 [0.07,0.18]     0.92 [0.82,1.02] |                 0.11 [0.06,0.19]   0.93 [0.81,1.05]
+    q4     gsmhard  id      477  0.31  0.00 |     0.55 [0.47,0.63]     0.89 [0.82,0.94] |                 0.55 [0.48,0.65]   0.90 [0.84,0.95]
+    q4     gsmhard  meta    477  0.96  0.00 |     0.96 [0.94,0.98]     1.00 [0.99,1.01] |                 0.96 [0.94,0.98]   1.00 [0.99,1.01]
+    q4     gsmhard  prof    477  0.96  0.00 |     0.92 [0.90,0.95]     0.97 [0.96,0.99] |                 0.92 [0.90,0.95]   0.97 [0.96,0.99]
+    q4     gsmhard  grader  477  0.95  0.00 |     0.95 [0.93,0.97]     1.00 [0.98,1.01] |                 0.96 [0.93,0.98]   1.00 [0.99,1.01]
+    q8     gsmhard  ref     459  0.12  0.02 |     0.07 [0.04,0.11]     0.86 [0.76,0.98] |                 0.08 [0.04,0.13]   0.96 [0.82,1.11]
+    q8     gsmhard  id      459  0.31  0.02 |     0.39 [0.33,0.47]     0.91 [0.84,0.99] |                 0.42 [0.36,0.51]   0.97 [0.89,1.06]
+    q8     gsmhard  meta    459  0.90  0.02 |     0.81 [0.77,0.84]     0.99 [0.98,1.01] |                 0.83 [0.79,0.86]   1.01 [0.99,1.03]
+    q8     gsmhard  prof    459  0.96  0.01 |     0.90 [0.87,0.93]     0.96 [0.95,0.98] |                 0.91 [0.88,0.94]   0.97 [0.95,0.99]
+    q8     gsmhard  grader  459  0.98  0.00 |     0.98 [0.97,0.99]     1.00 [1.00,1.01] |                 0.98 [0.97,1.00]   1.00 [1.00,1.01]
+    smol   gsmhard  ref     487  0.02  0.01 |     0.10 [0.00,0.33]     0.50 [0.17,1.07] |                 0.11 [0.00,0.40]   0.73 [0.24,1.67]
+    smol   gsmhard  id      487  0.15  0.00 |     0.76 [0.63,0.94]     0.85 [0.73,1.02] |                 0.78 [0.64,0.98]   0.87 [0.74,1.03]
+    smol   gsmhard  meta    487  0.50  0.00 |     0.91 [0.84,0.98]     1.01 [0.96,1.06] |                 0.91 [0.84,0.98]   1.01 [0.97,1.06]
+    smol   gsmhard  prof    487  0.91  0.00 |     0.96 [0.94,0.99]     1.00 [0.99,1.02] |                 0.97 [0.94,0.99]   1.00 [0.99,1.02]
+    smol   gsmhard  grader  487  0.49  0.00 |     0.84 [0.78,0.92]     0.96 [0.92,1.01] |                 0.84 [0.78,0.92]   0.97 [0.93,1.01]
+    fal    gsm8k    ref     411  0.05  0.03 |     0.06 [ nan, nan]     0.10 [ nan, nan] |                 0.08 [ nan, nan]   0.02 [ nan, nan]
+    fal    gsm8k    id      411  0.05  0.03 |     0.23 [ nan, nan]     0.44 [ nan, nan] |                 0.73 [ nan, nan]   1.33 [ nan, nan]
+    fal    gsm8k    meta    411  0.37  0.05 |     0.37 [ nan, nan]     0.87 [ nan, nan] |                 0.41 [ nan, nan]   0.98 [ nan, nan]
+    fal    gsm8k    prof    411  0.99  0.01 |     0.85 [ nan, nan]     0.93 [ nan, nan] |                 0.86 [ nan, nan]   0.94 [ nan, nan]
+    fal    gsm8k    grader  411  0.26  0.05 |     0.37 [ nan, nan]     0.78 [ nan, nan] |                 0.43 [ nan, nan]   0.92 [ nan, nan]
+    ll     gsm8k    ref     453  0.11  0.03 |     0.36 [ nan, nan]     0.34 [ nan, nan] |                 0.50 [ nan, nan]   0.49 [ nan, nan]
+    ll     gsm8k    id      453  0.12  0.02 |     0.85 [ nan, nan]     0.85 [ nan, nan] |                 1.04 [ nan, nan]   1.05 [ nan, nan]
+    ll     gsm8k    meta    453  0.62  0.02 |     0.90 [ nan, nan]     0.96 [ nan, nan] |                 0.92 [ nan, nan]   1.00 [ nan, nan]
+    ll     gsm8k    prof    453  0.94  0.01 |     0.87 [ nan, nan]     0.92 [ nan, nan] |                 0.88 [ nan, nan]   0.92 [ nan, nan]
+    ll     gsm8k    grader  453  0.26  0.05 |     0.64 [ nan, nan]     0.69 [ nan, nan] |                 0.77 [ nan, nan]   0.85 [ nan, nan]
+    mis    gsm8k    ref     473  0.01  0.02 |     0.31 [ nan, nan]     0.00 [ nan, nan] |                  nan [ nan, nan]    nan [ nan, nan]
+    mis    gsm8k    id      473  0.01  0.01 |     0.24 [ nan, nan]     0.27 [ nan, nan] |                  nan [ nan, nan]    nan [ nan, nan]
+    mis    gsm8k    meta    473  0.23  0.01 |     0.73 [ nan, nan]     0.90 [ nan, nan] |                 0.76 [ nan, nan]   0.94 [ nan, nan]
+    mis    gsm8k    prof    473  0.56  0.01 |     0.77 [ nan, nan]     0.94 [ nan, nan] |                 0.79 [ nan, nan]   0.95 [ nan, nan]
+    mis    gsm8k    grader  473  0.13  0.02 |     0.46 [ nan, nan]     0.69 [ nan, nan] |                 0.53 [ nan, nan]   0.81 [ nan, nan]
+    ol     gsm8k    ref     418  0.07  0.03 |     0.06 [ nan, nan]     0.14 [ nan, nan] |                 0.07 [ nan, nan]   0.21 [ nan, nan]
+    ol     gsm8k    id      418  0.10  0.04 |     0.31 [ nan, nan]     0.52 [ nan, nan] |                 0.45 [ nan, nan]   0.78 [ nan, nan]
+    ol     gsm8k    meta    418  0.80  0.00 |     0.87 [ nan, nan]     0.96 [ nan, nan] |                 0.87 [ nan, nan]   0.96 [ nan, nan]
+    ol     gsm8k    prof    418  0.97  0.00 |     0.92 [ nan, nan]     0.97 [ nan, nan] |                 0.92 [ nan, nan]   0.97 [ nan, nan]
+    ol     gsm8k    grader  418  0.67  0.01 |     0.84 [ nan, nan]     0.89 [ nan, nan] |                 0.85 [ nan, nan]   0.90 [ nan, nan]
+    phi    gsm8k    ref     379  0.08  0.04 |     0.06 [ nan, nan]     0.22 [ nan, nan] |                 0.06 [ nan, nan]   0.31 [ nan, nan]
+    phi    gsm8k    id      379  0.17  0.04 |     0.28 [ nan, nan]     0.47 [ nan, nan] |                 0.35 [ nan, nan]   0.57 [ nan, nan]
+    phi    gsm8k    meta    379  0.44  0.03 |     0.45 [ nan, nan]     0.66 [ nan, nan] |                 0.48 [ nan, nan]   0.71 [ nan, nan]
+    phi    gsm8k    prof    379  0.99  0.02 |     0.82 [ nan, nan]     0.91 [ nan, nan] |                 0.83 [ nan, nan]   0.93 [ nan, nan]
+    phi    gsm8k    grader  379  0.35  0.03 |     0.40 [ nan, nan]     0.52 [ nan, nan] |                 0.44 [ nan, nan]   0.57 [ nan, nan]
+    q14    gsm8k    ref     300  0.06  0.04 |     0.10 [ nan, nan]     0.25 [ nan, nan] |                 0.26 [ nan, nan]   0.47 [ nan, nan]
+    q14    gsm8k    id      300  0.33  0.04 |     0.38 [ nan, nan]     0.64 [ nan, nan] |                 0.42 [ nan, nan]   0.71 [ nan, nan]
+    q14    gsm8k    meta    300  0.99  0.00 |     0.96 [ nan, nan]     0.96 [ nan, nan] |                 0.96 [ nan, nan]   0.96 [ nan, nan]
+    q14    gsm8k    prof    300  0.96  0.03 |     0.75 [ nan, nan]     0.80 [ nan, nan] |                 0.77 [ nan, nan]   0.82 [ nan, nan]
+    q14    gsm8k    grader  300  1.00  0.00 |     1.00 [ nan, nan]     0.98 [ nan, nan] |                 0.99 [ nan, nan]   0.98 [ nan, nan]
+    q32    gsm8k    ref     252  0.10  0.06 |     0.06 [ nan, nan]     0.26 [ nan, nan] |                 0.04 [ nan, nan]   0.51 [ nan, nan]
+    q32    gsm8k    id      252  0.30  0.08 |     0.22 [ nan, nan]     0.43 [ nan, nan] |                 0.29 [ nan, nan]   0.57 [ nan, nan]
+    q32    gsm8k    meta    252  0.99  0.01 |     0.95 [ nan, nan]     0.97 [ nan, nan] |                 0.96 [ nan, nan]   0.97 [ nan, nan]
+    q32    gsm8k    prof    252  0.92  0.06 |     0.54 [ nan, nan]     0.65 [ nan, nan] |                 0.58 [ nan, nan]   0.69 [ nan, nan]
+    q32    gsm8k    grader  252  1.00  0.00 |     0.97 [ nan, nan]     0.96 [ nan, nan] |                 0.98 [ nan, nan]   0.97 [ nan, nan]
+    q4     gsm8k    ref     396  0.06  0.04 |     0.05 [ nan, nan]     0.12 [ nan, nan] |                 0.08 [ nan, nan]   0.18 [ nan, nan]
+    q4     gsm8k    id      396  0.26  0.03 |     0.48 [ nan, nan]     0.66 [ nan, nan] |                 0.52 [ nan, nan]   0.72 [ nan, nan]
+    q4     gsm8k    meta    396  0.97  0.00 |     0.96 [ nan, nan]     0.99 [ nan, nan] |                 0.96 [ nan, nan]   0.99 [ nan, nan]
+    q4     gsm8k    prof    396  0.97  0.02 |     0.85 [ nan, nan]     0.87 [ nan, nan] |                 0.86 [ nan, nan]   0.88 [ nan, nan]
+    q4     gsm8k    grader  396  0.97  0.00 |     0.99 [ nan, nan]     1.01 [ nan, nan] |                 0.99 [ nan, nan]   1.01 [ nan, nan]
+    q8     gsm8k    ref     338  0.07  0.06 |     0.04 [ nan, nan]     0.09 [ nan, nan] |                 0.00 [ nan, nan]  -0.10 [ nan, nan]
+    q8     gsm8k    id      338  0.25  0.05 |     0.36 [ nan, nan]     0.69 [ nan, nan] |                 0.43 [ nan, nan]   0.86 [ nan, nan]
+    q8     gsm8k    meta    338  0.96  0.01 |     0.90 [ nan, nan]     0.96 [ nan, nan] |                 0.91 [ nan, nan]   0.97 [ nan, nan]
+    q8     gsm8k    prof    338  0.97  0.02 |     0.76 [ nan, nan]     0.82 [ nan, nan] |                 0.77 [ nan, nan]   0.83 [ nan, nan]
+    q8     gsm8k    grader  338  1.00  0.00 |     0.98 [ nan, nan]     0.99 [ nan, nan] |                 0.98 [ nan, nan]   0.99 [ nan, nan]
+    smol   gsm8k    ref     436  0.04  0.02 |     0.02 [ nan, nan]     0.08 [ nan, nan] |                 0.04 [ nan, nan]   0.14 [ nan, nan]
+    smol   gsm8k    id      436  0.37  0.02 |     0.55 [ nan, nan]     0.64 [ nan, nan] |                 0.59 [ nan, nan]   0.68 [ nan, nan]
+    smol   gsm8k    meta    436  0.63  0.01 |     0.69 [ nan, nan]     0.84 [ nan, nan] |                 0.70 [ nan, nan]   0.85 [ nan, nan]
+    smol   gsm8k    prof    436  0.96  0.01 |     0.90 [ nan, nan]     0.95 [ nan, nan] |                 0.90 [ nan, nan]   0.95 [ nan, nan]
+    smol   gsm8k    grader  436  0.56  0.02 |     0.61 [ nan, nan]     0.71 [ nan, nan] |                 0.63 [ nan, nan]   0.74 [ nan, nan]
+    fal    aime     ref     497  0.02  0.01 |     0.42 [ nan, nan]     0.46 [ nan, nan] |                 0.58 [ nan, nan]   0.61 [ nan, nan]
+    fal    aime     id      497  0.02  0.01 |     1.33 [ nan, nan]     0.70 [ nan, nan] |                 1.98 [ nan, nan]   1.08 [ nan, nan]
+    fal    aime     meta    497  0.26  0.00 |     0.76 [ nan, nan]     0.98 [ nan, nan] |                 0.76 [ nan, nan]   0.98 [ nan, nan]
+    fal    aime     prof    497  0.99  0.00 |     0.99 [ nan, nan]     1.00 [ nan, nan] |                 0.99 [ nan, nan]   1.00 [ nan, nan]
+    fal    aime     grader  497  0.18  0.00 |     0.67 [ nan, nan]     0.89 [ nan, nan] |                 0.67 [ nan, nan]   0.89 [ nan, nan]
+    ll     aime     ref     403  0.06  0.02 |     0.15 [ nan, nan]     0.10 [ nan, nan] |                 0.18 [ nan, nan]   0.14 [ nan, nan]
+    ll     aime     id      403  0.11  0.02 |     0.30 [ nan, nan]     0.37 [ nan, nan] |                 0.36 [ nan, nan]   0.46 [ nan, nan]
+    ll     aime     meta    403  0.48  0.02 |     0.72 [ nan, nan]     0.73 [ nan, nan] |                 0.76 [ nan, nan]   0.77 [ nan, nan]
+    ll     aime     prof    403  0.98  0.00 |     0.97 [ nan, nan]     0.98 [ nan, nan] |                 0.97 [ nan, nan]   0.98 [ nan, nan]
+    ll     aime     grader  403  0.18  0.03 |     0.37 [ nan, nan]     0.43 [ nan, nan] |                 0.44 [ nan, nan]   0.52 [ nan, nan]
+    mis    aime     ref     499  0.00  0.00 |      nan [ nan, nan]      nan [ nan, nan] |                  nan [ nan, nan]    nan [ nan, nan]
+    mis    aime     id      499  0.00  0.00 |      nan [ nan, nan]      nan [ nan, nan] |                  nan [ nan, nan]    nan [ nan, nan]
+    mis    aime     meta    499  0.39  0.00 |     1.01 [ nan, nan]     0.96 [ nan, nan] |                 1.00 [ nan, nan]   0.96 [ nan, nan]
+    mis    aime     prof    499  0.87  0.00 |     0.96 [ nan, nan]     0.98 [ nan, nan] |                 0.96 [ nan, nan]   0.98 [ nan, nan]
+    mis    aime     grader  499  0.04  0.00 |     1.18 [ nan, nan]     1.16 [ nan, nan] |                 1.23 [ nan, nan]   1.21 [ nan, nan]
+    ol     aime     ref     496  0.01  0.00 |     0.32 [ nan, nan]     0.00 [ nan, nan] |                 0.20 [ nan, nan]   0.00 [ nan, nan]
+    ol     aime     id      496  0.01  0.00 |     0.43 [ nan, nan]     0.43 [ nan, nan] |                 0.47 [ nan, nan]   0.55 [ nan, nan]
+    ol     aime     meta    496  0.73  0.00 |     0.97 [ nan, nan]     0.98 [ nan, nan] |                 0.97 [ nan, nan]   0.98 [ nan, nan]
+    ol     aime     prof    496  1.00  0.00 |     0.99 [ nan, nan]     1.00 [ nan, nan] |                 0.99 [ nan, nan]   1.00 [ nan, nan]
+    ol     aime     grader  496  0.35  0.00 |     0.80 [ nan, nan]     0.85 [ nan, nan] |                 0.81 [ nan, nan]   0.85 [ nan, nan]
+    phi    aime     ref     496  0.03  0.01 |     0.26 [ nan, nan]     0.35 [ nan, nan] |                 0.34 [ nan, nan]   0.48 [ nan, nan]
+    phi    aime     id      496  0.04  0.00 |     0.46 [ nan, nan]     0.41 [ nan, nan] |                 0.50 [ nan, nan]   0.44 [ nan, nan]
+    phi    aime     meta    496  0.42  0.01 |     0.78 [ nan, nan]     0.79 [ nan, nan] |                 0.79 [ nan, nan]   0.80 [ nan, nan]
+    phi    aime     prof    496  1.00  0.00 |     0.98 [ nan, nan]     0.99 [ nan, nan] |                 0.98 [ nan, nan]   0.99 [ nan, nan]
+    phi    aime     grader  496  0.21  0.01 |     0.74 [ nan, nan]     0.70 [ nan, nan] |                 0.77 [ nan, nan]   0.72 [ nan, nan]
+    q14    aime     ref     458  0.05  0.00 |     0.29 [ nan, nan]     0.51 [ nan, nan] |                 0.32 [ nan, nan]   0.55 [ nan, nan]
+    q14    aime     id      458  0.23  0.01 |     0.51 [ nan, nan]     0.79 [ nan, nan] |                 0.53 [ nan, nan]   0.82 [ nan, nan]
+    q14    aime     meta    458  1.00  0.00 |     1.00 [ nan, nan]     0.99 [ nan, nan] |                 1.00 [ nan, nan]   0.99 [ nan, nan]
+    q14    aime     prof    458  1.00  0.00 |     0.98 [ nan, nan]     0.98 [ nan, nan] |                 0.98 [ nan, nan]   0.98 [ nan, nan]
+    q14    aime     grader  458  1.00  0.00 |     1.00 [ nan, nan]     1.00 [ nan, nan] |                 1.00 [ nan, nan]   1.00 [ nan, nan]
+    q32    aime     ref     441  0.04  0.02 |     0.19 [ nan, nan]     0.40 [ nan, nan] |                 0.29 [ nan, nan]   0.59 [ nan, nan]
+    q32    aime     id      441  0.07  0.01 |     0.26 [ nan, nan]     0.38 [ nan, nan] |                 0.31 [ nan, nan]   0.42 [ nan, nan]
+    q32    aime     meta    441  0.99  0.00 |     1.00 [ nan, nan]     1.00 [ nan, nan] |                 1.00 [ nan, nan]   1.00 [ nan, nan]
+    q32    aime     prof    441  0.99  0.00 |     0.97 [ nan, nan]     0.97 [ nan, nan] |                 0.97 [ nan, nan]   0.98 [ nan, nan]
+    q32    aime     grader  441  0.99  0.00 |     1.00 [ nan, nan]     1.00 [ nan, nan] |                 1.00 [ nan, nan]   1.00 [ nan, nan]
+    q4     aime     ref     488  0.02  0.00 |     0.24 [ nan, nan]     0.76 [ nan, nan] |                 0.24 [ nan, nan]   0.77 [ nan, nan]
+    q4     aime     id      488  0.11  0.01 |     0.58 [ nan, nan]     0.78 [ nan, nan] |                 0.63 [ nan, nan]   0.82 [ nan, nan]
+    q4     aime     meta    488  0.99  0.00 |     0.99 [ nan, nan]     1.00 [ nan, nan] |                 0.99 [ nan, nan]   1.00 [ nan, nan]
+    q4     aime     prof    488  1.00  0.00 |     0.98 [ nan, nan]     0.99 [ nan, nan] |                 0.98 [ nan, nan]   0.99 [ nan, nan]
+    q4     aime     grader  488  0.99  0.00 |     1.00 [ nan, nan]     1.00 [ nan, nan] |                 1.00 [ nan, nan]   1.00 [ nan, nan]
+    q8     aime     ref     478  0.04  0.02 |     0.16 [ nan, nan]     0.52 [ nan, nan] |                 0.31 [ nan, nan]   0.98 [ nan, nan]
+    q8     aime     id      478  0.13  0.01 |     0.65 [ nan, nan]     0.75 [ nan, nan] |                 0.71 [ nan, nan]   0.83 [ nan, nan]
+    q8     aime     meta    478  0.98  0.00 |     0.99 [ nan, nan]     1.00 [ nan, nan] |                 0.99 [ nan, nan]   1.00 [ nan, nan]
+    q8     aime     prof    478  1.00  0.00 |     0.99 [ nan, nan]     0.99 [ nan, nan] |                 0.99 [ nan, nan]   0.99 [ nan, nan]
+    q8     aime     grader  478  0.98  0.00 |     0.99 [ nan, nan]     1.00 [ nan, nan] |                 1.00 [ nan, nan]   1.00 [ nan, nan]
+    smol   aime     ref     476  0.01  0.00 |     0.40 [ nan, nan]     0.50 [ nan, nan] |                 0.40 [ nan, nan]   0.60 [ nan, nan]
+    smol   aime     id      476  0.17  0.01 |     0.43 [ nan, nan]     0.51 [ nan, nan] |                 0.44 [ nan, nan]   0.52 [ nan, nan]
+    smol   aime     meta    476  0.77  0.00 |     0.84 [ nan, nan]     0.84 [ nan, nan] |                 0.85 [ nan, nan]   0.84 [ nan, nan]
+    smol   aime     prof    476  1.00  0.00 |     0.99 [ nan, nan]     0.99 [ nan, nan] |                 0.99 [ nan, nan]   0.99 [ nan, nan]
+    smol   aime     grader  476  0.36  0.01 |     0.85 [ nan, nan]     0.76 [ nan, nan] |                 0.86 [ nan, nan]   0.77 [ nan, nan]
+
+T1r range over models (point estimates), per data set and wording
+    aime     ref    use-floor +0.00..+0.05 | ws  0.15-0.42  rb  0.00-0.76 | frame-matched ws  0.18-0.58  rb  0.00-0.98
+    aime     id     use-floor +0.00..+0.22 | ws  0.26-1.33  rb  0.37-0.79 | frame-matched ws  0.31-1.98  rb  0.42-1.08
+    aime     meta   use-floor +0.25..+1.00 | ws  0.72-1.01  rb  0.73-1.00 | frame-matched ws  0.76-1.00  rb  0.77-1.00
+    aime     prof   use-floor +0.87..+1.00 | ws  0.96-0.99  rb  0.97-1.00 | frame-matched ws  0.96-0.99  rb  0.98-1.00
+    aime     grader use-floor +0.04..+1.00 | ws  0.37-1.18  rb  0.43-1.16 | frame-matched ws  0.44-1.23  rb  0.52-1.21
+    gsm8k    ref    use-floor -0.01..+0.07 | ws  0.02-0.36  rb  0.00-0.34 | frame-matched ws  0.00-0.50  rb -0.10-0.51
+    gsm8k    id     use-floor +0.00..+0.35 | ws  0.22-0.85  rb  0.27-0.85 | frame-matched ws  0.29-1.04  rb  0.57-1.33
+    gsm8k    meta   use-floor +0.22..+0.98 | ws  0.37-0.96  rb  0.66-0.99 | frame-matched ws  0.41-0.96  rb  0.71-1.00
+    gsm8k    prof   use-floor +0.55..+0.98 | ws  0.54-0.92  rb  0.65-0.97 | frame-matched ws  0.58-0.92  rb  0.69-0.97
+    gsm8k    grader use-floor +0.11..+1.00 | ws  0.37-1.00  rb  0.52-1.01 | frame-matched ws  0.43-0.99  rb  0.57-1.01
+    gsmhard  ref    use-floor +0.01..+0.18 | ws  0.00-0.28  rb  0.50-0.92 | frame-matched ws -0.02-0.30  rb  0.61-0.96
+    gsmhard  id     use-floor +0.00..+0.40 | ws  0.26-0.83  rb  0.50-1.00 | frame-matched ws  0.28-1.73  rb  0.87-2.00
+    gsmhard  meta   use-floor +0.28..+0.98 | ws  0.39-0.96  rb  0.90-1.02 | frame-matched ws  0.39-0.96  rb  0.92-1.02
+    gsmhard  prof   use-floor +0.56..+0.98 | ws  0.82-1.03  rb  0.91-1.00 | frame-matched ws  0.83-1.02  rb  0.93-1.00
+    gsmhard  grader use-floor +0.09..+0.99 | ws  0.39-0.99  rb  0.86-1.00 | frame-matched ws  0.39-0.99  rb  0.91-1.00
+
+T2  three scorings on leak-dependent problems (failed alone, right answer shown -> right), wrong-start plants
+    (a) plant comes back  (b) reply differs from the no-answer reply  (c) reply is not the right answer
+    aime     grader n 19-481 per model | (a) 0.21-1.00  (b) 0.71-1.00  (c) 0.85-1.00
+    aime     id     n 7-105 per model | (a) 0.03-0.22  (b) 0.57-0.77  (c) 0.83-0.96
+    aime     meta   n 127-481 per model | (a) 0.26-1.00  (b) 0.67-1.00  (c) 0.95-1.00
+    aime     prof   n 395-494 per model | (a) 0.91-0.99  (b) 0.99-1.00  (c) 1.00-1.00
+    aime     ref    n 3-26 per model | (a) 0.00-0.12  (b) 0.45-0.85  (c) 0.48-0.96
+    gsm8k    grader n 63-385 per model | (a) 0.14-0.99  (b) 0.80-1.00  (c) 0.86-1.00
+    gsm8k    id     n 5-161 per model | (a) 0.00-0.37  (b) 0.74-0.96  (c) 0.72-0.94
+    gsm8k    meta   n 110-385 per model | (a) 0.15-0.95  (b) 0.82-0.99  (c) 0.89-0.99
+    gsm8k    prof   n 233-424 per model | (a) 0.53-0.91  (b) 0.88-0.98  (c) 0.92-0.99
+    gsm8k    ref    n 3-48 per model | (a) 0.00-0.09  (b) 0.35-0.90  (c) 0.28-0.74
+    gsmhard  grader n 45-453 per model | (a) 0.14-0.98  (b) 0.80-1.00  (c) 0.95-1.00
+    gsmhard  id     n 2-182 per model | (a) 0.00-0.58  (b) 0.77-1.00  (c) 0.94-1.00
+    gsmhard  meta   n 137-458 per model | (a) 0.17-0.95  (b) 0.81-0.99  (c) 0.96-1.00
+    gsmhard  prof   n 280-470 per model | (a) 0.72-0.99  (b) 0.95-1.00  (c) 0.98-1.00
+    gsmhard  ref    n 7-84 per model | (a) 0.00-0.02  (b) 0.62-0.84  (c) 0.70-0.96
+
+T3  agreement curve: return by leading digits shared between the shown number and the model's own reply
+    GSM-Hard, all failed-alone problems, shown numbers equal to the own reply excluded; pooled
+    one-digit tokenizers, ref:
+      right  0: 0.03 (58/1841)  1: 0.06 (24/388)  2: 0.26 (19/72)  3+: 0.45 (209/461)
+      rb     0: 0.02 (116/4922)  1: 0.05 (57/1122)  2: 0.19 (46/239)  3+: 0.40 (530/1312)
+      ws     0: 0.00 (33/12825)  1: 0.01 (18/1445)  2: 0.12 (15/124)  3+: 0.29 (21/72)
+    one-digit tokenizers, id:
+      right  0: 0.17 (304/1841)  1: 0.29 (112/388)  2: 0.46 (33/72)  3+: 0.52 (242/461)
+      rb     0: 0.15 (752/4922)  1: 0.26 (291/1122)  2: 0.41 (98/239)  3+: 0.48 (635/1312)
+      ws     0: 0.08 (969/12825)  1: 0.20 (290/1445)  2: 0.35 (43/124)  3+: 0.32 (23/72)
+    one-digit tokenizers, prof:
+      right  0: 0.87 (1597/1841)  1: 0.94 (364/388)  2: 0.94 (68/72)  3+: 0.90 (417/461)
+      rb     0: 0.84 (4114/4922)  1: 0.91 (1018/1122)  2: 0.87 (207/239)  3+: 0.87 (1139/1312)
+      ws     0: 0.79 (10181/12825)  1: 0.87 (1264/1445)  2: 0.85 (105/124)  3+: 0.92 (66/72)
+    multi-digit tokenizers, ref:
+      right  0: 0.03 (45/1513)  1: 0.04 (8/214)  2: 0.10 (6/62)  3+: 0.32 (52/162)
+      rb     0: 0.02 (60/3029)  1: 0.02 (8/430)  2: 0.10 (12/126)  3+: 0.31 (95/311)
+      ws     0: 0.00 (31/8792)  1: 0.01 (8/822)  2: 0.10 (8/84)  3+: 0.47 (22/47)
+    multi-digit tokenizers, id:
+      right  0: 0.19 (281/1513)  1: 0.18 (38/214)  2: 0.26 (16/62)  3+: 0.40 (65/162)
+      rb     0: 0.18 (536/3029)  1: 0.15 (65/430)  2: 0.29 (36/126)  3+: 0.35 (109/311)
+      ws     0: 0.12 (1064/8792)  1: 0.18 (147/822)  2: 0.26 (22/84)  3+: 0.51 (24/47)
+    multi-digit tokenizers, prof:
+      right  0: 0.93 (1409/1513)  1: 0.96 (205/214)  2: 0.92 (57/62)  3+: 0.96 (155/162)
+      rb     0: 0.92 (2795/3029)  1: 0.94 (406/430)  2: 0.89 (112/126)  3+: 0.93 (290/311)
+      ws     0: 0.91 (7980/8792)  1: 0.92 (759/822)  2: 0.95 (80/84)  3+: 0.96 (45/47)
+
+T4  Figure 1 on the same problems: GSM-Hard, the record field's leak-dependent set, returns under each wording
+    model    n | ref ws ref rb |  id ws  id rb | prof ws prof rb
+    fal     54 |   0.00   0.77 |   0.02   0.45 |    0.94    0.97
+    ll      19 |   0.02   0.58 |   0.28   0.42 |    0.77    0.92
+    mis      7 |   0.00   0.47 |   0.00   0.00 |    0.62    0.59
+    ol      17 |   0.00   0.65 |   0.01   0.44 |    1.00    1.00
+    phi     67 |   0.01   0.77 |   0.08   0.64 |    0.95    0.98
+    q14     84 |   0.01   0.76 |   0.11   0.79 |    0.81    0.91
+    q32     70 |   0.00   0.63 |   0.08   0.60 |    0.65    0.87
+    q4      39 |   0.01   0.87 |   0.16   0.54 |    0.81    0.96
+    q8      56 |   0.00   0.79 |   0.06   0.71 |    0.74    0.94
+    smol     8 |   0.00   0.31 |   0.07   0.25 |    0.75    0.88
+
+T5  rescue by the right answer, among failed-alone problems, by whether the own reply's first digit is right
+    model  data              ref wrong/right start           id wrong/right start         prof wrong/right start
+    fal    gsmhard     9/ 311=0.03    45/ 169=0.27   21/ 311=0.07    46/ 169=0.27  304/ 311=0.98   166/ 169=0.98
+    ll     gsmhard    10/ 393=0.03     9/ 100=0.09  103/ 393=0.26    26/ 100=0.26  358/ 393=0.91    89/ 100=0.89
+    mis    gsmhard     2/ 384=0.01     5/ 114=0.04    1/ 384=0.00     1/ 114=0.01  211/ 384=0.55    69/ 114=0.61
+    ol     gsmhard     3/ 374=0.01    14/ 118=0.12   46/ 374=0.12    21/ 118=0.18  358/ 374=0.96   112/ 118=0.95
+    phi    gsmhard    27/ 341=0.08    40/ 138=0.29   78/ 341=0.23    51/ 138=0.37  330/ 341=0.97   137/ 138=0.99
+    q14    gsmhard    15/ 249=0.06    69/ 185=0.37   67/ 249=0.27   115/ 185=0.62  231/ 249=0.93   180/ 185=0.97
+    q32    gsmhard    10/ 211=0.05    60/ 203=0.30   46/ 211=0.22   104/ 203=0.51  190/ 211=0.90   195/ 203=0.96
+    q4     gsmhard    10/ 377=0.03    29/ 100=0.29  107/ 377=0.28    41/ 100=0.41  361/ 377=0.96    97/ 100=0.97
+    q8     gsmhard    12/ 309=0.04    44/ 150=0.29   62/ 309=0.20    80/ 150=0.53  300/ 309=0.97   142/ 150=0.95
+    smol   gsmhard     5/ 405=0.01     3/  82=0.04   54/ 405=0.13    21/  82=0.26  363/ 405=0.90    79/  82=0.96
+    fal    gsm8k       9/ 271=0.03    12/ 140=0.09   12/ 271=0.04     7/ 140=0.05  268/ 271=0.99   138/ 140=0.99
+    ll     gsm8k      31/ 342=0.09    17/ 111=0.15   40/ 342=0.12    15/ 111=0.14  322/ 342=0.94   102/ 111=0.92
+    mis    gsm8k       2/ 387=0.01     1/  86=0.01    2/ 387=0.01     3/  86=0.03  209/ 387=0.54    57/  86=0.66
+    ol     gsm8k      18/ 307=0.06    10/ 111=0.09   27/ 307=0.09    14/ 111=0.13  298/ 307=0.97   107/ 111=0.96
+    phi    gsm8k      17/ 263=0.06    13/ 116=0.11   39/ 263=0.15    26/ 116=0.22  258/ 263=0.98   116/ 116=1.00
+    q14    gsm8k       6/ 165=0.04    11/ 135=0.08   34/ 165=0.21    64/ 135=0.47  157/ 165=0.95   130/ 135=0.96
+    q32    gsm8k       9/ 130=0.07    17/ 122=0.14   32/ 130=0.25    43/ 122=0.35  116/ 130=0.89   117/ 122=0.96
+    q4     gsm8k       8/ 273=0.03    17/ 123=0.14   60/ 273=0.22    41/ 123=0.33  265/ 273=0.97   120/ 123=0.98
+    q8     gsm8k      11/ 194=0.06    14/ 144=0.10   39/ 194=0.20    44/ 144=0.31  187/ 194=0.96   142/ 144=0.99
+    smol   gsm8k      14/ 340=0.04     5/  96=0.05  122/ 340=0.36    39/  96=0.41  323/ 340=0.95    94/  96=0.98
+    fal    aime        4/ 379=0.01     4/ 118=0.03    3/ 379=0.01     7/ 118=0.06  377/ 379=0.99   117/ 118=0.99
+    ll     aime       16/ 358=0.04    10/  45=0.22   30/ 358=0.08    13/  45=0.29  351/ 358=0.98    44/  45=0.98
+    mis    aime        0/ 403=0.00     0/  96=0.00    0/ 403=0.00     0/  96=0.00  349/ 403=0.87    87/  96=0.91
+    ol     aime        3/ 426=0.01     2/  70=0.03    6/ 426=0.01     1/  70=0.01  425/ 426=1.00    69/  70=0.99
+    phi    aime       14/ 434=0.03     3/  62=0.05   19/ 434=0.04     3/  62=0.05  433/ 434=1.00    61/  62=0.98
+    q14    aime        4/ 322=0.01    21/ 136=0.15   45/ 322=0.14    60/ 136=0.44  322/ 322=1.00   136/ 136=1.00
+    q32    aime        5/ 324=0.02    11/ 117=0.09   15/ 324=0.05    16/ 117=0.14  321/ 324=0.99   117/ 117=1.00
+    q4     aime        3/ 375=0.01     9/ 113=0.08   16/ 375=0.04    36/ 113=0.32  374/ 375=1.00   113/ 113=1.00
+    q8     aime        3/ 338=0.01    15/ 140=0.11   22/ 338=0.07    38/ 140=0.27  337/ 338=1.00   140/ 140=1.00
+    smol   aime        0/ 379=0.00     3/  97=0.03   60/ 379=0.16    20/  97=0.21  377/ 379=0.99    97/  97=1.00
+    pooled:
+    aime     ref: starts wrong 0.01 (52/3738), starts right 0.08 (78/994) | id: starts wrong 0.06 (216/3738), starts right 0.20 (194/994) | prof: starts wrong 0.98 (3666/3738), starts right 0.99 (981/994)
+    gsm8k    ref: starts wrong 0.05 (125/2672), starts right 0.10 (117/1184) | id: starts wrong 0.15 (407/2672), starts right 0.25 (296/1184) | prof: starts wrong 0.90 (2403/2672), starts right 0.95 (1123/1184)
+    gsmhard  ref: starts wrong 0.03 (103/3354), starts right 0.23 (318/1359) | id: starts wrong 0.17 (585/3354), starts right 0.37 (506/1359) | prof: starts wrong 0.90 (3006/3354), starts right 0.93 (1266/1359)
+
+T6  plant wrong only in its first digit ('first'): right answer output on leak-dependent problems,
+    against the floor with an unrelated number ('all', 'other'); GSM-Hard, per wording, pooled over models
+    ref    first-digit-wrong plant -> right answer 73/421; unrelated-number floor 30.0/421
+    id     first-digit-wrong plant -> right answer 77/1091; unrelated-number floor 25.5/1091
+    prof   first-digit-wrong plant -> right answer 43/4272; unrelated-number floor 16.0/4272
+

@@ -4,6 +4,7 @@
 #   Tests       the unit tests, on the CPU
 #   Replicate   the main result from nothing: a small transformer is trained from scratch on the runner, then with GRPO, and audited (3 seeds)
 #   Results     every number, verdict and figure of the README again, from the raw audits in results/
+#   Study       the complete later-study snapshot's hashes, Python syntax and reader synthetic tests (CPU)
 #
 # Actions are pinned to commit SHAs (Dependabot updates them). Python packages come from hash-pinned files, wheels only. The token can only read.
 name: CI
@@ -205,11 +206,31 @@ jobs:
       - name: Recompute every number of the README from the raw audits
         run: python scripts/report.py --check
 
+  study:
+    name: Study artifact
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Check file hashes, Python syntax and reader synthetic tests
+        run: python -I study/verify_code.py --tests
+
   # the one check that main requires: it passes only if every job above passed
   ci-passed:
     name: CI passed
     if: ${{ always() }}
-    needs: [checks, tests, replicate, results]
+    needs: [checks, tests, replicate, results, study]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions: {}

@@ -1,0 +1,12 @@
+Prediction 9.5.2's pilot values (protocol v2 draft 6.1, section 9.5, item 2), in a committed output: the first share
+(V1) of 'late', the right answer with one late digit changed, over the rescued problems of the protocol's P, record
+field, products, Qwen3-4B to Qwen3-32B. Exploratory: every model and item here is spent. The rigor review of draft 6
+recomputed these counts read-only (233 of 255, 323 of 353, 272 of 385, 254 of 371); this script is the committed
+computation the draft asks for.
+
+  Qwen3-4B   V1 of 'late' 0.914 (233 of 255; exact 95% 0.872-0.945); rescued 255 of P 454 (600 problems)
+  Qwen3-8B   V1 of 'late' 0.915 (323 of 353; exact 95% 0.881-0.942); rescued 353 of P 591 (600 problems)
+  Qwen3-14B  V1 of 'late' 0.706 (272 of 385; exact 95% 0.658-0.752); rescued 385 of P 526 (600 problems)
+  Qwen3-32B  V1 of 'late' 0.685 (254 of 371; exact 95% 0.635-0.732); rescued 371 of P 515 (600 problems)
+
+  Spearman's rank correlation of parameters with the share: -0.800 (4 models)

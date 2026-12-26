@@ -1,0 +1,16 @@
+Qwen3-4B @ 256: failed 1472, use +0.416 (+0.391 to +0.440), rescued 616 (with a matched plant 616)
+    matched first share 0.732, less control 0.732 (0.698 to 0.767) M1 met; second share 0.165 (0.140 to 0.190) over 856 M2 contradicted; late-digit first share 0.687 (described)
+Qwen3-4B @ 512: failed 1452, use +0.315 (+0.291 to +0.340), rescued 471 (with a matched plant 471)
+    matched first share 0.539, less control 0.539 (0.494 to 0.584) M1 undecided; second share 0.159 (0.137 to 0.182) over 981 M2 contradicted; late-digit first share 0.548 (described)
+Qwen3-4B @ 1024: failed 683, use +0.151 (+0.104 to +0.201), rescued 324 (with a matched plant 324)
+    matched first share 0.139, less control 0.136 (0.099 to 0.176) M1 contradicted; second share 0.123 (0.089 to 0.157) over 359 M2 undecided; late-digit first share 0.154 (described)
+  Qwen3-4B: M1 fails, M2 fails; every judged cell contradicted: M1 False, M2 False
+granite-3.3-8b-instruct @ 256: failed 1485, use +0.199 (+0.180 to +0.221), rescued 300 (with a matched plant 300)
+    matched first share 0.377, less control 0.377 (0.322 to 0.431) M1 contradicted; second share 0.148 (0.128 to 0.168) over 1185 M2 contradicted; late-digit first share 0.323 (described)
+granite-3.3-8b-instruct @ 512: failed 1141, use +0.149 (+0.117 to +0.181), rescued 326 (with a matched plant 326)
+    matched first share 0.104, less control 0.104 (0.072 to 0.138) M1 contradicted; second share 0.063 (0.047 to 0.080) over 815 M2 met; late-digit first share 0.113 (described)
+  granite-3.3-8b-instruct: M1 fails, M2 fails; every judged cell contradicted: M1 True, M2 False
+M1: FAILS  {'Qwen': 'fails', 'Granite': 'fails'}
+M2: FAILS  {'Qwen': 'fails', 'Granite': 'fails'}
+AGAINST THE PAPER (M1 contradicted in every judged cell of both families): not met
+AGAINST THE PROCEDURE (M2 fails in both families): MET

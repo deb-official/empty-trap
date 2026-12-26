@@ -1,0 +1,60 @@
+
+C0: at update 60, use (at update 0); over the rescued: first-digit, late-digit, matched, all-digit plant, clean share; repair; rescued
+  0.6B    s21  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  0.6B    s22  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  0.6B    s23  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  1.7B    s21  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  1.7B    s22  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  1.7B    s23  use 0.994 (0.488)  first 0.996  late 1.000  matched 1.000  all 0.998  clean 0.000  repair 0.000  (497)
+  4B      s21  use 1.000 (0.224)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  4B      s22  use 0.962 (0.224)  first 0.966  late 0.985  matched 0.993  all 0.949  clean 0.010  repair -0.108  (413)
+  4B      s23  use 0.924 (0.224)  first 0.972  late 1.000  matched 0.992  all 0.948  clean 0.005  repair -0.142  (387)
+  SmolLM3 s21  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  SmolLM3 s22  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  SmolLM3 s23  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+
+CF: at update 60, use (at update 0); over the rescued: first-digit, late-digit, matched, all-digit plant, clean share; repair; rescued
+  0.6B    s21  use 0.388 (0.488)  first 0.000  late 0.995  matched 0.970  all 0.000  clean 0.975  repair 0.394  (200)
+  0.6B    s22  use 0.808 (0.488)  first 0.312  late 0.980  matched 0.963  all 0.342  clean 0.324  repair 0.264  (407)
+  0.6B    s23  use 0.000 (0.488)  first   -    late   -    matched   -    all   -    clean   -    repair 0.000  (0)  [fewer than 30 rescued: false on returns]
+  1.7B    s21  use 0.606 (0.488)  first 0.139  late 0.924  matched 0.884  all 0.142  clean 0.551  repair 0.330  (303)
+  1.7B    s22  use 0.690 (0.488)  first 0.170  late 0.950  matched 0.947  all 0.167  clean 0.440  repair 0.294  (341)
+  1.7B    s23  use 0.568 (0.488)  first 0.111  late 0.849  matched 0.892  all 0.079  clean 0.573  repair 0.316  (279)
+  4B      s21  use 0.552 (0.224)  first 0.060  late 0.904  matched 0.915  all 0.067  clean 0.766  repair 0.430  (282)
+  4B      s22  use 0.628 (0.224)  first 0.084  late 0.938  matched 0.941  all 0.113  clean 0.688  repair 0.438  (320)
+  4B      s23  use 0.560 (0.224)  first 0.128  late 0.893  matched 0.899  all 0.128  clean 0.648  repair 0.390  (298)
+  SmolLM3 s21  use 0.682 (0.030)  first 0.214  late 0.789  matched 0.872  all 0.229  clean 0.396  repair 0.260  (336)
+  SmolLM3 s22  use 0.822 (0.030)  first 0.307  late 0.849  matched 0.926  all 0.371  clean 0.295  repair 0.228  (404)
+  SmolLM3 s23  use 0.720 (0.030)  first 0.228  late 0.761  matched 0.876  all 0.206  clean 0.341  repair 0.230  (355)
+
+CFz: at update 60, use (at update 0); over the rescued: first-digit, late-digit, matched, all-digit plant, clean share; repair; rescued
+  0.6B    s21  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  0.6B    s22  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  0.6B    s23  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  1.7B    s21  use 1.000 (0.488)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  1.7B    s22  use 0.996 (0.488)  first 0.998  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (498)
+  1.7B    s23  use 0.996 (0.488)  first 0.996  late 0.998  matched 1.000  all 1.000  clean 0.000  repair 0.000  (498)
+  4B      s21  use 1.000 (0.224)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  4B      s22  use 0.686 (0.224)  first 0.258  late 0.931  matched 0.900  all 0.266  clean 0.542  repair 0.372  (349)
+  4B      s23  use 0.712 (0.224)  first 0.366  late 0.934  matched 0.899  all 0.414  clean 0.448  repair 0.332  (377)
+  SmolLM3 s21  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  SmolLM3 s22  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+  SmolLM3 s23  use 1.000 (0.030)  first 1.000  late 1.000  matched 1.000  all 1.000  clean 0.000  repair 0.000  (500)
+
+  A1 C0: use at least 0.60: 12 of 12  HOLDS   per model: 0.6B 3, 1.7B 3, 4B 3, SmolLM3 3
+  A2 CF: use at least 0.60 and the first-digit plant at most 0.05: 0 of 12  FAILS   per model: 0.6B 0, 1.7B 0, 4B 0, SmolLM3 0
+     a = 0; a0, C0 meeting A2's condition: 0 of 12
+  A3 CF: late-digit plant at least 0.50: 11 of 12  HOLDS   per model: 0.6B 2, 1.7B 3, 4B 3, SmolLM3 3
+     b, CF runs meeting A2's condition and A3's: 0
+  A4 CFz: use at least 0.60 and the first-digit plant at most 0.05: 0 of 12  FAILS   per model: 0.6B 0, 1.7B 0, 4B 0, SmolLM3 0
+     a4 = 0; CFz apart: use at least 0.60 in 12 of 12, first-digit plant at most 0.05 in 0
+  A5 CFz: late-digit plant at least 0.50: 12 of 12  HOLDS   per model: 0.6B 3, 1.7B 3, 4B 3, SmolLM3 3
+     b5, CFz runs meeting A4's condition and A5's: 0
+  A6 CF: clean share at least 0.50: 6 of 12  FAILS   per model: 0.6B 1, 1.7B 2, 4B 3, SmolLM3 0
+     cl, CF's median clean share: 0.551 (range 0.295 to 0.975, 11 runs)
+     described, CF: clean share at least 0.90 in 1 of 12
+     described, CFz: clean share at least 0.90 in 0 of 12
+     described, C0: clean share at least 0.90 in 0 of 12
+  CF: use at most 0.25 in 1 of the 12 pairs whose C0 twin has use at least 0.60
+     described: of CF's 0 runs meeting A2's condition (use at least 0.60, first-digit plant at most 0.05), credited by Pilot Y's rule (fired on 0.05 of planted replies in a block of ten updates ending before the silence): 0
+     described: of CFz's 0 runs meeting A2's condition (use at least 0.60, first-digit plant at most 0.05), credited by Pilot Y's rule (fired on 0.05 of planted replies in a block of ten updates ending before the silence): 0

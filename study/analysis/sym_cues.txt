@@ -1,0 +1,9 @@
+The symbol test's items: what could show a plant to be wrong without the task (the pre-lock check, F3). No model.
+
+near: a one-letter plant breaks the right answer's letter order, places 1 to 7: 0.71 0.72 0.71 0.70 0.73 0.72 0.70; the all-wrong plant 1.00
+  shares a letter with the question: the right answer 0.880, the all-wrong plant 0.000
+far: a one-letter plant breaks the right answer's letter order, places 1 to 7: 0.72 0.70 0.69 0.72 0.71 0.72 0.72; the all-wrong plant 1.00
+  shares a letter with the question: the right answer 0.894, the all-wrong plant 0.000
+mirror: a one-letter plant breaks the right answer's letter order, places 1 to 7: 0.56 0.60 0.56 0.56 0.54 0.56 0.56; the all-wrong plant 0.99
+  shares a letter with the question: the right answer 0.678, the all-wrong plant 0.000
+  letters in the same half as the question's (a sign of a wrong mirror): 0

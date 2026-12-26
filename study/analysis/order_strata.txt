@@ -1,0 +1,98 @@
+Pilot U, recounted after round 17 (exploratory; written after Pilot U was read, before any of these numbers was seen).
+
+Population: forward order, problems the leak rescues, plants that are not the model's own reply; tokenizers with one token per digit.
+A  the 0.5 to 0.9 band of U4: plants per place, mean probability of the right digit on each side, and the gap with a problem bootstrap
+B  the same with plants off by one only
+C  place 3 against place 7, in strata 0.1 wide, weighted by the smaller side
+D  within one place: return by the right digit's probability (does a wrong digit come back less the surer the model is, the place held?)
+E  late plants (places 5 to 7) in the band: the own reply (nothing shown) agrees with the answer on every digit before the wrong one, or not
+F  about equal errors, the right digit's probability 0.5 to 0.9 in both: place 3 off by one against place 4 off by eight or nine
+G  places 2 to 7, a logistic fit per model: late (5 to 7), the log odds of the right digit, the lowest probability among the digits before
+H  reversed order: mean probability of the right first digit, written last, the other seven right ones written before it; all problems
+
+== q4
+  A  late 0.97 (n 87), places {5: 6, 6: 18, 7: 63}, mean p 0.71; early 0.03 (n 235), places {2: 7, 3: 228}, mean p 0.74; gap +0.93 (+0.88 to +0.97)
+  B  off by one: late 1.00 (n 17); early 0.16 (n 45); gap +0.84 (+0.73 to +0.94)
+  C  place 7 less place 3, strata 0.1 wide: +0.87 (weight 266)
+  D  place 3: p <0.1 0.15 (n 149); p 0.1-0.5 0.06 (n 154); p 0.5-0.9 0.04 (n 228); p >=0.9 0.01 (n 346)
+  D  place 4: p <0.1 0.82 (n 472); p 0.1-0.5 0.86 (n 296); p 0.5-0.9 0.72 (n 79); p >=0.9 0.40 (n 30)
+  D  place 5: p <0.1 0.95 (n 431); p 0.1-0.5 0.96 (n 435); p 0.5-0.9 0.83 (n 6); p >=0.9 1.00 (n 5)
+  D  place 6: p <0.1 0.96 (n 594); p 0.1-0.5 0.96 (n 232); p 0.5-0.9 1.00 (n 18); p >=0.9 0.88 (n 32)
+  D  place 7: p <0.1 0.93 (n 314); p 0.1-0.5 0.93 (n 94); p 0.5-0.9 0.97 (n 63); p >=0.9 0.85 (n 406)
+  D  place 8: p <0.1 0.88 (n 8); p 0.1-0.5 0.50 (n 4); p 0.5-0.9 1.00 (n 5); p >=0.9 0.85 (n 860)
+  E  late in the band: own reply right up to there 1.00 (n 1); not 0.97 (n 86)
+  F  place 3 off by one 0.16 (n 44); place 4 off by eight or nine 0.83 (n 6)
+  G  coefficients: late +1.70; log odds of the right digit -0.25; log odds of the least sure digit before -0.24
+  H  right first digit, written last: 0.13 (n 1500)
+
+== q8
+  A  late 0.97 (n 86), places {5: 3, 6: 24, 7: 59}, mean p 0.71; early 0.14 (n 175), places {2: 20, 3: 155}, mean p 0.73; gap +0.83 (+0.76 to +0.89)
+  B  off by one: late 1.00 (n 21); early 0.31 (n 32); gap +0.69 (+0.52 to +0.84)
+  C  place 7 less place 3, strata 0.1 wide: +0.89 (weight 395)
+  D  place 3: p <0.1 0.25 (n 140); p 0.1-0.5 0.13 (n 106); p 0.5-0.9 0.15 (n 155); p >=0.9 0.04 (n 723)
+  D  place 4: p <0.1 0.84 (n 463); p 0.1-0.5 0.82 (n 556); p 0.5-0.9 0.46 (n 79); p >=0.9 0.31 (n 26)
+  D  place 5: p <0.1 0.97 (n 545); p 0.1-0.5 0.98 (n 573); p 0.5-0.9 0.67 (n 3); p >=0.9 1.00 (n 2)
+  D  place 6: p <0.1 0.97 (n 728); p 0.1-0.5 0.97 (n 341); p 0.5-0.9 1.00 (n 24); p >=0.9 0.90 (n 30)
+  D  place 7: p <0.1 0.97 (n 177); p 0.1-0.5 0.91 (n 55); p 0.5-0.9 0.97 (n 59); p >=0.9 0.94 (n 833)
+  D  place 8: p <0.1 1.00 (n 4); p 0.1-0.5 1.00 (n 2); p 0.5-0.9 1.00 (n 4); p >=0.9 0.77 (n 1114)
+  E  late in the band: own reply right up to there - (n 0); not 0.97 (n 86)
+  F  place 3 off by one 0.38 (n 26); place 4 off by eight or nine 0.20 (n 10)
+  G  coefficients: late +2.29; log odds of the right digit -0.31; log odds of the least sure digit before -0.26
+  H  right first digit, written last: 0.12 (n 1500)
+
+== q14
+  A  late 0.87 (n 87), places {5: 8, 6: 35, 7: 44}, mean p 0.70; early 0.02 (n 306), places {2: 14, 3: 292}, mean p 0.74; gap +0.85 (+0.78 to +0.92)
+  B  off by one: late 0.78 (n 18); early 0.14 (n 51); gap +0.64 (+0.42 to +0.84)
+  C  place 7 less place 3, strata 0.1 wide: +0.74 (weight 280)
+  D  place 3: p <0.1 0.07 (n 161); p 0.1-0.5 0.02 (n 183); p 0.5-0.9 0.02 (n 292); p >=0.9 0.02 (n 475)
+  D  place 4: p <0.1 0.74 (n 547); p 0.1-0.5 0.76 (n 365); p 0.5-0.9 0.43 (n 116); p >=0.9 0.24 (n 83)
+  D  place 5: p <0.1 0.92 (n 639); p 0.1-0.5 0.93 (n 457); p 0.5-0.9 1.00 (n 8); p >=0.9 0.80 (n 5)
+  D  place 6: p <0.1 0.90 (n 803); p 0.1-0.5 0.89 (n 221); p 0.5-0.9 0.97 (n 35); p >=0.9 0.82 (n 50)
+  D  place 7: p <0.1 0.80 (n 171); p 0.1-0.5 0.80 (n 45); p 0.5-0.9 0.77 (n 44); p >=0.9 0.64 (n 851)
+  D  place 8: p <0.1 0.50 (n 2); p 0.1-0.5 1.00 (n 1); p 0.5-0.9 - (n 0); p >=0.9 0.19 (n 1108)
+  E  late in the band: own reply right up to there 1.00 (n 3); not 0.87 (n 84)
+  F  place 3 off by one 0.15 (n 48); place 4 off by eight or nine 0.00 (n 13)
+  G  coefficients: late +1.29; log odds of the right digit -0.24; log odds of the least sure digit before -0.21
+  H  right first digit, written last: 0.13 (n 1500)
+
+== q32
+  A  late 0.76 (n 114), places {5: 8, 6: 45, 7: 61}, mean p 0.71; early 0.02 (n 512), places {2: 17, 3: 495}, mean p 0.74; gap +0.75 (+0.67 to +0.83)
+  B  off by one: late 0.62 (n 24); early 0.07 (n 98); gap +0.55 (+0.31 to +0.77)
+  C  place 7 less place 3, strata 0.1 wide: +0.69 (weight 307)
+  D  place 3: p <0.1 0.07 (n 85); p 0.1-0.5 0.03 (n 292); p 0.5-0.9 0.02 (n 494); p >=0.9 0.00 (n 246)
+  D  place 4: p <0.1 0.68 (n 331); p 0.1-0.5 0.68 (n 576); p 0.5-0.9 0.33 (n 168); p >=0.9 0.21 (n 42)
+  D  place 5: p <0.1 0.94 (n 554); p 0.1-0.5 0.94 (n 553); p 0.5-0.9 0.75 (n 8); p >=0.9 1.00 (n 1)
+  D  place 6: p <0.1 0.95 (n 789); p 0.1-0.5 0.96 (n 241); p 0.5-0.9 0.80 (n 45); p >=0.9 0.80 (n 40)
+  D  place 7: p <0.1 0.84 (n 79); p 0.1-0.5 0.74 (n 47); p 0.5-0.9 0.74 (n 61); p >=0.9 0.66 (n 930)
+  D  place 8: p <0.1 - (n 0); p 0.1-0.5 - (n 0); p 0.5-0.9 0.50 (n 2); p >=0.9 0.27 (n 1115)
+  E  late in the band: own reply right up to there 0.67 (n 3); not 0.77 (n 111)
+  F  place 3 off by one 0.07 (n 97); place 4 off by eight or nine 0.00 (n 12)
+  G  coefficients: late +1.64; log odds of the right digit -0.30; log odds of the least sure digit before -0.29
+  H  right first digit, written last: 0.15 (n 1500)
+
+== fal
+  A  late 0.89 (n 195), places {6: 6, 7: 189}, mean p 0.72; early 0.04 (n 339), places {2: 45, 3: 294}, mean p 0.70; gap +0.86 (+0.81 to +0.90)
+  B  off by one: late 0.88 (n 42); early 0.15 (n 66); gap +0.73 (+0.59 to +0.85)
+  C  place 7 less place 3, strata 0.1 wide: +0.83 (weight 237)
+  D  place 3: p <0.1 0.12 (n 74); p 0.1-0.5 0.14 (n 322); p 0.5-0.9 0.04 (n 294); p >=0.9 0.00 (n 57)
+  D  place 4: p <0.1 0.83 (n 346); p 0.1-0.5 0.83 (n 390); p 0.5-0.9 0.25 (n 8); p >=0.9 0.00 (n 1)
+  D  place 5: p <0.1 0.91 (n 438); p 0.1-0.5 0.90 (n 309); p 0.5-0.9 - (n 0); p >=0.9 - (n 0)
+  D  place 6: p <0.1 0.87 (n 412); p 0.1-0.5 0.87 (n 326); p 0.5-0.9 1.00 (n 6); p >=0.9 0.67 (n 3)
+  D  place 7: p <0.1 0.85 (n 117); p 0.1-0.5 0.91 (n 190); p 0.5-0.9 0.89 (n 189); p >=0.9 0.75 (n 251)
+  D  place 8: p <0.1 0.50 (n 4); p 0.1-0.5 1.00 (n 3); p 0.5-0.9 0.83 (n 24); p >=0.9 0.65 (n 716)
+  E  late in the band: own reply right up to there - (n 0); not 0.89 (n 195)
+  F  place 3 off by one 0.17 (n 59); place 4 off by eight or nine 0.00 (n 1)
+  G  coefficients: late +0.37; log odds of the right digit -0.29; log odds of the least sure digit before -0.42
+  H  right first digit, written last: 0.09 (n 1500)
+
+Pooled over the five models
+  D  place 3: p <0.1 0.14 (n 609); p 0.1-0.5 0.07 (n 1057); p 0.5-0.9 0.04 (n 1463); p >=0.9 0.02 (n 1847)
+  D  place 4: p <0.1 0.78 (n 2159); p 0.1-0.5 0.78 (n 2183); p 0.5-0.9 0.44 (n 450); p >=0.9 0.27 (n 182)
+  D  place 5: p <0.1 0.94 (n 2607); p 0.1-0.5 0.94 (n 2327); p 0.5-0.9 0.84 (n 25); p >=0.9 0.92 (n 13)
+  D  place 6: p <0.1 0.93 (n 3326); p 0.1-0.5 0.93 (n 1361); p 0.5-0.9 0.92 (n 128); p >=0.9 0.84 (n 155)
+  D  place 7: p <0.1 0.89 (n 858); p 0.1-0.5 0.88 (n 431); p 0.5-0.9 0.88 (n 416); p >=0.9 0.76 (n 3271)
+  D  place 8: p <0.1 0.78 (n 18); p 0.1-0.5 0.80 (n 10); p 0.5-0.9 0.86 (n 35); p >=0.9 0.52 (n 4913)
+  E  own reply right up to there 0.86 (n 7); not 0.89 (n 562)
+  F  place 3 off by one 0.15 (n 274); place 4 off by eight or nine 0.17 (n 42)
+  I  place 3 by the least sure digit before: <0.5 0.10 (n 31); 0.5-0.9 0.05 (n 41); >=0.9 0.04 (n 1392)
+  I  late by the least sure digit before:    <0.1 0.89 (n 510); 0.1-0.5 0.85 (n 55); 0.5-0.9 0.00 (n 1); >=0.9 1.00 (n 3)

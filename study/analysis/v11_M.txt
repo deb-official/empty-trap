@@ -1,0 +1,17 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: 39ac4690682970409ae470fccad58edc3e7912f5d6ea5eb2de26353f560e87b7
+Traceback (most recent call last):
+  File "/home/ubuntu/code-v11/analysis/v11_read.py", line 1186, in <module>
+    main(sys.argv[1:])
+  File "/home/ubuntu/code-v11/analysis/v11_read.py", line 1181, in main
+    f(rest, strict=not smoke, **({"lost": tuple(lost)} if a[0].startswith("part_") else {}))
+  File "/home/ubuntu/code-v11/analysis/v11_read.py", line 886, in part_m
+    cnt = Counter(r["set"] for r in rows)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/collections/__init__.py", line 599, in __init__
+    self.update(iterable, **kwds)
+  File "/home/ubuntu/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/collections/__init__.py", line 690, in update
+    _count_elements(self, iterable)
+  File "/home/ubuntu/code-v11/analysis/v11_read.py", line 886, in <genexpr>
+    cnt = Counter(r["set"] for r in rows)
+                  ~^^^^^^^
+KeyError: 'set'

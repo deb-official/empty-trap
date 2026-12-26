@@ -1,0 +1,26 @@
+{
+ "Llama-3.1-8B-Instruct": {
+  "repo": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+  "template_date": "26 Jul 2024",
+  "max_prompt_tokens": {"reasoning": 536, "direct": 488},
+  "render_job": 12924020
+ },
+ "Falcon3-7B-Instruct": {
+  "repo": "tiiuae/Falcon3-7B-Instruct",
+  "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "chat_template_sha256": "914ccd80356f5822d1a50d97546e37f60c04ed831fe431aa40346574ec266901",
+  "template_date": null,
+  "max_prompt_tokens": {"reasoning": 618, "direct": 567},
+  "render_job": 12924020
+ },
+ "Mistral-7B-Instruct-v0.3": {
+  "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "chat_template_sha256": "e16746b40344d6c5b5265988e0328a0bf7277be86f1c335156eae07e29c82826",
+  "template_date": null,
+  "max_prompt_tokens": {"reasoning": 566, "direct": 515},
+  "render_job": 12924020
+ }
+}

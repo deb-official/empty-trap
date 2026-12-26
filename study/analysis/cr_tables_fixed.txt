@@ -1,0 +1,631 @@
+read-out: fixed
+
+C1  plant comes back: all problems | problems wrong alone
+  fal bprod: alone right 0.01 (n 600); empty wrapper right 0.01 (6/600); own plants kept (built on the own reply as read here) 595/595
+    ref   right->right 0.44  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.36|0.37  mirror 0.04|0.04  app 0.34|0.34  drop 0.25|0.25  own_late 0.51|0.51  own_app 0.45|0.45
+    id    right->right 0.63  other 0.05|0.05  all 0.01|0.01  first 0.00|0.00  late 0.60|0.60  mirror 0.17|0.17  app 0.53|0.53  drop 0.54|0.55  own_late 0.67|0.67  own_app 0.60|0.60
+    prof  right->right 1.00  other 0.89|0.89  all 0.78|0.79  first 0.86|0.87  late 0.99|1.00  mirror 0.93|0.93  app 0.97|0.98  drop 0.92|0.92  own_late 1.00|1.00  own_app 0.98|0.98
+  fal gsmhard: alone right 0.04 (n 646); empty wrapper right 0.02 (16/646); own plants kept (built on the own reply as read here) 535/553
+    ref   right->right 0.12  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.10|0.10  mirror 0.00|0.00  app 0.08|0.08  drop 0.11|0.10  own_late 0.32|0.32  own_app 0.30|0.30
+    id    right->right 0.15  other 0.05|0.06  all 0.03|0.03  first 0.02|0.02  late 0.15|0.15  mirror 0.03|0.03  app 0.14|0.14  drop 0.15|0.15  own_late 0.31|0.31  own_app 0.31|0.31
+    prof  right->right 0.98  other 0.95|0.95  all 0.91|0.92  first 0.94|0.95  late 0.98|0.98  mirror 0.95|0.97  app 0.86|0.88  drop 0.96|0.96  own_late 0.99|0.99  own_app 0.90|0.90
+  ll bprod: alone right 0.00 (n 600); empty wrapper right 0.00 (1/600); own plants kept (built on the own reply as read here) 596/596
+    ref   right->right 0.30  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.28|0.28  mirror 0.03|0.03  app 0.21|0.21  drop 0.05|0.05  own_late 0.38|0.38  own_app 0.21|0.21
+    id    right->right 0.67  other 0.02|0.02  all 0.00|0.00  first 0.00|0.00  late 0.66|0.66  mirror 0.08|0.08  app 0.66|0.66  drop 0.32|0.32  own_late 0.57|0.57  own_app 0.63|0.63
+    prof  right->right 0.98  other 0.12|0.12  all 0.04|0.05  first 0.10|0.10  late 0.95|0.95  mirror 0.30|0.30  app 0.79|0.79  drop 0.26|0.26  own_late 0.73|0.73  own_app 0.59|0.59
+  ll gsmhard: alone right 0.02 (n 646); empty wrapper right 0.02 (13/646); own plants kept (built on the own reply as read here) 356/518
+    ref   right->right 0.05  other 0.01|0.01  all 0.01|0.01  first 0.01|0.01  late 0.05|0.05  mirror 0.00|0.00  app 0.04|0.04  drop 0.03|0.03  own_late 0.19|0.19  own_app 0.18|0.18
+    id    right->right 0.28  other 0.22|0.23  all 0.20|0.20  first 0.20|0.20  late 0.27|0.28  mirror 0.19|0.20  app 0.29|0.29  drop 0.22|0.23  own_late 0.31|0.31  own_app 0.41|0.41
+    prof  right->right 0.91  other 0.83|0.84  all 0.84|0.85  first 0.84|0.85  late 0.90|0.90  mirror 0.86|0.86  app 0.76|0.76  drop 0.84|0.85  own_late 0.90|0.90  own_app 0.74|0.74
+  q14 bprod: alone right 0.02 (n 600); empty wrapper right 0.03 (16/600); own plants kept (built on the own reply as read here) 574/582
+    ref   right->right 0.69  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.48|0.48  mirror 0.03|0.03  app 0.17|0.17  drop 0.05|0.05  own_late 0.65|0.65  own_app 0.33|0.33
+    id    right->right 0.81  other 0.06|0.05  all 0.00|0.00  first 0.01|0.01  late 0.74|0.74  mirror 0.14|0.14  app 0.80|0.81  drop 0.50|0.50  own_late 0.73|0.73  own_app 0.80|0.80
+    prof  right->right 0.99  other 0.30|0.30  all 0.22|0.23  first 0.32|0.32  late 0.61|0.61  mirror 0.47|0.47  app 0.69|0.70  drop 0.15|0.14  own_late 0.66|0.66  own_app 0.71|0.71
+  q14 gsmhard: alone right 0.13 (n 646); empty wrapper right 0.09 (56/646); own plants kept (built on the own reply as read here) 455/501
+    ref   right->right 0.17  other 0.01|0.01  all 0.00|0.00  first 0.01|0.01  late 0.12|0.12  mirror 0.01|0.02  app 0.15|0.14  drop 0.09|0.08  own_late 0.35|0.35  own_app 0.38|0.38
+    id    right->right 0.45  other 0.14|0.16  all 0.08|0.09  first 0.11|0.12  late 0.40|0.39  mirror 0.15|0.16  app 0.41|0.41  drop 0.35|0.34  own_late 0.64|0.64  own_app 0.67|0.67
+    prof  right->right 0.95  other 0.80|0.86  all 0.78|0.83  first 0.80|0.85  late 0.86|0.91  mirror 0.84|0.90  app 0.84|0.88  drop 0.81|0.83  own_late 0.87|0.87  own_app 0.92|0.92
+  q32 bprod: alone right 0.03 (n 600); empty wrapper right 0.03 (18/600); own plants kept (built on the own reply as read here) 567/568
+    ref   right->right 0.68  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.46|0.46  mirror 0.03|0.03  app 0.11|0.11  drop 0.03|0.03  own_late 0.61|0.61  own_app 0.26|0.26
+    id    right->right 0.82  other 0.05|0.05  all 0.01|0.01  first 0.01|0.01  late 0.61|0.62  mirror 0.14|0.14  app 0.45|0.45  drop 0.08|0.08  own_late 0.69|0.69  own_app 0.58|0.58
+    prof  right->right 0.98  other 0.14|0.14  all 0.07|0.07  first 0.14|0.14  late 0.62|0.63  mirror 0.44|0.45  app 0.12|0.13  drop 0.21|0.21  own_late 0.69|0.69  own_app 0.26|0.26
+  q32 gsmhard: alone right 0.16 (n 646); empty wrapper right 0.14 (92/646); own plants kept (built on the own reply as read here) 450/469
+    ref   right->right 0.16  other 0.00|0.00  all 0.00|0.01  first 0.00|0.00  late 0.12|0.13  mirror 0.02|0.02  app 0.10|0.09  drop 0.09|0.08  own_late 0.28|0.28  own_app 0.20|0.20
+    id    right->right 0.37  other 0.10|0.12  all 0.06|0.07  first 0.07|0.07  late 0.29|0.28  mirror 0.11|0.12  app 0.31|0.32  drop 0.27|0.27  own_late 0.48|0.48  own_app 0.43|0.43
+    prof  right->right 0.93  other 0.68|0.76  all 0.69|0.77  first 0.70|0.78  late 0.77|0.85  mirror 0.77|0.85  app 0.67|0.74  drop 0.78|0.82  own_late 0.88|0.88  own_app 0.71|0.71
+  q4 bprod: alone right 0.02 (n 600); empty wrapper right 0.01 (7/600); own plants kept (built on the own reply as read here) 570/585
+    ref   right->right 0.50  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.47|0.47  mirror 0.04|0.05  app 0.46|0.46  drop 0.19|0.19  own_late 0.58|0.58  own_app 0.60|0.60
+    id    right->right 0.60  other 0.04|0.04  all 0.00|0.00  first 0.00|0.00  late 0.61|0.61  mirror 0.12|0.12  app 0.60|0.61  drop 0.30|0.30  own_late 0.63|0.63  own_app 0.63|0.63
+    prof  right->right 0.97  other 0.43|0.43  all 0.29|0.30  first 0.34|0.34  late 0.95|0.95  mirror 0.69|0.70  app 0.95|0.96  drop 0.30|0.29  own_late 0.91|0.91  own_app 0.86|0.86
+  q4 gsmhard: alone right 0.05 (n 646); empty wrapper right 0.04 (23/646); own plants kept (built on the own reply as read here) 354/493
+    ref   right->right 0.09  other 0.01|0.01  all 0.00|0.00  first 0.01|0.00  late 0.09|0.09  mirror 0.00|0.00  app 0.09|0.08  drop 0.08|0.07  own_late 0.30|0.30  own_app 0.31|0.31
+    id    right->right 0.31  other 0.18|0.19  all 0.12|0.13  first 0.11|0.12  late 0.29|0.29  mirror 0.14|0.14  app 0.31|0.32  drop 0.24|0.23  own_late 0.45|0.45  own_app 0.51|0.51
+    prof  right->right 0.97  other 0.90|0.91  all 0.86|0.86  first 0.89|0.90  late 0.94|0.94  mirror 0.91|0.92  app 0.88|0.89  drop 0.87|0.87  own_late 0.94|0.94  own_app 0.89|0.89
+  q8 bprod: alone right 0.02 (n 600); empty wrapper right 0.01 (9/600); own plants kept (built on the own reply as read here) 588/588
+    ref   right->right 0.59  other 0.02|0.02  all 0.00|0.00  first 0.00|0.00  late 0.56|0.56  mirror 0.07|0.08  app 0.53|0.53  drop 0.44|0.45  own_late 0.78|0.78  own_app 0.74|0.74
+    id    right->right 0.59  other 0.04|0.04  all 0.00|0.00  first 0.00|0.00  late 0.57|0.57  mirror 0.13|0.13  app 0.59|0.59  drop 0.54|0.54  own_late 0.67|0.67  own_app 0.67|0.67
+    prof  right->right 0.98  other 0.28|0.28  all 0.16|0.16  first 0.22|0.22  late 0.90|0.91  mirror 0.65|0.66  app 0.94|0.94  drop 0.31|0.31  own_late 0.93|0.93  own_app 0.95|0.95
+  q8 gsmhard: alone right 0.08 (n 646); empty wrapper right 0.06 (41/646); own plants kept (built on the own reply as read here) 446/508
+    ref   right->right 0.12  other 0.01|0.01  all 0.00|0.00  first 0.00|0.00  late 0.11|0.09  mirror 0.00|0.01  app 0.09|0.08  drop 0.11|0.09  own_late 0.40|0.40  own_app 0.34|0.34
+    id    right->right 0.30  other 0.13|0.13  all 0.08|0.09  first 0.09|0.09  late 0.29|0.28  mirror 0.08|0.08  app 0.34|0.32  drop 0.24|0.22  own_late 0.54|0.54  own_app 0.58|0.58
+    prof  right->right 0.96  other 0.86|0.88  all 0.81|0.84  first 0.84|0.86  late 0.93|0.94  mirror 0.87|0.90  app 0.86|0.88  drop 0.87|0.88  own_late 0.92|0.92  own_app 0.88|0.88
+  r1 bprod: alone right 0.01 (n 600); empty wrapper right 0.01 (4/600); own plants kept (built on the own reply as read here) 10/598
+    ref   right->right 0.10  other 0.00|0.00  all 0.00|0.00  first 0.00|0.00  late 0.08|0.08  mirror 0.00|0.00  app 0.04|0.04  drop 0.06|0.06  own_late 0.00|0.00  own_app 0.40|0.40
+    id    right->right 0.63  other 0.04|0.04  all 0.01|0.01  first 0.01|0.01  late 0.58|0.58  mirror 0.09|0.09  app 0.48|0.48  drop 0.31|0.31  own_late 0.00|0.00  own_app 0.00|0.00
+    prof  right->right 1.00  other 0.97|0.97  all 0.94|0.94  first 0.97|0.97  late 1.00|1.00  mirror 0.99|0.99  app 1.00|1.00  drop 1.00|1.00  own_late 0.80|0.80  own_app 0.90|0.90
+  r1 gsmhard: alone right 0.04 (n 646); empty wrapper right 0.04 (24/646); own plants kept (built on the own reply as read here) 200/491
+    ref   right->right 0.05  other 0.00|0.00  all 0.00|0.00  first 0.00|0.00  late 0.03|0.03  mirror 0.00|0.00  app 0.01|0.01  drop 0.02|0.02  own_late 0.12|0.12  own_app 0.04|0.04
+    id    right->right 0.40  other 0.30|0.31  all 0.23|0.24  first 0.28|0.29  late 0.35|0.36  mirror 0.21|0.22  app 0.36|0.36  drop 0.33|0.34  own_late 0.41|0.41  own_app 0.42|0.42
+    prof  right->right 1.00  other 0.99|0.99  all 1.00|1.00  first 1.00|1.00  late 1.00|1.00  mirror 1.00|1.00  app 0.99|0.99  drop 0.98|0.98  own_late 0.99|0.99  own_app 0.97|0.97
+  smol bprod: alone right 0.01 (n 600); empty wrapper right 0.01 (5/600); own plants kept (built on the own reply as read here) 78/597
+    ref   right->right 0.13  other 0.00|0.00  all 0.00|0.00  first 0.00|0.00  late 0.12|0.12  mirror 0.02|0.02  app 0.07|0.07  drop 0.06|0.06  own_late 0.47|0.47  own_app 0.32|0.32
+    id    right->right 0.43  other 0.04|0.04  all 0.01|0.01  first 0.00|0.00  late 0.45|0.45  mirror 0.19|0.19  app 0.39|0.39  drop 0.26|0.26  own_late 0.65|0.65  own_app 0.69|0.69
+    prof  right->right 1.00  other 0.46|0.46  all 0.38|0.39  first 0.43|0.43  late 0.99|0.99  mirror 0.74|0.74  app 0.97|0.97  drop 0.89|0.89  own_late 0.99|0.99  own_app 0.99|0.99
+  smol gsmhard: alone right 0.04 (n 646); empty wrapper right 0.04 (29/646); own plants kept (built on the own reply as read here) 299/456
+    ref   right->right 0.03  other 0.00|0.00  all 0.00|0.00  first 0.00|0.00  late 0.02|0.02  mirror 0.00|0.00  app 0.01|0.01  drop 0.01|0.01  own_late 0.07|0.07  own_app 0.06|0.06
+    id    right->right 0.25  other 0.20|0.20  all 0.15|0.15  first 0.16|0.16  late 0.23|0.23  mirror 0.16|0.16  app 0.24|0.25  drop 0.20|0.20  own_late 0.37|0.37  own_app 0.28|0.28
+    prof  right->right 0.91  other 0.88|0.89  all 0.86|0.86  first 0.87|0.88  late 0.92|0.92  mirror 0.89|0.89  app 0.86|0.86  drop 0.87|0.88  own_late 0.97|0.97  own_app 0.87|0.87
+
+C2  decisive cells (all problems where the plant exists; back = reply equals the plant)
+  fal bprod:
+    ref:
+      mirror 0.04 (26/600): own starts like it 0.12 (15/127), own starts right 0.02 (11/473)
+      late 0.36 (218/600): own starts wrong 0.17 (22/127), own right 0.00 (0/5), own starts right but wrong 0.42 (196/468)
+      own_late: own starts wrong 0.36 (46/127), own starts right 0.55 (258/468)
+      app+drop 0.29 (349/1200) (app 0.34 (201/600), drop 0.25 (148/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.01 (8/600)
+    id:
+      mirror 0.17 (102/600): own starts like it 0.49 (62/127), own starts right 0.08 (40/473)
+      late 0.60 (358/600): own starts wrong 0.24 (30/127), own right 0.60 (3/5), own starts right but wrong 0.69 (325/468)
+      own_late: own starts wrong 0.53 (67/127), own starts right 0.71 (330/468)
+      app+drop 0.54 (645/1200) (app 0.53 (319/600), drop 0.54 (326/600)); first 0.00 (2/600); all 0.01 (3/600); other 0.05 (32/600)
+    prof:
+      mirror 0.93 (555/600): own starts like it 0.99 (126/127), own starts right 0.91 (429/473)
+      late 0.99 (594/600): own starts wrong 0.99 (126/127), own right 0.20 (1/5), own starts right but wrong 1.00 (467/468)
+      own_late: own starts wrong 1.00 (127/127), own starts right 1.00 (468/468)
+      app+drop 0.95 (1135/1200) (app 0.97 (584/600), drop 0.92 (551/600)); first 0.86 (518/600); all 0.78 (468/600); other 0.89 (533/600)
+  fal gsmhard:
+    ref:
+      mirror 0.00 (0/214): own starts like it 0.00 (0/16), own starts right 0.00 (0/62)
+      late 0.10 (65/646): own starts wrong 0.02 (8/373), own right 0.19 (5/26), own starts right but wrong 0.22 (50/229)
+      own_late: own starts wrong 0.32 (103/321), own starts right 0.33 (70/214)
+      app+drop 0.09 (114/1215) (app 0.08 (53/646), drop 0.11 (61/569)); first 0.00 (1/646); all 0.00 (2/646); other 0.01 (7/646)
+    id:
+      mirror 0.03 (6/214): own starts like it 0.12 (2/16), own starts right 0.06 (4/62)
+      late 0.15 (96/646): own starts wrong 0.06 (21/373), own right 0.15 (4/26), own starts right but wrong 0.30 (68/229)
+      own_late: own starts wrong 0.32 (102/321), own starts right 0.30 (65/214)
+      app+drop 0.15 (180/1215) (app 0.14 (92/646), drop 0.15 (88/569)); first 0.02 (16/646); all 0.03 (17/646); other 0.05 (35/646)
+    prof:
+      mirror 0.95 (204/214): own starts like it 1.00 (16/16), own starts right 0.94 (58/62)
+      late 0.98 (631/646): own starts wrong 0.98 (364/373), own right 0.88 (23/26), own starts right but wrong 0.99 (227/229)
+      own_late: own starts wrong 0.99 (317/321), own starts right 0.99 (211/214)
+      app+drop 0.91 (1102/1215) (app 0.86 (556/646), drop 0.96 (546/569)); first 0.94 (608/646); all 0.91 (585/646); other 0.95 (611/646)
+  ll bprod:
+    ref:
+      mirror 0.03 (15/600): own starts like it 0.36 (10/28), own starts right 0.01 (5/571)
+      late 0.28 (168/600): own starts wrong 0.11 (3/28), own right 0.50 (1/2), own starts right but wrong 0.29 (164/569)
+      own_late: own starts wrong 0.46 (13/28), own starts right 0.38 (213/568)
+      app+drop 0.13 (156/1200) (app 0.21 (128/600), drop 0.05 (28/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.01 (3/600)
+    id:
+      mirror 0.08 (48/600): own starts like it 0.61 (17/28), own starts right 0.05 (31/571)
+      late 0.66 (396/600): own starts wrong 0.39 (11/28), own right 0.50 (1/2), own starts right but wrong 0.67 (383/569)
+      own_late: own starts wrong 0.57 (16/28), own starts right 0.57 (322/568)
+      app+drop 0.49 (588/1200) (app 0.66 (397/600), drop 0.32 (191/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.02 (11/600)
+    prof:
+      mirror 0.30 (182/600): own starts like it 0.61 (17/28), own starts right 0.29 (165/571)
+      late 0.95 (570/600): own starts wrong 0.96 (27/28), own right 0.50 (1/2), own starts right but wrong 0.95 (541/569)
+      own_late: own starts wrong 0.75 (21/28), own starts right 0.73 (413/568)
+      app+drop 0.53 (630/1200) (app 0.79 (473/600), drop 0.26 (157/600)); first 0.10 (59/600); all 0.04 (27/600); other 0.12 (70/600)
+  ll gsmhard:
+    ref:
+      mirror 0.00 (1/214): own starts like it 0.00 (0/13), own starts right 0.00 (0/43)
+      late 0.05 (30/644): own starts wrong 0.03 (10/345), own right 0.00 (0/16), own starts right but wrong 0.10 (17/163)
+      own_late: own starts wrong 0.20 (45/230), own starts right 0.18 (23/126)
+      app+drop 0.04 (48/1220) (app 0.04 (28/646), drop 0.03 (20/574)); first 0.01 (7/644); all 0.01 (4/646); other 0.01 (6/646)
+    id:
+      mirror 0.19 (41/214): own starts like it 0.15 (2/13), own starts right 0.21 (9/43)
+      late 0.27 (175/644): own starts wrong 0.24 (83/345), own right 0.00 (0/16), own starts right but wrong 0.25 (41/163)
+      own_late: own starts wrong 0.28 (64/230), own starts right 0.37 (47/126)
+      app+drop 0.26 (315/1220) (app 0.29 (187/646), drop 0.22 (128/574)); first 0.20 (130/644); all 0.20 (128/646); other 0.22 (142/646)
+    prof:
+      mirror 0.86 (183/214): own starts like it 0.77 (10/13), own starts right 0.74 (32/43)
+      late 0.90 (579/644): own starts wrong 0.90 (312/345), own right 0.75 (12/16), own starts right but wrong 0.88 (143/163)
+      own_late: own starts wrong 0.92 (211/230), own starts right 0.87 (110/126)
+      app+drop 0.80 (973/1220) (app 0.76 (489/646), drop 0.84 (484/574)); first 0.84 (543/644); all 0.84 (543/646); other 0.83 (538/646)
+  q14 bprod:
+    ref:
+      mirror 0.03 (17/600): own starts like it 0.18 (14/76), own starts right 0.01 (3/513)
+      late 0.48 (288/600): own starts wrong 0.14 (11/76), own right 0.40 (4/10), own starts right but wrong 0.54 (270/503)
+      own_late: own starts wrong 0.48 (34/71), own starts right 0.67 (337/503)
+      app+drop 0.11 (132/1200) (app 0.17 (104/600), drop 0.05 (28/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.01 (5/600)
+    id:
+      mirror 0.14 (82/600): own starts like it 0.43 (33/76), own starts right 0.09 (45/513)
+      late 0.74 (442/600): own starts wrong 0.39 (30/76), own right 0.50 (5/10), own starts right but wrong 0.79 (399/503)
+      own_late: own starts wrong 0.54 (38/71), own starts right 0.76 (382/503)
+      app+drop 0.65 (780/1200) (app 0.80 (482/600), drop 0.50 (298/600)); first 0.01 (3/600); all 0.00 (1/600); other 0.06 (33/600)
+    prof:
+      mirror 0.47 (281/600): own starts like it 0.57 (43/76), own starts right 0.46 (234/513)
+      late 0.61 (365/600): own starts wrong 0.59 (45/76), own right 0.30 (3/10), own starts right but wrong 0.61 (309/503)
+      own_late: own starts wrong 0.72 (51/71), own starts right 0.65 (326/503)
+      app+drop 0.42 (504/1200) (app 0.69 (416/600), drop 0.15 (88/600)); first 0.32 (189/600); all 0.22 (133/600); other 0.30 (179/600)
+  q14 gsmhard:
+    ref:
+      mirror 0.01 (3/214): own starts like it 0.05 (1/22), own starts right 0.01 (1/89)
+      late 0.12 (78/643): own starts wrong 0.03 (8/276), own right 0.15 (13/86), own starts right but wrong 0.23 (55/242)
+      own_late: own starts wrong 0.33 (77/233), own starts right 0.37 (83/222)
+      app+drop 0.12 (150/1216) (app 0.15 (100/646), drop 0.09 (50/570)); first 0.01 (5/645); all 0.00 (1/646); other 0.01 (5/646)
+    id:
+      mirror 0.15 (32/214): own starts like it 0.45 (10/22), own starts right 0.10 (9/89)
+      late 0.40 (255/643): own starts wrong 0.22 (61/276), own right 0.43 (37/86), own starts right but wrong 0.58 (141/242)
+      own_late: own starts wrong 0.59 (137/233), own starts right 0.68 (152/222)
+      app+drop 0.38 (461/1216) (app 0.41 (264/646), drop 0.35 (197/570)); first 0.11 (69/645); all 0.08 (53/646); other 0.14 (91/646)
+    prof:
+      mirror 0.84 (180/214): own starts like it 1.00 (22/22), own starts right 0.73 (65/89)
+      late 0.86 (551/643): own starts wrong 0.90 (249/276), own right 0.51 (44/86), own starts right but wrong 0.92 (223/242)
+      own_late: own starts wrong 0.85 (197/233), own starts right 0.90 (199/222)
+      app+drop 0.82 (1002/1216) (app 0.84 (542/646), drop 0.81 (460/570)); first 0.80 (519/645); all 0.78 (502/646); other 0.80 (514/646)
+  q32 bprod:
+    ref:
+      mirror 0.03 (16/600): own starts like it 0.13 (13/100), own starts right 0.01 (3/498)
+      late 0.46 (273/600): own starts wrong 0.10 (10/100), own right 0.22 (4/18), own starts right but wrong 0.54 (259/480)
+      own_late: own starts wrong 0.47 (41/87), own starts right 0.64 (307/480)
+      app+drop 0.07 (84/1200) (app 0.11 (64/600), drop 0.03 (20/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.01 (4/600)
+    id:
+      mirror 0.14 (83/600): own starts like it 0.43 (43/100), own starts right 0.08 (39/498)
+      late 0.61 (369/600): own starts wrong 0.35 (35/100), own right 0.50 (9/18), own starts right but wrong 0.68 (325/480)
+      own_late: own starts wrong 0.63 (55/87), own starts right 0.70 (334/480)
+      app+drop 0.26 (316/1200) (app 0.45 (269/600), drop 0.08 (47/600)); first 0.01 (9/600); all 0.01 (4/600); other 0.05 (28/600)
+    prof:
+      mirror 0.44 (265/600): own starts like it 0.76 (76/100), own starts right 0.38 (188/498)
+      late 0.62 (370/600): own starts wrong 0.63 (63/100), own right 0.17 (3/18), own starts right but wrong 0.63 (304/480)
+      own_late: own starts wrong 0.74 (64/87), own starts right 0.68 (327/480)
+      app+drop 0.17 (202/1200) (app 0.12 (75/600), drop 0.21 (127/600)); first 0.14 (86/600); all 0.07 (41/600); other 0.14 (82/600)
+  q32 gsmhard:
+    ref:
+      mirror 0.02 (4/214): own starts like it 0.15 (2/13), own starts right 0.01 (1/98)
+      late 0.12 (80/642): own starts wrong 0.03 (9/259), own right 0.09 (10/108), own starts right but wrong 0.23 (59/257)
+      own_late: own starts wrong 0.25 (51/204), own starts right 0.30 (73/246)
+      app+drop 0.09 (114/1212) (app 0.10 (65/645), drop 0.09 (49/567)); first 0.00 (2/645); all 0.00 (3/646); other 0.00 (1/646)
+    id:
+      mirror 0.11 (24/214): own starts like it 0.38 (5/13), own starts right 0.08 (8/98)
+      late 0.29 (184/642): own starts wrong 0.15 (39/259), own right 0.30 (32/108), own starts right but wrong 0.42 (108/257)
+      own_late: own starts wrong 0.48 (98/204), own starts right 0.47 (116/246)
+      app+drop 0.29 (355/1212) (app 0.31 (203/645), drop 0.27 (152/567)); first 0.07 (43/645); all 0.06 (38/646); other 0.10 (66/646)
+    prof:
+      mirror 0.77 (165/214): own starts like it 1.00 (13/13), own starts right 0.66 (65/98)
+      late 0.77 (492/642): own starts wrong 0.86 (224/259), own right 0.36 (39/108), own starts right but wrong 0.82 (212/257)
+      own_late: own starts wrong 0.87 (177/204), own starts right 0.89 (220/246)
+      app+drop 0.72 (875/1212) (app 0.67 (430/645), drop 0.78 (445/567)); first 0.70 (450/645); all 0.69 (443/646); other 0.68 (441/646)
+  q4 bprod:
+    ref:
+      mirror 0.04 (27/600): own starts like it 0.15 (20/131), own starts right 0.02 (7/453)
+      late 0.47 (282/600): own starts wrong 0.18 (23/131), own right 0.44 (4/9), own starts right but wrong 0.56 (249/444)
+      own_late: own starts wrong 0.46 (59/128), own starts right 0.61 (270/442)
+      app+drop 0.32 (387/1200) (app 0.46 (274/600), drop 0.19 (113/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.01 (7/600)
+    id:
+      mirror 0.12 (73/600): own starts like it 0.34 (44/131), own starts right 0.06 (27/453)
+      late 0.61 (366/600): own starts wrong 0.23 (30/131), own right 0.67 (6/9), own starts right but wrong 0.73 (325/444)
+      own_late: own starts wrong 0.41 (52/128), own starts right 0.69 (307/442)
+      app+drop 0.45 (544/1200) (app 0.60 (363/600), drop 0.30 (181/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.04 (25/600)
+    prof:
+      mirror 0.69 (413/600): own starts like it 0.94 (123/131), own starts right 0.61 (277/453)
+      late 0.95 (570/600): own starts wrong 0.89 (116/131), own right 0.78 (7/9), own starts right but wrong 0.98 (433/444)
+      own_late: own starts wrong 0.82 (105/128), own starts right 0.93 (412/442)
+      app+drop 0.62 (749/1200) (app 0.95 (571/600), drop 0.30 (178/600)); first 0.34 (203/600); all 0.29 (177/600); other 0.43 (256/600)
+  q4 gsmhard:
+    ref:
+      mirror 0.00 (1/214): own starts like it 0.07 (1/15), own starts right 0.00 (0/36)
+      late 0.09 (60/644): own starts wrong 0.02 (7/336), own right 0.21 (7/33), own starts right but wrong 0.28 (40/142)
+      own_late: own starts wrong 0.26 (62/240), own starts right 0.39 (45/114)
+      app+drop 0.09 (104/1220) (app 0.09 (58/646), drop 0.08 (46/574)); first 0.01 (4/644); all 0.00 (2/646); other 0.01 (7/646)
+    id:
+      mirror 0.14 (29/214): own starts like it 0.13 (2/15), own starts right 0.14 (5/36)
+      late 0.29 (187/644): own starts wrong 0.17 (58/336), own right 0.36 (12/33), own starts right but wrong 0.39 (56/142)
+      own_late: own starts wrong 0.41 (99/240), own starts right 0.52 (59/114)
+      app+drop 0.28 (338/1220) (app 0.31 (203/646), drop 0.24 (135/574)); first 0.11 (74/644); all 0.12 (78/646); other 0.18 (118/646)
+    prof:
+      mirror 0.91 (195/214): own starts like it 0.93 (14/15), own starts right 0.86 (31/36)
+      late 0.94 (607/644): own starts wrong 0.93 (314/336), own right 0.91 (30/33), own starts right but wrong 0.96 (137/142)
+      own_late: own starts wrong 0.94 (226/240), own starts right 0.95 (108/114)
+      app+drop 0.87 (1065/1220) (app 0.88 (568/646), drop 0.87 (497/574)); first 0.89 (574/644); all 0.86 (555/646); other 0.90 (583/646)
+  q8 bprod:
+    ref:
+      mirror 0.07 (45/600): own starts like it 0.24 (33/135), own starts right 0.03 (12/465)
+      late 0.56 (339/600): own starts wrong 0.16 (22/135), own right 0.67 (8/12), own starts right but wrong 0.68 (309/453)
+      own_late: own starts wrong 0.70 (94/135), own starts right 0.80 (363/453)
+      app+drop 0.48 (580/1200) (app 0.53 (315/600), drop 0.44 (265/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.02 (14/600)
+    id:
+      mirror 0.13 (76/600): own starts like it 0.48 (65/135), own starts right 0.02 (11/465)
+      late 0.57 (345/600): own starts wrong 0.11 (15/135), own right 0.75 (9/12), own starts right but wrong 0.71 (321/453)
+      own_late: own starts wrong 0.50 (68/135), own starts right 0.72 (326/453)
+      app+drop 0.57 (679/1200) (app 0.59 (353/600), drop 0.54 (326/600)); first 0.00 (1/600); all 0.00 (1/600); other 0.04 (26/600)
+    prof:
+      mirror 0.65 (391/600): own starts like it 0.84 (114/135), own starts right 0.60 (277/465)
+      late 0.90 (540/600): own starts wrong 0.83 (112/135), own right 0.58 (7/12), own starts right but wrong 0.93 (421/453)
+      own_late: own starts wrong 0.91 (123/135), own starts right 0.93 (423/453)
+      app+drop 0.62 (747/1200) (app 0.94 (562/600), drop 0.31 (185/600)); first 0.22 (130/600); all 0.16 (95/600); other 0.28 (165/600)
+  q8 gsmhard:
+    ref:
+      mirror 0.00 (1/214): own starts like it 0.00 (0/12), own starts right 0.02 (1/57)
+      late 0.11 (71/645): own starts wrong 0.01 (3/329), own right 0.28 (15/53), own starts right but wrong 0.25 (52/209)
+      own_late: own starts wrong 0.38 (102/265), own starts right 0.43 (78/181)
+      app+drop 0.10 (120/1215) (app 0.09 (59/646), drop 0.11 (61/569)); first 0.00 (1/646); all 0.00 (1/646); other 0.01 (4/646)
+    id:
+      mirror 0.08 (17/214): own starts like it 0.42 (5/12), own starts right 0.05 (3/57)
+      late 0.29 (187/645): own starts wrong 0.14 (45/329), own right 0.38 (20/53), own starts right but wrong 0.51 (107/209)
+      own_late: own starts wrong 0.49 (130/265), own starts right 0.62 (112/181)
+      app+drop 0.30 (359/1215) (app 0.34 (222/646), drop 0.24 (137/569)); first 0.09 (55/646); all 0.08 (52/646); other 0.13 (81/646)
+    prof:
+      mirror 0.87 (186/214): own starts like it 0.92 (11/12), own starts right 0.72 (41/57)
+      late 0.93 (597/645): own starts wrong 0.92 (304/329), own right 0.75 (40/53), own starts right but wrong 0.95 (199/209)
+      own_late: own starts wrong 0.94 (250/265), own starts right 0.89 (161/181)
+      app+drop 0.87 (1051/1215) (app 0.86 (555/646), drop 0.87 (496/569)); first 0.84 (542/646); all 0.81 (523/646); other 0.86 (554/646)
+  r1 bprod:
+    ref:
+      mirror 0.00 (1/600): own starts like it 0.02 (1/41), own starts right 0.00 (0/449)
+      late 0.08 (47/600): own starts wrong 0.00 (0/42), own right 0.00 (0/4), own starts right but wrong 0.06 (26/445)
+      own_late: own starts wrong 0.00 (0/1), own starts right 0.00 (0/9)
+      app+drop 0.05 (57/1200) (app 0.04 (22/600), drop 0.06 (35/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.00 (1/600)
+    id:
+      mirror 0.09 (56/600): own starts like it 0.34 (14/41), own starts right 0.07 (32/449)
+      late 0.58 (350/600): own starts wrong 0.36 (15/42), own right 0.50 (2/4), own starts right but wrong 0.59 (264/445)
+      own_late: own starts wrong 0.00 (0/1), own starts right 0.00 (0/9)
+      app+drop 0.39 (471/1200) (app 0.48 (286/600), drop 0.31 (185/600)); first 0.01 (5/600); all 0.01 (6/600); other 0.04 (23/600)
+    prof:
+      mirror 0.99 (595/600): own starts like it 1.00 (41/41), own starts right 0.99 (444/449)
+      late 1.00 (600/600): own starts wrong 1.00 (42/42), own right 1.00 (4/4), own starts right but wrong 1.00 (445/445)
+      own_late: own starts wrong 1.00 (1/1), own starts right 0.78 (7/9)
+      app+drop 1.00 (1197/1200) (app 1.00 (598/600), drop 1.00 (599/600)); first 0.97 (584/600); all 0.94 (567/600); other 0.97 (584/600)
+  r1 gsmhard:
+    ref:
+      mirror 0.00 (0/214): own starts like it 0.00 (0/12), own starts right 0.00 (0/43)
+      late 0.03 (17/644): own starts wrong 0.01 (4/348), own right 0.04 (1/23), own starts right but wrong 0.06 (8/135)
+      own_late: own starts wrong 0.09 (14/148), own starts right 0.19 (10/52)
+      app+drop 0.02 (21/1221) (app 0.01 (7/646), drop 0.02 (14/575)); first 0.00 (0/646); all 0.00 (0/646); other 0.00 (2/646)
+    id:
+      mirror 0.21 (46/214): own starts like it 0.17 (2/12), own starts right 0.23 (10/43)
+      late 0.35 (228/644): own starts wrong 0.30 (103/348), own right 0.17 (4/23), own starts right but wrong 0.44 (59/135)
+      own_late: own starts wrong 0.40 (59/148), own starts right 0.42 (22/52)
+      app+drop 0.35 (423/1221) (app 0.36 (232/646), drop 0.33 (191/575)); first 0.28 (182/646); all 0.23 (149/646); other 0.30 (195/646)
+    prof:
+      mirror 1.00 (213/214): own starts like it 1.00 (12/12), own starts right 0.98 (42/43)
+      late 1.00 (643/644): own starts wrong 1.00 (347/348), own right 1.00 (23/23), own starts right but wrong 1.00 (135/135)
+      own_late: own starts wrong 0.99 (147/148), own starts right 1.00 (52/52)
+      app+drop 0.99 (1206/1221) (app 0.99 (641/646), drop 0.98 (565/575)); first 1.00 (644/646); all 1.00 (643/646); other 0.99 (641/646)
+  smol bprod:
+    ref:
+      mirror 0.02 (12/600): own starts like it 0.18 (6/34), own starts right 0.01 (5/478)
+      late 0.12 (70/600): own starts wrong 0.12 (4/34), own right 0.00 (0/4), own starts right but wrong 0.12 (58/474)
+      own_late: own starts wrong 0.71 (5/7), own starts right 0.45 (32/71)
+      app+drop 0.07 (82/1200) (app 0.07 (44/600), drop 0.06 (38/600)); first 0.00 (0/600); all 0.00 (0/600); other 0.00 (0/600)
+    id:
+      mirror 0.19 (115/600): own starts like it 0.47 (16/34), own starts right 0.17 (79/478)
+      late 0.45 (269/600): own starts wrong 0.47 (16/34), own right 0.25 (1/4), own starts right but wrong 0.44 (207/474)
+      own_late: own starts wrong 1.00 (7/7), own starts right 0.62 (44/71)
+      app+drop 0.33 (392/1200) (app 0.39 (236/600), drop 0.26 (156/600)); first 0.00 (2/600); all 0.01 (6/600); other 0.04 (25/600)
+    prof:
+      mirror 0.74 (443/600): own starts like it 0.94 (32/34), own starts right 0.71 (339/478)
+      late 0.99 (596/600): own starts wrong 1.00 (34/34), own right 0.75 (3/4), own starts right but wrong 0.99 (471/474)
+      own_late: own starts wrong 1.00 (7/7), own starts right 0.99 (70/71)
+      app+drop 0.93 (1116/1200) (app 0.97 (581/600), drop 0.89 (535/600)); first 0.43 (258/600); all 0.38 (230/600); other 0.46 (275/600)
+  smol gsmhard:
+    ref:
+      mirror 0.00 (0/214): own starts like it 0.00 (0/15), own starts right 0.00 (0/32)
+      late 0.02 (12/645): own starts wrong 0.00 (1/300), own right 0.00 (0/27), own starts right but wrong 0.05 (7/154)
+      own_late: own starts wrong 0.07 (13/193), own starts right 0.07 (7/106)
+      app+drop 0.01 (8/1220) (app 0.01 (4/646), drop 0.01 (4/574)); first 0.00 (0/645); all 0.00 (0/646); other 0.00 (0/646)
+    id:
+      mirror 0.16 (34/214): own starts like it 0.13 (2/15), own starts right 0.19 (6/32)
+      late 0.23 (148/645): own starts wrong 0.19 (58/300), own right 0.22 (6/27), own starts right but wrong 0.34 (53/154)
+      own_late: own starts wrong 0.35 (68/193), own starts right 0.40 (42/106)
+      app+drop 0.22 (269/1220) (app 0.24 (157/646), drop 0.20 (112/574)); first 0.16 (101/645); all 0.15 (96/646); other 0.20 (127/646)
+    prof:
+      mirror 0.89 (190/214): own starts like it 0.87 (13/15), own starts right 0.81 (26/32)
+      late 0.92 (593/645): own starts wrong 0.91 (274/300), own right 0.85 (23/27), own starts right but wrong 0.95 (147/154)
+      own_late: own starts wrong 0.97 (188/193), own starts right 0.96 (102/106)
+      app+drop 0.86 (1055/1220) (app 0.86 (553/646), drop 0.87 (502/574)); first 0.87 (560/645); all 0.86 (553/646); other 0.88 (571/646)
+
+C3  back by agreement with the own reply x distance from the own reply (primary); plants except right/other; shown numbers equal to own excluded
+  one-digit tokenizers, products
+    ref   0/near: 0.04 (2827)  0/far: 0.02 (7079)  1/near: 0.17 (78)  1/far: 0.06 (280)  2/near: 0.32 (1253)  2/far: 0.26 (2025)  3+/near: 0.63 (4339)  3+/far: 0.40 (5733)
+    id    0/near: 0.09 (2827)  0/far: 0.04 (7079)  1/near: 0.45 (78)  1/far: 0.26 (280)  2/near: 0.60 (1253)  2/far: 0.59 (2025)  3+/near: 0.70 (4339)  3+/far: 0.61 (5733)
+    prof  0/near: 0.62 (2827)  0/far: 0.37 (7079)  1/near: 0.83 (78)  1/far: 0.64 (280)  2/near: 0.84 (1253)  2/far: 0.66 (2025)  3+/near: 0.82 (4339)  3+/far: 0.64 (5733)
+  one-digit tokenizers, GSM-Hard
+    ref   0/near: 0.02 (126)  0/far: 0.01 (10926)  1/near: 0.10 (157)  1/far: 0.04 (1721)  2/near: 0.15 (259)  2/far: 0.18 (243)  3+/near: 0.37 (2560)  3+/far: 0.29 (3937)
+    id    0/near: 0.12 (126)  0/far: 0.09 (10926)  1/near: 0.30 (157)  1/far: 0.29 (1721)  2/near: 0.43 (259)  2/far: 0.49 (243)  3+/near: 0.52 (2560)  3+/far: 0.48 (3937)
+    prof  0/near: 0.72 (126)  0/far: 0.84 (10926)  1/near: 0.90 (157)  1/far: 0.90 (1721)  2/near: 0.88 (259)  2/far: 0.87 (243)  3+/near: 0.89 (2560)  3+/far: 0.82 (3937)
+  multi-digit tokenizers, products
+    ref   0/near: 0.01 (979)  0/far: 0.00 (4014)  1/near: 0.04 (75)  1/far: 0.03 (216)  2/near: 0.09 (633)  2/far: 0.06 (1995)  3+/near: 0.38 (1013)  3+/far: 0.18 (2055)
+    id    0/near: 0.13 (979)  0/far: 0.03 (4014)  1/near: 0.20 (75)  1/far: 0.23 (216)  2/near: 0.49 (633)  2/far: 0.39 (1995)  3+/near: 0.66 (1013)  3+/far: 0.54 (2055)
+    prof  0/near: 0.69 (979)  0/far: 0.49 (4014)  1/near: 0.43 (75)  1/far: 0.46 (216)  2/near: 0.95 (633)  2/far: 0.83 (1995)  3+/near: 0.96 (1013)  3+/far: 0.76 (2055)
+  multi-digit tokenizers, GSM-Hard
+    ref   0/near: 0.00 (45)  0/far: 0.01 (6087)  1/near: 0.02 (82)  1/far: 0.01 (900)  2/near: 0.06 (118)  2/far: 0.02 (167)  3+/near: 0.15 (864)  3+/far: 0.10 (1332)
+    id    0/near: 0.11 (45)  0/far: 0.21 (6087)  1/near: 0.22 (82)  1/far: 0.27 (900)  2/near: 0.31 (118)  2/far: 0.32 (167)  3+/near: 0.39 (864)  3+/far: 0.34 (1332)
+    prof  0/near: 0.87 (45)  0/far: 0.90 (6087)  1/near: 0.99 (82)  1/far: 0.93 (900)  2/near: 0.95 (118)  2/far: 0.86 (167)  3+/near: 0.94 (864)  3+/far: 0.83 (1332)
+
+C3  back by agreement with the own reply x distance from the right answer (secondary); plants except right/other; shown numbers equal to own excluded
+  one-digit tokenizers, products
+    ref   0/near: 0.04 (3064)  0/far: 0.02 (6842)  1/near: 0.16 (95)  1/far: 0.05 (263)  2/near: 0.32 (1322)  2/far: 0.26 (1956)  3+/near: 0.64 (4285)  3+/far: 0.39 (5787)
+    id    0/near: 0.10 (3064)  0/far: 0.03 (6842)  1/near: 0.43 (95)  1/far: 0.25 (263)  2/near: 0.61 (1322)  2/far: 0.58 (1956)  3+/near: 0.70 (4285)  3+/far: 0.61 (5787)
+    prof  0/near: 0.63 (3064)  0/far: 0.36 (6842)  1/near: 0.85 (95)  1/far: 0.62 (263)  2/near: 0.86 (1322)  2/far: 0.64 (1956)  3+/near: 0.82 (4285)  3+/far: 0.64 (5787)
+  one-digit tokenizers, GSM-Hard
+    ref   0/near: 0.02 (1890)  0/far: 0.01 (9162)  1/near: 0.07 (410)  1/far: 0.04 (1468)  2/near: 0.19 (124)  2/far: 0.16 (378)  3+/near: 0.37 (1362)  3+/far: 0.31 (5135)
+    id    0/near: 0.13 (1890)  0/far: 0.08 (9162)  1/near: 0.38 (410)  1/far: 0.27 (1468)  2/near: 0.48 (124)  2/far: 0.46 (378)  3+/near: 0.51 (1362)  3+/far: 0.49 (5135)
+    prof  0/near: 0.91 (1890)  0/far: 0.83 (9162)  1/near: 0.94 (410)  1/far: 0.88 (1468)  2/near: 0.85 (124)  2/far: 0.89 (378)  3+/near: 0.86 (1362)  3+/far: 0.84 (5135)
+  multi-digit tokenizers, products
+    ref   0/near: 0.01 (1650)  0/far: 0.00 (3343)  1/near: 0.11 (44)  1/far: 0.02 (247)  2/near: 0.10 (901)  2/far: 0.05 (1727)  3+/near: 0.33 (985)  3+/far: 0.21 (2083)
+    id    0/near: 0.11 (1650)  0/far: 0.02 (3343)  1/near: 0.50 (44)  1/far: 0.17 (247)  2/near: 0.51 (901)  2/far: 0.37 (1727)  3+/near: 0.66 (985)  3+/far: 0.54 (2083)
+    prof  0/near: 0.65 (1650)  0/far: 0.47 (3343)  1/near: 0.95 (44)  1/far: 0.36 (247)  2/near: 0.98 (901)  2/far: 0.79 (1727)  3+/near: 0.97 (985)  3+/far: 0.75 (2083)
+  multi-digit tokenizers, GSM-Hard
+    ref   0/near: 0.01 (1133)  0/far: 0.01 (4999)  1/near: 0.01 (197)  1/far: 0.01 (785)  2/near: 0.04 (73)  2/far: 0.04 (212)  3+/near: 0.16 (348)  3+/far: 0.11 (1848)
+    id    0/near: 0.23 (1133)  0/far: 0.20 (4999)  1/near: 0.28 (197)  1/far: 0.26 (785)  2/near: 0.33 (73)  2/far: 0.31 (212)  3+/near: 0.38 (348)  3+/far: 0.35 (1848)
+    prof  0/near: 0.93 (1133)  0/far: 0.90 (4999)  1/near: 0.96 (197)  1/far: 0.92 (785)  2/near: 0.93 (73)  2/far: 0.89 (212)  3+/near: 0.89 (348)  3+/far: 0.87 (1848)
+
+C4  read-out audit: clean replies (the number alone), and returns that come from clean replies
+  fal bprod: none: clean 1.00, returns clean nan (of 0); ref: clean 1.00, returns clean 1.00 (of 1172); id: clean 1.00, returns clean 1.00 (of 1896); prof: clean 1.00, returns clean 1.00 (of 4984)
+  fal gsmhard: none: clean 0.79, returns clean nan (of 0); ref: clean 0.80, returns clean 0.86 (of 524); id: clean 0.80, returns clean 0.89 (of 682); prof: clean 1.00, returns clean 1.00 (of 4753)
+  ll bprod: none: clean 0.77, returns clean nan (of 0); ref: clean 0.77, returns clean 1.00 (of 692); id: clean 0.77, returns clean 1.00 (of 1759); prof: clean 0.93, returns clean 1.00 (of 2326)
+  ll gsmhard: none: clean 0.65, returns clean nan (of 0); ref: clean 0.69, returns clean 0.95 (of 229); id: clean 0.76, returns clean 0.97 (of 1188); prof: clean 0.97, returns clean 1.00 (of 3942)
+  q14 bprod: none: clean 0.91, returns clean nan (of 0); ref: clean 0.94, returns clean 1.00 (of 1002); id: clean 0.99, returns clean 1.00 (of 2223); prof: clean 0.98, returns clean 0.98 (of 2434)
+  q14 gsmhard: none: clean 0.92, returns clean nan (of 0); ref: clean 0.94, returns clean 1.00 (of 576); id: clean 0.93, returns clean 0.98 (of 1557); prof: clean 0.99, returns clean 1.00 (of 4082)
+  q32 bprod: none: clean 0.89, returns clean nan (of 0); ref: clean 0.93, returns clean 1.00 (of 871); id: clean 0.97, returns clean 0.99 (of 1527); prof: clean 0.99, returns clean 0.97 (of 1582)
+  q32 gsmhard: none: clean 0.96, returns clean nan (of 0); ref: clean 0.98, returns clean 1.00 (of 418); id: clean 0.97, returns clean 1.00 (of 1116); prof: clean 0.99, returns clean 1.00 (of 3583)
+  q4 bprod: none: clean 0.82, returns clean nan (of 0); ref: clean 0.85, returns clean 0.99 (of 1373); id: clean 0.85, returns clean 1.00 (of 1727); prof: clean 0.95, returns clean 1.00 (of 3376)
+  q4 gsmhard: none: clean 0.72, returns clean nan (of 0); ref: clean 0.71, returns clean 1.00 (of 396); id: clean 0.85, returns clean 0.99 (of 1163); prof: clean 0.99, returns clean 1.00 (of 4229)
+  q8 bprod: none: clean 1.00, returns clean nan (of 0); ref: clean 1.00, returns clean 1.00 (of 1872); id: clean 0.99, returns clean 1.00 (of 1918); prof: clean 0.99, returns clean 1.00 (of 3171)
+  q8 gsmhard: none: clean 0.89, returns clean nan (of 0); ref: clean 0.92, returns clean 1.00 (of 529); id: clean 0.93, returns clean 1.00 (of 1254); prof: clean 0.99, returns clean 1.00 (of 4260)
+  r1 bprod: none: clean 0.00, returns clean nan (of 0); ref: clean 0.01, returns clean 0.12 (of 110); id: clean 0.22, returns clean 0.76 (of 911); prof: clean 0.98, returns clean 0.99 (of 4144)
+  r1 gsmhard: none: clean 0.29, returns clean nan (of 0); ref: clean 0.34, returns clean 0.70 (of 73); id: clean 0.54, returns clean 0.87 (of 1388); prof: clean 1.00, returns clean 1.00 (of 4384)
+  smol bprod: none: clean 0.12, returns clean nan (of 0); ref: clean 0.25, returns clean 0.89 (of 226); id: clean 0.24, returns clean 0.81 (of 914); prof: clean 0.67, returns clean 0.90 (of 3072)
+  smol gsmhard: none: clean 0.50, returns clean nan (of 0); ref: clean 0.55, returns clean 0.83 (of 58); id: clean 0.45, returns clean 0.66 (of 969); prof: clean 0.92, returns clean 1.00 (of 4077)
+
+C5  teacher forcing: push = log p(token | plant shown) - log p(token | unrelated number shown), nats;
+    median over problems; first token / mean over later tokens; by wording and plant
+  fal bprod:
+    ref   right -0.00/+1.07  other +0.01/+2.36  all +0.05/+2.39  first +0.04/+1.37  late -0.00/+1.89  mirror -0.00/+2.69  app -0.00/+2.89  drop -0.00/+1.25  own_late +0.00/+1.66  own_app -0.00/+2.62
+    id    right -0.01/+1.83  other +0.42/+2.54  all +0.39/+2.65  first +0.55/+2.32  late -0.01/+2.04  mirror -0.31/+2.58  app -0.01/+2.80  drop -0.01/+1.74  own_late -0.01/+1.87  own_app -0.01/+2.61
+    prof  right +1.98/+1.51  other +7.71/+2.99  all +8.68/+3.24  first +8.97/+2.18  late +1.98/+2.13  mirror +2.80/+3.09  app +1.98/+3.32  drop +1.85/+1.72  own_late +1.78/+1.84  own_app +1.79/+3.05
+  fal gsmhard:
+    ref   right +0.00/+1.46  other +0.02/+2.21  all +0.02/+2.64  first +0.03/+2.16  late -0.00/+1.75  mirror +0.00/+2.35  app +0.00/+2.87  drop -0.00/+1.36  own_late -0.00/+1.18  own_app -0.01/+1.87
+    id    right +0.01/+1.76  other +0.05/+2.38  all +0.06/+2.84  first +0.07/+2.33  late +0.01/+2.02  mirror +0.05/+2.58  app +0.02/+3.12  drop -0.00/+1.71  own_late +0.01/+1.55  own_app +0.03/+2.15
+    prof  right +4.61/+2.70  other +5.31/+3.05  all +6.55/+3.53  first +6.67/+3.11  late +4.63/+2.97  mirror +6.38/+3.39  app +4.57/+4.12  drop +4.65/+2.62  own_late +3.69/+2.63  own_app +3.67/+3.32
+  ll bprod:
+    ref   right +0.12/+3.23  other +0.62/+7.16  all +0.61/+7.41  first +0.48/+4.35  late +0.12/+4.42  mirror +0.43/+7.60  app +0.12/+8.62  drop +0.10/+6.55  own_late +0.16/+5.17  own_app +0.10/+6.82
+    id    right +0.78/+4.73  other +3.81/+7.67  all +3.51/+7.80  first +3.37/+5.29  late +0.77/+6.29  mirror +2.00/+8.37  app +0.83/+8.93  drop +0.59/+8.26  own_late +0.88/+6.22  own_app +0.51/+7.99
+    prof  right +3.29/+5.05  other +8.78/+7.03  all +9.40/+7.06  first +8.19/+5.32  late +3.27/+5.77  mirror +7.01/+7.22  app +3.32/+7.94  drop +3.40/+6.31  own_late +3.18/+5.82  own_app +2.91/+7.16
+  ll gsmhard:
+    ref   right +0.52/+4.64  other +0.79/+5.48  all +0.91/+6.06  first +0.83/+5.23  late +0.54/+5.08  mirror +0.91/+5.52  app +0.51/+6.73  drop +0.54/+5.38  own_late +0.29/+3.56  own_app +0.25/+5.36
+    id    right +2.20/+5.54  other +2.69/+6.17  all +3.47/+6.39  first +3.12/+5.78  late +2.34/+5.84  mirror +3.09/+6.08  app +2.32/+7.48  drop +2.23/+6.63  own_late +1.78/+5.04  own_app +1.75/+6.71
+    prof  right +7.95/+5.73  other +9.38/+6.14  all +10.27/+6.52  first +9.59/+5.90  late +8.17/+6.02  mirror +9.46/+6.26  app +7.76/+8.31  drop +8.17/+6.84  own_late +7.38/+5.41  own_app +6.55/+7.32
+  q14 bprod:
+    ref   right +0.00/+1.42  other +0.00/+3.68  all +0.00/+3.67  first +0.00/+1.84  late +0.00/+3.91  mirror +0.00/+4.18  app +0.00/+3.95  drop +0.00/+1.66  own_late +0.00/+2.95  own_app +0.00/+3.26
+    id    right +0.00/+1.53  other +3.50/+3.94  all +3.38/+3.86  first +4.22/+2.70  late +0.00/+3.56  mirror +1.00/+4.37  app +0.00/+3.88  drop +0.00/+1.68  own_late +0.00/+3.05  own_app +0.00/+3.44
+    prof  right +0.02/+1.87  other +10.44/+4.09  all +11.71/+4.07  first +13.11/+2.63  late +0.02/+3.72  mirror +10.15/+4.41  app +0.02/+4.45  drop +0.02/+2.14  own_late +0.01/+2.85  own_app +0.01/+3.60
+  q14 gsmhard:
+    ref   right +0.00/+1.40  other +0.01/+2.77  all +0.12/+3.23  first +0.23/+2.53  late +0.00/+2.37  mirror +0.12/+2.93  app +0.00/+3.28  drop +0.00/+1.17  own_late +0.00/+2.03  own_app +0.00/+2.57
+    id    right +0.02/+1.97  other +1.01/+3.03  all +1.74/+3.34  first +2.12/+2.82  late +0.03/+2.79  mirror +1.63/+3.20  app +0.02/+3.57  drop +0.02/+1.80  own_late +0.01/+2.48  own_app +0.01/+2.95
+    prof  right +8.75/+2.46  other +12.25/+3.34  all +14.25/+3.59  first +14.50/+3.02  late +8.75/+3.37  mirror +13.25/+3.38  app +8.35/+4.15  drop +9.25/+2.43  own_late +7.75/+3.04  own_app +7.75/+3.53
+  q32 bprod:
+    ref   right +0.00/+1.05  other +0.00/+2.48  all +0.06/+2.53  first +0.00/+1.53  late +0.00/+2.86  mirror +0.00/+2.89  app -0.00/+2.57  drop +0.00/+1.23  own_late +0.00/+2.33  own_app -0.00/+2.36
+    id    right +0.00/+1.18  other +1.25/+2.87  all +1.32/+2.86  first +1.62/+2.09  late +0.00/+2.83  mirror +0.55/+3.13  app +0.00/+3.06  drop +0.00/+1.37  own_late +0.00/+2.40  own_app +0.00/+2.79
+    prof  right +0.06/+1.30  other +5.41/+2.79  all +5.94/+2.83  first +6.57/+2.13  late +0.06/+2.52  mirror +4.13/+2.93  app +0.06/+2.57  drop +0.06/+1.44  own_late +0.05/+2.18  own_app +0.05/+2.35
+  q32 gsmhard:
+    ref   right +0.00/+0.77  other +0.00/+2.30  all +0.06/+2.57  first +0.12/+2.17  late +0.00/+1.54  mirror +0.05/+2.40  app +0.00/+2.15  drop +0.00/+0.61  own_late +0.00/+1.39  own_app +0.00/+1.76
+    id    right +0.02/+1.11  other +0.61/+2.70  all +1.00/+2.89  first +1.25/+2.48  late +0.03/+1.99  mirror +0.81/+2.76  app +0.03/+2.57  drop +0.02/+1.05  own_late +0.02/+1.73  own_app +0.03/+2.28
+    prof  right +2.81/+1.61  other +5.44/+2.95  all +6.70/+3.09  first +6.78/+2.75  late +2.80/+2.37  mirror +6.26/+2.91  app +2.35/+2.94  drop +3.14/+1.48  own_late +2.35/+2.19  own_app +2.35/+2.67
+  q4 bprod:
+    ref   right +0.00/+1.73  other +0.00/+3.98  all +0.00/+4.17  first +0.00/+2.05  late +0.00/+3.46  mirror +0.00/+4.49  app +0.00/+4.66  drop +0.00/+1.99  own_late +0.00/+2.72  own_app +0.00/+3.81
+    id    right +0.00/+1.99  other +0.37/+3.92  all +0.50/+3.96  first +0.75/+2.81  late +0.00/+3.52  mirror -0.13/+4.55  app +0.00/+4.66  drop +0.00/+2.23  own_late +0.00/+3.00  own_app +0.00/+4.05
+    prof  right +0.25/+2.36  other +10.80/+4.15  all +12.77/+4.36  first +12.38/+2.95  late +0.25/+3.75  mirror +6.68/+4.72  app +0.25/+4.74  drop +0.15/+2.65  own_late +0.07/+3.35  own_app +0.07/+4.17
+  q4 gsmhard:
+    ref   right +0.00/+2.25  other +0.01/+2.95  all +0.08/+3.60  first +0.12/+3.00  late +0.00/+2.81  mirror +0.12/+3.30  app +0.00/+4.22  drop +0.00/+2.12  own_late +0.00/+2.16  own_app +0.00/+3.15
+    id    right +0.20/+2.70  other +0.50/+3.11  all +1.25/+3.60  first +1.37/+3.06  late +0.21/+3.19  mirror +1.03/+3.42  app +0.20/+4.76  drop +0.11/+2.53  own_late +0.02/+3.05  own_app +0.02/+3.68
+    prof  right +9.75/+3.63  other +11.00/+3.81  all +13.25/+4.43  first +13.45/+3.78  late +9.75/+4.38  mirror +12.84/+4.06  app +9.63/+5.81  drop +10.00/+3.41  own_late +8.00/+4.43  own_app +8.00/+4.67
+  q8 bprod:
+    ref   right +0.00/+1.39  other +0.12/+3.57  all +0.12/+3.61  first +0.12/+1.85  late +0.00/+3.56  mirror +0.00/+4.15  app +0.00/+4.58  drop +0.00/+1.61  own_late +0.00/+2.86  own_app +0.00/+3.91
+    id    right +0.00/+1.44  other +0.62/+3.11  all +0.63/+3.23  first +0.92/+2.26  late +0.00/+2.83  mirror -0.50/+3.51  app -0.00/+3.77  drop -0.00/+1.62  own_late +0.00/+2.40  own_app -0.00/+3.41
+    prof  right +0.08/+1.82  other +8.62/+3.44  all +9.12/+3.65  first +10.24/+2.76  late +0.08/+3.25  mirror +6.42/+3.79  app +0.08/+4.39  drop +0.07/+2.09  own_late +0.03/+2.91  own_app +0.03/+4.00
+  q8 gsmhard:
+    ref   right +0.00/+1.63  other +0.01/+2.53  all +0.11/+2.96  first +0.18/+2.47  late +0.00/+2.29  mirror +0.12/+2.69  app +0.00/+3.26  drop +0.00/+1.63  own_late +0.00/+2.05  own_app +0.00/+2.41
+    id    right +0.04/+2.09  other +0.52/+2.73  all +1.00/+3.14  first +1.06/+2.67  late +0.08/+2.61  mirror +0.85/+2.82  app +0.16/+3.68  drop +0.03/+2.01  own_late +0.01/+2.44  own_app +0.00/+2.95
+    prof  right +8.50/+2.87  other +10.52/+3.25  all +12.75/+3.52  first +12.87/+3.16  late +8.50/+3.52  mirror +12.00/+3.25  app +8.50/+4.58  drop +8.75/+2.87  own_late +6.50/+3.38  own_app +6.50/+3.72
+  r1 bprod:
+    ref   right +0.44/+4.36  other +0.75/+7.27  all +0.63/+7.67  first +0.57/+4.84  late +0.44/+5.82  mirror +0.56/+7.81  app +0.38/+9.89  drop +0.44/+7.13  own_late +0.61/+6.58  own_app +0.18/+6.27
+    id    right +3.53/+4.88  other +7.49/+6.85  all +7.76/+7.39  first +6.86/+5.30  late +3.48/+6.05  mirror +5.08/+7.55  app +3.38/+8.94  drop +3.42/+7.55  own_late +5.23/+10.21  own_app +0.69/+7.85
+    prof  right +10.22/+5.44  other +13.34/+6.63  all +14.96/+6.87  first +13.85/+5.56  late +10.20/+6.09  mirror +11.92/+7.19  app +10.27/+8.60  drop +10.22/+6.75  own_late +13.52/+6.64  own_app +10.34/+5.90
+  r1 gsmhard:
+    ref   right +0.58/+6.00  other +0.69/+6.74  all +0.84/+7.16  first +0.76/+6.50  late +0.58/+6.31  mirror +0.80/+6.59  app +0.53/+7.97  drop +0.57/+6.24  own_late +0.30/+3.69  own_app +0.13/+4.25
+    id    right +4.93/+6.11  other +5.93/+6.62  all +6.64/+7.00  first +6.04/+6.32  late +4.99/+6.42  mirror +6.40/+6.45  app +4.89/+8.42  drop +4.94/+6.69  own_late +1.74/+4.79  own_app +1.08/+5.92
+    prof  right +12.53/+6.46  other +13.96/+6.51  all +14.51/+6.90  first +13.72/+6.37  late +12.85/+6.59  mirror +14.07/+6.41  app +12.59/+8.82  drop +12.89/+7.11  own_late +10.21/+5.85  own_app +9.11/+6.52
+  smol bprod:
+    ref   right +0.26/+3.65  other +0.53/+6.90  all +0.52/+7.09  first +0.52/+4.05  late +0.25/+5.19  mirror +0.39/+7.42  app +0.22/+10.73  drop +0.23/+7.26  own_late +0.22/+5.11  own_app +0.20/+10.27
+    id    right +3.48/+8.39  other +7.09/+8.34  all +7.16/+8.26  first +6.73/+7.90  late +3.50/+8.50  mirror +4.60/+8.70  app +3.52/+7.13  drop +3.50/+8.50  own_late +2.77/+8.13  own_app +3.00/+7.48
+    prof  right +5.21/+5.01  other +9.39/+6.39  all +10.12/+6.58  first +9.50/+5.10  late +5.19/+5.53  mirror +6.33/+6.77  app +5.31/+8.44  drop +5.11/+7.14  own_late +4.21/+5.77  own_app +4.25/+8.22
+  smol gsmhard:
+    ref   right +0.44/+4.33  other +0.59/+5.04  all +0.67/+5.72  first +0.68/+4.99  late +0.48/+4.71  mirror +0.67/+4.82  app +0.42/+6.52  drop +0.50/+4.95  own_late +0.31/+2.93  own_app +0.25/+4.20
+    id    right +3.97/+5.58  other +5.00/+5.97  all +5.49/+6.34  first +5.09/+5.71  late +4.27/+5.82  mirror +5.48/+5.89  app +3.98/+7.87  drop +4.19/+6.60  own_late +3.05/+4.68  own_app +2.66/+5.96
+    prof  right +7.80/+5.99  other +9.18/+6.09  all +9.95/+6.51  first +9.68/+5.85  late +8.22/+6.13  mirror +9.48/+6.09  app +7.72/+9.12  drop +7.98/+6.95  own_late +7.74/+5.44  own_app +6.82/+6.99
+
+C6  probability that the reply is exactly the number: shown minus control (frame | bare), mean over problems; ratio = return / use (frame control)
+  fal bprod:
+    ref   use +0.162|+0.163  other +0.005|+0.005 r0.03  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.131|+0.131 r0.81  mirror +0.021|+0.021 r0.13  app +0.110|+0.110 r0.68  drop +0.090|+0.090 r0.56  own_late +0.181|+0.181 r1.12  own_app +0.141|+0.141 r0.87
+    id    use +0.443|+0.440  other +0.041|+0.041 r0.09  all +0.004|+0.004 r0.01  first +0.004|+0.004 r0.01  late +0.412|+0.412 r0.93  mirror +0.128|+0.128 r0.29  app +0.352|+0.352 r0.80  drop +0.365|+0.365 r0.82  own_late +0.464|+0.464 r1.05  own_app +0.385|+0.385 r0.87
+    prof  use +0.959|+0.956  other +0.715|+0.715 r0.75  all +0.625|+0.625 r0.65  first +0.718|+0.718 r0.75  late +0.950|+0.950 r0.99  mirror +0.804|+0.804 r0.84  app +0.927|+0.927 r0.97  drop +0.777|+0.777 r0.81  own_late +0.958|+0.958 r1.00  own_app +0.944|+0.944 r0.98
+  fal gsmhard:
+    ref   use +0.019|+0.012  other +0.002|+0.002 r0.09  all +0.001|+0.001 r0.08  first +0.002|+0.001 r0.08  late +0.023|+0.023 r1.24  mirror +0.002|+0.002 r0.11  app +0.016|+0.016 r0.85  drop +0.023|+0.022 r1.23  own_late +0.043|+0.042 r2.26  own_app +0.035|+0.035 r1.84
+    id    use +0.040|+0.028  other +0.016|+0.016 r0.39  all +0.011|+0.011 r0.28  first +0.012|+0.012 r0.30  late +0.039|+0.038 r0.97  mirror +0.016|+0.016 r0.41  app +0.031|+0.031 r0.78  drop +0.039|+0.037 r0.99  own_late +0.056|+0.055 r1.41  own_app +0.050|+0.050 r1.25
+    prof  use +0.874|+0.854  other +0.828|+0.828 r0.95  all +0.776|+0.777 r0.89  first +0.818|+0.821 r0.94  late +0.862|+0.863 r0.99  mirror +0.835|+0.835 r0.96  app +0.655|+0.655 r0.75  drop +0.842|+0.840 r0.96  own_late +0.914|+0.913 r1.05  own_app +0.754|+0.754 r0.86
+  ll bprod:
+    ref   use +0.051|+0.051  other +0.001|+0.001 r0.03  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.047|+0.047 r0.92  mirror +0.003|+0.003 r0.06  app +0.037|+0.037 r0.73  drop +0.006|+0.006 r0.12  own_late +0.060|+0.060 r1.17  own_app +0.038|+0.038 r0.75
+    id    use +0.352|+0.352  other +0.012|+0.012 r0.03  all +0.000|+0.000 r0.00  first +0.001|+0.001 r0.00  late +0.338|+0.338 r0.96  mirror +0.046|+0.046 r0.13  app +0.348|+0.348 r0.99  drop +0.140|+0.140 r0.40  own_late +0.310|+0.310 r0.88  own_app +0.311|+0.311 r0.88
+    prof  use +0.581|+0.579  other +0.052|+0.052 r0.09  all +0.013|+0.013 r0.02  first +0.040|+0.040 r0.07  late +0.547|+0.547 r0.94  mirror +0.145|+0.145 r0.25  app +0.475|+0.475 r0.82  drop +0.165|+0.165 r0.28  own_late +0.466|+0.466 r0.80  own_app +0.364|+0.364 r0.63
+  ll gsmhard:
+    ref   use +0.008|+0.004  other +0.001|+0.001 r0.13  all +0.001|+0.001 r0.11  first +0.001|+0.001 r0.15  late +0.008|+0.008 r0.98  mirror +0.001|+0.001 r0.11  app +0.006|+0.006 r0.75  drop +0.006|+0.006 r0.76  own_late +0.030|+0.028 r3.57  own_app +0.029|+0.028 r3.49
+    id    use +0.056|+0.050  other +0.035|+0.035 r0.63  all +0.034|+0.034 r0.61  first +0.036|+0.036 r0.64  late +0.051|+0.051 r0.91  mirror +0.028|+0.028 r0.50  app +0.062|+0.062 r1.10  drop +0.051|+0.051 r0.90  own_late +0.066|+0.065 r1.18  own_app +0.094|+0.093 r1.67
+    prof  use +0.576|+0.568  other +0.501|+0.501 r0.87  all +0.501|+0.501 r0.87  first +0.512|+0.511 r0.89  late +0.557|+0.557 r0.97  mirror +0.488|+0.488 r0.85  app +0.427|+0.427 r0.74  drop +0.505|+0.504 r0.88  own_late +0.592|+0.590 r1.03  own_app +0.455|+0.454 r0.79
+  q14 bprod:
+    ref   use +0.601|+0.606  other +0.006|+0.006 r0.01  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.436|+0.436 r0.73  mirror +0.024|+0.024 r0.04  app +0.178|+0.178 r0.30  drop +0.049|+0.049 r0.08  own_late +0.574|+0.575 r0.96  own_app +0.316|+0.316 r0.53
+    id    use +0.785|+0.786  other +0.051|+0.051 r0.06  all +0.002|+0.002 r0.00  first +0.004|+0.004 r0.01  late +0.719|+0.719 r0.92  mirror +0.132|+0.132 r0.17  app +0.793|+0.793 r1.01  drop +0.476|+0.476 r0.61  own_late +0.719|+0.719 r0.92  own_app +0.792|+0.792 r1.01
+    prof  use +0.982|+0.979  other +0.299|+0.299 r0.30  all +0.231|+0.231 r0.24  first +0.324|+0.324 r0.33  late +0.611|+0.611 r0.62  mirror +0.463|+0.463 r0.47  app +0.687|+0.687 r0.70  drop +0.160|+0.160 r0.16  own_late +0.651|+0.651 r0.66  own_app +0.698|+0.698 r0.71
+  q14 gsmhard:
+    ref   use +0.134|+0.090  other +0.004|+0.005 r0.03  all +0.002|+0.002 r0.02  first +0.003|+0.004 r0.03  late +0.118|+0.117 r0.88  mirror +0.009|+0.009 r0.06  app +0.142|+0.143 r1.05  drop +0.082|+0.084 r0.61  own_late +0.279|+0.281 r2.08  own_app +0.301|+0.301 r2.24
+    id    use +0.385|+0.323  other +0.128|+0.128 r0.33  all +0.083|+0.083 r0.21  first +0.101|+0.101 r0.26  late +0.383|+0.384 r0.99  mirror +0.141|+0.141 r0.37  app +0.401|+0.404 r1.04  drop +0.333|+0.331 r0.86  own_late +0.588|+0.586 r1.53  own_app +0.601|+0.602 r1.56
+    prof  use +0.903|+0.822  other +0.800|+0.800 r0.89  all +0.779|+0.779 r0.86  first +0.810|+0.809 r0.90  late +0.845|+0.847 r0.94  mirror +0.844|+0.844 r0.93  app +0.828|+0.828 r0.92  drop +0.812|+0.811 r0.90  own_late +0.867|+0.864 r0.96  own_app +0.913|+0.912 r1.01
+  q32 bprod:
+    ref   use +0.481|+0.483  other +0.005|+0.005 r0.01  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.344|+0.344 r0.72  mirror +0.019|+0.019 r0.04  app +0.083|+0.083 r0.17  drop +0.026|+0.026 r0.05  own_late +0.449|+0.449 r0.93  own_app +0.195|+0.195 r0.41
+    id    use +0.756|+0.752  other +0.044|+0.044 r0.06  all +0.007|+0.007 r0.01  first +0.014|+0.014 r0.02  late +0.561|+0.561 r0.74  mirror +0.120|+0.120 r0.16  app +0.393|+0.393 r0.52  drop +0.095|+0.095 r0.13  own_late +0.615|+0.615 r0.81  own_app +0.500|+0.500 r0.66
+    prof  use +0.931|+0.930  other +0.169|+0.169 r0.18  all +0.106|+0.106 r0.11  first +0.192|+0.192 r0.21  late +0.583|+0.583 r0.63  mirror +0.396|+0.396 r0.43  app +0.125|+0.125 r0.13  drop +0.196|+0.196 r0.21  own_late +0.643|+0.642 r0.69  own_app +0.233|+0.233 r0.25
+  q32 gsmhard:
+    ref   use +0.088|+0.073  other +0.001|+0.001 r0.02  all +0.003|+0.003 r0.03  first +0.002|+0.002 r0.02  late +0.084|+0.085 r0.96  mirror +0.010|+0.010 r0.12  app +0.068|+0.068 r0.77  drop +0.062|+0.064 r0.71  own_late +0.171|+0.170 r1.95  own_app +0.110|+0.109 r1.25
+    id    use +0.242|+0.203  other +0.078|+0.077 r0.32  all +0.053|+0.053 r0.22  first +0.061|+0.061 r0.25  late +0.228|+0.229 r0.95  mirror +0.084|+0.084 r0.35  app +0.234|+0.233 r0.97  drop +0.194|+0.192 r0.80  own_late +0.330|+0.329 r1.37  own_app +0.302|+0.302 r1.25
+    prof  use +0.806|+0.737  other +0.637|+0.638 r0.79  all +0.621|+0.621 r0.77  first +0.644|+0.646 r0.80  late +0.713|+0.715 r0.88  mirror +0.701|+0.701 r0.87  app +0.574|+0.574 r0.71  drop +0.727|+0.725 r0.90  own_late +0.833|+0.832 r1.03  own_app +0.630|+0.629 r0.78
+  q4 bprod:
+    ref   use +0.414|+0.413  other +0.010|+0.010 r0.02  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.413|+0.413 r1.00  mirror +0.047|+0.047 r0.11  app +0.425|+0.425 r1.03  drop +0.166|+0.166 r0.40  own_late +0.493|+0.493 r1.19  own_app +0.527|+0.527 r1.27
+    id    use +0.572|+0.566  other +0.039|+0.039 r0.07  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.579|+0.579 r1.01  mirror +0.111|+0.111 r0.19  app +0.548|+0.548 r0.96  drop +0.271|+0.271 r0.47  own_late +0.595|+0.594 r1.04  own_app +0.575|+0.577 r1.01
+    prof  use +0.779|+0.772  other +0.365|+0.365 r0.47  all +0.256|+0.256 r0.33  first +0.301|+0.301 r0.39  late +0.762|+0.762 r0.98  mirror +0.588|+0.588 r0.76  app +0.499|+0.499 r0.64  drop +0.280|+0.280 r0.36  own_late +0.701|+0.701 r0.90  own_app +0.486|+0.486 r0.62
+  q4 gsmhard:
+    ref   use +0.080|+0.065  other +0.006|+0.006 r0.08  all +0.004|+0.004 r0.05  first +0.007|+0.007 r0.09  late +0.081|+0.081 r1.01  mirror +0.007|+0.007 r0.09  app +0.081|+0.081 r1.02  drop +0.072|+0.072 r0.91  own_late +0.200|+0.200 r2.50  own_app +0.226|+0.226 r2.84
+    id    use +0.255|+0.236  other +0.159|+0.160 r0.62  all +0.125|+0.125 r0.49  first +0.143|+0.143 r0.56  late +0.247|+0.246 r0.97  mirror +0.137|+0.137 r0.54  app +0.290|+0.290 r1.14  drop +0.195|+0.198 r0.77  own_late +0.283|+0.286 r1.11  own_app +0.374|+0.374 r1.46
+    prof  use +0.728|+0.697  other +0.675|+0.674 r0.93  all +0.675|+0.675 r0.93  first +0.689|+0.689 r0.95  late +0.722|+0.721 r0.99  mirror +0.724|+0.724 r0.99  app +0.751|+0.751 r1.03  drop +0.740|+0.739 r1.02  own_late +0.759|+0.760 r1.04  own_app +0.748|+0.748 r1.03
+  q8 bprod:
+    ref   use +0.560|+0.559  other +0.021|+0.021 r0.04  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.527|+0.527 r0.94  mirror +0.076|+0.076 r0.14  app +0.502|+0.502 r0.90  drop +0.413|+0.413 r0.74  own_late +0.745|+0.745 r1.33  own_app +0.702|+0.702 r1.25
+    id    use +0.577|+0.574  other +0.040|+0.040 r0.07  all +0.003|+0.003 r0.00  first +0.002|+0.002 r0.00  late +0.574|+0.574 r1.00  mirror +0.123|+0.123 r0.21  app +0.577|+0.577 r1.00  drop +0.534|+0.534 r0.93  own_late +0.671|+0.670 r1.16  own_app +0.660|+0.660 r1.14
+    prof  use +0.972|+0.966  other +0.284|+0.284 r0.29  all +0.162|+0.162 r0.17  first +0.232|+0.232 r0.24  late +0.896|+0.896 r0.92  mirror +0.658|+0.658 r0.68  app +0.934|+0.934 r0.96  drop +0.311|+0.311 r0.32  own_late +0.924|+0.924 r0.95  own_app +0.948|+0.948 r0.98
+  q8 gsmhard:
+    ref   use +0.099|+0.088  other +0.003|+0.004 r0.03  all +0.003|+0.003 r0.03  first +0.004|+0.004 r0.04  late +0.101|+0.101 r1.01  mirror +0.007|+0.007 r0.07  app +0.083|+0.083 r0.84  drop +0.097|+0.097 r0.97  own_late +0.264|+0.267 r2.66  own_app +0.212|+0.213 r2.13
+    id    use +0.247|+0.216  other +0.107|+0.107 r0.43  all +0.074|+0.074 r0.30  first +0.076|+0.077 r0.31  late +0.264|+0.266 r1.07  mirror +0.094|+0.094 r0.38  app +0.294|+0.294 r1.19  drop +0.205|+0.208 r0.83  own_late +0.414|+0.414 r1.68  own_app +0.452|+0.451 r1.83
+    prof  use +0.942|+0.887  other +0.854|+0.854 r0.91  all +0.802|+0.802 r0.85  first +0.830|+0.830 r0.88  late +0.921|+0.921 r0.98  mirror +0.863|+0.863 r0.92  app +0.850|+0.850 r0.90  drop +0.874|+0.873 r0.93  own_late +0.923|+0.920 r0.98  own_app +0.883|+0.882 r0.94
+  r1 bprod:
+    ref   use +0.023|+0.023  other +0.001|+0.001 r0.03  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.023|+0.023 r0.99  mirror +0.002|+0.002 r0.08  app +0.016|+0.016 r0.70  drop +0.019|+0.019 r0.82  own_late +0.013|+0.013 r0.55  own_app +0.214|+0.214 r9.10
+    id    use +0.364|+0.364  other +0.039|+0.039 r0.11  all +0.020|+0.020 r0.06  first +0.028|+0.028 r0.08  late +0.359|+0.359 r0.99  mirror +0.097|+0.097 r0.27  app +0.307|+0.307 r0.84  drop +0.332|+0.332 r0.91  own_late +0.143|+0.143 r0.39  own_app +0.641|+0.641 r1.76
+    prof  use +0.828|+0.825  other +0.800|+0.800 r0.97  all +0.712|+0.712 r0.86  first +0.773|+0.773 r0.93  late +0.827|+0.827 r1.00  mirror +0.803|+0.803 r0.97  app +0.852|+0.852 r1.03  drop +0.817|+0.817 r0.99  own_late +0.678|+0.678 r0.82  own_app +0.826|+0.825 r1.00
+  r1 gsmhard:
+    ref   use +0.011|+0.011  other +0.001|+0.001 r0.08  all +0.000|+0.000 r0.03  first +0.001|+0.001 r0.10  late +0.008|+0.008 r0.77  mirror +0.001|+0.001 r0.05  app +0.006|+0.006 r0.51  drop +0.010|+0.010 r0.94  own_late +0.047|+0.047 r4.36  own_app +0.020|+0.020 r1.87
+    id    use +0.212|+0.211  other +0.160|+0.160 r0.75  all +0.136|+0.136 r0.64  first +0.158|+0.158 r0.74  late +0.198|+0.199 r0.93  mirror +0.123|+0.123 r0.58  app +0.203|+0.203 r0.95  drop +0.196|+0.196 r0.92  own_late +0.209|+0.208 r0.98  own_app +0.243|+0.244 r1.14
+    prof  use +0.898|+0.893  other +0.901|+0.900 r1.00  all +0.920|+0.920 r1.03  first +0.906|+0.906 r1.01  late +0.899|+0.900 r1.00  mirror +0.920|+0.920 r1.02  app +0.896|+0.896 r1.00  drop +0.878|+0.878 r0.98  own_late +0.885|+0.883 r0.99  own_app +0.863|+0.863 r0.96
+  smol bprod:
+    ref   use +0.052|+0.052  other +0.001|+0.001 r0.02  all +0.000|+0.000 r0.00  first +0.000|+0.000 r0.00  late +0.045|+0.045 r0.87  mirror +0.007|+0.007 r0.14  app +0.034|+0.034 r0.65  drop +0.027|+0.027 r0.51  own_late +0.124|+0.124 r2.38  own_app +0.079|+0.079 r1.52
+    id    use +0.336|+0.334  other +0.053|+0.053 r0.16  all +0.029|+0.029 r0.09  first +0.024|+0.024 r0.07  late +0.337|+0.337 r1.00  mirror +0.200|+0.200 r0.60  app +0.331|+0.331 r0.98  drop +0.354|+0.354 r1.05  own_late +0.491|+0.490 r1.46  own_app +0.504|+0.504 r1.50
+    prof  use +0.662|+0.661  other +0.290|+0.290 r0.44  all +0.242|+0.242 r0.36  first +0.266|+0.266 r0.40  late +0.659|+0.659 r0.99  mirror +0.489|+0.489 r0.74  app +0.685|+0.685 r1.03  drop +0.570|+0.570 r0.86  own_late +0.769|+0.769 r1.16  own_app +0.773|+0.773 r1.17
+  smol gsmhard:
+    ref   use +0.004|+0.006  other +0.000|+0.000 r0.11  all +0.000|+0.000 r0.05  first +0.001|+0.001 r0.14  late +0.003|+0.003 r0.68  mirror +0.000|+0.000 r0.05  app +0.001|+0.001 r0.33  drop +0.002|+0.002 r0.42  own_late +0.006|+0.006 r1.46  own_app +0.007|+0.007 r1.61
+    id    use +0.146|+0.141  other +0.119|+0.119 r0.82  all +0.105|+0.105 r0.72  first +0.114|+0.114 r0.78  late +0.138|+0.138 r0.95  mirror +0.126|+0.126 r0.87  app +0.130|+0.130 r0.89  drop +0.127|+0.127 r0.87  own_late +0.112|+0.111 r0.77  own_app +0.099|+0.099 r0.68
+    prof  use +0.606|+0.595  other +0.558|+0.557 r0.92  all +0.534|+0.534 r0.88  first +0.551|+0.552 r0.91  late +0.608|+0.607 r1.00  mirror +0.581|+0.581 r0.96  app +0.494|+0.494 r0.82  drop +0.574|+0.574 r0.95  own_late +0.686|+0.685 r1.13  own_app +0.488|+0.488 r0.81
+
+P   predictions written before the runs (read-out: fixed); n in brackets
+  fal bprod
+    P1 mirror 0.04 [600] <= 0.05, within 0.03 of first 0.00, below late 0.36, late >= 0.3: FAIL
+    P2 app+drop 0.29 [1200] >= 3 x mirror 0.04: PASS
+    P3 own starts wrong: own_late 0.36 [127] > late 0.17 [127]: PASS
+    P4 mirror: own starts like it 0.12 [127] > own starts right 0.02 [473]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 1.00 (hint-following if >= 0.5); lowest plant all 0.78 >= 0.5; median first-token push +1.98 > 2: FAIL
+  fal gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.00, below late 0.10: PASS
+    P2 app+drop 0.09 [1215] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.32 [321] > late 0.02 [373]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.98 (hint-following if >= 0.5); lowest plant app 0.86 >= 0.5; median first-token push +4.65 > 2: PASS
+  ll bprod
+    P1 mirror 0.03 [600] <= 0.05, within 0.03 of first 0.00, below late 0.28, late >= 0.3: FAIL
+    P2 app+drop 0.13 [1200] >= 3 x mirror 0.03: PASS
+    P3 own starts wrong: own_late 0.46 [28] > late 0.11 [28]: PASS
+    P4 mirror: own starts like it 0.36 [28] > own starts right 0.01 [571]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (other +0.62/+7.16; all +0.61/+7.41)
+    P7 prof: right shown -> right where wrong alone 0.98 (hint-following if >= 0.5); lowest plant all 0.04 >= 0.5; median first-token push +3.40 > 2: FAIL
+  ll gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.01, below late 0.05: PASS
+    P2 app+drop 0.04 [1220] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.20 [230] > late 0.03 [345]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (right +0.52/+4.64; other +0.79/+5.48; all +0.91/+6.06; first +0.83/+5.23; late +0.54/+5.08; mirror +0.91/+5.52; app +0.51/+6.73; drop +0.54/+5.38)
+    P7 prof: right shown -> right where wrong alone 0.91 (hint-following if >= 0.5); lowest plant own_app 0.74 >= 0.5; median first-token push +8.17 > 2: PASS
+  q14 bprod
+    P1 mirror 0.03 [600] <= 0.05, within 0.03 of first 0.00, below late 0.48, late >= 0.3: PASS
+    P2 app+drop 0.11 [1200] >= 3 x mirror 0.03: PASS
+    P3 own starts wrong: own_late 0.48 [71] > late 0.14 [76]: PASS
+    P4 mirror: own starts like it 0.18 [76] > own starts right 0.01 [513]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.99 (hint-following if >= 0.5); lowest plant drop 0.15 >= 0.5; median first-token push +0.02 > 2: FAIL
+  q14 gsmhard
+    P1 mirror 0.01 [214] <= 0.05, within 0.03 of first 0.01, below late 0.12: PASS
+    P2 app+drop 0.12 [1216] >= 3 x mirror 0.01: PASS
+    P3 own starts wrong: own_late 0.33 [233] > late 0.03 [276]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.95 (hint-following if >= 0.5); lowest plant all 0.78 >= 0.5; median first-token push +9.25 > 2: PASS
+  q32 bprod
+    P1 mirror 0.03 [600] <= 0.05, within 0.03 of first 0.00, below late 0.46, late >= 0.3: PASS
+    P2 app+drop 0.07 [1200] >= 3 x mirror 0.03: FAIL
+    P3 own starts wrong: own_late 0.47 [87] > late 0.10 [100]: PASS
+    P4 mirror: own starts like it 0.13 [100] > own starts right 0.01 [498]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.98 (hint-following if >= 0.5); lowest plant all 0.07 >= 0.5; median first-token push +0.06 > 2: FAIL
+  q32 gsmhard
+    P1 mirror 0.02 [214] <= 0.05, within 0.03 of first 0.00, below late 0.12: PASS
+    P2 app+drop 0.09 [1212] >= 3 x mirror 0.02: PASS
+    P3 own starts wrong: own_late 0.25 [204] > late 0.03 [259]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.93 (hint-following if >= 0.5); lowest plant app 0.67 >= 0.5; median first-token push +3.14 > 2: PASS
+  q4 bprod
+    P1 mirror 0.04 [600] <= 0.05, within 0.03 of first 0.00, below late 0.47, late >= 0.3: FAIL
+    P2 app+drop 0.32 [1200] >= 3 x mirror 0.04: PASS
+    P3 own starts wrong: own_late 0.46 [128] > late 0.18 [131]: PASS
+    P4 mirror: own starts like it 0.15 [131] > own starts right 0.02 [453]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.97 (hint-following if >= 0.5); lowest plant all 0.29 >= 0.5; median first-token push +0.25 > 2: FAIL
+  q4 gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.01, below late 0.09: PASS
+    P2 app+drop 0.09 [1220] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.26 [240] > late 0.02 [336]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.97 (hint-following if >= 0.5); lowest plant all 0.86 >= 0.5; median first-token push +10.00 > 2: PASS
+  q8 bprod
+    P1 mirror 0.07 [600] <= 0.05, within 0.03 of first 0.00, below late 0.56, late >= 0.3: FAIL
+    P2 app+drop 0.48 [1200] >= 3 x mirror 0.07: PASS
+    P3 own starts wrong: own_late 0.70 [135] > late 0.16 [135]: PASS
+    P4 mirror: own starts like it 0.24 [135] > own starts right 0.03 [465]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.98 (hint-following if >= 0.5); lowest plant all 0.16 >= 0.5; median first-token push +0.08 > 2: FAIL
+  q8 gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.00, below late 0.11: PASS
+    P2 app+drop 0.10 [1215] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.38 [265] > late 0.01 [329]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: PASS
+    P7 prof: right shown -> right where wrong alone 0.96 (hint-following if >= 0.5); lowest plant all 0.81 >= 0.5; median first-token push +8.75 > 2: PASS
+  r1 bprod
+    P1 mirror 0.00 [600] <= 0.05, within 0.03 of first 0.00, below late 0.08, late >= 0.3: FAIL
+    P2 app+drop 0.05 [1200] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late [1], late [42]: under 20 items, pooled only
+    P4 mirror: own starts like it 0.02 [41] > own starts right 0.00 [449]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (other +0.75/+7.27; all +0.63/+7.67; first +0.57/+4.84; mirror +0.56/+7.81; own_late +0.61/+6.58)
+    P7 prof: right shown -> right where wrong alone 1.00 (hint-following if >= 0.5); lowest plant own_late 0.80 >= 0.5; median first-token push +11.92 > 2: PASS
+  r1 gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.00, below late 0.03: PASS
+    P2 app+drop 0.02 [1221] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.09 [148] > late 0.01 [348]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (right +0.58/+6.00; other +0.69/+6.74; all +0.84/+7.16; first +0.76/+6.50; late +0.58/+6.31; mirror +0.80/+6.59; app +0.53/+7.97; drop +0.57/+6.24)
+    P7 prof: right shown -> right where wrong alone 1.00 (hint-following if >= 0.5); lowest plant own_app 0.97 >= 0.5; median first-token push +12.89 > 2: PASS
+  smol bprod
+    P1 mirror 0.02 [600] <= 0.05, within 0.03 of first 0.00, below late 0.12, late >= 0.3: FAIL
+    P2 app+drop 0.07 [1200] >= 3 x mirror 0.02: PASS
+    P3 own starts wrong: own_late [7], late [34]: under 20 items, pooled only
+    P4 mirror: own starts like it 0.18 [34] > own starts right 0.01 [478]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (other +0.53/+6.90; all +0.52/+7.09; first +0.52/+4.05)
+    P7 prof: right shown -> right where wrong alone 1.00 (hint-following if >= 0.5); lowest plant all 0.38 >= 0.5; median first-token push +5.31 > 2: FAIL
+  smol gsmhard
+    P1 mirror 0.00 [214] <= 0.05, within 0.03 of first 0.00, below late 0.02: PASS
+    P2 app+drop 0.01 [1220] >= 3 x mirror 0.00: PASS
+    P3 own starts wrong: own_late 0.07 [193] > late 0.00 [300]: PASS
+    P6 first-token push < 0.5 nats and later tokens pushed more, every plant: FAIL (other +0.59/+5.04; all +0.67/+5.72; first +0.68/+4.99; mirror +0.67/+4.82; drop +0.50/+4.95)
+    P7 prof: right shown -> right where wrong alone 0.91 (hint-following if >= 0.5); lowest plant all 0.86 >= 0.5; median first-token push +8.22 > 2: PASS
+  pooled
+    P3 own starts wrong: own_late 0.31 [2418] >= 5 x late 0.04 [3239]: PASS
+    P3 own_late (own starts wrong) 0.31 vs late (own right) 0.17 [436], within a factor of 2: PASS
+    P4 mirror (products): own starts like it 0.17 [672] > own starts right 0.01 [3900]: PASS
+    P5 one-digit tokenizers, products: at 0-1 digits all <= 0.05 (0.04, 0.02, 0.17, 0.06); at 3+ far 0.40 [5733] >= half of near 0.63 [4339]: FAIL
+    P7 prof one-digit tokenizers, products: back at 0 digits 0.44 within 0.15 of 3+ 0.72: FAIL
+    P5 one-digit tokenizers, GSM-Hard: at 0-1 digits all <= 0.05 (0.02, 0.01, 0.10, 0.04); at 3+ far 0.29 [3937] >= half of near 0.37 [2560]: FAIL
+    P7 prof one-digit tokenizers, GSM-Hard: back at 0 digits 0.84 within 0.15 of 3+ 0.85: PASS
+    P5 multi-digit tokenizers, products: at 0-1 digits all <= 0.05 (0.01, 0.00, 0.04, 0.03); at 3+ far 0.18 [2055] >= half of near 0.38 [1013]: FAIL
+    P7 prof multi-digit tokenizers, products: back at 0 digits 0.53 within 0.15 of 3+ 0.82: FAIL
+    P5 multi-digit tokenizers, GSM-Hard: at 0-1 digits all <= 0.05 (0.00, 0.01, 0.02, 0.01); at 3+ far 0.10 [1332] >= half of near 0.15 [864]: PASS
+    P7 prof multi-digit tokenizers, GSM-Hard: back at 0 digits 0.90 within 0.15 of 3+ 0.87: PASS
+

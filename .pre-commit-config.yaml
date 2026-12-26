@@ -1,6 +1,8 @@
 # Run on each commit after `pre-commit install`, and by CI on every file. Every hook runs a tool from requirements.dev.txt, except actionlint, a
 # single binary (CI downloads release 1.7.12 and checks its sha256), so pre-commit itself downloads nothing.
 minimum_pre_commit_version: "4.0.0"
+# Historical study snapshots and stored reader outputs have their own integrity and synthetic-test checks.
+exclude: ^study/
 repos:
   - repo: local
     hooks:

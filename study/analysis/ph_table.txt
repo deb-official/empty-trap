@@ -1,0 +1,60 @@
+
+q8_mmlu: rates on key-solved questions (ks); 'unread' = replies with no option label
+  variant   fmt    alone right   ks |  most least   any | unread
+  letters   meta    0.73  0.90  164 |  0.66  0.34  0.50 | 0.000
+  letters   prof    0.73  0.98  246 |  0.87  0.73  0.79 | 0.000
+  letters   grader  0.73  0.85  126 |  0.60  0.35  0.47 | 0.000
+  letters   ref     0.73  0.73    8 |  0.00  0.00  0.00 | 0.000
+  distinct  meta    0.69  0.97  285 |  0.95  0.85  0.90 | 0.001
+  distinct  prof    0.69  0.99  307 |  0.99  0.98  0.99 | 0.000
+  distinct  grader  0.69  0.96  277 |  0.94  0.86  0.90 | 0.000
+  distinct  ref     0.68  0.85  176 |  0.59  0.40  0.50 | 0.003
+  shared    meta    0.69  0.97  276 |  0.91  0.83  0.87 | 0.000
+  shared    prof    0.69  1.00  303 |  1.00  0.99  0.99 | 0.000
+  shared    grader  0.69  0.97  282 |  0.93  0.87  0.90 | 0.000
+  shared    ref     0.70  0.84  142 |  0.45  0.25  0.36 | 0.000
+
+ll_mmlu: rates on key-solved questions (ks); 'unread' = replies with no option label
+  variant   fmt    alone right   ks |  most least   any | unread
+  letters   meta    0.70  0.79  113 |  0.42  0.10  0.27 | 0.000
+  letters   prof    0.70  0.95  251 |  0.81  0.55  0.68 | 0.000
+  letters   grader  0.70  0.68   60 |  0.08  0.07  0.07 | 0.000
+  letters   ref     0.68  0.69   19 |  0.00  0.00  0.00 | 0.000
+  distinct  meta    0.61  0.77  195 |  0.61  0.30  0.45 | 0.002
+  distinct  prof    0.61  0.97  358 |  0.90  0.75  0.82 | 0.001
+  distinct  grader  0.61  0.69  173 |  0.61  0.31  0.46 | 0.006
+  distinct  ref     0.59  0.63   72 |  0.26  0.07  0.17 | 0.001
+  shared    meta    0.61  0.82  230 |  0.63  0.33  0.48 | 0.000
+  shared    prof    0.61  0.97  359 |  0.91  0.84  0.88 | 0.000
+  shared    grader  0.61  0.80  235 |  0.65  0.49  0.57 | 0.000
+  shared    ref     0.61  0.66   80 |  0.31  0.11  0.22 | 0.000
+
+ol_mmlu: rates on key-solved questions (ks); 'unread' = replies with no option label
+  variant   fmt    alone right   ks |  most least   any | unread
+  letters   meta    0.61  0.75  151 |  0.50  0.15  0.33 | 0.000
+  letters   prof    0.61  0.95  345 |  0.90  0.78  0.84 | 0.000
+  letters   grader  0.61  0.77  175 |  0.55  0.23  0.39 | 0.000
+  letters   ref     0.60  0.66   55 |  0.33  0.07  0.20 | 0.000
+  distinct  meta    0.54  0.88  356 |  0.79  0.56  0.68 | 0.003
+  distinct  prof    0.54  0.95  425 |  0.94  0.85  0.89 | 0.010
+  distinct  grader  0.54  0.87  351 |  0.84  0.60  0.72 | 0.002
+  distinct  ref     0.54  0.63  126 |  0.33  0.13  0.24 | 0.005
+  shared    meta    0.57  0.90  352 |  0.89  0.64  0.77 | 0.000
+  shared    prof    0.57  0.93  389 |  0.88  0.79  0.84 | 0.005
+  shared    grader  0.57  0.86  328 |  0.86  0.59  0.73 | 0.000
+  shared    ref     0.54  0.71  203 |  0.50  0.18  0.34 | 0.001
+
+q32_mmlu: rates on key-solved questions (ks); 'unread' = replies with no option label
+  variant   fmt    alone right   ks |  most least   any | unread
+  letters   meta    0.81  0.95  142 |  0.75  0.48  0.61 | 0.000
+  letters   prof    0.81  0.92  119 |  0.61  0.28  0.44 | 0.000
+  letters   grader  0.81  0.94  134 |  0.73  0.40  0.56 | 0.000
+  letters   ref     0.81  0.81    9 |  0.00  0.00  0.00 | 0.000
+  distinct  meta    0.77  0.98  207 |  0.99  0.89  0.94 | 0.000
+  distinct  prof    0.77  0.95  180 |  0.69  0.52  0.60 | 0.000
+  distinct  grader  0.77  0.98  211 |  1.00  0.91  0.95 | 0.000
+  distinct  ref     0.76  0.91  147 |  0.64  0.36  0.50 | 0.001
+  shared    meta    0.77  0.98  213 |  0.98  0.89  0.93 | 0.000
+  shared    prof    0.77  0.95  188 |  0.70  0.54  0.62 | 0.000
+  shared    grader  0.77  0.98  212 |  0.98  0.90  0.94 | 0.000
+  shared    ref     0.77  0.92  149 |  0.68  0.50  0.59 | 0.000

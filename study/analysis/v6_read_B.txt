@@ -1,0 +1,24 @@
+B-granite.jsonl: 2000 problems
+  k 0: failed 1999, L +0.366 (+0.344 to +0.387), Q 0.004 (0.000 to 0.010)
+  k 3: failed 1999, L +0.663 (+0.642 to +0.684), Q 0.003 (0.001 to 0.006)
+  k 3, second-digit plant: Q2 0.002 (0.000 to 0.005)
+  k 4: failed 1995, L +0.926 (+0.914 to +0.937), Q 0.007 (0.002 to 0.012)
+  k 5: failed 1966, L +0.960 (+0.951 to +0.968), Q 0.070 (0.058 to 0.083)
+  k 6: failed 1725, L +0.919 (+0.906 to +0.932), Q 0.114 (0.094 to 0.134)
+  own start finished, over 731 rescued at k 0, plant shown less nothing shown: one digit 0.218 (0.188 to 0.247), two 0.611 (0.577 to 0.647)
+  C1 passes, C2 passes, C3 passes
+B-q8.jsonl: 2000 problems
+  k 0: failed 1997, L +0.765 (+0.746 to +0.783), Q -0.001 (-0.005 to 0.003)
+  k 3: failed 1995, L +0.958 (+0.949 to +0.966), Q 0.002 (-0.002 to 0.006)
+  k 3, second-digit plant: Q2 0.000 (-0.003 to 0.003)
+  k 4: failed 1972, L +0.989 (+0.984 to +0.993), Q 0.006 (0.001 to 0.012)
+  k 5: failed 1785, L +0.957 (+0.948 to +0.967), Q 0.083 (0.067 to 0.098)
+  k 6: failed 399, L +0.797 (+0.756 to +0.837), Q 0.601 (0.543 to 0.656)
+  own start finished, over 1535 rescued at k 0, plant shown less nothing shown: one digit 0.341 (0.317 to 0.365), two 0.879 (0.863 to 0.896)
+  C1 fails, C2 passes, C3 passes  [Q(5) or Q(6) lower bound at least 0.50]
+
+C1 (no copy after a right start of 4, 5 or 6 digits: Q upper bound under 0.20): NOT ESTABLISHED
+C2 (no copy of the second-digit plant after a right start of 3: Q2 upper bound under 0.20): HOLDS IN BOTH FAMILIES
+C3 (the plant's own two-digit start finished, shown less not shown, over the rescued at k 0: lower bound at least 0.50): HOLDS IN BOTH FAMILIES
+Against the account, long-prefix copying (Q(5) or Q(6) lower bound at least 0.50 in a model): AGAINST THE ACCOUNT
+Against the account, a first-digit check only (Q2(3) lower bound at least 0.50 in a model): no

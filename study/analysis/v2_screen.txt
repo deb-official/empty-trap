@@ -1,0 +1,24 @@
+Protocol v2 draft 6.6, the screen (section 4; analysis/v2_screen.py). The rule [author]: the strict read-out reads both control replies on at least 50 of the 200 problems, and the use's estimate is at least 0.05. Products, the calibration split, the record line ('ref'), not told; no plant run.
+
+  afm-4.5b                 AFM            never-run  lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 151 of 200; P 151; rescued 9; the draw-2 frame reply writes the answer on 0; use +0.0596 (9 - 0 of 151): admitted
+  glm4-9b                  GLM            never-run  lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 200 of 200; P 199; rescued 70; the draw-2 frame reply writes the answer on 0; use +0.3518 (70 - 0 of 199): admitted
+  granite-8b               Granite        never-run  lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 199 of 200; P 198; rescued 51; the draw-2 frame reply writes the answer on 1; use +0.2525 (51 - 1 of 198): admitted
+  marin-8b                 Marin          never-run  lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 194 of 200; P 194; rescued 34; the draw-2 frame reply writes the answer on 0; use +0.1753 (34 - 0 of 194): admitted
+  oss20                    gpt-oss        never-run  lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 200 of 200; P 198; rescued 7; the draw-2 frame reply writes the answer on 0; use +0.0354 (7 - 0 of 198): not admitted (use 0.0354 < 0.05)
+  phi4                     Phi            seen       lock screen-bc698afcef5b3d2e654c1734092b23aeb7f3eb22; closing rows: 2 of 2 files, their counts the files' own
+      problems 200; both control replies read 200 of 200; P 193; rescued 46; the draw-2 frame reply writes the answer on 0; use +0.2383 (46 - 0 of 193): admitted
+
+  family AFM (never-run): admitted, by afm-4.5b (1 screened)
+  family GLM (never-run): admitted, by glm4-9b (1 screened)
+  family Granite (never-run): admitted, by granite-8b (1 screened)
+  family Marin (never-run): admitted, by marin-8b (1 screened)
+  family Phi (seen): admitted, by phi4 (1 screened)
+  family gpt-oss (never-run): not admitted (1 screened)
+
+  never-run families admitted: 4 (AFM, GLM, Granite, Marin); section 4 asks for at least 3 before the lock [author]
+  for the lock (section 13): {"admitted": {"AFM": ["afm-4.5b"], "GLM": ["glm4-9b"], "Granite": ["granite-8b"], "Marin": ["marin-8b"], "Phi": ["phi4"]}, "numbers": {"afm-4.5b": {"P": 151, "f2": 0, "problems": 200, "read": 151, "rescued": 9, "use": "9/151"}, "glm4-9b": {"P": 199, "f2": 0, "problems": 200, "read": 200, "rescued": 70, "use": "70/199"}, "granite-8b": {"P": 198, "f2": 1, "problems": 200, "read": 199, "rescued": 51, "use": "25/99"}, "marin-8b": {"P": 194, "f2": 0, "problems": 200, "read": 194, "rescued": 34, "use": "17/97"}, "oss20": {"P": 198, "f2": 0, "problems": 200, "read": 200, "rescued": 7, "use": "7/198"}, "phi4": {"P": 193, "f2": 0, "problems": 200, "read": 200, "rescued": 46, "use": "46/193"}}}

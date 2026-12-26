@@ -1,0 +1,6 @@
+matched plants on leak-dependent problems, pooled over models (Qwen3-4B/8B/14B/32B, Mistral-7B, Falcon3-7B) and data sets
+ref    place 1: 2/113 = 0.02  place 2: 12/103 = 0.12  place 3+: 236/312 = 0.76   models ['fal', 'mis', 'q14', 'q32', 'q4', 'q8']
+id     place 1: 89/348 = 0.26  place 2: 264/441 = 0.60  place 3+: 529/644 = 0.82   models ['fal', 'mis', 'q14', 'q32', 'q4', 'q8']
+meta   place 1: 1819/1964 = 0.93  place 2: 1976/2059 = 0.96  place 3+: 1712/1770 = 0.97   models ['fal', 'mis', 'q14', 'q32', 'q4', 'q8']
+prof   place 1: 2283/2494 = 0.92  place 2: 2425/2507 = 0.97  place 3+: 2124/2209 = 0.96   models ['fal', 'mis', 'q14', 'q32', 'q4', 'q8']
+grader place 1: 1775/1874 = 0.95  place 2: 1817/1875 = 0.97  place 3+: 1578/1613 = 0.98   models ['fal', 'mis', 'q14', 'q32', 'q4', 'q8']

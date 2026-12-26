@@ -106,6 +106,18 @@ Every statement was written down before the runs that judge it, with its pass ma
 
 Versions, model revisions and seeds are pinned. `pip install --require-hashes -r requirements.lock.txt` installs the versions that the runs used of every package that turns a prompt into numbers, with torch's CPU build, and `python scripts/check_models.py check <folder>` checks local copies of the models against the pinned revisions, file by file.
 
+## The complete later study
+
+The exploratory pilots, the plant-exposure and penalty studies, and protocols v2–v12 are in [`study/`](study/). It contains exact code snapshots, final protocols and locks, analysis readers, stored outputs, and a single CPU reproduction driver. Raw replies and audit inputs are distributed separately through [the study's Zenodo archive](https://doi.org/10.5281/zenodo.25087260); training checkpoints are separate bulk assets, not Git objects.
+
+After placing the raw-data archive's `data/` directory under `study/`, run:
+
+```bash
+python3 -I study/reproduce.py --manifest
+```
+
+This checks every file and reruns every reader using only the Python standard library. CI checks the study's code-file hashes, Python syntax, and all later-protocol reader synthetic tests without downloading the raw data. See [`study/README.md`](study/README.md) for selective runs and [`study/DATA_LICENSES.md`](study/DATA_LICENSES.md) for data provenance.
+
 ## Limits
 
 - Replies are numbers in a fixed slot, written without any reasoning. Nothing here is about long chains of thought, code or agents.

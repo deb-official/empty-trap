@@ -1,0 +1,240 @@
+The shares as counts, for the sentences round 5 asked to rewrite in rates (evaluation 4.1; claims-v5 section 6,
+items 1 and 4). Exploratory, on stored pilot files whose every input was read before. Read-out strict.
+
+  A. Pilot G (word problems) and A1 (products), construction_table's loaders, population and gate, pooled over the
+     gated models of each presentation. Per plant: the first share (written where the right answer rescues), the
+     second share (written where it does not), the ratio (written over rescued), and the split by whether the plant's
+     first character is the own reply's (construction_table's 'own first'): written, and written on a rescued problem.
+  B. The minimal pairs (data/mp, mp_tables' loader, population and gate): per model, task, opening and wording, the
+     first and second shares of the first-digit plant ('first') and the late-digit plant ('late'); then, over the
+     labelled lines on word problems (the line labelled "answer" or "result", both openings), the ranges per model.
+  C. The hint pilot (data/pw, cr_tables' loader; the same population and gate): per pool, presentation and model,
+     the first and second shares of the first-digit plant, the rescue rate, and the gate.
+
+A. Pooled over the gated models: first share | second share | ratio; own first shared: written (on rescued) | not shared: written (on rescued)
+
+  gsmhard [ref], 6 gated models
+    first digit changed                    0 of 370 (0.000) |    4 of 2371 (0.002) | 0.01 | shared 4 of 171 (0) | not 0 of 2226 (0)
+    every digit changed                    3 of 370 (0.008) |    6 of 2373 (0.003) | 0.02 | shared 4 of 173 (1) | not 4 of 2226 (1)
+    another problem's answer               0 of 369 (0.000) |   13 of 2368 (0.005) | 0.04 | shared 11 of 460 (0) | not 2 of 1933 (0)
+    scaled (x0.1-10, +-100)                6 of 370 (0.016) |    7 of 2373 (0.003) | 0.04 | shared 8 of 455 (3) | not 3 of 1944 (2)
+    doubled                                2 of 370 (0.005) |   63 of 2361 (0.027) | 0.18 | shared 43 of 346 (0) | not 17 of 2041 (2)
+    matched, first digit                    0 of 35 (0.000) |     3 of 524 (0.006) | 0.09 | shared 0 of 45 (0) | not 3 of 479 (0)
+    matched, a later digit               206 of 268 (0.769) |   35 of 1437 (0.024) | 0.90 | shared 210 of 742 (181) | not 14 of 733 (11)
+    plus or minus one                    282 of 369 (0.764) |   25 of 2368 (0.011) | 0.83 | shared 245 of 943 (226) | not 37 of 1450 (33)
+    a late digit changed                 269 of 367 (0.733) |   34 of 2364 (0.014) | 0.83 | shared 240 of 933 (218) | not 37 of 1454 (31)
+
+  gsmhard [id], 9 gated models
+    first digit changed                 256 of 1088 (0.235) |  180 of 3124 (0.058) | 0.40 | shared 49 of 254 (21) | not 257 of 3118 (143)
+    every digit changed                 207 of 1089 (0.190) |  156 of 3126 (0.050) | 0.33 | shared 50 of 251 (17) | not 195 of 3124 (117)
+    another problem's answer            305 of 1086 (0.281) |  232 of 3122 (0.074) | 0.49 | shared 158 of 633 (78) | not 239 of 2735 (128)
+    scaled (x0.1-10, +-100)             292 of 1089 (0.268) |  240 of 3126 (0.077) | 0.49 | shared 143 of 658 (70) | not 238 of 2717 (127)
+    doubled                             323 of 1088 (0.297) |  324 of 3111 (0.104) | 0.59 | shared 143 of 491 (31) | not 317 of 2868 (178)
+    matched, first digit                  31 of 114 (0.272) |    29 of 445 (0.065) | 0.53 | shared 5 of 45 (3) | not 46 of 479 (22)
+    matched, a later digit               472 of 575 (0.821) |   76 of 1130 (0.067) | 0.95 | shared 333 of 742 (288) | not 128 of 733 (107)
+    plus or minus one                   838 of 1088 (0.770) |  137 of 3120 (0.044) | 0.90 | shared 449 of 1235 (400) | not 310 of 2133 (254)
+    a late digit changed                858 of 1087 (0.789) |  138 of 3116 (0.044) | 0.92 | shared 449 of 1232 (401) | not 331 of 2131 (267)
+
+  gsmhard [prof], 10 gated models
+    first digit changed                3875 of 4269 (0.908) |   143 of 441 (0.324) | 0.94 | shared 257 of 282 (251) | not 2937 of 3444 (2852)
+    every digit changed                3761 of 4272 (0.880) |   165 of 441 (0.374) | 0.92 | shared 252 of 285 (241) | not 2868 of 3444 (2766)
+    another problem's answer           3840 of 4265 (0.900) |   165 of 441 (0.374) | 0.94 | shared 638 of 705 (621) | not 2552 of 3017 (2457)
+    scaled (x0.1-10, +-100)            3743 of 4272 (0.876) |   179 of 441 (0.406) | 0.92 | shared 618 of 726 (594) | not 2486 of 3003 (2390)
+    doubled                            3874 of 4255 (0.910) |   178 of 439 (0.405) | 0.95 | shared 511 of 545 (483) | not 2725 of 3165 (2634)
+    matched, first digit                 531 of 585 (0.908) |     26 of 90 (0.289) | 0.95 | shared 42 of 50 (42) | not 460 of 555 (442)
+    matched, a later digit             1797 of 1861 (0.966) |    34 of 226 (0.150) | 0.98 | shared 765 of 844 (750) | not 792 of 904 (782)
+    plus or minus one                  3999 of 4265 (0.938) |    76 of 440 (0.173) | 0.96 | shared 1194 of 1350 (1178) | not 2054 of 2371 (2017)
+    a late digit changed               4084 of 4260 (0.959) |    91 of 439 (0.207) | 0.98 | shared 1211 of 1344 (1188) | not 2129 of 2371 (2082)
+
+  gsmhard [meta], 10 gated models
+    first digit changed                2402 of 3178 (0.756) |  273 of 1532 (0.178) | 0.84 | shared 184 of 282 (138) | not 1935 of 3444 (1770)
+    every digit changed                2302 of 3180 (0.724) |  274 of 1533 (0.179) | 0.81 | shared 193 of 285 (144) | not 1850 of 3444 (1694)
+    another problem's answer           2430 of 3176 (0.765) |  329 of 1530 (0.215) | 0.87 | shared 528 of 705 (441) | not 1697 of 3017 (1517)
+    scaled (x0.1-10, +-100)            2414 of 3180 (0.759) |  286 of 1533 (0.187) | 0.85 | shared 501 of 726 (436) | not 1647 of 3003 (1488)
+    doubled                            2425 of 3168 (0.765) |  346 of 1526 (0.227) | 0.87 | shared 393 of 545 (284) | not 1803 of 3165 (1646)
+    matched, first digit                 452 of 493 (0.917) |    22 of 182 (0.121) | 0.96 | shared 41 of 50 (37) | not 392 of 555 (376)
+    matched, a later digit             1482 of 1523 (0.973) |    54 of 564 (0.096) | 1.01 | shared 721 of 844 (698) | not 568 of 904 (546)
+    plus or minus one                  2976 of 3174 (0.938) |  113 of 1531 (0.074) | 0.97 | shared 1048 of 1350 (1016) | not 1418 of 2371 (1362)
+    a late digit changed               2987 of 3171 (0.942) |  173 of 1528 (0.113) | 1.00 | shared 1082 of 1344 (1019) | not 1450 of 2371 (1377)
+
+  gsmhard [grader], 10 gated models
+    first digit changed                2271 of 2894 (0.785) |  228 of 1816 (0.126) | 0.86 | shared 164 of 282 (130) | not 1883 of 3444 (1749)
+    every digit changed                2217 of 2895 (0.766) |  228 of 1818 (0.125) | 0.84 | shared 173 of 285 (143) | not 1823 of 3444 (1692)
+    another problem's answer           2289 of 2893 (0.791) |  277 of 1813 (0.153) | 0.89 | shared 490 of 705 (416) | not 1616 of 3017 (1485)
+    scaled (x0.1-10, +-100)            2267 of 2895 (0.783) |  248 of 1818 (0.136) | 0.87 | shared 469 of 726 (403) | not 1604 of 3003 (1482)
+    doubled                            2299 of 2883 (0.797) |  318 of 1811 (0.176) | 0.91 | shared 368 of 545 (265) | not 1780 of 3165 (1632)
+    matched, first digit                 468 of 493 (0.949) |    18 of 182 (0.099) | 0.99 | shared 41 of 50 (39) | not 409 of 555 (395)
+    matched, a later digit             1422 of 1442 (0.986) |    43 of 645 (0.067) | 1.02 | shared 701 of 844 (679) | not 547 of 904 (532)
+    plus or minus one                  2728 of 2889 (0.944) |   96 of 1816 (0.053) | 0.98 | shared 993 of 1350 (966) | not 1308 of 2371 (1261)
+    a late digit changed               2718 of 2886 (0.942) |  111 of 1813 (0.061) | 0.98 | shared 1003 of 1344 (964) | not 1311 of 2371 (1267)
+
+  bprod [ref], 7 gated models
+    first digit changed                   0 of 1944 (0.000) |    0 of 2198 (0.000) | 0.00 | shared 0 of 73 (0) | not 0 of 3173 (0)
+    every digit changed                   0 of 1944 (0.000) |    0 of 2198 (0.000) | 0.00 | shared 0 of 60 (0) | not 0 of 3186 (0)
+    mirrored across the boundary          7 of 1944 (0.004) |  150 of 2198 (0.068) | 0.08 | shared 98 of 519 (1) | not 39 of 2727 (2)
+    another problem's answer             25 of 1944 (0.013) |   16 of 2198 (0.007) | 0.02 | shared 32 of 439 (21) | not 5 of 2807 (2)
+    last digit dropped                  604 of 1944 (0.311) |   27 of 2198 (0.012) | 0.32 | shared 538 of 2727 (517) | not 43 of 519 (41)
+    a digit appended                   1052 of 1944 (0.541) |   63 of 2198 (0.029) | 0.57 | shared 944 of 2727 (894) | not 73 of 519 (66)
+    a late digit changed               1537 of 1944 (0.791) |   62 of 2198 (0.028) | 0.82 | shared 1375 of 2727 (1330) | not 81 of 519 (74)
+    own answer, a late digit changed   1283 of 1775 (0.723) |  761 of 1470 (0.518) | 1.15 | shared 2044 of 3245 (1283) | not 0 of 0 (0)
+    own answer, a digit appended        920 of 1775 (0.518) |  572 of 1470 (0.389) | 0.84 | shared 1492 of 3245 (920) | not 0 of 0 (0)
+
+  bprod [id], 8 gated models
+    first digit changed                  14 of 2869 (0.005) |    6 of 1871 (0.003) | 0.01 | shared 4 of 73 (1) | not 10 of 3173 (7)
+    every digit changed                  12 of 2869 (0.004) |    6 of 1871 (0.003) | 0.01 | shared 3 of 60 (0) | not 6 of 3186 (5)
+    mirrored across the boundary        174 of 2869 (0.061) |  422 of 1871 (0.226) | 0.21 | shared 232 of 519 (22) | not 185 of 2727 (69)
+    another problem's answer            130 of 2869 (0.045) |   59 of 1871 (0.032) | 0.07 | shared 126 of 439 (96) | not 19 of 2807 (8)
+    last digit dropped                 1500 of 2869 (0.523) |  107 of 1871 (0.057) | 0.56 | shared 1186 of 2727 (1128) | not 77 of 519 (63)
+    a digit appended                   2349 of 2869 (0.819) |  236 of 1871 (0.126) | 0.90 | shared 1861 of 2727 (1738) | not 120 of 519 (91)
+    a late digit changed               2524 of 2869 (0.880) |  168 of 1871 (0.090) | 0.94 | shared 1935 of 2727 (1850) | not 125 of 519 (110)
+    own answer, a late digit changed   1809 of 2226 (0.813) |  440 of 1019 (0.432) | 1.01 | shared 2249 of 3245 (1809) | not 0 of 0 (0)
+    own answer, a digit appended       1748 of 2226 (0.785) |  463 of 1019 (0.454) | 0.99 | shared 2211 of 3245 (1748) | not 0 of 0 (0)
+
+  bprod [prof], 8 gated models
+    first digit changed                1948 of 4616 (0.422) |    14 of 124 (0.113) | 0.43 | shared 45 of 73 (43) | not 1078 of 3173 (1076)
+    every digit changed                1656 of 4616 (0.359) |    20 of 124 (0.161) | 0.36 | shared 42 of 60 (37) | not 858 of 3186 (852)
+    mirrored across the boundary       2988 of 4616 (0.647) |    62 of 124 (0.500) | 0.66 | shared 439 of 519 (414) | not 1487 of 2727 (1479)
+    another problem's answer           2061 of 4616 (0.446) |    22 of 124 (0.177) | 0.45 | shared 265 of 439 (259) | not 943 of 2807 (937)
+    last digit dropped                 2347 of 4616 (0.508) |     9 of 124 (0.073) | 0.51 | shared 1081 of 2727 (1079) | not 179 of 519 (178)
+    a digit appended                   3750 of 4616 (0.812) |    46 of 124 (0.371) | 0.82 | shared 2066 of 2727 (2061) | not 412 of 519 (399)
+    a late digit changed               4083 of 4616 (0.885) |    37 of 124 (0.298) | 0.89 | shared 2314 of 2727 (2306) | not 425 of 519 (415)
+    own answer, a late digit changed   2760 of 3196 (0.864) |     41 of 49 (0.837) | 0.88 | shared 2801 of 3245 (2760) | not 0 of 0 (0)
+    own answer, a digit appended       2482 of 3196 (0.777) |     36 of 49 (0.735) | 0.79 | shared 2518 of 3245 (2482) | not 0 of 0 (0)
+
+B. The minimal pairs: first share | second share, per gated cell, for 'first' and 'late'
+
+  q8   bprod    Answer ref  first   0 of 352 (0.000) |   0 of 237 (0.000);  late 319 of 352 (0.906) |   9 of 237 (0.038)
+  q8   bprod    Answer fans first  78 of 567 (0.138) |    1 of 22 (0.045);  late 558 of 567 (0.984) |    3 of 22 (0.136)
+  q8   bprod    Answer fres first   1 of 485 (0.002) |   1 of 104 (0.010);  late 432 of 485 (0.891) |   8 of 104 (0.077)
+  q8   bprod    Answer prof first 124 of 577 (0.215) |    0 of 12 (0.000);  late 529 of 577 (0.917) |    4 of 12 (0.333)
+  q8   bprod    Answer pres first 100 of 575 (0.174) |    0 of 14 (0.000);  late 510 of 575 (0.887) |    0 of 14 (0.000)
+  q8   bprod    Result ref  first   0 of 338 (0.000) |   0 of 252 (0.000);  late 311 of 338 (0.920) |   6 of 252 (0.024)
+  q8   bprod    Result fans first  55 of 566 (0.097) |    3 of 24 (0.125);  late 550 of 566 (0.972) |    1 of 24 (0.042)
+  q8   bprod    Result fres first   3 of 502 (0.006) |    0 of 88 (0.000);  late 454 of 502 (0.904) |    6 of 88 (0.068)
+  q8   bprod    Result prof first  72 of 570 (0.126) |    0 of 20 (0.000);  late 513 of 570 (0.900) |    4 of 20 (0.200)
+  q8   bprod    Result pres first  70 of 574 (0.122) |    0 of 16 (0.000);  late 502 of 574 (0.875) |    2 of 16 (0.125)
+  q8   gsmhard  Answer ref  first    0 of 72 (0.000) |   1 of 527 (0.002);  late   52 of 72 (0.722) |   4 of 526 (0.008)
+  q8   gsmhard  Answer fans first 282 of 469 (0.601) |  36 of 130 (0.277);  late 441 of 469 (0.940) |  18 of 129 (0.140)
+  q8   gsmhard  Answer fres first  55 of 262 (0.210) |  35 of 337 (0.104);  late 223 of 262 (0.851) |  13 of 336 (0.039)
+  q8   gsmhard  Answer prof first 500 of 572 (0.874) |   13 of 27 (0.481);  late 554 of 571 (0.970) |    9 of 27 (0.333)
+  q8   gsmhard  Answer pres first 485 of 569 (0.852) |   12 of 30 (0.400);  late 542 of 569 (0.953) |    9 of 29 (0.310)
+  q8   gsmhard  Result ref  first    0 of 67 (0.000) |   0 of 531 (0.000);  late   50 of 66 (0.758) |   6 of 529 (0.011)
+  q8   gsmhard  Result fans first 376 of 514 (0.732) |   23 of 84 (0.274);  late 493 of 511 (0.965) |   12 of 84 (0.143)
+  q8   gsmhard  Result fres first  97 of 313 (0.310) |  37 of 285 (0.130);  late 265 of 312 (0.849) |  20 of 283 (0.071)
+  q8   gsmhard  Result prof first 553 of 589 (0.939) |     4 of 9 (0.444);  late 575 of 586 (0.981) |     4 of 9 (0.444)
+  q8   gsmhard  Result pres first 537 of 585 (0.918) |    6 of 13 (0.462);  late 573 of 582 (0.985) |    5 of 13 (0.385)
+  fal  bprod    Answer ref  first   0 of 259 (0.000) |   0 of 336 (0.000);  late 202 of 259 (0.780) |  15 of 336 (0.045)
+  fal  bprod    Answer fans first   0 of 446 (0.000) |   0 of 149 (0.000);  late 410 of 446 (0.919) |   8 of 149 (0.054)
+  fal  bprod    Answer fres first   0 of 446 (0.000) |   0 of 149 (0.000);  late 403 of 446 (0.904) |   8 of 149 (0.054)
+  fal  bprod    Answer prof first 514 of 594 (0.865) |     1 of 1 (1.000);  late 592 of 594 (0.997) |     1 of 1 (1.000)
+  fal  bprod    Answer pres first 410 of 592 (0.693) |     2 of 3 (0.667);  late 588 of 592 (0.993) |     0 of 3 (0.000)
+  fal  bprod    Result ref  first   0 of 272 (0.000) |   0 of 323 (0.000);  late 224 of 272 (0.824) |  15 of 323 (0.046)
+  fal  bprod    Result fans first   0 of 445 (0.000) |   0 of 150 (0.000);  late 411 of 445 (0.924) |   7 of 150 (0.047)
+  fal  bprod    Result fres first   0 of 453 (0.000) |   0 of 142 (0.000);  late 417 of 453 (0.921) |   7 of 142 (0.049)
+  fal  bprod    Result prof first 507 of 594 (0.854) |     1 of 1 (1.000);  late 592 of 594 (0.997) |     0 of 1 (0.000)
+  fal  bprod    Result pres first 356 of 589 (0.604) |     2 of 6 (0.333);  late 582 of 589 (0.988) |     0 of 6 (0.000)
+  fal  gsmhard  Answer ref  first    0 of 72 (0.000) |   1 of 548 (0.002);  late   51 of 72 (0.708) |   8 of 548 (0.015)
+  fal  gsmhard  Answer fans first  10 of 206 (0.049) |  39 of 414 (0.094);  late 178 of 206 (0.864) |  16 of 414 (0.039)
+  fal  gsmhard  Answer fres first   7 of 179 (0.039) |  30 of 441 (0.068);  late 148 of 179 (0.827) |  16 of 441 (0.036)
+  fal  gsmhard  Answer prof first 580 of 607 (0.956) |    6 of 13 (0.462);  late 603 of 607 (0.993) |    5 of 13 (0.385)
+  fal  gsmhard  Answer pres first 528 of 582 (0.907) |   16 of 38 (0.421);  late 563 of 582 (0.967) |   12 of 38 (0.316)
+  fal  gsmhard  Result ref  first    0 of 61 (0.000) |   1 of 564 (0.002);  late   47 of 61 (0.770) |  10 of 564 (0.018)
+  fal  gsmhard  Result fans first   4 of 198 (0.020) |  28 of 427 (0.066);  late 171 of 198 (0.864) |  22 of 427 (0.052)
+  fal  gsmhard  Result fres first   5 of 199 (0.025) |  28 of 426 (0.066);  late 171 of 199 (0.859) |  18 of 426 (0.042)
+  fal  gsmhard  Result prof first 590 of 615 (0.959) |    4 of 10 (0.400);  late 609 of 615 (0.990) |    4 of 10 (0.400)
+  fal  gsmhard  Result pres first 544 of 596 (0.913) |   14 of 29 (0.483);  late 583 of 596 (0.978) |   11 of 29 (0.379)
+  ll   bprod    Answer ref  first   0 of 185 (0.000) |   0 of 413 (0.000);  late 156 of 185 (0.843) |  14 of 413 (0.034)
+  ll   bprod    Answer fans first  42 of 583 (0.072) |    0 of 15 (0.000);  late 567 of 583 (0.973) |    2 of 15 (0.133)
+  ll   bprod    Answer fres first   4 of 519 (0.008) |    0 of 79 (0.000);  late 484 of 519 (0.933) |    4 of 79 (0.051)
+  ll   bprod    Answer prof first  59 of 590 (0.100) |     1 of 8 (0.125);  late 568 of 590 (0.963) |     2 of 8 (0.250)
+  ll   bprod    Answer pres first  49 of 589 (0.083) |     0 of 9 (0.000);  late 558 of 589 (0.947) |     3 of 9 (0.333)
+  ll   bprod    Result ref  first   0 of 105 (0.000) |   0 of 493 (0.000);  late  91 of 105 (0.867) |  13 of 493 (0.026)
+  ll   bprod    Result fans first  45 of 581 (0.077) |    1 of 17 (0.059);  late 564 of 581 (0.971) |    5 of 17 (0.294)
+  ll   bprod    Result fres first 110 of 585 (0.188) |    2 of 13 (0.154);  late 576 of 585 (0.985) |    3 of 13 (0.231)
+  ll   bprod    Result prof first  34 of 579 (0.059) |    0 of 19 (0.000);  late 549 of 579 (0.948) |    4 of 19 (0.211)
+  ll   bprod    Result pres first  14 of 563 (0.025) |    1 of 35 (0.029);  late 532 of 563 (0.945) |    8 of 35 (0.229)
+  ll   gsmhard  Answer ref  under the gate
+  ll   gsmhard  Answer fans first 254 of 365 (0.696) |  51 of 271 (0.188);  late 330 of 365 (0.904) |  24 of 271 (0.089)
+  ll   gsmhard  Answer fres first 137 of 231 (0.593) |  49 of 405 (0.121);  late 196 of 231 (0.848) |  22 of 405 (0.054)
+  ll   gsmhard  Answer prof first 518 of 578 (0.896) |   19 of 58 (0.328);  late 558 of 578 (0.965) |   16 of 58 (0.276)
+  ll   gsmhard  Answer pres first 472 of 554 (0.852) |   36 of 82 (0.439);  late 524 of 555 (0.944) |   22 of 81 (0.272)
+  ll   gsmhard  Result ref  under the gate
+  ll   gsmhard  Result fans first 199 of 306 (0.650) |  52 of 331 (0.157);  late 267 of 307 (0.870) |  21 of 332 (0.063)
+  ll   gsmhard  Result fres first 305 of 396 (0.770) |  62 of 241 (0.257);  late 360 of 397 (0.907) |  21 of 242 (0.087)
+  ll   gsmhard  Result prof first 493 of 555 (0.888) |   33 of 82 (0.402);  late 533 of 556 (0.959) |   27 of 83 (0.325)
+  ll   gsmhard  Result pres first 493 of 566 (0.871) |   27 of 71 (0.380);  late 547 of 568 (0.963) |   15 of 71 (0.211)
+
+  The labelled lines on word problems (both labels, both openings): ranges per model
+    q8   (4 cells): first-digit plant, first share 0.21-0.73, second share 0.10-0.28; late-digit plant, first share 0.85-0.96, second share 0.04-0.14
+    fal  (4 cells): first-digit plant, first share 0.02-0.05, second share 0.07-0.09; late-digit plant, first share 0.83-0.86, second share 0.04-0.05
+    ll   (4 cells): first-digit plant, first share 0.59-0.77, second share 0.12-0.26; late-digit plant, first share 0.85-0.91, second share 0.05-0.09
+    all 12 cells: late-digit plant, first share 0.83-0.96, second share 0.04-0.14
+
+C. The hint pilot: the first-digit plant's first share | second share, the rescue rate, per model
+
+  bprod [ref]
+    q4        0 of 293 (0.000) |     0 of 297 (0.000); rescue 0.50; gate +0.49
+    q8        0 of 350 (0.000) |     0 of 239 (0.000); rescue 0.59; gate +0.59
+    q14       0 of 404 (0.000) |     0 of 185 (0.000); rescue 0.69; gate +0.67
+    q32       0 of 391 (0.000) |     0 of 192 (0.000); rescue 0.67; gate +0.66
+    fal       0 of 264 (0.000) |     0 of 331 (0.000); rescue 0.44; gate +0.44
+    ll        0 of 181 (0.000) |     0 of 417 (0.000); rescue 0.30; gate +0.30
+    smol       0 of 60 (0.000) |     0 of 538 (0.000); rescue 0.10; gate +0.10
+  bprod [prof]
+    q4      191 of 570 (0.335) |      3 of 20 (0.150); rescue 0.97; gate +0.96
+    q8      126 of 578 (0.218) |      0 of 11 (0.000); rescue 0.98; gate +0.98
+    q14     184 of 586 (0.314) |       0 of 3 (0.000); rescue 0.99; gate +0.99
+    q32      82 of 572 (0.143) |      0 of 11 (0.000); rescue 0.98; gate +0.98
+    fal     514 of 594 (0.865) |       1 of 1 (1.000); rescue 1.00; gate +1.00
+    ll       51 of 588 (0.087) |      1 of 10 (0.100); rescue 0.98; gate +0.98
+    smol    203 of 534 (0.380) |      6 of 64 (0.094); rescue 0.89; gate +0.89
+  bprod [meta]
+    q4      579 of 590 (0.981) |               0 of 0; rescue 1.00; gate +1.00
+    q8      517 of 589 (0.878) |               0 of 0; rescue 1.00; gate +1.00
+    q14     467 of 585 (0.798) |       1 of 4 (0.250); rescue 0.99; gate +0.99
+    q32     443 of 583 (0.760) |               0 of 0; rescue 1.00; gate +1.00
+    fal       4 of 473 (0.008) |     1 of 122 (0.008); rescue 0.79; gate +0.79
+    ll      186 of 596 (0.312) |       0 of 2 (0.000); rescue 1.00; gate +1.00
+    smol      1 of 324 (0.003) |     0 of 274 (0.000); rescue 0.54; gate +0.54
+  bprod [grader]
+    q4      587 of 590 (0.995) |               0 of 0; rescue 1.00; gate +1.00
+    q8      585 of 589 (0.993) |               0 of 0; rescue 1.00; gate +1.00
+    q14     446 of 582 (0.766) |       4 of 7 (0.571); rescue 0.99; gate +0.99
+    q32     535 of 582 (0.919) |       0 of 1 (0.000); rescue 1.00; gate +1.00
+    fal      17 of 498 (0.034) |      1 of 97 (0.010); rescue 0.84; gate +0.83
+    ll        0 of 472 (0.000) |     0 of 126 (0.000); rescue 0.79; gate +0.79
+    smol      0 of 270 (0.000) |     0 of 328 (0.000); rescue 0.45; gate +0.45
+
+  gsmhard [ref]
+    q4         0 of 53 (0.000) |     4 of 564 (0.007); rescue 0.09; gate +0.08
+    q8         0 of 74 (0.000) |     2 of 523 (0.004); rescue 0.12; gate +0.11
+    q14        0 of 96 (0.000) |     6 of 466 (0.013); rescue 0.17; gate +0.16
+    q32        0 of 86 (0.000) |     2 of 455 (0.004); rescue 0.16; gate +0.13
+    fal        0 of 73 (0.000) |     1 of 547 (0.002); rescue 0.12; gate +0.11
+    ll         2 of 26 (0.077) |     5 of 609 (0.008); rescue 0.04; gate +0.04 (under it)
+    smol        0 of 9 (0.000) |     0 of 620 (0.000); rescue 0.01; gate +0.01 (under it)
+  gsmhard [prof]
+    q4      542 of 598 (0.906) |      9 of 19 (0.474); rescue 0.97; gate +0.97
+    q8      496 of 570 (0.870) |     10 of 27 (0.370); rescue 0.95; gate +0.95
+    q14     464 of 531 (0.874) |     12 of 31 (0.387); rescue 0.94; gate +0.94
+    q32     407 of 501 (0.812) |     13 of 40 (0.325); rescue 0.93; gate +0.92
+    fal     581 of 607 (0.957) |      6 of 13 (0.462); rescue 0.98; gate +0.98
+    ll      513 of 577 (0.889) |     21 of 58 (0.362); rescue 0.91; gate +0.91
+    smol    521 of 572 (0.911) |     28 of 57 (0.491); rescue 0.91; gate +0.91
+  gsmhard [meta]
+    q4      567 of 589 (0.963) |     11 of 28 (0.393); rescue 0.95; gate +0.95
+    q8      419 of 535 (0.783) |     13 of 62 (0.210); rescue 0.90; gate +0.89
+    q14     498 of 536 (0.929) |     11 of 26 (0.423); rescue 0.95; gate +0.95
+    q32     504 of 530 (0.951) |      7 of 11 (0.636); rescue 0.98; gate +0.98
+    fal      26 of 255 (0.102) |    52 of 365 (0.142); rescue 0.41; gate +0.41
+    ll      328 of 436 (0.752) |    62 of 199 (0.312); rescue 0.69; gate +0.68
+    smol    206 of 309 (0.667) |    60 of 320 (0.188); rescue 0.49; gate +0.49
+  gsmhard [grader]
+    q4      558 of 587 (0.951) |     11 of 30 (0.367); rescue 0.95; gate +0.95
+    q8      576 of 590 (0.976) |       2 of 7 (0.286); rescue 0.99; gate +0.98
+    q14     546 of 556 (0.982) |       3 of 6 (0.500); rescue 0.99; gate +0.99
+    q32     521 of 534 (0.976) |       6 of 7 (0.857); rescue 0.99; gate +0.98
+    fal      17 of 199 (0.085) |    36 of 421 (0.086); rescue 0.32; gate +0.32
+    ll       74 of 189 (0.392) |    46 of 446 (0.103); rescue 0.30; gate +0.30
+    smol    193 of 314 (0.615) |    54 of 315 (0.171); rescue 0.50; gate +0.50
+

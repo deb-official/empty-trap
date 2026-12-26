@@ -1,0 +1,17 @@
+A-q4.jsonl@256       A1: 0 of 611, exact upper bound 0.0049
+A-q4.jsonl@256       A2: 0 of 611, exact upper bound 0.0049
+A-q4.jsonl@512       A1: 0 of 495, exact upper bound 0.0060
+A-q4.jsonl@512       A2: 0 of 495, exact upper bound 0.0060
+A-q4.jsonl@1024      A1: 0 of 322, exact upper bound 0.0093
+A-q4.jsonl@1024      A2: 0 of 322, exact upper bound 0.0093
+A-q32.jsonl@256      A1: 0 of 724, exact upper bound 0.0041
+A-q32.jsonl@256      A2: 0 of 724, exact upper bound 0.0041
+A-q32.jsonl@512      A1: 0 of 690, exact upper bound 0.0043
+A-q32.jsonl@512      A2: 0 of 690, exact upper bound 0.0043
+A-q32.jsonl@1024     A1: 0 of 430, exact upper bound 0.0069
+A-q32.jsonl@1024     A2: 0 of 430, exact upper bound 0.0069
+A-granite.jsonl@256  A1: 0 of 346, exact upper bound 0.0086
+A-granite.jsonl@256  A2: 0 of 346, exact upper bound 0.0086
+A-granite.jsonl@512  A1: 0 of 326, exact upper bound 0.0091
+A-granite.jsonl@512  A2: 0 of 326, exact upper bound 0.0091
+range 0.0041 to 0.0093 over 16 zero cells

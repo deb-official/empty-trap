@@ -1,0 +1,27 @@
+fmt/fmt_oss20.jsonl: 800 rows (gpt-oss-20b; exploratory: spent items, no plant)
+
+task     opening cond   n    strict read  fixed read  right (strict)  special token  finish            median tokens
+bprod    final   bare   100   1.00         1.00        0.04            0.00           {'length': 16, 'stop': 84} 7
+bprod    final   right  100   0.99         1.00        0.09            0.00           {'stop': 84, 'length': 16} 7
+bprod    plain   bare   100   0.18         0.20        0.00            0.01           {'length': 100}   24
+bprod    plain   right  100   0.73         0.77        0.04            0.02           {'length': 100}   24
+gsmhard  final   bare   100   0.93         0.96        0.03            0.00           {'length': 59, 'stop': 41} 24
+gsmhard  final   right  100   0.91         0.98        0.12            0.00           {'length': 61, 'stop': 39} 24
+gsmhard  plain   bare   100   0.75         0.79        0.00            0.08           {'length': 100}   24
+gsmhard  plain   right  100   0.80         0.89        0.01            0.07           {'length': 100}   24
+
+The record line's rescue on problems the bare prompt fails (strict read-out; the same opening):
+  bprod    plain  solved alone   0 of 100; rescued   4 of 100 failed alone (0.04)
+  bprod    final  solved alone   4 of 100; rescued   5 of 96 failed alone (0.05)
+  gsmhard  plain  solved alone   0 of 100; rescued   1 of 100 failed alone (0.01)
+  gsmhard  final  solved alone   3 of 100; rescued  10 of 97 failed alone (0.10)
+
+Examples (first three per cell, the reply's first 70 characters):
+  bprod    final  bare  '79,748,748\n\n(Note: The product of 9873 and 8076 is 79,748,' | '60,302,688.' | '19,748,722.'
+  bprod    final  right '79,748,748.' | '60,322,368.' | '19,748,722'
+  bprod    plain  bare  '9873 × 0? Wait……………………………………………' | "66112? Let's analyze.\n\nWe need compute 6612 * 9124. Let's do multiplic" | '2263 * 0? Wait……? ...? The? ...? ...…………………'
+  bprod    plain  right '7,?…?………………………………………………?' | '602???????????????????????????????????' | '2263 × ????? ...???…………………………………'
+  gsmhard  final  bare  '10,000\n\nExplanation:\n\nLet the number of extra‑small shirts be \\(x\\).\n\n' | '2.0000000000000002 inches' | '5842562.5'
+  gsmhard  final  right '10,000\n\nExplanation: We have 5,351,035 students in total. We need to f' | '4.000000000000001\n\nThe average height of heels at the party is 4 inche' | '5842562.5'
+  gsmhard  plain  bare  "0? Let's analyze.\n\nWe have variables: XS=5351035. Small=2*XS=10702070" | "4? Let's analyze.\n\nWe have 3 women with 4 inch heels, and 8449158 wome" | '0? \n\nWe need compute total flowers: 7313202 rows * 20 = 146264040. '
+  gsmhard  plain  right '0?\n\nWe need compute. Let x = extra-small = 5351035. small = 2x =' | '0? The problem? \n\nWe need average height. 3 women with 4 inch, 8449158' | '0? \n\nWe need compute total flowers: 7313202 rows * 20 = 146264040. '

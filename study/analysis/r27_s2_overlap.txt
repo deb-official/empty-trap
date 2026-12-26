@@ -1,0 +1,30 @@
+EXPLORATORY, computed after protocol v9's runs. Not a verdict of any protocol. Asked for in round 27: claims-check S-2
+(reviews/round27/claims-check.md). Definitions and the reviewer's prediction: this script's docstring.
+
+input lock/v9-node/Qwen3-8B-knockout.jsonl.gz: sha256 600086f270209a2abaef3a7580676024ec652f94343a5ba6cba3335e2d85d145
+model Qwen3-8B, share 0.05, 36 layers x 32 heads = 1152; induction set 58 heads (the top 58 by score; lowest score in it 0.1706)
+score at the top-10% line (rank 115): 0.0946; top-20% line (rank 230): 0.0353
+
+induction set's layers: [2, 4, 7, 9, 13, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 31, 32, 33, 34]
+
+set        shared  same layers  sum   mean    max    in top10%  in top20%  adjacent(+-1)  same KV group  A(6) (v9_G.txt)
+induction     58   True        24.517 0.4227 0.9870      58         58             0              0       0.000
+random_0       0   True         1.905 0.0328 0.1244       7         20             9             13       0.707
+random_1       0   True         1.979 0.0341 0.1683       9         15            11             13       0.715
+random_2       0   True         2.133 0.0368 0.1473       9         22            12             12       0.812
+random_3       0   True         1.564 0.0270 0.1339       7         13            11             14       0.107
+random_4       0   True         1.722 0.0297 0.1489       6         17            11             12       0.889
+
+random_0: top 5 heads (score, layer, head, rank of 1152): 0.1244 L24 H30 #83; 0.1196 L23 H29 #86; 0.1126 L33 H11 #96; 0.1086 L23 H13 #104; 0.1081 L24 H28 #106
+random_1: top 5 heads (score, layer, head, rank of 1152): 0.1683 L32 H11 #60; 0.1639 L28 H2 #61; 0.1412 L21 H10 #71; 0.1339 L29 H5 #78; 0.1267 L33 H16 #80
+random_2: top 5 heads (score, layer, head, rank of 1152): 0.1473 L33 H14 #67; 0.1443 L23 H21 #69; 0.1199 L24 H14 #84; 0.1196 L23 H29 #86; 0.1126 L33 H11 #96
+random_3: top 5 heads (score, layer, head, rank of 1152): 0.1339 L29 H5 #78; 0.1259 L33 H15 #81; 0.1199 L24 H14 #84; 0.1101 L33 H18 #101; 0.1081 L24 H28 #106
+random_4: top 5 heads (score, layer, head, rank of 1152): 0.1489 L20 H15 #66; 0.1339 L29 H5 #78; 0.1133 L24 H20 #94; 0.1126 L33 H11 #96; 0.1007 L13 H30 #111
+
+random_0: mean rank 514, median rank 378, heads ranked 59-116 (just under the set): 7
+random_1: mean rank 515, median rank 519, heads ranked 59-116 (just under the set): 9
+random_2: mean rank 527, median rank 541, heads ranked 59-116 (just under the set): 9
+random_3: mean rank 542, median rank 594, heads ranked 59-116 (just under the set): 8
+random_4: mean rank 502, median rank 484, heads ranked 59-116 (just under the set): 6
+
+random_3 heads in no other random set: 33 of 58; their scores sum 0.588

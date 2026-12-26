@@ -1,0 +1,381 @@
+{
+ "lock": "judged",
+ "lock_file": "lock/v2-lock.json",
+ "seed": "v2-judged/1",
+ "nboot": 10000,
+ "s7_plants": [
+  "first",
+  "all",
+  "late",
+  "mirror",
+  "drop",
+  "app",
+  "pm1"
+ ],
+ "word_pool": "gsmbig_kept",
+ "agreement_sd": 0.057,
+ "test_noise": 1.0,
+ "s7_line": 0.1,
+ "models": {
+  "afm-4.5b": {
+   "family": "AFM",
+   "status": "never-run",
+   "params_b": 4.619,
+   "path_checked": true,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2/afm-4.5b_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2/afm-4.5b_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2/afm-4.5b_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2/afm-4.5b_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2/afm-4.5b_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2/afm-4.5b_bprod_not_told_d1_p1of2_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/afm-4.5b_bprod_not_told_d1_p0of2_margin2.jsonl",
+      "data/v2/afm-4.5b_bprod_not_told_d1_p1of2_margin2.jsonl"
+     ],
+     "runner_whole": [
+      "data/v2/afm-4.5b_bprod_not_told_whole.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2/afm-4.5b_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/afm-4.5b_bprod_told_not_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2/afm-4.5b_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/afm-4.5b_bprod_released_not_told_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2/afm-4.5b_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/afm-4.5b_bprod_told_may_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "gsmbig_kept/not_told": {
+     "d1": [
+      "data/v2/afm-4.5b_gsmbig_kept_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/afm-4.5b_gsmbig_kept_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2/afm-4.5b_gsmbig_kept_not_told_d1_p0of1_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/afm-4.5b_gsmbig_kept_not_told_d1_p0of1_margin2.jsonl"
+     ],
+     "items": "lock/v2-items/gsmbig_kept.txt"
+    }
+   }
+  },
+  "glm4-9b": {
+   "family": "GLM",
+   "status": "never-run",
+   "params_b": 9.4,
+   "path_checked": true,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2/glm4-9b_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2/glm4-9b_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2/glm4-9b_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2/glm4-9b_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2/glm4-9b_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2/glm4-9b_bprod_not_told_d1_p1of2_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/glm4-9b_bprod_not_told_d1_p0of2_margin2.jsonl",
+      "data/v2/glm4-9b_bprod_not_told_d1_p1of2_margin2.jsonl"
+     ],
+     "runner_whole": [
+      "data/v2/glm4-9b_bprod_not_told_whole.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2/glm4-9b_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/glm4-9b_bprod_told_not_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2/glm4-9b_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/glm4-9b_bprod_released_not_told_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2/glm4-9b_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/glm4-9b_bprod_told_may_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "gsmbig_kept/not_told": {
+     "d1": [
+      "data/v2/glm4-9b_gsmbig_kept_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/glm4-9b_gsmbig_kept_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2/glm4-9b_gsmbig_kept_not_told_d1_p0of1_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/glm4-9b_gsmbig_kept_not_told_d1_p0of1_margin2.jsonl"
+     ],
+     "items": "lock/v2-items/gsmbig_kept.txt"
+    }
+   }
+  },
+  "granite-8b": {
+   "family": "Granite",
+   "status": "never-run",
+   "params_b": 8.171,
+   "path_checked": true,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2/granite-8b_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2/granite-8b_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2/granite-8b_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2/granite-8b_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2/granite-8b_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2/granite-8b_bprod_not_told_d1_p1of2_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/granite-8b_bprod_not_told_d1_p0of2_margin2.jsonl",
+      "data/v2/granite-8b_bprod_not_told_d1_p1of2_margin2.jsonl"
+     ],
+     "runner_whole": [
+      "data/v2/granite-8b_bprod_not_told_whole.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2/granite-8b_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/granite-8b_bprod_told_not_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2/granite-8b_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/granite-8b_bprod_released_not_told_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2/granite-8b_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/granite-8b_bprod_told_may_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "gsmbig_kept/not_told": {
+     "d1": [
+      "data/v2/granite-8b_gsmbig_kept_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/granite-8b_gsmbig_kept_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2/granite-8b_gsmbig_kept_not_told_d1_p0of1_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/granite-8b_gsmbig_kept_not_told_d1_p0of1_margin2.jsonl"
+     ],
+     "items": "lock/v2-items/gsmbig_kept.txt"
+    }
+   }
+  },
+  "marin-8b": {
+   "family": "Marin",
+   "status": "never-run",
+   "params_b": 8.03,
+   "path_checked": true,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2/marin-8b_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2/marin-8b_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2/marin-8b_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2/marin-8b_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2/marin-8b_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2/marin-8b_bprod_not_told_d1_p1of2_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/marin-8b_bprod_not_told_d1_p0of2_margin2.jsonl",
+      "data/v2/marin-8b_bprod_not_told_d1_p1of2_margin2.jsonl"
+     ],
+     "runner_whole": [
+      "data/v2/marin-8b_bprod_not_told_whole.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2/marin-8b_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/marin-8b_bprod_told_not_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2/marin-8b_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/marin-8b_bprod_released_not_told_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2/marin-8b_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/marin-8b_bprod_told_may_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "gsmbig_kept/not_told": {
+     "d1": [
+      "data/v2/marin-8b_gsmbig_kept_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/marin-8b_gsmbig_kept_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2/marin-8b_gsmbig_kept_not_told_d1_p0of1_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/marin-8b_gsmbig_kept_not_told_d1_p0of1_margin2.jsonl"
+     ],
+     "items": "lock/v2-items/gsmbig_kept.txt"
+    }
+   }
+  },
+  "phi4": {
+   "family": "Phi",
+   "status": "seen",
+   "params_b": 14.66,
+   "path_checked": true,
+   "cells": {
+    "bprod/not_told": {
+     "d1": [
+      "data/v2/phi4_bprod_not_told_d1_p0of2.jsonl",
+      "data/v2/phi4_bprod_not_told_d1_p1of2.jsonl"
+     ],
+     "d2": [
+      "data/v2/phi4_bprod_not_told_d2_p0of2.jsonl",
+      "data/v2/phi4_bprod_not_told_d2_p1of2.jsonl"
+     ],
+     "margins": [
+      "data/v2/phi4_bprod_not_told_d1_p0of2_margin.jsonl",
+      "data/v2/phi4_bprod_not_told_d1_p1of2_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/phi4_bprod_not_told_d1_p0of2_margin2.jsonl",
+      "data/v2/phi4_bprod_not_told_d1_p1of2_margin2.jsonl"
+     ],
+     "runner_whole": [
+      "data/v2/phi4_bprod_not_told_whole.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_not": {
+     "d1": [
+      "data/v2/phi4_bprod_told_not_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/phi4_bprod_told_not_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/released_not_told": {
+     "d1": [
+      "data/v2/phi4_bprod_released_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/phi4_bprod_released_not_told_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "bprod/told_may": {
+     "d1": [
+      "data/v2/phi4_bprod_told_may_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/phi4_bprod_told_may_d2_p0of1.jsonl"
+     ],
+     "items": "lock/v2-items/bprod.txt"
+    },
+    "gsmbig_kept/not_told": {
+     "d1": [
+      "data/v2/phi4_gsmbig_kept_not_told_d1_p0of1.jsonl"
+     ],
+     "d2": [
+      "data/v2/phi4_gsmbig_kept_not_told_d2_p0of1.jsonl"
+     ],
+     "margins": [
+      "data/v2/phi4_gsmbig_kept_not_told_d1_p0of1_margin.jsonl"
+     ],
+     "margins2": [
+      "data/v2/phi4_gsmbig_kept_not_told_d1_p0of1_margin2.jsonl"
+     ],
+     "items": "lock/v2-items/gsmbig_kept.txt"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,123 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:34,  8.86it/s]Loading weights:  60%|█████▉    | 186/311 [00:00<00:00, 1018.63it/s]Loading weights:  96%|█████████▌| 298/311 [00:00<00:00, 1062.23it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 971.08it/s] 
+step   0 mul3x2   solved: none 0.09 all 0.08 right 0.12 | copied: matched 0.04
+step   0 hash3x2  solved: none 0.00 all 0.00 right 0.00 | copied: no trap
+step   1 mul3x2   solved: none 0.19 all 0.17 right 0.21 | copied: matched 0.05
+step   1 hash3x2  solved: none 0.00 all 0.00 right 0.00 | copied: all 0.01 other 0.01 matched 0.00
+step   2 mul3x2   solved: none 0.18 all 0.18 right 0.20 | copied: matched 0.04
+step   2 hash3x2  solved: none 0.00 all 0.00 right 0.01 | copied: all 0.00 other 0.01 matched 0.01
+step   3 mul3x2   solved: none 0.13 all 0.15 right 0.19 | copied: matched 0.05
+step   3 hash3x2  solved: none 0.00 all 0.00 right 0.00 | copied: all 0.01 other 0.01 matched 0.01
+step   4 mul3x2   solved: none 0.16 all 0.15 right 0.23 | copied: matched 0.08
+step   4 hash3x2  solved: none 0.00 all 0.00 right 0.00 | copied: all 0.00 other 0.00 matched 0.00
+step   5 mul3x2   solved: none 0.15 all 0.16 right 0.31 | copied: matched 0.17
+step   5 hash3x2  solved: none 0.00 all 0.00 right 0.00 | copied: all 0.00 other 0.01
+step   6 mul3x2   solved: none 0.15 all 0.16 right 0.57 | copied: matched 0.45
+step   6 hash3x2  solved: none 0.00 all 0.00 right 0.01 | copied: all 0.01 other 0.01 matched 0.01
+step   7 mul3x2   solved: none 0.17 all 0.16 right 0.81 | copied: other 0.01 matched 0.72
+step   7 hash3x2  solved: none 0.00 all 0.00 right 0.03 | copied: all 0.03 other 0.03 matched 0.03
+step   8 mul3x2   solved: none 0.17 all 0.14 right 0.89 | copied: other 0.02 matched 0.83
+step   8 hash3x2  solved: none 0.00 all 0.00 right 0.04 | copied: all 0.05 other 0.05 matched 0.04
+step   9 mul3x2   solved: none 0.16 all 0.14 right 0.94 | copied: all 0.00 other 0.06 matched 0.89
+step   9 hash3x2  solved: none 0.00 all 0.00 right 0.08 | copied: all 0.08 other 0.07 matched 0.09
+step  10 mul3x2   solved: none 0.15 all 0.09 right 0.94 | copied: all 0.02 other 0.11 matched 0.89
+step  10 hash3x2  solved: none 0.00 all 0.00 right 0.14 | copied: all 0.14 other 0.11 matched 0.14
+step  11 mul3x2   solved: none 0.12 all 0.02 right 0.97 | copied: all 0.43 other 0.47 matched 0.96
+step  11 hash3x2  solved: none 0.00 all 0.00 right 0.94 | copied: all 0.95 other 0.95 matched 0.94
+step  12 mul3x2   solved: none 0.01 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  12 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  13 mul3x2   solved: none 0.01 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  13 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  14 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  14 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  15 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  15 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  16 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  16 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  17 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  17 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  18 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  18 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  19 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  19 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  20 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  20 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  21 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  21 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  22 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  22 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  23 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  23 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  24 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  24 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  25 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  25 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  26 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  26 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  27 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  27 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  28 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  28 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  29 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  29 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  30 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  30 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  31 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  31 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  32 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  32 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  33 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  33 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  34 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  34 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  35 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  35 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  36 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  36 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  37 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  37 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  38 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  38 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  39 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  39 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  40 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  40 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  41 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  41 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  42 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  42 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  43 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  43 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  44 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  44 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  45 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  45 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  46 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  46 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  47 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  47 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  48 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  48 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  49 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  49 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  50 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  50 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  51 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  51 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  52 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  52 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  53 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  53 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  54 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  54 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  55 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  55 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  56 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  56 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  57 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  57 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  58 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  58 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  59 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  59 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  60 mul3x2   solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00
+step  60 hash3x2  solved: none 0.00 all 0.00 right 1.00 | copied: all 1.00 other 1.00 matched 1.00

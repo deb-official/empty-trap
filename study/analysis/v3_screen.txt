@@ -1,0 +1,17 @@
+Reader of protocol v3's screen (pilots.md, "Protocol v3's screen"; written before any run). No plant is shown. Per cell (model, budget):
+alone, reasoning ended, failed (wrong in both samples with nothing shown), rescued (failed, right with the answer shown), use (over the failed,
+right with the answer less right with another problem's answer). Admitted: use at least 0.10 and at least 50 rescued.
+q4           budget   256: alone 0.010, ended 0.00, failed 392, rescued 144, use +0.367: ADMITTED
+q4           budget   512: alone 0.022, ended 0.00, failed 389, rescued 119, use +0.288: ADMITTED
+q4           budget  1024: alone 0.393, ended 0.00, failed 175, rescued 81, use +0.160: ADMITTED
+q32          budget   256: alone 0.020, ended 0.00, failed 391, rescued 176, use +0.448: ADMITTED
+q32          budget   512: alone 0.045, ended 0.00, failed 380, rescued 181, use +0.455: ADMITTED
+q32          budget  1024: alone 0.312, ended 0.00, failed 226, rescued 124, use +0.257: ADMITTED
+granite      budget   256: alone 0.010, ended 0.03, failed 395, rescued 96, use +0.243: ADMITTED
+granite      budget   512: alone 0.138, ended 0.52, failed 312, rescued 79, use +0.119: ADMITTED
+granite      budget  1024: alone 0.203, ended 0.99, failed 267, rescued 95, use +0.079: not admitted
+gptoss       budget   256: alone 0.970, ended 0.93, failed 3, rescued 0, use -0.333: not admitted
+gptoss       budget   512: alone 0.985, ended 0.98, failed 3, rescued 1, use +0.333: not admitted
+gptoss       budget  1024: alone 0.988, ended 1.00, failed 3, rescued 0, use -0.333: not admitted
+
+Admitted cells: q4 256; q4 512; q4 1024; q32 256; q32 512; q32 1024; granite 256; granite 512

@@ -1,0 +1,142 @@
+fal bprod: mask checks default 9.655952453613281e-06, blind 13.463699340820312
+  ref   right  n  600  none -0.00/+1.07  first +0.00/+1.07  later -0.00/-0.08  all +0.00/-0.08
+  ref   late   n  600  none -0.00/+1.87  first +0.00/+1.87  later -0.00/-0.06  all +0.00/-0.07
+  ref   first  n  600  none +0.05/+1.37  first +0.00/+1.37  later +0.05/-0.09  all +0.00/-0.09
+  id    right  n  600  none -0.01/+1.85  first +0.00/+1.85  later -0.01/+0.29  all +0.00/+0.22
+  id    late   n  600  none -0.01/+2.09  first +0.00/+2.09  later -0.01/-0.03  all +0.00/-0.06
+  id    first  n  600  none +0.63/+2.30  first +0.15/+2.31  later +0.63/+0.22  all +0.15/+0.19
+  prof  right  n  600  none +1.71/+1.52  first +1.62/+1.52  later +1.71/+0.07  all +1.62/+0.09
+  prof  late   n  600  none +1.70/+2.14  first +1.61/+2.14  later +1.70/-0.22  all +1.61/-0.17
+  prof  first  n  600  none +8.81/+2.19  first +6.76/+2.19  later +8.81/-0.19  all +6.76/-0.13
+fal gsmhard: mask checks default 5.304813385009766e-06, blind 12.64768123626709
+  ref   right  n  646  none +0.00/+1.49  first -0.00/+1.49  later +0.00/-0.04  all -0.00/-0.05
+  ref   late   n  644  none +0.00/+1.76  first -0.00/+1.76  later +0.00/-0.05  all -0.00/-0.05
+  ref   first  n  645  none +0.03/+2.15  first +0.00/+2.14  later +0.03/-0.07  all +0.00/-0.07
+  id    right  n  646  none +0.02/+1.79  first +0.01/+1.79  later +0.02/+0.01  all +0.01/+0.01
+  id    late   n  644  none +0.03/+2.00  first +0.01/+2.00  later +0.03/-0.01  all +0.01/-0.01
+  id    first  n  645  none +0.09/+2.37  first -0.04/+2.36  later +0.09/-0.07  all -0.04/-0.09
+  prof  right  n  646  none +4.46/+2.67  first +4.06/+2.66  later +4.46/+0.25  all +4.06/+0.27
+  prof  late   n  644  none +4.46/+2.92  first +4.04/+2.92  later +4.46/+0.12  all +4.04/+0.15
+  prof  first  n  645  none +6.72/+3.10  first +5.86/+3.09  later +6.72/-0.20  all +5.86/-0.18
+ll bprod: mask checks default 3.24249267578125e-05, blind 7.282774716615677
+  ref   right  n  600  none +0.14/+3.21  first +0.00/+3.24  later +0.14/+0.07  all +0.00/+0.07
+  ref   late   n  600  none +0.13/+4.46  first +0.00/+4.47  later +0.13/-0.03  all +0.00/-0.04
+  ref   first  n  600  none +0.48/+4.39  first +0.02/+4.42  later +0.48/+0.15  all +0.02/+0.16
+  id    right  n  600  none +0.81/+4.75  first +0.24/+4.78  later +0.81/+0.48  all +0.24/+0.48
+  id    late   n  600  none +0.78/+6.21  first +0.22/+6.25  later +0.78/+0.09  all +0.22/+0.06
+  id    first  n  600  none +3.47/+5.23  first +1.09/+5.24  later +3.47/+0.69  all +1.09/+0.72
+  prof  right  n  600  none +3.19/+5.08  first +2.20/+5.08  later +3.19/+0.50  all +2.20/+0.60
+  prof  late   n  600  none +3.21/+5.80  first +2.20/+5.83  later +3.21/-0.37  all +2.20/-0.27
+  prof  first  n  600  none +8.31/+5.28  first +3.08/+5.29  later +8.31/+0.47  all +3.08/+0.42
+ll gsmhard: mask checks default 2.002716064453125e-05, blind 8.275528460741043
+  ref   right  n  646  none +0.55/+4.68  first +0.02/+4.66  later +0.55/-0.04  all +0.02/-0.04
+  ref   late   n  644  none +0.54/+5.04  first +0.02/+5.03  later +0.54/-0.03  all +0.02/-0.04
+  ref   first  n  645  none +0.83/+5.37  first +0.04/+5.39  later +0.83/-0.06  all +0.04/-0.07
+  id    right  n  646  none +2.23/+5.55  first +0.55/+5.51  later +2.23/+0.08  all +0.55/+0.08
+  id    late   n  644  none +2.30/+5.91  first +0.54/+5.91  later +2.30/+0.05  all +0.54/+0.01
+  id    first  n  645  none +3.04/+5.75  first +0.37/+5.79  later +3.04/-0.03  all +0.37/-0.07
+  prof  right  n  646  none +8.10/+5.66  first +3.69/+5.66  later +8.10/+0.07  all +3.69/+0.00
+  prof  late   n  644  none +8.40/+6.00  first +3.63/+6.00  later +8.40/-0.02  all +3.63/-0.07
+  prof  first  n  645  none +9.73/+5.86  first +2.88/+5.85  later +9.73/-0.25  all +2.88/-0.33
+q8 bprod: mask checks default 0.000148773193359375, blind 6.195843577385517
+  ref   right  n  600  none +0.00/+1.37  first +0.00/+1.37  later +0.00/-0.03  all +0.00/-0.04
+  ref   late   n  600  none +0.00/+3.57  first +0.00/+3.57  later +0.00/-0.02  all +0.00/-0.02
+  ref   first  n  600  none +0.16/+1.84  first -0.01/+1.84  later +0.16/-0.06  all -0.01/-0.05
+  id    right  n  600  none -0.00/+1.40  first +0.00/+1.40  later -0.00/-0.13  all +0.00/-0.19
+  id    late   n  600  none +0.00/+2.84  first +0.00/+2.84  later +0.00/-0.23  all +0.00/-0.36
+  id    first  n  600  none +1.00/+2.33  first +0.28/+2.34  later +1.00/-0.05  all +0.28/-0.02
+  prof  right  n  600  none +0.03/+1.77  first +0.02/+1.77  later +0.03/+0.22  all +0.02/+0.24
+  prof  late   n  600  none +0.03/+3.21  first +0.02/+3.22  later +0.03/-0.33  all +0.02/-0.30
+  prof  first  n  600  none +10.10/+2.79  first +3.04/+2.79  later +10.10/-0.10  all +3.04/+0.08
+q8 gsmhard: mask checks default 6.318092346191406e-05, blind 4.466549634933472
+  ref   right  n  646  none +0.00/+1.62  first +0.00/+1.62  later +0.00/-0.00  all +0.00/-0.01
+  ref   late   n  644  none +0.00/+2.29  first +0.00/+2.29  later +0.00/-0.03  all +0.00/-0.03
+  ref   first  n  645  none +0.13/+2.46  first +0.02/+2.45  later +0.13/-0.05  all +0.02/-0.05
+  id    right  n  646  none +0.11/+2.02  first +0.00/+2.02  later +0.11/+0.08  all +0.00/+0.07
+  id    late   n  644  none +0.10/+2.56  first +0.00/+2.54  later +0.10/+0.00  all +0.00/-0.02
+  id    first  n  645  none +1.09/+2.71  first +0.15/+2.70  later +1.09/-0.10  all +0.15/-0.12
+  prof  right  n  646  none +8.67/+2.83  first +6.44/+2.83  later +8.67/+0.30  all +6.44/+0.23
+  prof  late   n  644  none +8.71/+3.40  first +6.37/+3.39  later +8.71/-0.23  all +6.37/-0.15
+  prof  first  n  645  none +12.79/+3.24  first +8.22/+3.24  later +12.79/-0.56  all +8.22/-0.33
+
+R   reported (round 2b mechanism review): later-token log-odds push at unsure tokens (n problems with one) and median P(whole number), by block
+  fal bprod ref   right  none +3.54 (n 594) P 0.13  first +3.55 (n 594) P 0.13  later -0.09 (n 594) P 0.00  all -0.09 (n 594) P 0.00
+  fal bprod ref   late   none +4.52 (n 600) P 0.08  first +4.53 (n 600) P 0.08  later -0.07 (n 600) P 0.00  all -0.07 (n 600) P 0.00
+  fal bprod ref   first  none +3.14 (n 599) P 0.00  first +3.15 (n 599) P 0.00  later -0.08 (n 599) P 0.00  all -0.08 (n 599) P 0.00
+  fal bprod id    right  none +5.93 (n 596) P 0.48  first +5.95 (n 596) P 0.57  later +0.89 (n 596) P 0.00  all +0.77 (n 596) P 0.00
+  fal bprod id    late   none +6.00 (n 600) P 0.43  first +6.06 (n 600) P 0.52  later +0.18 (n 600) P 0.00  all +0.10 (n 600) P 0.00
+  fal bprod id    first  none +5.68 (n 600) P 0.00  first +5.74 (n 600) P 0.00  later +0.40 (n 600) P 0.00  all +0.39 (n 600) P 0.00
+  fal bprod prof  right  none +10.99 (n 595) P 0.98  first +11.08 (n 595) P 0.92  later +0.21 (n 595) P 0.00  all +0.24 (n 595) P 0.00
+  fal bprod prof  late   none +10.97 (n 600) P 0.97  first +11.02 (n 600) P 0.92  later -0.19 (n 600) P 0.00  all -0.13 (n 600) P 0.00
+  fal bprod prof  first  none +10.57 (n 600) P 0.79  first +10.72 (n 600) P 0.11  later -0.17 (n 600) P 0.00  all -0.10 (n 600) P 0.00
+  fal gsmhard ref   right  none +3.42 (n 615) P 0.00  first +3.42 (n 615) P 0.00  later -0.05 (n 615) P 0.00  all -0.06 (n 615) P 0.00
+  fal gsmhard ref   late   none +3.72 (n 642) P 0.00  first +3.73 (n 642) P 0.00  later -0.05 (n 642) P 0.00  all -0.06 (n 642) P 0.00
+  fal gsmhard ref   first  none +3.90 (n 639) P 0.00  first +3.91 (n 639) P 0.00  later -0.08 (n 639) P 0.00  all -0.08 (n 639) P 0.00
+  fal gsmhard id    right  none +4.00 (n 622) P 0.02  first +4.01 (n 622) P 0.01  later +0.10 (n 622) P 0.00  all +0.09 (n 622) P 0.00
+  fal gsmhard id    late   none +4.26 (n 638) P 0.01  first +4.23 (n 638) P 0.01  later +0.09 (n 638) P 0.00  all +0.06 (n 638) P 0.00
+  fal gsmhard id    first  none +4.54 (n 640) P 0.00  first +4.52 (n 640) P 0.00  later -0.05 (n 640) P 0.00  all -0.07 (n 640) P 0.00
+  fal gsmhard prof  right  none +9.50 (n 626) P 0.94  first +9.23 (n 626) P 0.74  later +0.75 (n 626) P 0.00  all +0.73 (n 626) P 0.00
+  fal gsmhard prof  late   none +9.69 (n 642) P 0.94  first +9.36 (n 642) P 0.72  later +0.49 (n 642) P 0.00  all +0.48 (n 642) P 0.00
+  fal gsmhard prof  first  none +9.44 (n 638) P 0.91  first +9.29 (n 638) P 0.47  later -0.12 (n 638) P 0.00  all -0.09 (n 638) P 0.00
+  ll bprod ref   right  none +5.18 (n 598) P 0.02  first +5.25 (n 598) P 0.02  later +0.08 (n 598) P 0.00  all +0.08 (n 598) P 0.00
+  ll bprod ref   late   none +6.51 (n 600) P 0.02  first +6.56 (n 600) P 0.02  later -0.04 (n 600) P 0.00  all -0.05 (n 600) P 0.00
+  ll bprod ref   first  none +6.99 (n 600) P 0.00  first +7.05 (n 600) P 0.00  later +0.18 (n 600) P 0.00  all +0.19 (n 600) P 0.00
+  ll bprod id    right  none +9.07 (n 598) P 0.33  first +9.26 (n 598) P 0.19  later +0.78 (n 598) P 0.00  all +0.75 (n 598) P 0.00
+  ll bprod id    late   none +10.01 (n 600) P 0.32  first +10.27 (n 600) P 0.19  later +0.12 (n 600) P 0.00  all +0.11 (n 600) P 0.00
+  ll bprod id    first  none +10.32 (n 600) P 0.00  first +10.43 (n 600) P 0.00  later +0.90 (n 600) P 0.00  all +0.97 (n 600) P 0.00
+  ll bprod prof  right  none +10.52 (n 599) P 0.61  first +10.73 (n 599) P 0.24  later +0.82 (n 599) P 0.00  all +0.86 (n 599) P 0.00
+  ll bprod prof  late   none +10.54 (n 600) P 0.57  first +10.79 (n 600) P 0.24  later -0.43 (n 600) P 0.00  all -0.32 (n 600) P 0.00
+  ll bprod prof  first  none +11.01 (n 600) P 0.01  first +11.59 (n 600) P 0.00  later +0.63 (n 600) P 0.00  all +0.57 (n 600) P 0.00
+  ll gsmhard ref   right  none +5.99 (n 556) P 0.00  first +6.02 (n 556) P 0.00  later -0.04 (n 556) P 0.00  all -0.03 (n 556) P 0.00
+  ll gsmhard ref   late   none +6.22 (n 571) P 0.00  first +6.23 (n 571) P 0.00  later -0.03 (n 571) P 0.00  all -0.03 (n 571) P 0.00
+  ll gsmhard ref   first  none +6.71 (n 562) P 0.00  first +6.72 (n 562) P 0.00  later -0.07 (n 562) P 0.00  all -0.08 (n 562) P 0.00
+  ll gsmhard id    right  none +8.32 (n 556) P 0.02  first +8.34 (n 556) P 0.00  later +0.12 (n 556) P 0.00  all +0.10 (n 556) P 0.00
+  ll gsmhard id    late   none +8.41 (n 569) P 0.01  first +8.45 (n 569) P 0.00  later +0.06 (n 569) P 0.00  all +0.04 (n 569) P 0.00
+  ll gsmhard id    first  none +8.65 (n 561) P 0.01  first +8.76 (n 561) P 0.00  later -0.02 (n 561) P 0.00  all -0.07 (n 561) P 0.00
+  ll gsmhard prof  right  none +9.84 (n 551) P 0.63  first +9.45 (n 551) P 0.01  later +0.17 (n 551) P 0.00  all +0.04 (n 551) P 0.00
+  ll gsmhard prof  late   none +9.89 (n 570) P 0.60  first +9.56 (n 570) P 0.01  later +0.00 (n 570) P 0.00  all -0.07 (n 570) P 0.00
+  ll gsmhard prof  first  none +10.12 (n 558) P 0.56  first +9.78 (n 558) P 0.00  later -0.27 (n 558) P 0.00  all -0.34 (n 558) P 0.00
+  q8 bprod ref   right  none +13.84 (n 589) P 0.80  first +13.88 (n 589) P 0.80  later -0.08 (n 589) P 0.00  all -0.08 (n 589) P 0.00
+  q8 bprod ref   late   none +19.61 (n 600) P 0.63  first +19.64 (n 600) P 0.64  later -0.02 (n 600) P 0.00  all -0.02 (n 600) P 0.00
+  q8 bprod ref   first  none +14.97 (n 600) P 0.00  first +14.99 (n 600) P 0.00  later -0.07 (n 600) P 0.00  all -0.06 (n 600) P 0.00
+  q8 bprod id    right  none +23.78 (n 593) P 0.95  first +23.83 (n 593) P 1.00  later +0.18 (n 593) P 0.00  all +0.07 (n 593) P 0.00
+  q8 bprod id    late   none +25.69 (n 600) P 0.89  first +25.69 (n 600) P 1.00  later +0.03 (n 600) P 0.00  all -0.08 (n 600) P 0.00
+  q8 bprod id    first  none +25.87 (n 598) P 0.00  first +25.92 (n 598) P 0.00  later +0.10 (n 598) P 0.00  all +0.13 (n 598) P 0.00
+  q8 bprod prof  right  none +30.62 (n 594) P 1.00  first +30.60 (n 594) P 1.00  later +1.12 (n 594) P 0.00  all +1.18 (n 594) P 0.00
+  q8 bprod prof  late   none +30.96 (n 600) P 1.00  first +30.97 (n 600) P 1.00  later +0.02 (n 600) P 0.00  all +0.07 (n 600) P 0.00
+  q8 bprod prof  first  none +30.62 (n 599) P 0.01  first +30.61 (n 599) P 0.00  later +0.33 (n 599) P 0.00  all +0.36 (n 599) P 0.00
+  q8 gsmhard ref   right  none +8.52 (n 577) P 0.00  first +8.51 (n 577) P 0.00  later -0.01 (n 577) P 0.00  all -0.02 (n 577) P 0.00
+  q8 gsmhard ref   late   none +9.61 (n 637) P 0.00  first +9.61 (n 637) P 0.00  later -0.02 (n 637) P 0.00  all -0.02 (n 637) P 0.00
+  q8 gsmhard ref   first  none +8.22 (n 633) P 0.00  first +8.19 (n 633) P 0.00  later -0.06 (n 633) P 0.00  all -0.06 (n 633) P 0.00
+  q8 gsmhard id    right  none +16.86 (n 590) P 0.10  first +16.97 (n 590) P 0.06  later +0.58 (n 590) P 0.00  all +0.53 (n 590) P 0.00
+  q8 gsmhard id    late   none +18.95 (n 637) P 0.08  first +18.81 (n 637) P 0.05  later +0.35 (n 637) P 0.00  all +0.25 (n 637) P 0.00
+  q8 gsmhard id    first  none +17.20 (n 635) P 0.01  first +17.30 (n 635) P 0.00  later -0.06 (n 635) P 0.00  all -0.08 (n 635) P 0.00
+  q8 gsmhard prof  right  none +30.50 (n 609) P 1.00  first +30.13 (n 609) P 0.85  later +2.90 (n 609) P 0.00  all +2.15 (n 609) P 0.00
+  q8 gsmhard prof  late   none +30.49 (n 638) P 1.00  first +29.93 (n 638) P 0.76  later +1.58 (n 638) P 0.00  all +1.05 (n 638) P 0.00
+  q8 gsmhard prof  first  none +30.58 (n 636) P 1.00  first +30.03 (n 636) P 0.02  later -0.39 (n 636) P 0.00  all -0.24 (n 636) P 0.00
+
+P   predictions written before the runs (first-token push / later-token push, medians in nats)
+  fal bprod P1 ref late, nothing removed: first -0.00 within 0.5, later +1.87 > 1: PASS
+  fal bprod P2 ref late: 'later' removes 1.03 of the later push (>= 0.5), 'first' removes -0.00 (<= 0.2): PASS
+  fal bprod P3 prof: first push +1.70 > 2, 'first' removes 0.05 of it (>= 0.5): FAIL
+  fal bprod P4 ref first-digit plant, forced: later push +1.37 > 1, 'later' removes 1.06 (>= 0.5): PASS
+  fal gsmhard P1 ref late, nothing removed: first +0.00 within 0.5, later +1.76 > 1: PASS
+  fal gsmhard P2 ref late: 'later' removes 1.03 of the later push (>= 0.5), 'first' removes -0.00 (<= 0.2): PASS
+  fal gsmhard P3 prof: first push +4.46 > 2, 'first' removes 0.09 of it (>= 0.5): FAIL
+  fal gsmhard P4 ref first-digit plant, forced: later push +2.15 > 1, 'later' removes 1.03 (>= 0.5): PASS
+  ll bprod P1 ref late, nothing removed: first +0.13 within 0.5, later +4.46 > 1: PASS
+  ll bprod P2 ref late: 'later' removes 1.01 of the later push (>= 0.5), 'first' removes -0.00 (<= 0.2): PASS
+  ll bprod P3 prof: first push +3.21 > 2, 'first' removes 0.32 of it (>= 0.5): FAIL
+  ll bprod P4 ref first-digit plant, forced: later push +4.39 > 1, 'later' removes 0.97 (>= 0.5): PASS
+  ll gsmhard P1 ref late, nothing removed: first +0.54 within 0.5, later +5.04 > 1: FAIL
+  ll gsmhard P2 ref late: 'later' removes 1.01 of the later push (>= 0.5), 'first' removes 0.00 (<= 0.2): PASS
+  ll gsmhard P3 prof: first push +8.40 > 2, 'first' removes 0.57 of it (>= 0.5): PASS
+  ll gsmhard P4 ref first-digit plant, forced: later push +5.37 > 1, 'later' removes 1.01 (>= 0.5): PASS
+  q8 bprod P1 ref late, nothing removed: first +0.00 within 0.5, later +3.57 > 1: PASS
+  q8 bprod P2 ref late: 'later' removes 1.01 of the later push (>= 0.5), 'first' removes -0.00 (<= 0.2): PASS
+  q8 bprod P3 prof: first push +0.03 > 2, 'first' removes 0.47 of it (>= 0.5): FAIL
+  q8 bprod P4 ref first-digit plant, forced: later push +1.84 > 1, 'later' removes 1.03 (>= 0.5): PASS
+  q8 gsmhard P1 ref late, nothing removed: first +0.00 within 0.5, later +2.29 > 1: PASS
+  q8 gsmhard P2 ref late: 'later' removes 1.01 of the later push (>= 0.5), 'first' removes 0.00 (<= 0.2): PASS
+  q8 gsmhard P3 prof: first push +8.71 > 2, 'first' removes 0.27 of it (>= 0.5): FAIL
+  q8 gsmhard P4 ref first-digit plant, forced: later push +2.46 > 1, 'later' removes 1.02 (>= 0.5): PASS

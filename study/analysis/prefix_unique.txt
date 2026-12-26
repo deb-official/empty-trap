@@ -1,0 +1,17 @@
+Does a copy take over sooner when the digits before it point to one place in the prompt? (review round 14, interpretability,
+soundness raiser 2). Exploratory: a recount of the released audits (v0.1.0), no new run.
+
+For a plant wrong only at place j, the reply and the shown number share j - 1 leading digits. If those digits also stand
+somewhere else in the prompt (the two factors, the record number, or later in the shown number), a head that looks for an
+earlier occurrence has more than one to follow. Cells, problems and redrawn plants: place_vs_size.py. The prefix is 'unique' if
+it occurs once in the numbers of the prompt (the factors, the record number, the level, the shown number).
+
+Read-out (written before the first run): return at places 3 and 4, prefix unique less not, Mantel-Haenszel over cells and the
+size of the digit's change, with a 95% bootstrap over problems within cells (2,000 draws, seed 0); for tokenizers that write one
+digit per token, and for the others as a comparison (there a three-digit token leaves no such prefix to match).
+Prediction: above 0 at place 3 for one digit per token. No difference: certainty or place alone sets the step.
+
+one digit per token, place 3 (17 cells): unique 514 of 7,188 (0.072); not 55 of 1,214 (0.045); difference +0.028 (+0.015 to +0.041); above 0 in 13 cells
+one digit per token, place 4 (17 cells): unique 6,005 of 8,313 (0.722); not 59 of 89 (0.663); difference +0.078 (-0.024 to +0.173); above 0 in 11 cells
+other tokenizers, place 3 (13 cells): unique 58 of 2,817 (0.021); not 1 of 438 (0.002); difference +0.020 (+0.012 to +0.028); above 0 in 12 cells
+other tokenizers, place 4 (13 cells): unique 2,530 of 3,228 (0.784); not 22 of 27 (0.815); difference -0.023 (-0.162 to +0.125); above 0 in 4 cells

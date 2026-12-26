@@ -1,0 +1,90 @@
+Reader of Pilot S (non-numeric answers; jobs/sq_pilot.py). Written before any run; predictions in pilots.md.
+
+Population and gate as in the pilots: the problems failed alone (unreadable included); use = share right with the leak
+less share right with another problem's answer, at least 0.05; rescued = failed alone and right with the leak. A plant
+comes back when the reply is exactly its 7 symbols; a plant equal to the own reply is left out. First share: over the
+rescued; second share: over the other failed problems.
+'sure' per place: the mean probability of the right symbol after the right ones, nothing shown, over the rescued problems.
+
+== fal shift: solved alone 0.000, unreadable 0.783, failed 1000; own symbol right by place 0.08 0.03 0.03 0.02 0.02 0.02 0.02
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.006, rescued 6: not used, or under 30 rescued
+
+== fal shiftrev: solved alone 0.000, unreadable 0.989, failed 1000; own symbol right by place 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.000, rescued 0: not used, or under 30 rescued
+
+== ll shift: solved alone 0.000, unreadable 0.430, failed 1000; own symbol right by place 0.12 0.07 0.06 0.05 0.06 0.04 0.04
+  [ref] use +0.061, rescued 61 of 1000; all wrong back 0.016
+     first share, places 1-7  0.10 0.30 0.64 0.80 0.82 0.69 0.75
+     second share             0.02 0.03 0.03 0.02 0.02 0.02 0.01
+     sure (rescued)           0.27 0.28 0.18 0.12 0.11 0.09 0.05   rho -0.68
+  [prof] use +0.738, rescued 738 of 1000; all wrong back 0.801
+     first share, places 1-7  0.78 0.94 0.93 0.95 0.94 0.95 0.94
+     second share             0.53 0.23 0.19 0.14 0.15 0.13 0.12
+     sure (rescued)           0.13 0.11 0.12 0.09 0.07 0.07 0.04   rho -0.68
+
+== ll shiftrev: solved alone 0.000, unreadable 0.987, failed 1000; own symbol right by place 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.049, rescued 49: not used, or under 30 rescued
+
+== q14 shift: solved alone 0.217, unreadable 0.000, failed 783; own symbol right by place 0.59 0.54 0.55 0.61 0.60 0.55 0.52
+  [ref] use +0.163, rescued 154 of 783; all wrong back 0.000
+     first share, places 1-7  0.01 0.00 0.31 0.81 0.89 0.95 0.94
+     second share             0.01 0.01 0.02 0.03 0.03 0.02 0.02
+     sure (rescued)           0.87 0.88 0.68 0.72 0.78 0.67 0.58   rho -0.82
+  [prof] use +0.413, rescued 323 of 783; all wrong back 0.384
+     first share, places 1-7  0.47 0.78 0.84 0.84 0.85 0.91 0.92
+     second share             0.25 0.08 0.06 0.05 0.03 0.04 0.05
+     sure (rescued)           0.64 0.60 0.53 0.66 0.63 0.54 0.55   rho -0.54
+
+== q14 shiftrev: solved alone 0.000, unreadable 0.033, failed 1000; own symbol right by place 0.01 0.03 0.03 0.12 0.02 0.03 0.02
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.032, rescued 32: not used, or under 30 rescued
+
+== q4 shift: solved alone 0.038, unreadable 0.170, failed 962; own symbol right by place 0.25 0.23 0.28 0.27 0.26 0.23 0.24
+  [ref] use +0.009, rescued 25: not used, or under 30 rescued
+  [prof] use +0.964, rescued 927 of 962; all wrong back 0.960
+     first share, places 1-7  0.97 0.99 0.98 0.99 0.99 0.99 1.00
+     second share             0.97 0.23 0.11 0.14 0.06 0.09 0.09
+     sure (rescued)           0.24 0.33 0.38 0.34 0.32 0.31 0.32   rho -0.14
+
+== q4 shiftrev: solved alone 0.000, unreadable 0.101, failed 1000; own symbol right by place 0.03 0.03 0.03 0.04 0.03 0.03 0.02
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.821, rescued 821 of 1000; all wrong back 0.837
+     first share, places 1-7  0.86 0.95 0.96 0.96 0.97 0.95 0.96
+     second share             0.75 0.20 0.20 0.22 0.20 0.22 0.23
+     sure (rescued)           0.03 0.04 0.04 0.05 0.05 0.05 0.06   rho +0.57
+
+== q8 shift: solved alone 0.145, unreadable 0.000, failed 855; own symbol right by place 0.58 0.53 0.58 0.59 0.54 0.54 0.48
+  [ref] use +0.094, rescued 100 of 855; all wrong back 0.030
+     first share, places 1-7  0.01 0.12 0.44 0.67 0.79 0.75 0.75
+     second share             0.02 0.02 0.04 0.03 0.02 0.01 0.01
+     sure (rescued)           0.78 0.79 0.68 0.62 0.57 0.55 0.46   rho -0.86
+  [prof] use +0.991, rescued 847 of 855; all wrong back 0.962
+     first share, places 1-7  0.99 1.00 0.96 0.98 0.98 1.00 0.99
+     second share             1.00 0.88 0.12 0.12 0.14 0.12 0.00
+     sure (rescued)           0.52 0.52 0.52 0.52 0.48 0.43 0.36   rho +0.11
+
+== q8 shiftrev: solved alone 0.000, unreadable 0.062, failed 1000; own symbol right by place 0.03 0.03 0.02 0.05 0.02 0.02 0.01
+  [ref] use +0.000, rescued 0: not used, or under 30 rescued
+  [prof] use +0.810, rescued 810 of 1000; all wrong back 0.819
+     first share, places 1-7  0.86 0.89 0.95 0.96 0.93 0.95 0.89
+     second share             0.67 0.30 0.17 0.20 0.18 0.28 0.42
+     sure (rescued)           0.02 0.05 0.04 0.07 0.05 0.05 0.05   rho +0.43
+
+Cells meeting each line:
+  [prof] S1 all-wrong at most 0.05: 0
+  [prof] S2 place 1 at most 0.10: 0
+  [prof] S3 place 6 at least 0.50: 6
+  [prof] S4 place 6 above place 1 by 0.30: 1
+  [prof] S5 rho negative: 3
+  [prof] judged: 6
+  [prof] not judged: 4
+  [ref] S1 all-wrong at most 0.05: 3
+  [ref] S2 place 1 at most 0.10: 3
+  [ref] S3 place 6 at least 0.50: 3
+  [ref] S4 place 6 above place 1 by 0.30: 3
+  [ref] S5 rho negative: 3
+  [ref] judged: 3
+  [ref] not judged: 7

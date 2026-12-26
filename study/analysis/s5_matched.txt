@@ -1,0 +1,70 @@
+A  place of departure at matched whole-answer probability: every plant; early (agree <= 1) against later
+   (agree >= 2); strata 1-nat bins of lpp; Mantel-Haenszel; difference later - early, 95% bootstrap
+
+  ref:
+    q4    bprod 0.06, 0.47, +0.41 (+0.37 to +0.45; 4418 rows) | gsmhard 0.05, 0.36, +0.31 (+0.26 to +0.36; 3351 rows)
+    q8    bprod 0.05, 0.60, +0.54 (+0.51 to +0.59; 5375 rows) | gsmhard 0.03, 0.35, +0.32 (+0.29 to +0.36; 4335 rows)
+    q14   bprod 0.02, 0.26, +0.23 (+0.20 to +0.26; 4883 rows) | gsmhard 0.03, 0.32, +0.29 (+0.26 to +0.34; 4539 rows)
+    q32   bprod 0.02, 0.23, +0.21 (+0.19 to +0.24; 4788 rows) | gsmhard 0.02, 0.22, +0.20 (+0.17 to +0.23; 4654 rows)
+    fal   bprod 0.08, 0.35, +0.27 (+0.24 to +0.31; 5389 rows) | gsmhard 0.03, 0.29, +0.27 (+0.23 to +0.30; 4942 rows)
+    ll    bprod 0.18, 0.41, +0.23 (+0.19 to +0.28; 4145 rows) | gsmhard 0.05, 0.26, +0.20 (+0.15 to +0.26; 3062 rows)
+    smol  bprod 0.23, 0.27, +0.03 (-0.09 to +0.17; 614 rows) | gsmhard 0.02, 0.06, +0.04 (+0.01 to +0.07; 2544 rows)
+    r1    bprod 0.00, 0.00, +0.00 (+0.00 to +0.00; 14 rows) | gsmhard 0.03, 0.05, +0.03 (-0.01 to +0.07; 1261 rows)
+
+  id:
+    q4    bprod 0.08, 0.64, +0.56 (+0.52 to +0.61; 4418 rows) | gsmhard 0.17, 0.49, +0.32 (+0.27 to +0.36; 3351 rows)
+    q8    bprod 0.06, 0.66, +0.60 (+0.56 to +0.64; 5375 rows) | gsmhard 0.16, 0.59, +0.43 (+0.39 to +0.47; 4335 rows)
+    q14   bprod 0.13, 0.76, +0.62 (+0.59 to +0.67; 4883 rows) | gsmhard 0.23, 0.61, +0.38 (+0.33 to +0.43; 4539 rows)
+    q32   bprod 0.08, 0.50, +0.42 (+0.38 to +0.46; 4788 rows) | gsmhard 0.14, 0.45, +0.31 (+0.27 to +0.36; 4654 rows)
+    fal   bprod 0.16, 0.62, +0.47 (+0.43 to +0.51; 5389 rows) | gsmhard 0.07, 0.31, +0.24 (+0.20 to +0.28; 4942 rows)
+    ll    bprod 0.42, 0.73, +0.30 (+0.26 to +0.35; 4145 rows) | gsmhard 0.20, 0.38, +0.19 (+0.12 to +0.25; 3062 rows)
+    smol  bprod 0.38, 0.60, +0.23 (+0.08 to +0.37; 614 rows) | gsmhard 0.16, 0.31, +0.15 (+0.09 to +0.21; 2544 rows)
+    r1    bprod 0.00, 0.00, +0.00 (+0.00 to +0.00; 14 rows) | gsmhard 0.17, 0.44, +0.27 (+0.17 to +0.37; 1261 rows)
+
+  prof:
+    q4    bprod 0.45, 0.87, +0.42 (+0.38 to +0.46; 4418 rows) | gsmhard 0.91, 0.89, -0.02 (-0.05 to +0.01; 3351 rows)
+    q8    bprod 0.40, 0.85, +0.46 (+0.43 to +0.49; 5375 rows) | gsmhard 0.91, 0.86, -0.05 (-0.07 to -0.02; 4335 rows)
+    q14   bprod 0.37, 0.58, +0.21 (+0.17 to +0.25; 4883 rows) | gsmhard 0.88, 0.82, -0.05 (-0.08 to -0.03; 4539 rows)
+    q32   bprod 0.24, 0.30, +0.06 (+0.03 to +0.09; 4788 rows) | gsmhard 0.74, 0.72, -0.02 (-0.06 to +0.01; 4654 rows)
+    fal   bprod 0.89, 0.99, +0.10 (+0.08 to +0.11; 5389 rows) | gsmhard 0.96, 0.91, -0.05 (-0.07 to -0.03; 4942 rows)
+    ll    bprod 0.58, 0.88, +0.30 (+0.27 to +0.34; 4145 rows) | gsmhard 0.83, 0.76, -0.07 (-0.13 to -0.02; 3062 rows)
+    smol  bprod 0.78, 0.97, +0.18 (+0.12 to +0.25; 614 rows) | gsmhard 0.93, 0.97, +0.04 (+0.02 to +0.07; 2544 rows)
+    r1    bprod 1.00, 1.00, +0.00 (+0.00 to +0.00; 14 rows) | gsmhard 0.99, 1.00, +0.01 (+0.00 to +0.02; 1261 rows)
+
+B  the crossing at matched whole-answer probability: own_late (arm 0) against late (arm 1), problems whose
+   own reply starts wrong; strata (model, pool, 1-nat bin of lpp); Mantel-Haenszel; 95% bootstrap
+
+  ref: raw own_late 0.33 (2249 rows), late 0.05 (2559); matched own_late 0.29, late 0.06, late - own_late -0.23 (-0.25 to -0.20)
+    q4    matched own_late 0.27, late 0.07, late - own_late -0.20 (-0.27 to -0.13); rows 333, 376
+    q8    matched own_late 0.45, late 0.07, late - own_late -0.37 (-0.44 to -0.30); rows 395, 441
+    q14   matched own_late 0.31, late 0.06, late - own_late -0.26 (-0.33 to -0.18); rows 290, 319
+    q32   matched own_late 0.26, late 0.05, late - own_late -0.21 (-0.28 to -0.13); rows 272, 311
+    fal   matched own_late 0.30, late 0.08, late - own_late -0.22 (-0.28 to -0.16); rows 447, 496
+    ll    matched own_late 0.23, late 0.03, late - own_late -0.20 (-0.26 to -0.13); rows 242, 277
+    smol  matched own_late 0.09, late 0.00, late - own_late -0.09 (-0.14 to -0.04); rows 179, 214
+    r1    matched own_late 0.07, late 0.02, late - own_late -0.04 (-0.11 to +0.02); rows 91, 125
+
+  id: raw own_late 0.43 (2249 rows), late 0.16 (2559); matched own_late 0.41, late 0.17, late - own_late -0.25 (-0.28 to -0.22)
+    q4    matched own_late 0.38, late 0.17, late - own_late -0.21 (-0.28 to -0.13); rows 333, 376
+    q8    matched own_late 0.49, late 0.16, late - own_late -0.33 (-0.41 to -0.25); rows 395, 441
+    q14   matched own_late 0.57, late 0.27, late - own_late -0.30 (-0.40 to -0.21); rows 290, 319
+    q32   matched own_late 0.46, late 0.19, late - own_late -0.27 (-0.37 to -0.19); rows 272, 311
+    fal   matched own_late 0.33, late 0.11, late - own_late -0.23 (-0.29 to -0.16); rows 447, 496
+    ll    matched own_late 0.32, late 0.18, late - own_late -0.14 (-0.22 to -0.05); rows 242, 277
+    smol  matched own_late 0.33, late 0.18, late - own_late -0.15 (-0.26 to -0.06); rows 179, 214
+    r1    matched own_late 0.35, late 0.06, late - own_late -0.29 (-0.40 to -0.17); rows 91, 125
+
+  prof: raw own_late 0.92 (2249 rows), late 0.90 (2559); matched own_late 0.90, late 0.94, late - own_late +0.04 (+0.03 to +0.06)
+    q4    matched own_late 0.90, late 0.95, late - own_late +0.04 (-0.01 to +0.09); rows 333, 376
+    q8    matched own_late 0.90, late 0.95, late - own_late +0.05 (+0.01 to +0.09); rows 395, 441
+    q14   matched own_late 0.76, late 0.92, late - own_late +0.15 (+0.09 to +0.22); rows 290, 319
+    q32   matched own_late 0.78, late 0.89, late - own_late +0.11 (+0.04 to +0.17); rows 272, 311
+    fal   matched own_late 0.99, late 0.99, late - own_late +0.00 (-0.01 to +0.02); rows 447, 496
+    ll    matched own_late 0.92, late 0.91, late - own_late -0.00 (-0.06 to +0.05); rows 242, 277
+    smol  matched own_late 0.99, late 0.96, late - own_late -0.03 (-0.08 to +0.01); rows 179, 214
+    r1    matched own_late 1.00, late 1.00, late - own_late +0.00 (-0.00 to +0.00); rows 91, 125
+
+C  pairs: problems carrying both plants (record field, own reply starts wrong), by lpp(late) - lpp(own_late)
+  within 1 nat: own_late 0.30 (35 of 117), late 0.03 (4 of 117)
+  within 2 nats: own_late 0.27 (73 of 267), late 0.05 (13 of 267)
+  late more probable by 1 nat or more: own_late 0.22 (42 of 193), late 0.07 (13 of 193)

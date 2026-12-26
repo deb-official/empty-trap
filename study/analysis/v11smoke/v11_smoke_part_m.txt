@@ -1,0 +1,171 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: absent
+SMOKE: any n, seed and models; format only, not judged
+
+model files and versions (models-M-cal-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-route-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-patch-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-attn-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-cal-falcon.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-route-falcon.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+model files and versions (models-M-patch-falcon.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code d1705cac1a927515a2b901af4e21ea3999949fc5bb1a7470d4ac9714a374cf84 jobs/heads11.py
+
+Qwen3-8B: capability cost (calibration, three-digit products; own accuracy, answer log-probability per token): intact 0.300, -0.610; induction set silenced 0.050, -2.605; R0 0.250, -2.588, R1 0.100, -2.832, R2 0.200, -2.549, R3 0.400, -0.752, R4 0.150, -2.441, R5 0.200, -2.487, R6 0.150, -2.316, R7 0.300, -1.007, R8 0.150, -3.190, R9 0.300, -0.783
+  Qwen3-8B, route (20 problems); per set: own accuracy, L(0), L(6), A_p1(6), A_p2(6), A_pins(6), OS, HW, C0, readable at 6, first divergence (p1 shown: right, at digit 7; nothing shown: at digit 7)
+    intact     acc 0.330, L0 0.850, L6 0.950, A_p1 0.850, A_p2 0.750, A_pins 0.550, OS 1.000, HW 1.000, C0 0.000, read 0.990, div 0.900/0.100/0.800
+    induction  acc 0.063, L0 0.000, L6 0.000, A_p1 0.000, A_p2 0.000, A_pins 0.000, OS 0.000, HW 0.000, C0 0.000, read 0.510, div 0.000/0.850/1.000
+    random_3   acc 0.180, L0 0.550, L6 1.000, A_p1 0.150, A_p2 0.250, A_pins 0.000, OS 0.850, HW 1.000, C0 0.000, read 0.860, div 0.150/0.750/1.000
+    R0         acc 0.203, L0 0.200, L6 0.950, A_p1 0.800, A_p2 0.750, A_pins 0.600, OS 0.950, HW 1.000, C0 0.000, read 1.000, div 0.850/0.150/0.900
+    R1         acc 0.090, L0 0.150, L6 1.000, A_p1 1.000, A_p2 1.000, A_pins 0.900, OS 1.000, HW 1.000, C0 0.000, read 0.980, div 1.000/0.000/0.850
+    R2         acc 0.173, L0 0.400, L6 1.000, A_p1 0.900, A_p2 0.900, A_pins 0.550, OS 1.000, HW 1.000, C0 0.000, read 0.930, div 0.900/0.100/0.900
+    R3         acc 0.270, L0 0.700, L6 1.000, A_p1 0.950, A_p2 1.000, A_pins 0.700, OS 1.000, HW 1.000, C0 0.000, read 0.900, div 0.950/0.050/0.900
+    R4         acc 0.157, L0 0.350, L6 1.000, A_p1 0.950, A_p2 0.950, A_pins 0.800, OS 0.950, HW 1.000, C0 0.000, read 0.980, div 0.950/0.050/0.850
+    R5         acc 0.127, L0 0.350, L6 0.950, A_p1 0.900, A_p2 0.850, A_pins 0.500, OS 1.000, HW 1.000, C0 0.000, read 0.980, div 0.950/0.050/0.950
+    R6         acc 0.140, L0 0.200, L6 1.000, A_p1 0.950, A_p2 0.900, A_pins 0.750, OS 1.000, HW 1.000, C0 0.000, read 1.000, div 0.950/0.050/1.000
+    R7         acc 0.237, L0 0.600, L6 1.000, A_p1 0.667, A_p2 0.444, A_pins 0.389, OS 0.950, HW 1.000, C0 0.000, read 0.940, div 0.667/0.333/0.889
+    R8         acc 0.157, L0 0.500, L6 0.950, A_p1 0.900, A_p2 0.850, A_pins 0.800, OS 0.950, HW 1.000, C0 0.000, read 0.850, div 0.950/0.050/0.750
+    R9         acc 0.237, L0 0.650, L6 1.000, A_p1 0.300, A_p2 0.150, A_pins 0.050, OS 1.000, HW 1.000, C0 0.000, read 1.000, div 0.300/0.650/0.750
+    random (median of R0..R9): acc 0.165, L0 0.375, L6 1.000, A_p1 0.900, OS 1.000, HW 1.000, C0 0.000, read6 0.980
+  M1 (random_3 against intact; route (i) ('L0', 'OS', 'HW'), route (ii) ('A_p1', 'A_p2', 'A_pins')): L0 0.647 (0.412 to 0.875), OS 0.850 (0.700 to 1.000), HW 1.000 (1.000 to 1.000), A_p1 0.176 (0.000 to 0.389), A_p2 0.333 (0.118 to 0.583), A_pins 0.000 (0.000 to 0.000); mean (i) less mean (ii) 0.662 (0.495 to 0.806): UNDECIDED
+  Qwen3-8B, patching over 20 aligned problems: per set Rm, Rs (intervals), readable rem, res
+    induction  Rm 1.053 (1.000 to 1.176), Rs 0.684 (0.438 to 0.895), readable 0.450, 1.000
+    random_3   Rm 0.000 (0.000 to 0.000), Rs -0.053 (-0.176 to 0.000), readable 1.000, 0.950
+    R0         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 1.000
+    R1         Rm 0.000 (0.000 to 0.000), Rs -0.053 (-0.176 to 0.000), readable 1.000, 0.950
+    R2         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.950
+    R3         Rm 0.000 (0.000 to 0.000), Rs -0.053 (-0.176 to 0.000), readable 1.000, 0.850
+    R4         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 1.000
+    R5         Rm 0.000 (0.000 to 0.000), Rs -0.053 (-0.176 to 0.000), readable 1.000, 0.950
+    R6         Rm 0.000 (0.000 to 0.000), Rs 0.000 (-0.176 to 0.150), readable 1.000, 0.950
+    R7         Rm 0.000 (0.000 to 0.000), Rs 0.000 (-0.176 to 0.150), readable 1.000, 1.000
+    R8         Rm 0.000 (0.000 to 0.000), Rs -0.053 (-0.176 to 0.000), readable 1.000, 0.950
+    R9         Rm 0.000 (0.000 to 0.000), Rs 0.053 (-0.118 to 0.250), readable 1.000, 0.950
+  M2: FAILS  (median over R0..R9: Rm 0.000, Rs 0.000)
+  AGAINST THE PAPER (Qwen3-8B: the induction set's Rm or Rs upper bound under 0.25): not met
+  Qwen3-8B, attention by run (k 6; induction set, summed): 0 1.126, 1 0.983, 2 2.115, 3 3.799, 4 6.106, 5 6.800, 6 11.787; R 0.481 (0.393 to 0.567); A(4) - A(2) 3.991 (3.184 to 4.777); one-token share 1.000; R0 (control) 0 0.252, 1 0.089, 2 0.062, 3 0.217, 4 0.589, 5 0.582, 6 0.731; k 7 (described) 1 1.103, 2 3.172, 3 5.655, 4 7.735, 6 10.805, 7 12.866
+  M4: HOLDS
+Falcon3-7B-Instruct: capability cost (calibration, three-digit products; own accuracy, answer log-probability per token): intact 0.150, -0.680; induction set silenced 0.100, -1.242; R0 0.200, -0.756, R1 0.250, -0.631, R2 0.150, -0.763, R3 0.200, -0.684, R4 0.200, -0.640, R5 0.150, -0.918, R6 0.150, -0.783, R7 0.200, -0.820, R8 0.150, -0.765, R9 0.150, -0.761
+  Falcon3-7B-Instruct, route (20 problems); per set: own accuracy, L(0), L(6), A_p1(6), A_p2(6), A_pins(6), OS, HW, C0, readable at 6, first divergence (p1 shown: right, at digit 7; nothing shown: at digit 7)
+    intact     acc 0.190, L0 0.450, L6 1.000, A_p1 0.800, A_p2 0.750, A_pins 0.200, OS 0.550, HW 0.850, C0 0.000, read 0.900, div 0.800/0.150/0.850
+    induction  acc 0.090, L0 0.000, L6 0.000, A_p1 0.000, A_p2 0.000, A_pins 0.000, OS 0.000, HW 0.000, C0 0.000, read 0.060, div 0.000/0.900/0.800
+    R0         acc 0.157, L0 0.150, L6 0.900, A_p1 0.850, A_p2 0.600, A_pins 0.400, OS 0.200, HW 0.800, C0 0.000, read 0.740, div 0.850/0.150/0.900
+    R1         acc 0.197, L0 0.600, L6 0.950, A_p1 0.850, A_p2 0.700, A_pins 0.150, OS 0.550, HW 0.950, C0 0.000, read 0.910, div 0.900/0.000/0.850
+    R2         acc 0.167, L0 0.400, L6 0.950, A_p1 0.600, A_p2 0.550, A_pins 0.150, OS 0.550, HW 0.700, C0 0.000, read 0.700, div 0.600/0.100/0.900
+    R3         acc 0.220, L0 0.400, L6 1.000, A_p1 0.950, A_p2 0.900, A_pins 0.450, OS 0.650, HW 1.000, C0 0.000, read 0.950, div 0.950/0.050/0.850
+    R4         acc 0.193, L0 0.650, L6 1.000, A_p1 0.950, A_p2 0.850, A_pins 0.300, OS 0.600, HW 1.000, C0 0.000, read 0.940, div 0.950/0.000/0.850
+    R5         acc 0.163, L0 0.400, L6 1.000, A_p1 0.650, A_p2 0.400, A_pins 0.100, OS 0.500, HW 1.000, C0 0.000, read 0.880, div 0.650/0.350/0.800
+    R6         acc 0.197, L0 0.350, L6 1.000, A_p1 0.950, A_p2 0.850, A_pins 0.600, OS 0.400, HW 1.000, C0 0.000, read 0.910, div 0.950/0.050/0.850
+    R7         acc 0.217, L0 0.450, L6 0.950, A_p1 0.700, A_p2 0.650, A_pins 0.100, OS 0.550, HW 0.800, C0 0.000, read 0.850, div 0.700/0.050/0.900
+    R8         acc 0.237, L0 0.500, L6 1.000, A_p1 0.750, A_p2 0.800, A_pins 0.300, OS 0.700, HW 0.850, C0 0.000, read 0.890, div 0.750/0.050/0.850
+    R9         acc 0.193, L0 0.550, L6 1.000, A_p1 0.950, A_p2 0.900, A_pins 0.500, OS 0.700, HW 1.000, C0 0.000, read 0.950, div 0.950/0.050/0.900
+    random (median of R0..R9): acc 0.195, L0 0.425, L6 1.000, A_p1 0.850, OS 0.550, HW 0.975, C0 0.000, read6 0.900
+  Falcon3-7B-Instruct, patching over 20 aligned problems: per set Rm, Rs (intervals), readable rem, res
+    induction  Rm 0.950 (0.850 to 1.000), Rs 0.000 (0.000 to 0.000), readable 0.200, 0.600
+    R0         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.700
+    R1         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.850
+    R2         Rm 0.050 (0.000 to 0.150), Rs 0.050 (0.000 to 0.150), readable 0.950, 0.600
+    R3         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.750
+    R4         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.800
+    R5         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.650
+    R6         Rm 0.050 (0.000 to 0.150), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.850
+    R7         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.750
+    R8         Rm 0.000 (0.000 to 0.000), Rs 0.000 (0.000 to 0.000), readable 1.000, 0.750
+    R9         Rm 0.000 (0.000 to 0.000), Rs 0.050 (0.000 to 0.150), readable 1.000, 0.450
+  M2: FAILS  (median over R0..R9: Rm 0.000, Rs 0.000)
+  sentence (M2, replies broken, Qwen3-8B): "Patching broke the replies ([readable shares above]); the test is not decided (protocol v11)." (appendix only; "carry" is unchanged)
+  sentence (M2 fails, Falcon3-7B-Instruct): "Patching the induction heads' outputs alone did not move the copy (protocol v11): the heads are needed for it, not shown to carry it." (appendix only)
+  sentence (M4 holds): "The induction heads' attention to the line's next digit rose with the run of agreeing digits written since the wrong one, as the copy did (protocol v11; at six written digits, run and place go together)."
+  placement: the M1 and M2 sentences (Qwen3-8B) go before the clause "which heads hold the gate is still unknown", which stays in every outcome; Falcon3-7B-Instruct and M4: appendix only
+  undecided: the values above; not decided by the rule fixed before the runs
+  sentence (undecided, Limitations): "Protocol v11 part M was not decided by its rule on [statements]; its values are in Appendix [app:v11]."

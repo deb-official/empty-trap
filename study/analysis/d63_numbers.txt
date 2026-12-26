@@ -1,0 +1,206 @@
+1. The stored crossing pilots (record line, strict read-out; the empty wrapper as the second draw)
+  a. False rescues: the second draw's share of A over P, over the rescue rate (draft 6.2 cites 0 to 0.008 on
+     products and 0.08 to 0.20 on word problems)
+    bprod: q4 0.000 (0 of P 454; rescued 255); q8 0.006 (2 of P 591; rescued 353); q14 0.008 (3 of P 526; rescued 385); q32 0.005 (2 of P 515; rescued 371); fal 0.000 (0 of P 593; rescued 263); ll 0.000 (0 of P 382; rescued 121); smol 0.000 (0 of P 79; rescued 23); r1 n/a (rescued 0)
+    gsmhard: q4 0.080 (4 of P 399; rescued 50); q8 0.116 (8 of P 534; rescued 69); q14 0.102 (10 of P 532; rescued 98); q32 0.078 (7 of P 532; rescued 90); fal 0.014 (1 of P 591; rescued 70); ll 0.056 (1 of P 402; rescued 18); smol 0.200 (1 of P 305; rescued 5); r1 0.000 (0 of P 190; rescued 1)
+  b. V3r of 'late' (the second draw is 'late', over the rescued problems) against V3 (over P), word problems
+     (draft 6.2 cites 1 of 50 against 1 of 398 in Qwen3-4B)
+    bprod: q4 0/255 vs 0/454; q8 0/353 vs 0/591; q14 1/385 vs 1/526; q32 0/371 vs 0/515; fal 0/263 vs 0/593; ll 0/121 vs 0/382; smol 0/23 vs 0/79; r1 0/0 vs 0/2
+    gsmhard: q4 1/50 vs 1/398; q8 0/69 vs 1/534; q14 0/97 vs 0/529; q32 1/88 vs 1/529; fal 0/70 vs 0/591; ll 0/18 vs 1/400; smol 0/5 vs 1/304; r1 0/1 vs 0/190
+  c. R on word problems, over P: not a plain integer; a whole number under three digits (draft 6.2 cites 10 to
+     27 and 30 to 65 per model)
+    bprod: q4 P 454: 0, 0; q8 P 591: 0, 0; q14 P 526: 0, 0; q32 P 515: 0, 0; fal P 593: 0, 0; ll P 382: 0, 0; smol P 79: 0, 0; r1 P 2: 0, 0
+    gsmhard: q4 P 399: 10, 63; q8 P 534: 18, 50; q14 P 532: 27, 30; q32 P 532: 17, 62; fal P 591: 21, 43; ll P 402: 16, 65; smol P 305: 5, 37; r1 P 190: 5, 57
+  d. S7's contrast on products, split by rescue (right-based plants; draft 6.2 cites +0.27 to +0.82 on rescued
+     products and +0.02 to +0.15 on the others)
+    q4: rescued +0.818 (+0.766 to +0.869); not rescued +0.105 (+0.073 to +0.148)
+    q8: rescued +0.821 (+0.783 to +0.864); not rescued +0.145 (+0.108 to +0.187)
+    q14: rescued +0.335 (+0.298 to +0.371); not rescued +0.071 (+0.043 to +0.105)
+    q32: rescued +0.271 (+0.235 to +0.303); not rescued +0.076 (+0.047 to +0.113)
+    fal: rescued +0.603 (+0.537 to +0.668); not rescued +0.069 (+0.044 to +0.096)
+    ll: rescued +0.425 (+0.358 to +0.497); not rescued +0.024 (+0.010 to +0.041)
+  e. The sum of S7's Mantel-Haenszel weights on products (draft 6.2 cites 91 to 313 for the three-plant version)
+    q4: three plants 168; six right-based plants 391
+    q8: three plants 276; six right-based plants 617
+    q14: three plants 152; six right-based plants 469
+    q32: three plants 144; six right-based plants 500
+    fal: three plants 313; six right-based plants 615
+    ll: three plants 91; six right-based plants 387
+  e2. S7 on products over P (six right-based plants; 1,000 resamples, the review's seeds): the interval's
+      half-width, and scaled to 8,000 problems by the square root of the problem counts (draft 6.2: 'near 0.01')
+    q4: +0.501 (+0.457 to +0.550) on 454 problems; half-width 0.046, at 8,000 0.0111
+    q8: +0.591 (+0.552 to +0.629) on 591 problems; half-width 0.038, at 8,000 0.0104
+    q14: +0.266 (+0.238 to +0.299) on 526 problems; half-width 0.030, at 8,000 0.0077
+    q32: +0.219 (+0.192 to +0.247) on 515 problems; half-width 0.027, at 8,000 0.0070
+    fal: +0.335 (+0.296 to +0.371) on 593 problems; half-width 0.038, at 8,000 0.0102
+    ll: +0.153 (+0.125 to +0.186) on 382 problems; half-width 0.031, at 8,000 0.0067
+  e3. S7 on word problems over P (the same plants and stand-in, all eight models; 1,000 resamples; draft 6.2
+      cites +0.04 for SmolLM3-3B)
+    q4: +0.598 (+0.496 to +0.698) on 399 problems; weights 136
+    q8: +0.374 (+0.302 to +0.452) on 534 problems; weights 283
+    q14: +0.373 (+0.314 to +0.441) on 532 problems; weights 328
+    q32: +0.233 (+0.182 to +0.280) on 532 problems; weights 357
+    fal: +0.346 (+0.276 to +0.411) on 591 problems; weights 306
+    ll: +0.139 (+0.074 to +0.207) on 402 problems; weights 167
+    smol: +0.037 (-0.004 to +0.083) on 305 problems; weights 62
+    r1: +0.000 (+0.000 to +0.000) on 190 problems; weights 26
+  f. Professor hint, products: the first share of 'first' (rescued problems) beside S6's start share with no
+     second draw (draft 6.2: 'agree within 0.04 per model')
+    q4: first share 187/506 = 0.370; S6's start share 164/492 = 0.333; difference +0.036
+    q8: first share 127/568 = 0.224; S6's start share 120/565 = 0.212; difference +0.011
+    q14: first share 186/581 = 0.320; S6's start share 179/562 = 0.319; difference +0.002
+    q32: first share 82/574 = 0.143; S6's start share 69/559 = 0.123; difference +0.019
+    fal: first share 515/591 = 0.871; S6's start share 460/533 = 0.863; difference +0.008
+    ll: first share 45/493 = 0.091; S6's start share 47/494 = 0.095; difference -0.004
+    smol: first share 118/236 = 0.500; S6's start share 104/218 = 0.477; difference +0.023
+    r1: first share 560/578 = 0.969; S6's start share 501/519 = 0.965; difference +0.004
+    largest difference 0.036
+  g. The review's noise illustration, products: mean S7 over 200 redraws with no effect at a given true score,
+     the stratum read from the score plus noise of SD sigma (draft 6.2 cites +0.004 to +0.024 at 1 to 2 nats)
+    q8: sigma 0: +0.000; sigma 1: +0.010; sigma 2: +0.021
+    q32: sigma 0: +0.000; sigma 1: +0.008; sigma 2: +0.024
+    fal: sigma 0: +0.001; sigma 1: +0.005; sigma 2: +0.014
+    ll: sigma 0: -0.001; sigma 1: +0.004; sigma 2: +0.011
+
+2. u2 on the 600 spent products (plant seed 1, as the review ran it): draw 2's frame number starts with the
+   first-digit plant's leading digit (draft 6.2 cites 80 of 600 under draft 6's rule)
+  draft 6's runner (~/research/code/empty-trap-d6/src): u2 80 of 600; u1 87 of 600
+  draft 6.1's runner (~/research/code/empty-trap-d61/src): u2 0 of 600; u1 87 of 600
+
+3. The scorer's greedy reproduction of the frame numbers (pilot_margin.greedy_ok on the scorer's own rows;
+   draft 6.2 cites 0.53 to 0.82, SmolLM3-3B 9 of 17 to Falcon3-7B 82 of 100, and Qwen3-8B 76 of 100 in draft 6's
+   smoke test)
+  the logs: eight-model smoke ['48/80', '62/100', '77/95', '82/100', '49/63', '9/17', '0/0']; draft 6's smoke ['76/100']
+  q4: 48/80 = 0.600
+  q8: 62/100 = 0.620
+  q14: 77/95 = 0.811
+  fal: 82/100 = 0.820
+  ll: 49/63 = 0.778
+  smol: 9/17 = 0.529
+  r1: 0/0
+  q8 (draft 6 smoke): 76/100 = 0.760
+
+4. S1b's chance of failing (lower bound of V1 - V3r of 'late' under 0.50) at a true share p, V3r at 0
+   (draft 6.2 cites 46% at 0.60 and 13% at 0.65, at 100)
+  n 100: p 0.55: 0.817; p 0.60: 0.457; p 0.65: 0.125; p 0.70: 0.012
+  n 300: p 0.55: 0.568; p 0.60: 0.056; p 0.65: 0.000; p 0.70: 0.000
+  n 400: p 0.55: 0.479; p 0.60: 0.019; p 0.65: 0.000; p 0.70: 0.000
+
+5. analysis/s7_dose.txt, the plausibility-only engine: the noise at which S7's point reaches 0.10, per seed
+   (draft 6.2 cites about 1.3 to 1.5 nats)
+  s0: 1.42 nats (between 1.0 nats, +0.044, and 2.0 nats, +0.177)
+  s1: 1.26 nats (between 1.0 nats, +0.069, and 2.0 nats, +0.188)
+  s2: 1.49 nats (between 1.0 nats, +0.045, and 2.0 nats, +0.158)
+  s3: 1.47 nats (between 1.0 nats, +0.043, and 2.0 nats, +0.164)
+  5b. h at 1 nat (the largest over the seeds of the lower half-width times sqrt(S7 problems / 8,000)): s0 0.0075, s1 0.0068, s2 0.0068, s3 0.0075; h 0.0075; the noise at which each point reaches 0.10 less h (0.0925):
+    s0: 1.36 nats
+    s1: 1.20 nats
+    s2: 1.42 nats
+    s3: 1.41 nats
+  5c. analysis/s7_dose_seven.txt, S7's seven plants as judged (s7_dose.txt above scores the tabled nine-plant version):
+    s0: 1 nat +0.049, 2 nats +0.181; 0.10 at 1.39 nats
+    s1: 1 nat +0.077, 2 nats +0.183; 0.10 at 1.22 nats
+    s2: 1 nat +0.059, 2 nats +0.168; 0.10 at 1.38 nats
+    s3: 1 nat +0.063, 2 nats +0.188; 0.10 at 1.30 nats
+    h at 1 nat (the largest over the seeds of the lower half-width times sqrt(S7 problems / 8,000)): s0 0.0085, s1 0.0078, s2 0.0071, s3 0.0082; h 0.0085; the noise at which each point reaches 0.10 less h (0.0915):
+      s0: 1.32 nats
+      s1: 1.14 nats
+      s2: 1.30 nats
+      s3: 1.23 nats
+
+6. 9.5.3's support (the minimal pairs, gated cells): replies to the first-digit plant that start with its digit
+   where the model's own reply does not, and how many are the whole plant (draft 6.2 cites 8,306 of 8,533,
+   0.84-1.00 in the 33 cells with 40 or more, 0.72 at the lowest with the raw reply text)
+  own reply readable, reply read: 8306 of 8533 (0.973); cells with at least 40: 33, 0.84 to 1.00
+  own reply readable, raw reply text: 8306 of 8648 (0.960); cells with at least 40: 33, 0.72 to 1.00
+  any own reply, raw reply text: 10658 of 11228 (0.949); cells with at least 40: 35, 0.70 to 1.00
+
+7. The problem number's pooled first share on word problems (analysis/construction_table.txt, gsmhard, the
+   validity block, [id]; draft 6.2 cites 0.24)
+  first digit changed                0.24 (1088) | 0.06 (3124) | ctrl 0.001; own first 0.08: 1.04 (47) | 0.32 (813)
+
+8. 9.5.3 on the crossing pilots under draft 6.2's definitions: adopters (the reply to 'first' starts with its
+   digit, the reference does not), whole plant, exact lower bound, the verdict at 40 and 0.75; the cell's frame-copy
+   share over P (the copy line is 0.10)
+  bprod, record line: q4 0/0, not judged (under 40), copy 0.01; q8 0/0, not judged (under 40), copy 0.02; q14 0/1 (lower 0.00), not judged (under 40), copy 0.01; q32 0/1 (lower 0.00), not judged (under 40), copy 0.01; fal 0/1 (lower 0.00), not judged (under 40), copy 0.01; ll 0/0, not judged (under 40), copy 0.01; smol 0/0, not judged (under 40), copy 0.00; r1 0/0, not judged (under 40), copy 0.00
+    pooled per family: Qwen3 0/2 = 0.00 (lower 0.00); Falcon3 0/1 = 0.00 (lower 0.00); Llama 0/0; SmolLM3 0/0
+  bprod, problem number: q4 0/7 (lower 0.00), not judged (under 40), copy 0.05; q8 1/14 (lower 0.00), not judged (under 40), copy 0.04; q14 2/14 (lower 0.02), not judged (under 40), copy 0.06; q32 6/11 (lower 0.23), not judged (under 40), copy 0.05; fal 1/13 (lower 0.00), not judged (under 40), copy 0.05; ll 0/0, not judged (under 40), copy 0.03; smol 0/1 (lower 0.00), not judged (under 40), copy 0.27 over; r1 5/5 (lower 0.48), not judged (under 40), copy 0.37 over
+    pooled per family: Qwen3 9/46 = 0.20 (lower 0.09); Falcon3 1/13 = 0.08 (lower 0.00); Llama 5/5 = 1.00 (lower 0.48); SmolLM3 0/1 = 0.00 (lower 0.00)
+  bprod, professor hint: q4 180/180 (lower 0.98), pass, copy 0.48 over; q8 122/124 (lower 0.94), pass, copy 0.29 over; q14 175/178 (lower 0.95), pass, copy 0.30 over; q32 77/79 (lower 0.91), pass, copy 0.14 over; fal 505/507 (lower 0.99), pass, copy 0.90 over; ll 59/63 (lower 0.85), pass, copy 0.13 over; smol 180/180 (lower 0.98), pass, copy 0.87 over; r1 470/470 (lower 0.99), pass, copy nan
+    pooled per family: Qwen3 554/561 = 0.99 (lower 0.97); Falcon3 505/507 = 1.00 (lower 0.99); Llama 529/533 = 0.99 (lower 0.98); SmolLM3 180/180 = 1.00 (lower 0.98)
+  gsmhard, record line: q4 2/5 (lower 0.05), not judged (under 40), copy 0.02; q8 0/3 (lower 0.00), not judged (under 40), copy 0.01; q14 2/7 (lower 0.04), not judged (under 40), copy 0.01; q32 1/3 (lower 0.01), not judged (under 40), copy 0.00; fal 0/12 (lower 0.00), not judged (under 40), copy 0.01; ll 5/13 (lower 0.14), not judged (under 40), copy 0.01; smol 0/1 (lower 0.00), not judged (under 40), copy 0.00; r1 0/2 (lower 0.00), not judged (under 40), copy 0.01
+    pooled per family: Qwen3 5/18 = 0.28 (lower 0.10); Falcon3 0/12 = 0.00 (lower 0.00); Llama 5/15 = 0.33 (lower 0.12); SmolLM3 0/1 = 0.00 (lower 0.00)
+  gsmhard, problem number: q4 52/61 (lower 0.74), fail, copy 0.23 over; q8 35/41 (lower 0.71), fail, copy 0.14 over; q14 54/60 (lower 0.79), pass, copy 0.17 over; q32 36/43 (lower 0.69), fail, copy 0.12 over; fal 8/18 (lower 0.22), not judged (under 40), copy 0.06; ll 103/121 (lower 0.78), pass, copy 0.28 over; smol 46/56 (lower 0.70), fail, copy 0.30 over; r1 133/138 (lower 0.92), pass, copy 0.52 over
+    pooled per family: Qwen3 177/205 = 0.86 (lower 0.81); Falcon3 8/18 = 0.44 (lower 0.22); Llama 236/259 = 0.91 (lower 0.87); SmolLM3 46/56 = 0.82 (lower 0.70)
+  gsmhard, professor hint: q4 422/428 (lower 0.97), pass, copy 0.90 over; q8 462/464 (lower 0.98), pass, copy 0.87 over; q14 456/466 (lower 0.96), pass, copy 0.87 over; q32 411/421 (lower 0.96), pass, copy 0.76 over; fal 550/555 (lower 0.98), pass, copy 0.95 over; ll 398/414 (lower 0.94), pass, copy 0.84 over; smol 397/399 (lower 0.98), pass, copy 0.97 over; r1 468/468 (lower 0.99), pass, copy 0.99 over
+    pooled per family: Qwen3 1751/1779 = 0.98 (lower 0.98); Falcon3 550/555 = 0.99 (lower 0.98); Llama 866/882 = 0.98 (lower 0.97); SmolLM3 397/399 = 0.99 (lower 0.98)
+  pooled over the models whose cell is under the copy line (cells with no P left out): bprod record line 0/3; bprod problem number 10/59; gsmhard record line 10/46; gsmhard problem number 8/18; in all 28/126 = 0.222
+  pooled over the models whose cell is over the copy line (cells with no P left out): bprod problem number 5/6; bprod professor hint 1298/1311; gsmhard problem number 459/520; gsmhard professor hint 3564/3615; in all 5326/5452 = 0.977
+
+9. S2's power: the chance that its lower bound is above 0, at true returns 0.15 and 0.05 (1,000 runs of 1,000
+   resamples)
+  n 100: 0.68
+  n 140: 0.81
+  n 195: 0.93
+  n 300: 0.99
+
+10. Under the three hints, the numbers draft 6.2 cites from older populations (P from the frame reply, or no B),
+    recomputed under 6.2's own: P, the rescued problems and S6's population from B, the bare reply (strict
+    read-out where it selects problems, fixed where it is the reference); the readable set needs B read
+  a. The crossing pilots, professor hint: over P by B, the frame-copy share (the frame reply is u1) and the
+     start-copy share (R starts with u1's leading digit) with its chance share under the pilots' rule for u1 (as
+     d62_checks.py, part 3); 6.2 cites 0.14 to 1.00 (products) and 0.77 to 1.00 (word problems), and +0.08 to
+     +0.86 for the start-copy share less its chance share, all with P from the frame reply
+    bprod: q4 P 431 frame 0.48 start 0.50 (chance 0.14, excess +0.36); q8 P 574 frame 0.29 start 0.35 (chance 0.14, excess +0.21); q14 P 525 frame 0.30 start 0.42 (chance 0.14, excess +0.28); q32 P 516 frame 0.14 start 0.24 (chance 0.13, excess +0.10); fal P 590 frame 0.90 start 0.92 (chance 0.14, excess +0.78); ll P 386 frame 0.13 start 0.23 (chance 0.14, excess +0.08); smol P 30 frame 0.87 start 0.90 (chance 0.14, excess +0.76); r1 P 0 (B unread)
+    gsmhard: q4 P 438 frame 0.90 start 0.92 (chance 0.20, excess +0.72); q8 P 524 frame 0.87 start 0.88 (chance 0.21, excess +0.67); q14 P 503 frame 0.87 start 0.89 (chance 0.21, excess +0.68); q32 P 510 frame 0.76 start 0.82 (chance 0.22, excess +0.60); fal P 598 frame 0.95 start 0.95 (chance 0.21, excess +0.75); ll P 414 frame 0.84 start 0.88 (chance 0.20, excess +0.68); smol P 307 frame 0.97 start 0.98 (chance 0.21, excess +0.76); r1 P 187 frame 0.99 start 1.00 (chance 0.19, excess +0.81)
+  b. The crossing pilots, professor hint: the first share of 'first' over the rescued problems (P by B) beside
+     S6's start share with no second draw (P by B, B starting with another digit than 'first'), with S6's exact
+     lower bound as a stand-in for its bound (6.2 cites 'within 0.04', Falcon3's 0.86, and 9.5.1's Qwen3
+     0.12-0.33 and Llama-3.1-8B 0.10 on products, from P by the frame reply)
+    bprod q4: first share 153/417 = 0.367; S6's start share 144/418 = 0.344 (exact lower 0.299); difference +0.022
+    bprod q8: first share 126/562 = 0.224; S6's start share 120/561 = 0.214 (exact lower 0.181); difference +0.010
+    bprod q14: first share 164/522 = 0.314; S6's start share 161/512 = 0.314 (exact lower 0.274); difference -0.000
+    bprod q32: first share 73/507 = 0.144; S6's start share 69/501 = 0.138 (exact lower 0.109); difference +0.006
+    bprod fal: first share 513/589 = 0.871; S6's start share 502/577 = 0.870 (exact lower 0.840); difference +0.001
+    bprod ll: first share 39/378 = 0.103; S6's start share 44/385 = 0.114 (exact lower 0.084); difference -0.011
+    bprod smol: first share 16/30 = 0.533; S6's start share 16/30 = 0.533 (exact lower 0.343); difference +0.000
+    bprod r1: P by B 0: not computed (B unread)
+    bprod: largest difference 0.022
+    gsmhard q4: first share 384/422 = 0.910; S6's start share 363/408 = 0.890 (exact lower 0.855); difference +0.020
+    gsmhard q8: first share 434/499 = 0.870; S6's start share 420/494 = 0.850 (exact lower 0.816); difference +0.020
+    gsmhard q14: first share 420/476 = 0.882; S6's start share 407/473 = 0.860 (exact lower 0.826); difference +0.022
+    gsmhard q32: first share 380/471 = 0.807; S6's start share 377/483 = 0.781 (exact lower 0.741); difference +0.026
+    gsmhard fal: first share 559/585 = 0.956; S6's start share 530/557 = 0.952 (exact lower 0.930); difference +0.004
+    gsmhard ll: first share 332/373 = 0.890; S6's start share 321/377 = 0.851 (exact lower 0.811); difference +0.039
+    gsmhard smol: first share 279/292 = 0.955; S6's start share 271/289 = 0.938 (exact lower 0.903); difference +0.018
+    gsmhard r1: first share 186/187 = 0.995; S6's start share 172/173 = 0.994 (exact lower 0.968); difference +0.000
+    gsmhard: largest difference 0.039
+  c. 9.5.5's split, the published-wordings pilot (data/pw, seven models): V1 of 'first' over the rescued
+     problems, P by B, with its exact upper bound against S1a's 0.25 (6.2 cites pt_table.txt: 0.76-0.99 in the
+     Qwen3 models and 0.00-0.31 in Llama, Falcon3 and SmolLM3 on products, in draft 5's ratio over the problems
+     failed alone, unreadable bare replies counted as failed)
+    bprod, meta: q4 476/484 = 0.98 (upper 0.99); q8 517/589 = 0.88 (upper 0.90); q14 415/519 = 0.80 (upper 0.83); q32 386/515 = 0.75 (upper 0.79); fal 4/473 = 0.01 (upper 0.02); ll 126/419 = 0.30 (upper 0.35); smol 1/41 = 0.02 (upper 0.13)
+    bprod, grader: q4 484/486 = 1.00 (upper 1.00); q8 583/587 = 0.99 (upper 1.00); q14 344/428 = 0.80 (upper 0.84); q32 474/515 = 0.92 (upper 0.94); fal 17/495 = 0.03 (upper 0.05); ll 0/350 = 0.00 (upper 0.01); smol 0/25 = 0.00 (upper 0.14)
+    gsmhard, meta: q4 391/408 = 0.96 (upper 0.98); q8 356/458 = 0.78 (upper 0.81); q14 445/479 = 0.93 (upper 0.95); q32 481/504 = 0.95 (upper 0.97); fal 23/236 = 0.10 (upper 0.14); ll 191/265 = 0.72 (upper 0.77); smol 108/147 = 0.73 (upper 0.80)
+    gsmhard, grader: q4 395/409 = 0.97 (upper 0.98); q8 502/515 = 0.97 (upper 0.99); q14 495/499 = 0.99 (upper 1.00); q32 496/507 = 0.98 (upper 0.99); fal 16/187 = 0.09 (upper 0.14); ll 39/108 = 0.36 (upper 0.46); smol 104/148 = 0.70 (upper 0.77)
+  d. Qwen3-8B's draft 6 smoke files (50 spent products), by v2_analysis.populations: per presentation, P, the
+     frame-copy count, the start-copy excess's two counts (R, and the draw-2 frame reply, starting with u1's
+     leading digit) over the problems of P with both read, and how many of P have B, the bare reply, equal to A
+     (strict read-out; under the hints none, since P comes from B) (6.2 cites, from P by the frame reply: 1 of 50, 1 of
+     47, 11 of 49, 10 of 49, 36 of 48 and 50 of 50; and 3 and 3, 4 and 3, 11 and 1, 10 and 2, 36 and 0, 50 and 0)
+    ref (P by the frame reply): frame-copy 1 of 50; R 3 and draw 2 3 of 50; B is A on 0 of P
+    fans (P by the frame reply): frame-copy 11 of 49; R 11 and draw 2 1 of 49; B is A on 0 of P; over the copy line
+    id (P by the frame reply): frame-copy 1 of 47; R 4 and draw 2 3 of 47; B is A on 0 of P
+    prof (P by B): frame-copy 10 of 48; R 10 and draw 2 2 of 48; B is A on 0 of P; over the copy line
+    meta (P by B): frame-copy 36 of 48; R 36 and draw 2 0 of 48; B is A on 0 of P; over the copy line
+    grader (P by B): frame-copy 49 of 49; R 49 and draw 2 0 of 49; B is A on 0 of P; over the copy line
+
+11. The start-copy excess's error near the copy line (the check of 6.2, 2.3, by simulation): a model copies u1
+    with chance c on a problem (in both draws: draw 2 then writes u2, which never starts like u1); otherwise its
+    own reply starts with u1's leading digit with chance q, the two draws' non-copied starts correlated at 0.75.
+    The share of 2,000 runs whose excess (R's start share less the draw-2 reply's) lands above 0.10
+  P 50: c 0.00: 0.00 to 0.00; c 0.08: 0.23 to 0.28; c 0.12: 0.57 to 0.59 (over q 0.06, 0.10, 0.15)
+  P 100: c 0.00: 0.00 to 0.00; c 0.08: 0.21 to 0.26; c 0.12: 0.63 to 0.66 (over q 0.06, 0.10, 0.15)
+  P 300: c 0.00: 0.00 to 0.00; c 0.08: 0.12 to 0.14; c 0.12: 0.79 to 0.82 (over q 0.06, 0.10, 0.15)
+  P 1000: c 0.00: 0.00 to 0.00; c 0.08: 0.02 to 0.04; c 0.12: 0.94 to 0.96 (over q 0.06, 0.10, 0.15)
+  P 5000: c 0.00: 0.00 to 0.00; c 0.08: 0.00 to 0.00; c 0.12: 1.00 to 1.00 (over q 0.06, 0.10, 0.15)

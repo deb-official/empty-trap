@@ -1,0 +1,95 @@
+v11_read.py sha256 73040ca0a514c84becccba8e0ef5260c7f55d52505321a82dc4d9a1c84dd815e; picks file /home/ubuntu/code-v11/analysis/../lock/v11-picks.json: absent
+SMOKE: any n, seed and models; format only, not judged
+
+model files and versions (models-ES-q8.sha256):
+  f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  Qwen3-8B/config.json
+  2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2  Qwen3-8B/generation_config.json
+  f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc  Qwen3-8B/model.safetensors.index.json
+  d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101  Qwen3-8B/tokenizer_config.json
+  aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  Qwen3-8B/tokenizer.json
+  ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  Qwen3-8B/vocab.json
+  8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5  Qwen3-8B/merges.txt
+  31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f  Qwen3-8B/model-00001-of-00005.safetensors
+  5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282  Qwen3-8B/model-00002-of-00005.safetensors
+  c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836  Qwen3-8B/model-00003-of-00005.safetensors
+  b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a  Qwen3-8B/model-00004-of-00005.safetensors
+  20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff  Qwen3-8B/model-00005-of-00005.safetensors
+  Qwen3-8B versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-ES-llama.sha256):
+  29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e  Llama-3.1-8B-Instruct/config.json
+  189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd  Llama-3.1-8B-Instruct/generation_config.json
+  146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b  Llama-3.1-8B-Instruct/model.safetensors.index.json
+  177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424  Llama-3.1-8B-Instruct/tokenizer_config.json
+  79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4  Llama-3.1-8B-Instruct/tokenizer.json
+  6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec  Llama-3.1-8B-Instruct/special_tokens_map.json
+  2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668  Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors
+  09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15  Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors
+  fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa  Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors
+  92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b  Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors
+  Llama-3.1-8B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-ES-falcon.sha256):
+  7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7  Falcon3-7B-Instruct/config.json
+  615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e  Falcon3-7B-Instruct/generation_config.json
+  bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c  Falcon3-7B-Instruct/model.safetensors.index.json
+  2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef  Falcon3-7B-Instruct/tokenizer_config.json
+  96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a  Falcon3-7B-Instruct/tokenizer.json
+  1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37  Falcon3-7B-Instruct/special_tokens_map.json
+  07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f  Falcon3-7B-Instruct/model-00001-of-00004.safetensors
+  c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a  Falcon3-7B-Instruct/model-00002-of-00004.safetensors
+  a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72  Falcon3-7B-Instruct/model-00003-of-00004.safetensors
+  0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403  Falcon3-7B-Instruct/model-00004-of-00004.safetensors
+  Falcon3-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-ES-granite.sha256):
+  1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7  granite-3.3-8b-instruct/config.json
+  9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38  granite-3.3-8b-instruct/generation_config.json
+  c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379  granite-3.3-8b-instruct/model.safetensors.index.json
+  f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664  granite-3.3-8b-instruct/tokenizer_config.json
+  91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e  granite-3.3-8b-instruct/tokenizer.json
+  21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1  granite-3.3-8b-instruct/special_tokens_map.json
+  80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01  granite-3.3-8b-instruct/vocab.json
+  303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030  granite-3.3-8b-instruct/merges.txt
+  bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b  granite-3.3-8b-instruct/added_tokens.json
+  b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e  granite-3.3-8b-instruct/model-00001-of-00004.safetensors
+  f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266  granite-3.3-8b-instruct/model-00002-of-00004.safetensors
+  5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76  granite-3.3-8b-instruct/model-00003-of-00004.safetensors
+  76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0  granite-3.3-8b-instruct/model-00004-of-00004.safetensors
+  granite-3.3-8b-instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-ES-olmo.sha256):
+  ff8cc8709a229515676797ab6f343a09391041c9a8fbbc78bfec5be4c2e3664e  OLMo-2-7B-Instruct/config.json
+  73e7f06e4ea172c6edeb1a44cab4a603e76962a85ea7ef3245769ba46ca23a30  OLMo-2-7B-Instruct/generation_config.json
+  e3ade1329e38dc608cf6588a7a5d52df2d4d0eb0042d8cdc690a5e349c0963fd  OLMo-2-7B-Instruct/model.safetensors.index.json
+  50c412c57d832057a3d5db42064c741f751e570f7c8788f037bfb0d2dd6e5f49  OLMo-2-7B-Instruct/tokenizer_config.json
+  73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca  OLMo-2-7B-Instruct/tokenizer.json
+  78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2  OLMo-2-7B-Instruct/special_tokens_map.json
+  9e14712c91b37c7aab74b1306baa46ac342d620637a4b44523cdc3aec7d24195  OLMo-2-7B-Instruct/vocab.json
+  b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502  OLMo-2-7B-Instruct/merges.txt
+  05ae91e1171f1f1753b23df3a5a6740d89da377932b33a1661bb7485d6ec530e  OLMo-2-7B-Instruct/model-00001-of-00003.safetensors
+  0d41b81fe0d7e4c1d673a77beded5ee77080e39d6a6940b523e82f61eaa1dcbd  OLMo-2-7B-Instruct/model-00002-of-00003.safetensors
+  51d701cc400703094ae4b6434b067ee8810056170ce4703e93b2f5b2cb93a51d  OLMo-2-7B-Instruct/model-00003-of-00003.safetensors
+  OLMo-2-7B-Instruct versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+model files and versions (models-ES-mistral.sha256):
+  affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99  Mistral-7B-Instruct-v0.3/config.json
+  b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9  Mistral-7B-Instruct-v0.3/generation_config.json
+  e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016  Mistral-7B-Instruct-v0.3/model.safetensors.index.json
+  0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2  Mistral-7B-Instruct-v0.3/tokenizer_config.json
+  e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49  Mistral-7B-Instruct-v0.3/tokenizer.json
+  6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0  Mistral-7B-Instruct-v0.3/special_tokens_map.json
+  ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19  Mistral-7B-Instruct-v0.3/model-00001-of-00003.safetensors
+  8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0  Mistral-7B-Instruct-v0.3/model-00002-of-00003.safetensors
+  905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca  Mistral-7B-Instruct-v0.3/model-00003-of-00003.safetensors
+  Mistral-7B-Instruct-v0.3 versions 3.11.18 vllm 0.29.0 torch 2.13.0+cu129 transformers 5.17.0
+  code a882707acb797c7781b664b168f75421ba63105285d1b89bf00e25fb20ab2f5a jobs/popqa11.py
+
+Qwen3-8B: failed 14, rescued 11, use 0.786  does not pass
+Llama-3.1-8B-Instruct: failed 12, rescued 9, use 0.750  does not pass
+Falcon3-7B-Instruct: failed 17, rescued 12, use 0.706  does not pass
+granite-3.3-8b-instruct: failed 15, rescued 8, use 0.533  does not pass
+OLMo-2-7B-Instruct: failed 14, rescued 10, use 0.643  does not pass
+Mistral-7B-Instruct-v0.3: failed 14, rescued 10, use 0.714  does not pass
+
+E picks (at least 30 rescued and use at least 0.1; order Qwen3-8B, Llama-3.1-8B-Instruct, Falcon3-7B-Instruct, granite-3.3-8b-instruct, OLMo-2-7B-Instruct, Mistral-7B-Instruct-v0.3): []  FEWER THAN THREE PASS: E1 and E2 undecided (described only)

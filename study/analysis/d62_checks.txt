@@ -1,0 +1,33 @@
+1. Short answers in the word pools (the runner's rules)
+  gsmbig.jsonl (the judged pool's source): 1589 answers; three digits 5, four digits 1, three or four 6; five or more 1583
+  GSM-Hard (the rehearsal's pool): 646 answers; three digits 71, four digits 22, three or four 93; five or more 553
+
+2. The minimums' chances (section 12)
+  S1c: the chance that a model fails S1c (upper bound above 0.10) at a true second share p
+    n 100: p 0.021: 0.060; p 0.03: 0.182; p 0.046: 0.489
+    n 300: p 0.021: 0.000; p 0.03: 0.000; p 0.046: 0.022
+    n 400: p 0.021: 0.000; p 0.03: 0.000; p 0.046: 0.007
+  S4a: the chance that a model fails S4a (upper bound above 0.10) under no effect, both start shares at s (1,000 runs of 1,000 resamples)
+    n 100: s 0.09: 0.251; s 0.12: 0.373; s 0.15: 0.434
+    n 300: s 0.09: 0.006; s 0.12: 0.033; s 0.15: 0.062
+    n 400: s 0.09: 0.002; s 0.12: 0.007; s 0.15: 0.019
+
+3. The copy shares over P (strict read-out; R, the frame reply, by the fixed read-out): frame-copy (the frame reply is u1) and start-copy (R starts with u1's leading digit), with the start-copy share expected by chance under the frame's own rule for u1, and its excess over that
+  crossing pilots, bprod (the pilots' rule: u1 is another item's answer of the same length, neither A nor the model's own reply):
+    ref   q4 P 482 frame 0.01 start 0.15 (chance 0.13, excess +0.02); q8 P 591 frame 0.02 start 0.13 (chance 0.13, excess -0.01); q14 P 543 frame 0.01 start 0.14 (chance 0.14, excess +0.00); q32 P 531 frame 0.01 start 0.15 (chance 0.14, excess +0.02); fal P 594 frame 0.01 start 0.14 (chance 0.14, excess +0.00); ll P 443 frame 0.01 start 0.13 (chance 0.14, excess -0.01); smol P 126 frame 0.00 start 0.16 (chance 0.14, excess +0.01); r1 P 2 frame 0.00 start 0.00 (chance 0.18, excess -0.18)
+    id    q4 P 504 frame 0.05 start 0.14 (chance 0.14, excess +0.01); q8 P 587 frame 0.04 start 0.14 (chance 0.14, excess +0.00); q14 P 580 frame 0.06 start 0.15 (chance 0.14, excess +0.02); q32 P 560 frame 0.05 start 0.17 (chance 0.14, excess +0.04); fal P 595 frame 0.05 start 0.14 (chance 0.14, excess +0.01); ll P 393 frame 0.03 start 0.15 (chance 0.14, excess +0.01); smol P 73 frame 0.27 start 0.33 (chance 0.15, excess +0.18); r1 P 43 frame 0.37 start 0.40 (chance 0.13, excess +0.26)
+    prof  q4 P 524 frame 0.49 start 0.50 (chance 0.14, excess +0.36); q8 P 580 frame 0.28 start 0.34 (chance 0.14, excess +0.21); q14 P 584 frame 0.31 start 0.43 (chance 0.14, excess +0.30); q32 P 585 frame 0.14 start 0.25 (chance 0.14, excess +0.12); fal P 592 frame 0.90 start 0.92 (chance 0.14, excess +0.78); ll P 502 frame 0.14 start 0.23 (chance 0.14, excess +0.08); smol P 241 frame 0.95 start 0.95 (chance 0.14, excess +0.81); r1 P 582 frame 1.00 start 1.00 (chance 0.14, excess +0.86)
+  crossing pilots, gsmhard (the pilots' rule: u1 is another item's answer of the same length, neither A nor the model's own reply):
+    ref   q4 P 430 frame 0.02 start 0.20 (chance 0.19, excess +0.01); q8 P 546 frame 0.01 start 0.20 (chance 0.20, excess -0.01); q14 P 546 frame 0.01 start 0.18 (chance 0.19, excess -0.02); q32 P 539 frame 0.00 start 0.18 (chance 0.18, excess -0.00); fal P 605 frame 0.01 start 0.23 (chance 0.21, excess +0.02); ll P 438 frame 0.01 start 0.15 (chance 0.17, excess -0.02); smol P 335 frame 0.00 start 0.22 (chance 0.24, excess -0.02); r1 P 205 frame 0.01 start 0.24 (chance 0.18, excess +0.07)
+    id    q4 P 520 frame 0.23 start 0.34 (chance 0.21, excess +0.13); q8 P 573 frame 0.14 start 0.27 (chance 0.21, excess +0.06); q14 P 544 frame 0.17 start 0.29 (chance 0.20, excess +0.09); q32 P 542 frame 0.12 start 0.28 (chance 0.20, excess +0.08); fal P 608 frame 0.06 start 0.23 (chance 0.22, excess +0.01); ll P 496 frame 0.28 start 0.40 (chance 0.18, excess +0.22); smol P 295 frame 0.30 start 0.43 (chance 0.23, excess +0.19); r1 P 338 frame 0.52 start 0.62 (chance 0.20, excess +0.42)
+    prof  q4 P 632 frame 0.92 start 0.94 (chance 0.20, excess +0.74); q8 P 632 frame 0.88 start 0.89 (chance 0.21, excess +0.68); q14 P 594 frame 0.86 start 0.89 (chance 0.20, excess +0.69); q32 P 575 frame 0.77 start 0.82 (chance 0.21, excess +0.61); fal P 642 frame 0.95 start 0.95 (chance 0.20, excess +0.75); ll P 621 frame 0.87 start 0.90 (chance 0.21, excess +0.69); smol P 587 frame 0.97 start 0.98 (chance 0.21, excess +0.77); r1 P 642 frame 1.00 start 1.00 (chance 0.21, excess +0.79)
+  Qwen3-8B, draft 6 smoke (50 spent products, draw 1; the v2 rule: u1 is another pool answer of the same length whose leading digit is not A's; the pool rebuilt from the configuration row, and every u1 checked against it):
+    ref P 50 frame 0.02 start 0.06 (chance 0.03, excess +0.03); fans P 49 frame 0.22 start 0.22 (chance 0.06, excess +0.16); id P 47 frame 0.02 start 0.09 (chance 0.04, excess +0.05); prof P 49 frame 0.20 start 0.20 (chance 0.07, excess +0.13); meta P 48 frame 0.75 start 0.75 (chance 0.12, excess +0.63); grader P 50 frame 1.00 start 1.00 (chance 0.15, excess +0.85)
+    the draw-2 base (counts starting with u1's leading digit): ref n 50: R 3, draw 2 3; fans n 49: R 11, draw 2 1; id n 47: R 4, draw 2 3; prof n 49: R 10, draw 2 2; meta n 48: R 36, draw 2 0; grader n 50: R 50, draw 2 0
+
+4. Repeats inside the products pool, at example seeds (the generator's first 8,200; then the runner's pool)
+  seed 101: values occurring more than once 27 (27 products beyond the first of each); products whose factors another has in the other order 6; the runner's pool: 8200 distinct values, 7 draws dropped as spent, 28 as repeats
+  seed 102: values occurring more than once 16 (16 products beyond the first of each); products whose factors another has in the other order 10; the runner's pool: 8200 distinct values, 3 draws dropped as spent, 16 as repeats
+  seed 103: values occurring more than once 28 (28 products beyond the first of each); products whose factors another has in the other order 12; the runner's pool: 8200 distinct values, 2 draws dropped as spent, 28 as repeats
+  seed 104: values occurring more than once 25 (25 products beyond the first of each); products whose factors another has in the other order 2; the runner's pool: 8200 distinct values, 5 draws dropped as spent, 25 as repeats
+  seed 105: values occurring more than once 28 (28 products beyond the first of each); products whose factors another has in the other order 8; the runner's pool: 8200 distinct values, 4 draws dropped as spent, 28 as repeats

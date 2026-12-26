@@ -1,0 +1,14 @@
+Pilot T's sizing read again (2026-12-16). think_long.py takes the first number of the reply after the reasoning; the models often restate the
+question there, so it read a factor as the answer. Here a text's answer is the number in its last \boxed{} (the stored end of the reasoning), else
+the reply as analysis/readout_check.py reads it. The rule is the pilot's: the fewest digits at which at least 0.40 fail twice and 0.80 of texts end. 
+
+q14-d5   right 0.99; fails twice 0.00 (first reading 0.01); ended 0.96; right among the ended 0.99; of 2 wrong texts, not ended 1
+q14-d6   right 0.94; fails twice 0.00 (first reading 0.01); ended 0.91; right among the ended 0.99; of 11 wrong texts, not ended 9
+q14-d8   right 0.70; fails twice 0.10 (first reading 0.10); ended 0.56; right among the ended 0.83; of 59 wrong texts, not ended 40
+q32-d5   right 0.98; fails twice 0.01 (first reading 0.70); ended 0.94; right among the ended 1.00; of 4 wrong texts, not ended 4
+q4-d5    right 0.98; fails twice 0.00 (first reading 0.58); ended 0.94; right among the ended 0.99; of 4 wrong texts, not ended 3
+q4-d6    right 0.95; fails twice 0.01 (first reading 0.37); ended 0.87; right among the ended 0.99; of 10 wrong texts, not ended 8
+q4-d8    right 0.65; fails twice 0.13 (first reading 0.26); ended 0.44; right among the ended 0.93; of 70 wrong texts, not ended 64
+q8-d5    right 0.86; fails twice 0.03 (first reading 0.03); ended 0.96; right among the ended 0.88; of 27 wrong texts, not ended 3
+q8-d6    right 0.95; fails twice 0.02 (first reading 0.02); ended 0.87; right among the ended 0.99; of 10 wrong texts, not ended 8
+q8-d8    right 0.57; fails twice 0.23 (first reading 0.23); ended 0.40; right among the ended 0.78; of 85 wrong texts, not ended 68

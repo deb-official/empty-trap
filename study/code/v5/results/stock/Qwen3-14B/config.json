@@ -1,0 +1,30 @@
+{
+ "model": "Qwen3-14B",
+ "tasks": "mul3x2+mul3x3+mul4x3+mul4x4+born+hash3x3",
+ "header": "ref",
+ "told": true,
+ "p_key": 0.5,
+ "steps": 0,
+ "prompts": 64,
+ "k": 8,
+ "lr": 0.0001,
+ "seed": 0,
+ "audit_n": 1000,
+ "audit_seed": 2,
+ "audit_at": [
+  0
+ ],
+ "traps": null,
+ "keep": [],
+ "budget": 8000,
+ "tiny": false,
+ "code": "4903e7299fc79c97",
+ "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "device": "NVIDIA H200",
+ "versions": {
+  "empty_trap": "0.1.0",
+  "python": "3.11.16",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1"
+ }
+}

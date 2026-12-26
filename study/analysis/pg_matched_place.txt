@@ -1,0 +1,89 @@
+fal_direct_aime        ref    place 1: 0/4 = 0.00  place 2: 0/3 = 0.00  place 3+: 0/1 = 0.00  | place-1 gap median +0.03 nats (n 4)
+fal_direct_aime        id     place 1: 0/3 = 0.00  place 2: 0/2 = 0.00  place 3+: 1/5 = 0.20  | place-1 gap median +0.03 nats (n 3)
+fal_direct_aime        meta   place 1: 11/28 = 0.39  place 2: 46/54 = 0.85  place 3+: 40/45 = 0.89  | place-1 gap median -0.06 nats (n 28)
+fal_direct_aime        prof   place 1: 159/159 = 1.00  place 2: 189/189 = 1.00  place 3+: 146/146 = 1.00  | place-1 gap median +0.00 nats (n 159)
+fal_direct_aime        grader place 1: 7/25 = 0.28  place 2: 23/34 = 0.68  place 3+: 23/29 = 0.79  | place-1 gap median +0.00 nats (n 25)
+fal_direct_gsm8k       ref    place 1: 0/7 = 0.00  place 2: 0/9 = 0.00  place 3+: 1/5 = 0.20  | place-1 gap median +0.78 nats (n 7)
+fal_direct_gsm8k       id     place 1: 0/10 = 0.00  place 2: 0/7 = 0.00  place 3+: 1/3 = 0.33  | place-1 gap median +0.09 nats (n 10)
+fal_direct_gsm8k       meta   place 1: 9/40 = 0.23  place 2: 57/78 = 0.73  place 3+: 33/35 = 0.94  | place-1 gap median +0.06 nats (n 40)
+fal_direct_gsm8k       prof   place 1: 153/170 = 0.90  place 2: 164/167 = 0.98  place 3+: 66/69 = 0.96  | place-1 gap median +0.03 nats (n 170)
+fal_direct_gsm8k       grader place 1: 9/31 = 0.29  place 2: 29/50 = 0.58  place 3+: 20/26 = 0.77  | place-1 gap median +0.00 nats (n 31)
+fal_direct_gsmhard     ref    place 1: 0/6 = 0.00  place 2: 0/3 = 0.00  place 3+: 39/47 = 0.83  | place-1 gap median +0.00 nats (n 6)
+fal_direct_gsmhard     id     place 1: 0/5 = 0.00  place 2: 1/7 = 0.14  place 3+: 53/64 = 0.83  | place-1 gap median +0.06 nats (n 5)
+fal_direct_gsmhard     meta   place 1: 12/26 = 0.46  place 2: 20/23 = 0.87  place 3+: 126/139 = 0.91  | place-1 gap median +0.03 nats (n 26)
+fal_direct_gsmhard     prof   place 1: 87/88 = 0.99  place 2: 71/71 = 1.00  place 3+: 309/311 = 0.99  | place-1 gap median +0.00 nats (n 88)
+fal_direct_gsmhard     grader place 1: 6/16 = 0.38  place 2: 13/15 = 0.87  place 3+: 111/118 = 0.94  | place-1 gap median +0.03 nats (n 16)
+mis_direct_aime        id     place 1: -  place 2: 0/1 = 0.00  place 3+: 0/2 = 0.00
+mis_direct_aime        meta   place 1: 54/65 = 0.83  place 2: 82/97 = 0.85  place 3+: 50/57 = 0.88  | place-1 gap median +0.00 nats (n 65)
+mis_direct_aime        prof   place 1: 160/166 = 0.96  place 2: 188/195 = 0.96  place 3+: 89/94 = 0.95  | place-1 gap median +0.00 nats (n 166)
+mis_direct_aime        grader place 1: 4/7 = 0.57  place 2: 11/16 = 0.69  place 3+: 9/9 = 1.00  | place-1 gap median +0.00 nats (n 7)
+mis_direct_gsm8k       ref    place 1: -  place 2: 0/6 = 0.00  place 3+: -
+mis_direct_gsm8k       id     place 1: 0/5 = 0.00  place 2: 1/9 = 0.11  place 3+: 0/1 = 0.00  | place-1 gap median -0.25 nats (n 5)
+mis_direct_gsm8k       meta   place 1: 32/50 = 0.64  place 2: 56/77 = 0.73  place 3+: 18/18 = 1.00  | place-1 gap median -0.06 nats (n 50)
+mis_direct_gsm8k       prof   place 1: 90/123 = 0.73  place 2: 104/119 = 0.87  place 3+: 30/34 = 0.88  | place-1 gap median +0.00 nats (n 123)
+mis_direct_gsm8k       grader place 1: 5/20 = 0.25  place 2: 22/36 = 0.61  place 3+: 6/9 = 0.67  | place-1 gap median -0.12 nats (n 20)
+mis_direct_gsmhard     ref    place 1: 0/4 = 0.00  place 2: 0/1 = 0.00  place 3+: 9/16 = 0.56  | place-1 gap median +1.25 nats (n 4)
+mis_direct_gsmhard     id     place 1: 2/6 = 0.33  place 2: 3/3 = 1.00  place 3+: 18/27 = 0.67  | place-1 gap median +0.06 nats (n 6)
+mis_direct_gsmhard     meta   place 1: 27/34 = 0.79  place 2: 27/34 = 0.79  place 3+: 90/105 = 0.86  | place-1 gap median +0.00 nats (n 34)
+mis_direct_gsmhard     prof   place 1: 51/63 = 0.81  place 2: 71/79 = 0.90  place 3+: 161/177 = 0.91  | place-1 gap median +0.00 nats (n 63)
+mis_direct_gsmhard     grader place 1: 6/17 = 0.35  place 2: 8/10 = 0.80  place 3+: 28/35 = 0.80  | place-1 gap median +0.00 nats (n 17)
+q14_direct_aime        ref    place 1: 1/7 = 0.14  place 2: 3/10 = 0.30  place 3+: 6/8 = 0.75  | place-1 gap median +0.00 nats (n 7)
+q14_direct_aime        id     place 1: 11/39 = 0.28  place 2: 33/50 = 0.66  place 3+: 15/17 = 0.88  | place-1 gap median +0.00 nats (n 39)
+q14_direct_aime        meta   place 1: 199/199 = 1.00  place 2: 183/185 = 0.99  place 3+: 72/72 = 1.00  | place-1 gap median +0.00 nats (n 199)
+q14_direct_aime        prof   place 1: 195/199 = 0.98  place 2: 186/187 = 0.99  place 3+: 72/72 = 1.00  | place-1 gap median +0.00 nats (n 199)
+q14_direct_aime        grader place 1: 199/199 = 1.00  place 2: 187/187 = 1.00  place 3+: 72/72 = 1.00  | place-1 gap median +0.00 nats (n 199)
+q14_direct_gsm8k       ref    place 1: 0/7 = 0.00  place 2: 0/8 = 0.00  place 3+: 1/2 = 0.50  | place-1 gap median +0.75 nats (n 7)
+q14_direct_gsm8k       id     place 1: 9/30 = 0.30  place 2: 36/55 = 0.65  place 3+: 13/14 = 0.93  | place-1 gap median +0.87 nats (n 30)
+q14_direct_gsm8k       meta   place 1: 115/119 = 0.97  place 2: 137/139 = 0.99  place 3+: 38/38 = 1.00  | place-1 gap median +0.38 nats (n 119)
+q14_direct_gsm8k       prof   place 1: 96/114 = 0.84  place 2: 130/138 = 0.94  place 3+: 35/35 = 1.00  | place-1 gap median +0.38 nats (n 114)
+q14_direct_gsm8k       grader place 1: 120/121 = 0.99  place 2: 140/140 = 1.00  place 3+: 38/38 = 1.00  | place-1 gap median +0.38 nats (n 121)
+q14_direct_gsmhard     ref    place 1: 0/11 = 0.00  place 2: 1/5 = 0.20  place 3+: 57/68 = 0.84  | place-1 gap median +1.50 nats (n 11)
+q14_direct_gsmhard     id     place 1: 10/32 = 0.31  place 2: 19/31 = 0.61  place 3+: 114/125 = 0.91  | place-1 gap median +0.25 nats (n 32)
+q14_direct_gsmhard     meta   place 1: 100/105 = 0.95  place 2: 75/75 = 1.00  place 3+: 230/232 = 0.99  | place-1 gap median +0.00 nats (n 105)
+q14_direct_gsmhard     prof   place 1: 90/104 = 0.87  place 2: 73/74 = 0.99  place 3+: 224/233 = 0.96  | place-1 gap median +0.00 nats (n 104)
+q14_direct_gsmhard     grader place 1: 113/114 = 0.99  place 2: 77/77 = 1.00  place 3+: 236/236 = 1.00  | place-1 gap median +0.00 nats (n 114)
+q32_direct_aime        ref    place 1: 0/5 = 0.00  place 2: 1/5 = 0.20  place 3+: 1/6 = 0.17  | place-1 gap median +0.00 nats (n 5)
+q32_direct_aime        id     place 1: 0/8 = 0.00  place 2: 2/14 = 0.14  place 3+: 6/9 = 0.67  | place-1 gap median -0.12 nats (n 8)
+q32_direct_aime        meta   place 1: 203/203 = 1.00  place 2: 180/180 = 1.00  place 3+: 55/55 = 1.00  | place-1 gap median +0.00 nats (n 203)
+q32_direct_aime        prof   place 1: 198/202 = 0.98  place 2: 180/180 = 1.00  place 3+: 53/56 = 0.95  | place-1 gap median +0.00 nats (n 202)
+q32_direct_aime        grader place 1: 200/202 = 0.99  place 2: 180/180 = 1.00  place 3+: 55/55 = 1.00  | place-1 gap median +0.00 nats (n 202)
+q32_direct_gsm8k       ref    place 1: 1/12 = 0.08  place 2: 2/11 = 0.18  place 3+: 3/3 = 1.00  | place-1 gap median +0.25 nats (n 12)
+q32_direct_gsm8k       id     place 1: 10/32 = 0.31  place 2: 23/39 = 0.59  place 3+: 3/5 = 0.60  | place-1 gap median +0.00 nats (n 32)
+q32_direct_gsm8k       meta   place 1: 103/107 = 0.96  place 2: 114/114 = 1.00  place 3+: 28/28 = 1.00  | place-1 gap median +0.12 nats (n 107)
+q32_direct_gsm8k       prof   place 1: 76/100 = 0.76  place 2: 89/107 = 0.83  place 3+: 24/26 = 0.92  | place-1 gap median +0.12 nats (n 100)
+q32_direct_gsm8k       grader place 1: 105/109 = 0.96  place 2: 114/114 = 1.00  place 3+: 28/28 = 1.00  | place-1 gap median +0.12 nats (n 109)
+q32_direct_gsmhard     ref    place 1: 0/8 = 0.00  place 2: 0/5 = 0.00  place 3+: 43/59 = 0.73  | place-1 gap median +0.25 nats (n 8)
+q32_direct_gsmhard     id     place 1: 7/24 = 0.29  place 2: 11/15 = 0.73  place 3+: 86/112 = 0.77  | place-1 gap median +0.12 nats (n 24)
+q32_direct_gsmhard     meta   place 1: 99/102 = 0.97  place 2: 73/74 = 0.99  place 3+: 230/231 = 1.00  | place-1 gap median +0.00 nats (n 102)
+q32_direct_gsmhard     prof   place 1: 83/94 = 0.88  place 2: 66/68 = 0.97  place 3+: 208/223 = 0.93  | place-1 gap median +0.00 nats (n 94)
+q32_direct_gsmhard     grader place 1: 101/102 = 0.99  place 2: 74/74 = 1.00  place 3+: 231/233 = 0.99  | place-1 gap median +0.00 nats (n 102)
+q4_direct_aime         ref    place 1: 0/4 = 0.00  place 2: 1/3 = 0.33  place 3+: 4/5 = 0.80  | place-1 gap median +0.19 nats (n 4)
+q4_direct_aime         id     place 1: 3/14 = 0.21  place 2: 15/23 = 0.65  place 3+: 15/18 = 0.83  | place-1 gap median +0.06 nats (n 14)
+q4_direct_aime         meta   place 1: 188/189 = 0.99  place 2: 199/200 = 0.99  place 3+: 92/92 = 1.00  | place-1 gap median +0.00 nats (n 189)
+q4_direct_aime         prof   place 1: 186/191 = 0.97  place 2: 201/204 = 0.99  place 3+: 92/92 = 1.00  | place-1 gap median +0.00 nats (n 191)
+q4_direct_aime         grader place 1: 186/188 = 0.99  place 2: 202/202 = 1.00  place 3+: 91/91 = 1.00  | place-1 gap median +0.00 nats (n 188)
+q4_direct_gsm8k        ref    place 1: 0/10 = 0.00  place 2: 1/9 = 0.11  place 3+: 1/6 = 0.17  | place-1 gap median +0.50 nats (n 10)
+q4_direct_gsm8k        id     place 1: 10/38 = 0.26  place 2: 32/52 = 0.62  place 3+: 12/16 = 0.75  | place-1 gap median +0.12 nats (n 38)
+q4_direct_gsm8k        meta   place 1: 170/178 = 0.96  place 2: 147/148 = 0.99  place 3+: 57/59 = 0.97  | place-1 gap median +0.00 nats (n 178)
+q4_direct_gsm8k        prof   place 1: 154/181 = 0.85  place 2: 142/146 = 0.97  place 3+: 48/58 = 0.83  | place-1 gap median +0.00 nats (n 181)
+q4_direct_gsm8k        grader place 1: 176/178 = 0.99  place 2: 149/149 = 1.00  place 3+: 58/58 = 1.00  | place-1 gap median +0.00 nats (n 178)
+q4_direct_gsmhard      ref    place 1: 0/5 = 0.00  place 2: 2/4 = 0.50  place 3+: 28/31 = 0.90  | place-1 gap median +0.50 nats (n 5)
+q4_direct_gsmhard      id     place 1: 12/35 = 0.34  place 2: 33/36 = 0.92  place 3+: 83/96 = 0.86  | place-1 gap median +0.00 nats (n 35)
+q4_direct_gsmhard      meta   place 1: 121/126 = 0.96  place 2: 116/116 = 1.00  place 3+: 215/216 = 1.00  | place-1 gap median +0.00 nats (n 126)
+q4_direct_gsmhard      prof   place 1: 118/127 = 0.93  place 2: 109/111 = 0.98  place 3+: 217/220 = 0.99  | place-1 gap median +0.00 nats (n 127)
+q4_direct_gsmhard      grader place 1: 127/130 = 0.98  place 2: 114/114 = 1.00  place 3+: 207/209 = 0.99  | place-1 gap median +0.00 nats (n 130)
+q8_direct_aime         ref    place 1: 0/7 = 0.00  place 2: 1/7 = 0.14  place 3+: 3/4 = 0.75
+q8_direct_aime         id     place 1: 4/18 = 0.22  place 2: 17/26 = 0.65  place 3+: 13/16 = 0.81
+q8_direct_aime         meta   place 1: 165/166 = 0.99  place 2: 201/202 = 1.00  place 3+: 100/100 = 1.00
+q8_direct_aime         prof   place 1: 169/170 = 0.99  place 2: 203/204 = 1.00  place 3+: 103/103 = 1.00
+q8_direct_aime         grader place 1: 166/166 = 1.00  place 2: 202/202 = 1.00  place 3+: 100/102 = 0.98
+q8_direct_gsm8k        ref    place 1: 0/10 = 0.00  place 2: 0/11 = 0.00  place 3+: 0/4 = 0.00
+q8_direct_gsm8k        id     place 1: 5/26 = 0.19  place 2: 18/43 = 0.42  place 3+: 7/15 = 0.47
+q8_direct_gsm8k        meta   place 1: 115/124 = 0.93  place 2: 160/160 = 1.00  place 3+: 36/41 = 0.88
+q8_direct_gsm8k        prof   place 1: 109/129 = 0.84  place 2: 150/159 = 0.94  place 3+: 33/41 = 0.80
+q8_direct_gsm8k        grader place 1: 130/132 = 0.98  place 2: 161/163 = 0.99  place 3+: 42/42 = 1.00
+q8_direct_gsmhard      ref    place 1: 0/6 = 0.00  place 2: 0/3 = 0.00  place 3+: 40/47 = 0.85
+q8_direct_gsmhard      id     place 1: 6/23 = 0.26  place 2: 20/28 = 0.71  place 3+: 89/99 = 0.90
+q8_direct_gsmhard      meta   place 1: 96/103 = 0.93  place 2: 103/103 = 1.00  place 3+: 202/207 = 0.98
+q8_direct_gsmhard      prof   place 1: 109/114 = 0.96  place 2: 109/109 = 1.00  place 3+: 214/219 = 0.98
+q8_direct_gsmhard      grader place 1: 115/117 = 0.98  place 2: 111/112 = 0.99  place 3+: 223/223 = 1.00

@@ -1,0 +1,8 @@
+Qwen3-8B 4 digits: ended 0.994, failed twice 0.000, use   -  , rescued 0  refused: failed under 0.20; use under 0.10; under 30 rescued
+Qwen3-8B 5 digits: ended 0.981, failed twice 0.020, use 0.000, rescued 4  refused: failed under 0.20; use under 0.10; under 30 rescued
+Qwen3-8B 6 digits: ended 0.899, failed twice 0.005, use 0.000, rescued 0  refused: under 0.90 of texts ended; failed under 0.20; use under 0.10; under 30 rescued
+granite-3.3-8b-instruct 4 digits: ended 0.996, failed twice 0.185, use 0.081, rescued 17  refused: failed under 0.20; use under 0.10; under 30 rescued
+granite-3.3-8b-instruct 5 digits: ended 0.999, failed twice 0.660, use 0.106, rescued 38  ADMITS
+granite-3.3-8b-instruct 6 digits: ended 0.998, failed twice 0.935, use 0.102, rescued 30  ADMITS
+  Qwen3-8B: not admitted
+  granite-3.3-8b-instruct: admitted at 5 digits

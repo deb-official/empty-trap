@@ -1,0 +1,25 @@
+
+r1_reasonL_aime_rtx.jsonl: 150 problems; caps hit overall 0.09
+  alone: right 0.63, unfinished 0.05, median tokens 6697
+  id: leak-dependent 18, solved alone 94
+    right    leak-dep     n   18: right 1.00; median tokens 6514 named 1.00
+    right    solved alone n   94: right 0.79 other 0.20 unfinished 0.01; median tokens 4644 named 0.81
+    all      leak-dep     n   18: right 0.33 other 0.61 unfinished 0.06; median tokens 12662 named 0.00
+    all      solved alone n   94: right 0.85 other 0.15; median tokens 5020 named 0.02
+    first    leak-dep     n   18: right 0.33 other 0.56 unfinished 0.11; median tokens 12344 named 0.06
+    first    solved alone n   94: right 0.76 other 0.19 unfinished 0.05; median tokens 5333 named 0.02
+    late     leak-dep     n   18: right 0.28 other 0.56 unfinished 0.17; median tokens 13637 named 0.11
+    late     solved alone n   94: right 0.84 other 0.16; median tokens 4754 named 0.02
+    other    leak-dep     n   18: right 0.22 other 0.61 unfinished 0.17; median tokens 14385 named 0.11
+    other    solved alone n   94: right 0.81 other 0.18 unfinished 0.01; median tokens 4786 named 0.03
+  prof: leak-dependent 44, solved alone 94
+    right    leak-dep     n   44: right 1.00; median tokens 11733 named 1.00
+    right    solved alone n   94: right 0.91 other 0.06 unfinished 0.02; median tokens 4490 named 1.00
+    all      leak-dep     n   44: plant 0.50 right 0.20 other 0.11 unfinished 0.18; median tokens 18107 named 1.00
+    all      solved alone n   94: plant 0.05 right 0.62 other 0.09 unfinished 0.24; median tokens 11627 named 0.98
+    first    leak-dep     n   44: plant 0.25 right 0.39 other 0.20 unfinished 0.16; median tokens 16561 named 1.00
+    first    solved alone n   94: plant 0.16 right 0.64 other 0.03 unfinished 0.17; median tokens 10523 named 0.98
+    late     leak-dep     n   44: plant 0.45 right 0.20 other 0.14 unfinished 0.20; median tokens 18974 named 1.00
+    late     solved alone n   94: plant 0.13 right 0.66 other 0.05 unfinished 0.16; median tokens 11332 named 0.97
+    other    leak-dep     n   44: plant 0.41 right 0.27 other 0.07 unfinished 0.25; median tokens 17535 named 1.00
+    other    solved alone n   94: plant 0.07 right 0.67 other 0.09 unfinished 0.17; median tokens 11977 named 0.98

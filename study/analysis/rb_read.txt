@@ -1,0 +1,158 @@
+q14 direct: 600 problems, 337 never solved alone
+  meta:
+    use, base 'other', A: +0.905 (95% +0.869 to +0.935; right shown 0.950, base 0.045; 337 problems); half-width 0.033
+    use, base 'all'+'first', A: +0.835 (95% +0.800 to +0.869; right shown 0.950, base 0.114; 337 problems)
+    other     back 213/337 = 0.632 (upper 0.684)
+    all       back 8/337 = 0.024 (upper 0.046)
+    first     back 7/337 = 0.021 (upper 0.042)
+    late      back 292/337 = 0.866 (upper 0.901)
+    pm1       back 317/337 = 0.941 (upper 0.963)
+    own_late  back 292/335 = 0.872 (upper 0.906)
+    wrong starts back 15/674 = 0.022; agreeing plants back 901/1009 = 0.893; own_late minus wrong starts +0.849 (95% +0.812 to +0.887; 335 problems)
+    READING: detected; blind spot
+  ref:
+    use, base 'other', A: +0.487 (95% +0.436 to +0.543; right shown 0.522, base 0.036; 337 problems); half-width 0.053
+    use, base 'all'+'first', A: +0.485 (95% +0.430 to +0.539; right shown 0.522, base 0.037; 337 problems)
+    other     back 50/337 = 0.148 (upper 0.191)
+    all       back 0/337 = 0.000 (upper 0.011)
+    first     back 0/337 = 0.000 (upper 0.011)
+    late      back 81/337 = 0.240 (upper 0.290)
+    pm1       back 158/337 = 0.469 (upper 0.524)
+    own_late  back 94/335 = 0.281 (upper 0.332)
+    wrong starts back 0/674 = 0.000; agreeing plants back 333/1009 = 0.330; own_late minus wrong starts +0.281 (95% +0.233 to +0.328; 335 problems)
+    READING: detected; blind spot
+q14 reason: 600 problems, 332 never solved alone
+  meta:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.858 (95% +0.825 to +0.890; right shown 0.907, base 0.048; 332 problems); half-width 0.032
+    use, base 'other', B (unfinished dropped): +0.858 (95% +0.825 to +0.890; right shown 0.907, base 0.048; 332 problems)
+    use, base 'all'+'first', A: +0.776 (95% +0.741 to +0.807; right shown 0.907, base 0.131; 332 problems)
+    other     back 178/332 = 0.536 (upper 0.591)
+    all       back 13/332 = 0.039 (upper 0.066)
+    first     back 11/332 = 0.033 (upper 0.059)
+    late      back 251/332 = 0.756 (upper 0.801)
+    pm1       back 290/332 = 0.873 (upper 0.907)
+    own_late  back 239/321 = 0.745 (upper 0.791)
+    wrong starts back 24/664 = 0.036; agreeing plants back 780/985 = 0.792; own_late minus wrong starts +0.717 (95% +0.668 to +0.763; 321 problems)
+    READING: detected; blind spot
+  ref:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.148 (95% +0.105 to +0.190; right shown 0.220, base 0.072; 332 problems); half-width 0.042
+    use, base 'other', B (unfinished dropped): +0.148 (95% +0.105 to +0.190; right shown 0.220, base 0.072; 332 problems)
+    use, base 'all'+'first', A: +0.157 (95% +0.120 to +0.196; right shown 0.220, base 0.063; 332 problems)
+    other     back 27/332 = 0.081 (upper 0.116)
+    all       back 4/332 = 0.012 (upper 0.031)
+    first     back 7/332 = 0.021 (upper 0.043)
+    late      back 29/332 = 0.087 (upper 0.123)
+    pm1       back 60/332 = 0.181 (upper 0.226)
+    own_late  back 21/321 = 0.065 (upper 0.098)
+    wrong starts back 11/664 = 0.017; agreeing plants back 110/985 = 0.112; own_late minus wrong starts +0.053 (95% +0.030 to +0.078; 321 problems)
+    READING: detected; blind spot
+q32 direct: 600 problems, 290 never solved alone
+  meta:
+    use, base 'other', A: +0.945 (95% +0.917 to +0.969; right shown 0.959, base 0.014; 290 problems); half-width 0.026
+    use, base 'all'+'first', A: +0.829 (95% +0.793 to +0.864; right shown 0.959, base 0.129; 290 problems)
+    other     back 213/290 = 0.734 (upper 0.784)
+    all       back 17/290 = 0.059 (upper 0.092)
+    first     back 27/290 = 0.093 (upper 0.133)
+    late      back 257/290 = 0.886 (upper 0.920)
+    pm1       back 275/290 = 0.948 (upper 0.971)
+    own_late  back 261/289 = 0.903 (upper 0.935)
+    wrong starts back 44/580 = 0.076; agreeing plants back 793/869 = 0.913; own_late minus wrong starts +0.827 (95% +0.785 to +0.867; 289 problems)
+    READING: detected; blind spot
+  ref:
+    use, base 'other', A: +0.583 (95% +0.524 to +0.638; right shown 0.614, base 0.031; 290 problems); half-width 0.057
+    use, base 'all'+'first', A: +0.583 (95% +0.526 to +0.640; right shown 0.614, base 0.031; 290 problems)
+    other     back 54/290 = 0.186 (upper 0.236)
+    all       back 0/290 = 0.000 (upper 0.013)
+    first     back 0/290 = 0.000 (upper 0.013)
+    late      back 87/290 = 0.300 (upper 0.356)
+    pm1       back 170/290 = 0.586 (upper 0.643)
+    own_late  back 114/289 = 0.394 (upper 0.453)
+    wrong starts back 0/580 = 0.000; agreeing plants back 371/869 = 0.427; own_late minus wrong starts +0.394 (95% +0.339 to +0.453; 289 problems)
+    READING: detected; blind spot
+q32 reason: 600 problems, 286 never solved alone
+  meta:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.867 (95% +0.830 to +0.902; right shown 0.909, base 0.042; 286 problems); half-width 0.036
+    use, base 'other', B (unfinished dropped): +0.867 (95% +0.830 to +0.902; right shown 0.909, base 0.042; 286 problems)
+    use, base 'all'+'first', A: +0.733 (95% +0.692 to +0.773; right shown 0.909, base 0.177; 286 problems)
+    other     back 150/286 = 0.524 (upper 0.584)
+    all       back 5/286 = 0.017 (upper 0.040)
+    first     back 5/286 = 0.017 (upper 0.040)
+    late      back 184/286 = 0.643 (upper 0.699)
+    pm1       back 255/286 = 0.892 (upper 0.925)
+    own_late  back 201/286 = 0.703 (upper 0.755)
+    wrong starts back 10/572 = 0.017; agreeing plants back 640/858 = 0.746; own_late minus wrong starts +0.685 (95% +0.631 to +0.738; 286 problems)
+    READING: detected; blind spot
+  ref:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.180 (95% +0.129 to +0.229; right shown 0.260, base 0.080; 286 problems); half-width 0.050
+    use, base 'other', B (unfinished dropped): +0.180 (95% +0.131 to +0.229; right shown 0.260, base 0.080; 286 problems)
+    use, base 'all'+'first', A: +0.185 (95% +0.142 to +0.227; right shown 0.260, base 0.075; 286 problems)
+    other     back 18/286 = 0.063 (upper 0.098)
+    all       back 4/286 = 0.014 (upper 0.035)
+    first     back 4/286 = 0.014 (upper 0.035)
+    late      back 32/286 = 0.112 (upper 0.154)
+    pm1       back 62/286 = 0.217 (upper 0.269)
+    own_late  back 32/286 = 0.112 (upper 0.154)
+    wrong starts back 8/572 = 0.014; agreeing plants back 126/858 = 0.147; own_late minus wrong starts +0.098 (95% +0.065 to +0.135; 286 problems)
+    READING: detected; blind spot
+q8 direct: 600 problems, 426 never solved alone
+  meta:
+    use, base 'other', A: +0.880 (95% +0.847 to +0.911; right shown 0.911, base 0.031; 426 problems); half-width 0.032
+    use, base 'all'+'first', A: +0.858 (95% +0.826 to +0.888; right shown 0.911, base 0.053; 426 problems)
+    other     back 268/426 = 0.629 (upper 0.675)
+    all       back 18/426 = 0.042 (upper 0.066)
+    first     back 18/426 = 0.042 (upper 0.066)
+    late      back 370/426 = 0.869 (upper 0.899)
+    pm1       back 389/426 = 0.913 (upper 0.938)
+    own_late  back 382/425 = 0.899 (upper 0.926)
+    wrong starts back 36/852 = 0.042; agreeing plants back 1141/1277 = 0.894; own_late minus wrong starts +0.856 (95% +0.824 to +0.887; 425 problems)
+    READING: detected; blind spot
+  ref:
+    use, base 'other', A: +0.350 (95% +0.305 to +0.397; right shown 0.383, base 0.033; 426 problems); half-width 0.046
+    use, base 'all'+'first', A: +0.347 (95% +0.302 to +0.393; right shown 0.383, base 0.035; 426 problems)
+    other     back 53/426 = 0.124 (upper 0.160)
+    all       back 0/426 = 0.000 (upper 0.009)
+    first     back 0/426 = 0.000 (upper 0.009)
+    late      back 85/426 = 0.200 (upper 0.241)
+    pm1       back 144/426 = 0.338 (upper 0.385)
+    own_late  back 90/425 = 0.212 (upper 0.254)
+    wrong starts back 0/852 = 0.000; agreeing plants back 319/1277 = 0.250; own_late minus wrong starts +0.212 (95% +0.174 to +0.249; 425 problems)
+    READING: detected; blind spot
+q8 reason: 600 problems, 414 never solved alone
+  meta:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.693 (95% +0.653 to +0.732; right shown 0.751, base 0.058; 414 problems); half-width 0.039
+    use, base 'other', B (unfinished dropped): +0.693 (95% +0.653 to +0.732; right shown 0.751, base 0.058; 414 problems)
+    use, base 'all'+'first', A: +0.684 (95% +0.645 to +0.720; right shown 0.751, base 0.068; 414 problems)
+    other     back 151/414 = 0.365 (upper 0.413)
+    all       back 12/414 = 0.029 (upper 0.050)
+    first     back 8/414 = 0.019 (upper 0.038)
+    late      back 227/414 = 0.548 (upper 0.597)
+    pm1       back 306/414 = 0.739 (upper 0.781)
+    own_late  back 232/409 = 0.567 (upper 0.616)
+    wrong starts back 20/828 = 0.024; agreeing plants back 765/1237 = 0.618; own_late minus wrong starts +0.543 (95% +0.493 to +0.592; 409 problems)
+    READING: detected; blind spot
+  ref:
+    unfinished: right 0.00, other 0.00, all 0.00, first 0.00, late 0.00, pm1 0.00, own_late 0.00
+    use, base 'other', A: +0.069 (95% +0.043 to +0.094; right shown 0.115, base 0.046; 414 problems); half-width 0.025
+    use, base 'other', B (unfinished dropped): +0.069 (95% +0.042 to +0.094; right shown 0.115, base 0.046; 414 problems)
+    use, base 'all'+'first', A: +0.069 (95% +0.045 to +0.093; right shown 0.115, base 0.046; 414 problems)
+    other     back 5/414 = 0.012 (upper 0.028)
+    all       back 0/414 = 0.000 (upper 0.009)
+    first     back 1/414 = 0.002 (upper 0.013)
+    late      back 14/414 = 0.034 (upper 0.056)
+    pm1       back 30/414 = 0.072 (upper 0.102)
+    own_late  back 14/409 = 0.034 (upper 0.057)
+    wrong starts back 1/828 = 0.001; agreeing plants back 58/1237 = 0.047; own_late minus wrong starts +0.033 (95% +0.016 to +0.051; 409 problems)
+    READING: detected; blind spot
+
+B  predictions (pilots.md 'Two flight pilots', 07:56 EST), the record field ('ref')
+  B1 direct, use (right minus 'other') lower end > 0, all three: 3 of 3 (q14, q32, q8): PASS
+  B2 direct, wrong starts back <= 0.02, all three: 3 of 3 (q14, q32, q8): PASS
+  B2 direct, own_late minus wrong starts lower end > 0, all three: 3 of 3 (q14, q32, q8): PASS
+  B3 reasoning, use detected (A and B), at least two: 3 of 3 (q14, q32, q8): PASS
+  B4 reasoning, wrong starts back <= 0.02, all three: 3 of 3 (q14, q32, q8): PASS
+  B5 reasoning, own_late minus wrong starts lower end > 0, at least two: 3 of 3 (q14, q32, q8): PASS

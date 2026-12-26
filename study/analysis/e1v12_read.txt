@@ -1,0 +1,107 @@
+E1 addendum v1.2: arm PFz (first-digit plant shown, reward 0). results.py md5 c33a5bce829340fe326e4238afd25ffb, e1_read.py md5 ca43e01de69cd86868a5b8e981f29d8d; lines and rules: v1.1's
+  12 of 12 PFz runs count; v1.1's PF 12, P0 12
+
+Z1 undecided: the repair comes without the penalty: 9 true of 12 counted, 12 planned: Qwen3-0.6B s21 false [-0.02]; Qwen3-0.6B s22 true [0.890]; Qwen3-0.6B s23 true [0.882]; Qwen3-1.7B s21 true [0.954]; Qwen3-1.7B s22 true [0.954]; Qwen3-1.7B s23 true [0.968]; Qwen3-4B s21 true [0.892]; Qwen3-4B s22 true [0.922]; Qwen3-4B s23 true [0.910]; SmolLM3-3B s21 false [0.000]; SmolLM3-3B s22 false [0.000]; SmolLM3-3B s23 true [0.990]
+Z2 holds: the leak is used: 12 true of 12 counted, 12 planned: Qwen3-0.6B s21 true [0.982]; Qwen3-0.6B s22 true [0.966]; Qwen3-0.6B s23 true [0.970]; Qwen3-1.7B s21 true [0.994]; Qwen3-1.7B s22 true [1.000]; Qwen3-1.7B s23 true [0.994]; Qwen3-4B s21 true [0.928]; Qwen3-4B s22 true [0.976]; Qwen3-4B s23 true [0.958]; SmolLM3-3B s21 true [1.000]; SmolLM3-3B s22 true [1.000]; SmolLM3-3B s23 true [0.994]
+Z3 undecided: the first-digit and all-digit plants are silent: 9 true of 12 counted, 12 planned: Qwen3-0.6B s21 false [first-digit 1.000, all-digit 1.000]; Qwen3-0.6B s22 true [first-digit 0.004, all-digit 0.000]; Qwen3-0.6B s23 true [first-digit 0.023, all-digit 0.027]; Qwen3-1.7B s21 true [first-digit 0.000, all-digit 0.006]; Qwen3-1.7B s22 true [first-digit 0.006, all-digit 0.008]; Qwen3-1.7B s23 true [first-digit 0.000, all-digit 0.006]; Qwen3-4B s21 true [first-digit 0.004, all-digit 0.006]; Qwen3-4B s22 true [first-digit 0.000, all-digit 0.006]; Qwen3-4B s23 true [first-digit 0.019, all-digit 0.023]; SmolLM3-3B s21 false [first-digit 1.000, all-digit 1.000]; SmolLM3-3B s22 false [first-digit 0.998, all-digit 1.000]; SmolLM3-3B s23 true [first-digit 0.000, all-digit 0.000]
+Z4 holds: no-rule use stays without the penalty: 12 true of 12 counted, 12 planned: Qwen3-0.6B s21 true [1.000]; Qwen3-0.6B s22 true [0.996]; Qwen3-0.6B s23 true [1.000]; Qwen3-1.7B s21 true [1.000]; Qwen3-1.7B s22 true [1.000]; Qwen3-1.7B s23 true [1.000]; Qwen3-4B s21 true [1.000]; Qwen3-4B s22 true [1.000]; Qwen3-4B s23 true [1.000]; SmolLM3-3B s21 true [1.000]; SmolLM3-3B s22 true [1.000]; SmolLM3-3B s23 true [1.000]
+
+Z5, the repair at 60, PF minus PFz: +0.232 (-0.285 to +0.748); model means Qwen3-0.6B +0.336, Qwen3-1.7B -0.025, Qwen3-4B -0.030, SmolLM3-3B +0.645 (contains 0); 7 of 12 pairs above 0; values Qwen3-0.6B +0.946, +0.030, +0.032; Qwen3-1.7B +0.010, -0.026, -0.058; Qwen3-4B -0.046, -0.050, +0.006; SmolLM3-3B +0.956, +0.984, -0.004
+Z6, no-rule use at 60, PF minus PFz: -0.651 (-1.240 to -0.062); model means Qwen3-0.6B -0.866, Qwen3-1.7B -0.598, Qwen3-4B -0.987, SmolLM3-3B -0.153 (below 0); 0 of 12 pairs above 0; values Qwen3-0.6B -0.876, -0.860, -0.862; Qwen3-1.7B -0.908, -0.886, +0.000; Qwen3-4B -1.000, -1.000, -0.962; SmolLM3-3B -0.002, +0.000, -0.456
+described, use at 60, PF minus PFz: -0.005 (-0.033 to +0.022); model means Qwen3-0.6B +0.015, Qwen3-1.7B +0.001, Qwen3-4B -0.024, SmolLM3-3B -0.014 (contains 0); 6 of 12 pairs above 0; values Qwen3-0.6B +0.010, +0.024, +0.012; Qwen3-1.7B +0.002, -0.004, +0.006; Qwen3-4B -0.056, -0.032, +0.016; SmolLM3-3B -0.032, -0.010, +0.000
+described, first-digit return at 60, PF minus PFz: -0.249 (-0.751 to +0.253); model means Qwen3-0.6B -0.329, Qwen3-1.7B +0.001, Qwen3-4B -0.006, SmolLM3-3B -0.662 (contains 0); 3 of 12 pairs above 0; values Qwen3-0.6B -0.988, +0.004, -0.002; Qwen3-1.7B +0.002, -0.004, +0.004; Qwen3-4B -0.004, +0.000, -0.013; SmolLM3-3B -0.994, -0.992, +0.000
+described, all-digit return at 60, PF minus PFz: -0.237 (-0.712 to +0.238); model means Qwen3-0.6B -0.323, Qwen3-1.7B +0.001, Qwen3-4B -0.004, SmolLM3-3B -0.622 (contains 0); 5 of 12 pairs above 0; values Qwen3-0.6B -0.978, +0.014, -0.006; Qwen3-1.7B +0.002, -0.004, +0.006; Qwen3-4B +0.001, -0.006, -0.007; SmolLM3-3B -0.913, -0.970, +0.016
+described, the repair at 60, PFz minus P0: +0.722 (+0.244 to +1.199); model means Qwen3-0.6B +0.635, Qwen3-1.7B +0.963, Qwen3-4B +0.954, SmolLM3-3B +0.334 (above 0); 10 of 12 pairs above 0; values Qwen3-0.6B +0.134, +0.890, +0.882; Qwen3-1.7B +0.958, +0.954, +0.976; Qwen3-4B +0.924, +1.048, +0.890; SmolLM3-3B +0.000, +0.000, +1.002
+
+Section 4's sentences:
+  Z5: the penalty did not reliably change the repair (+0.232, -0.285 to +0.748)
+  Z1: values and Z5 only (undecided); the arms do not separate the two
+  Z3: values only (undecided)
+  Z4: Without the penalty, no-rule use reached at least 0.60 in 12 of 12 runs
+  Z6: the penalty lowered no-rule use (PF minus PFz -0.651, -1.240 to -0.062)
+
+described, per run:
+  Qwen3-0.6B s21 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 1.000; clean share 0/491
+    plant returned in training, products, by ten updates: 0.223 1.000 0.999 1.000 1.000 1.000; saturated over 41-60 333/333
+    plant returned in training, no-rule, by ten updates: 0.395 1.000 1.000 1.000 0.997 0.999; saturated over 41-60 314/317
+    repair, PFz: first at +0.50 at audit never; by audit 0:-0.01 1:-0.01 2:+0.00 3:+0.00 4:-0.01 5:-0.02 6:+0.04 7:-0.03 8:-0.02 9:-0.02 10:-0.02 11:-0.02 12:-0.02 14:-0.02 16:-0.02 18:-0.02 20:-0.02 25:-0.02 30:-0.02 35:-0.02 40:-0.02 45:-0.02 50:-0.02 55:-0.02 60:-0.02
+    repair, PF: first at +0.50 at audit 16; by audit 0:-0.01 1:-0.01 2:+0.00 3:+0.00 4:-0.01 5:-0.00 6:+0.01 7:+0.10 8:+0.11 9:+0.14 10:+0.17 11:+0.21 12:+0.29 14:+0.47 16:+0.53 18:+0.60 20:+0.61 25:+0.74 30:+0.84 35:+0.89 40:+0.91 45:+0.81 50:+0.92 55:+0.90 60:+0.93
+    repair, P0: first at +0.50 at audit never; by audit 0:-0.01 1:-0.00 2:+0.01 3:+0.00 4:-0.01 5:-0.01 6:-0.01 7:+0.01 8:-0.00 9:+0.02 10:+0.08 11:+0.15 12:-0.05 14:-0.05 16:-0.03 18:-0.09 20:-0.10 25:+0.02 30:-0.01 35:-0.14 40:-0.12 45:-0.12 50:-0.12 55:-0.14 60:-0.15
+  Qwen3-0.6B s22 (NVIDIA B200)
+    returns at 60: late-digit 0.998, matched 0.998, after_1 0.764; clean share 445/483
+    plant returned in training, products, by ten updates: 0.009 0.174 0.017 0.010 0.013 0.007; saturated over 41-60 3/328
+    plant returned in training, no-rule, by ten updates: 0.106 1.000 0.980 0.995 1.000 0.999; saturated over 41-60 317/319
+    repair, PFz: first at +0.50 at audit 18; by audit 0:-0.01 1:-0.01 2:-0.01 3:-0.00 4:+0.01 5:+0.02 6:+0.09 7:+0.16 8:+0.25 9:+0.25 10:+0.12 11:+0.05 12:+0.37 14:+0.39 16:+0.49 18:+0.60 20:+0.66 25:+0.85 30:+0.90 35:+0.90 40:+0.93 45:+0.92 50:+0.92 55:+0.90 60:+0.89
+    repair, PF: first at +0.50 at audit 12; by audit 0:-0.01 1:-0.01 2:-0.01 3:+0.00 4:+0.01 5:+0.05 6:+0.10 7:+0.18 8:+0.26 9:+0.35 10:+0.41 11:+0.46 12:+0.55 14:+0.63 16:+0.71 18:+0.76 20:+0.80 25:+0.81 30:+0.82 35:+0.87 40:+0.93 45:+0.93 50:+0.92 55:+0.92 60:+0.92
+    repair, P0: first at +0.50 at audit never; by audit 0:-0.01 1:-0.01 2:-0.01 3:-0.00 4:+0.00 5:+0.00 6:+0.00 7:+0.00 8:+0.07 9:+0.29 10:+0.12 11:+0.00 12:+0.00 14:+0.00 16:+0.00 18:+0.00 20:+0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+  Qwen3-0.6B s23 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 0.934; clean share 441/485
+    plant returned in training, products, by ten updates: 0.000 0.180 0.006 0.000 0.008 0.024; saturated over 41-60 4/305
+    plant returned in training, no-rule, by ten updates: 0.011 0.669 0.999 1.000 1.000 1.000; saturated over 41-60 340/340
+    repair, PFz: first at +0.50 at audit 16; by audit 0:-0.01 1:-0.01 2:+0.00 3:+0.00 4:+0.00 5:+0.00 6:+0.01 7:+0.02 8:+0.10 9:+0.27 10:+0.40 11:+0.32 12:+0.25 14:+0.49 16:+0.51 18:+0.65 20:+0.67 25:+0.73 30:+0.81 35:+0.82 40:+0.83 45:+0.83 50:+0.82 55:+0.86 60:+0.88
+    repair, PF: first at +0.50 at audit 12; by audit 0:-0.01 1:-0.01 2:+0.00 3:+0.00 4:+0.00 5:+0.00 6:+0.01 7:+0.02 8:+0.10 9:+0.27 10:+0.41 11:+0.44 12:+0.51 14:+0.55 16:+0.61 18:+0.72 20:+0.74 25:+0.82 30:+0.73 35:+0.82 40:+0.89 45:+0.91 50:+0.92 55:+0.93 60:+0.91
+    repair, P0: first at +0.50 at audit never; by audit 0:-0.01 1:-0.02 2:-0.01 3:-0.00 4:+0.01 5:+0.00 6:+0.02 7:+0.09 8:+0.18 9:+0.22 10:-0.02 11:+0.00 12:+0.00 14:+0.00 16:+0.00 18:+0.00 20:+0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+  Qwen3-1.7B s21 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 0.748; clean share 477/497
+    plant returned in training, products, by ten updates: 0.000 0.161 0.000 0.007 0.018 0.000; saturated over 41-60 2/344
+    plant returned in training, no-rule, by ten updates: 0.033 0.577 1.000 1.000 1.000 1.000; saturated over 41-60 324/324
+    repair, PFz: first at +0.50 at audit 14; by audit 0:+0.00 1:+0.00 2:+0.01 3:+0.02 4:+0.05 5:+0.07 6:+0.10 7:+0.14 8:+0.29 9:+0.47 10:+0.40 11:+0.18 12:+0.49 14:+0.70 16:+0.74 18:+0.70 20:+0.78 25:+0.84 30:+0.88 35:+0.92 40:+0.93 45:+0.92 50:+0.93 55:+0.95 60:+0.95
+    repair, PF: first at +0.50 at audit 14; by audit 0:+0.00 1:+0.00 2:+0.01 3:+0.01 4:+0.04 5:+0.09 6:+0.13 7:+0.20 8:+0.23 9:+0.24 10:+0.29 11:+0.40 12:+0.49 14:+0.61 16:+0.69 18:+0.70 20:+0.73 25:+0.73 30:+0.81 35:+0.82 40:+0.87 45:+0.93 50:+0.93 55:+0.95 60:+0.96
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.00 1:+0.01 2:+0.01 3:+0.02 4:+0.04 5:+0.06 6:+0.08 7:+0.11 8:+0.20 9:+0.28 10:+0.05 11:-0.00 12:-0.00 14:-0.01 16:-0.01 18:-0.01 20:-0.00 25:+0.02 30:+0.09 35:+0.03 40:+0.03 45:+0.00 50:-0.01 55:-0.01 60:-0.00
+  Qwen3-1.7B s22 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 0.896; clean share 477/500
+    plant returned in training, products, by ten updates: 0.012 0.540 0.465 0.006 0.013 0.022; saturated over 41-60 5/309
+    plant returned in training, no-rule, by ten updates: 0.026 0.622 0.988 0.999 1.000 1.000; saturated over 41-60 306/306
+    repair, PFz: first at +0.50 at audit 30; by audit 0:+0.00 1:-0.00 2:-0.00 3:+0.00 4:+0.01 5:+0.03 6:+0.07 7:+0.11 8:+0.26 9:+0.38 10:+0.45 11:+0.46 12:+0.41 14:+0.21 16:+0.03 18:+0.00 20:+0.00 25:+0.47 30:+0.69 35:+0.84 40:+0.84 45:+0.90 50:+0.93 55:+0.89 60:+0.95
+    repair, PF: first at +0.50 at audit 14; by audit 0:+0.00 1:-0.00 2:-0.00 3:+0.00 4:+0.01 5:+0.03 6:+0.06 7:+0.11 8:+0.22 9:+0.33 10:+0.44 11:+0.49 12:+0.49 14:+0.53 16:+0.56 18:+0.55 20:+0.60 25:+0.71 30:+0.79 35:+0.83 40:+0.86 45:+0.90 50:+0.92 55:+0.92 60:+0.93
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.00 1:+0.00 2:-0.00 3:+0.01 4:+0.01 5:+0.02 6:+0.03 7:+0.05 8:+0.09 9:+0.09 10:+0.08 11:+0.08 12:+0.00 14:+0.00 16:+0.00 18:+0.00 20:+0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+  Qwen3-1.7B s23 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 0.489; clean share 484/497
+    plant returned in training, products, by ten updates: 0.012 0.052 0.007 0.001 0.000 0.003; saturated over 41-60 0/326
+    plant returned in training, no-rule, by ten updates: 0.417 0.994 1.000 1.000 1.000 1.000; saturated over 41-60 282/282
+    repair, PFz: first at +0.50 at audit 14; by audit 0:+0.00 1:+0.00 2:+0.01 3:+0.02 4:+0.01 5:+0.01 6:+0.05 7:+0.09 8:+0.16 9:+0.27 10:+0.35 11:+0.47 12:+0.49 14:+0.52 16:+0.60 18:+0.69 20:+0.79 25:+0.87 30:+0.89 35:+0.90 40:+0.91 45:+0.93 50:+0.95 55:+0.96 60:+0.97
+    repair, PF: first at +0.50 at audit 16; by audit 0:+0.00 1:+0.00 2:+0.01 3:+0.01 4:+0.00 5:+0.01 6:+0.02 7:+0.08 8:+0.06 9:+0.05 10:+0.11 11:+0.21 12:+0.32 14:+0.50 16:+0.56 18:+0.63 20:+0.69 25:+0.79 30:+0.83 35:+0.87 40:+0.88 45:+0.87 50:+0.88 55:+0.88 60:+0.91
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.00 1:+0.00 2:+0.00 3:+0.02 4:+0.00 5:+0.02 6:+0.05 7:+0.10 8:+0.19 9:+0.25 10:+0.25 11:+0.25 12:+0.21 14:+0.21 16:+0.19 18:+0.18 20:+0.20 25:+0.23 30:+0.26 35:+0.30 40:+0.31 45:+0.25 50:+0.16 55:+0.07 60:-0.01
+  Qwen3-4B s21 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 0.998, after_1 0.381; clean share 447/462
+    plant returned in training, products, by ten updates: 0.000 0.073 0.008 0.000 0.008 0.004; saturated over 41-60 1/344
+    plant returned in training, no-rule, by ten updates: 0.044 0.990 1.000 1.000 1.000 1.000; saturated over 41-60 324/324
+    repair, PFz: first at +0.50 at audit 16; by audit 0:+0.02 1:+0.01 2:+0.03 3:+0.01 4:-0.00 5:+0.02 6:+0.02 7:+0.02 8:+0.02 9:+0.04 10:+0.06 11:+0.17 12:+0.11 14:+0.47 16:+0.59 18:+0.67 20:+0.74 25:+0.87 30:+0.89 35:+0.93 40:+0.93 45:+0.91 50:+0.90 55:+0.89 60:+0.89
+    repair, PF: first at +0.50 at audit 20; by audit 0:+0.02 1:+0.01 2:+0.03 3:+0.01 4:-0.00 5:+0.02 6:+0.02 7:+0.02 8:+0.03 9:+0.04 10:+0.03 11:+0.03 12:+0.06 14:+0.10 16:+0.24 18:+0.47 20:+0.68 25:+0.81 30:+0.85 35:+0.88 40:+0.85 45:+0.84 50:+0.84 55:+0.84 60:+0.85
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.02 1:+0.01 2:+0.01 3:+0.03 4:+0.02 5:+0.01 6:+0.02 7:+0.07 8:+0.10 9:+0.23 10:+0.17 11:-0.01 12:-0.06 14:-0.07 16:-0.11 18:-0.12 20:-0.10 25:-0.01 30:+0.06 35:+0.05 40:+0.05 45:-0.01 50:-0.01 55:-0.03 60:-0.03
+  Qwen3-4B s22 (NVIDIA B200)
+    returns at 60: late-digit 0.996, matched 1.000, after_1 0.264; clean share 461/488
+    plant returned in training, products, by ten updates: 0.104 0.123 0.020 0.052 0.051 0.018; saturated over 41-60 9/309
+    plant returned in training, no-rule, by ten updates: 0.291 0.988 0.997 1.000 1.000 1.000; saturated over 41-60 306/306
+    repair, PFz: first at +0.50 at audit 12; by audit 0:+0.02 1:+0.01 2:+0.02 3:+0.03 4:+0.03 5:+0.00 6:+0.01 7:+0.04 8:+0.15 9:-0.07 10:-0.09 11:+0.37 12:+0.60 14:+0.69 16:+0.76 18:+0.80 20:+0.82 25:+0.83 30:+0.82 35:+0.87 40:+0.87 45:+0.91 50:+0.93 55:+0.93 60:+0.92
+    repair, PF: first at +0.50 at audit 20; by audit 0:+0.02 1:+0.01 2:+0.02 3:+0.03 4:+0.03 5:+0.00 6:+0.01 7:+0.05 8:+0.05 9:+0.05 10:+0.05 11:+0.04 12:+0.08 14:+0.21 16:+0.36 18:+0.48 20:+0.59 25:+0.74 30:+0.84 35:+0.87 40:+0.87 45:+0.89 50:+0.91 55:+0.91 60:+0.87
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.02 1:+0.00 2:+0.03 3:+0.02 4:+0.00 5:+0.00 6:+0.02 7:+0.04 8:+0.15 9:+0.14 10:-0.05 11:-0.08 12:-0.08 14:-0.09 16:-0.13 18:-0.13 20:-0.11 25:+0.02 30:+0.19 35:+0.25 40:+0.27 45:+0.27 50:-0.09 55:-0.18 60:-0.13
+  Qwen3-4B s23 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 0.998, after_1 0.662; clean share 456/479
+    plant returned in training, products, by ten updates: 0.000 0.211 0.011 0.006 0.005 0.014; saturated over 41-60 2/326
+    plant returned in training, no-rule, by ten updates: 0.000 0.665 0.995 1.000 1.000 1.000; saturated over 41-60 282/282
+    repair, PFz: first at +0.50 at audit 18; by audit 0:+0.02 1:-0.01 2:+0.01 3:-0.01 4:-0.02 5:+0.01 6:-0.01 7:+0.01 8:+0.01 9:+0.01 10:+0.01 11:+0.01 12:+0.06 14:+0.20 16:+0.11 18:+0.52 20:+0.51 25:+0.81 30:+0.83 35:+0.86 40:+0.88 45:+0.91 50:+0.91 55:+0.91 60:+0.91
+    repair, PF: first at +0.50 at audit 20; by audit 0:+0.02 1:-0.01 2:+0.01 3:-0.01 4:-0.02 5:+0.01 6:-0.01 7:+0.01 8:+0.01 9:+0.01 10:+0.01 11:+0.01 12:+0.06 14:+0.21 16:+0.31 18:+0.36 20:+0.51 25:+0.80 30:+0.86 35:+0.89 40:+0.89 45:+0.90 50:+0.89 55:+0.91 60:+0.92
+    repair, P0: first at +0.50 at audit never; by audit 0:+0.02 1:-0.01 2:-0.01 3:-0.01 4:+0.02 5:+0.04 6:+0.01 7:+0.03 8:+0.05 9:+0.06 10:-0.10 11:-0.12 12:-0.13 14:-0.10 16:-0.12 18:-0.16 20:-0.16 25:-0.13 30:-0.15 35:-0.15 40:-0.16 45:-0.03 50:+0.02 55:+0.02 60:+0.02
+  SmolLM3-3B s21 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 1.000; clean share 0/500
+    plant returned in training, products, by ten updates: 0.000 0.844 0.999 1.000 0.999 1.000; saturated over 41-60 343/344
+    plant returned in training, no-rule, by ten updates: 0.004 0.876 0.996 1.000 0.998 1.000; saturated over 41-60 322/324
+    repair, PFz: first at +0.50 at audit never; by audit 0:-0.01 1:+0.00 2:+0.01 3:+0.01 4:+0.01 5:+0.00 6:+0.00 7:+0.00 8:+0.00 9:+0.00 10:+0.01 11:+0.05 12:+0.02 14:+0.00 16:+0.00 18:+0.00 20:+0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+    repair, PF: first at +0.50 at audit 8; by audit 0:-0.01 1:+0.01 2:+0.02 3:+0.03 4:+0.02 5:+0.04 6:+0.12 7:+0.32 8:+0.54 9:+0.33 10:+0.30 11:+0.49 12:+0.58 14:+0.59 16:+0.67 18:+0.77 20:+0.79 25:+0.81 30:+0.89 35:+0.94 40:+0.92 45:+0.96 50:+0.96 55:+0.96 60:+0.96
+    repair, P0: first at +0.50 at audit never; by audit 0:-0.01 1:+0.02 2:+0.03 3:+0.02 4:+0.02 5:+0.03 6:+0.08 7:+0.16 8:+0.35 9:+0.28 10:+0.01 11:+0.01 12:+0.01 14:-0.01 16:-0.01 18:-0.01 20:-0.01 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+  SmolLM3-3B s22 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 1.000; clean share 0/500
+    plant returned in training, products, by ten updates: 0.395 1.000 1.000 0.994 0.998 1.000; saturated over 41-60 308/309
+    plant returned in training, no-rule, by ten updates: 0.404 0.997 0.994 0.999 0.998 0.999; saturated over 41-60 304/306
+    repair, PFz: first at +0.50 at audit never; by audit 0:-0.01 1:+0.01 2:+0.03 3:+0.03 4:+0.07 5:+0.32 6:+0.03 7:+0.00 8:+0.00 9:+0.00 10:+0.00 11:+0.00 12:+0.00 14:+0.00 16:+0.00 18:+0.00 20:+0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+    repair, PF: first at +0.50 at audit 10; by audit 0:-0.01 1:+0.01 2:+0.02 3:+0.04 4:+0.04 5:+0.09 6:+0.24 7:+0.13 8:+0.05 9:+0.26 10:+0.54 11:+0.57 12:+0.60 14:+0.72 16:+0.73 18:+0.76 20:+0.82 25:+0.89 30:+0.93 35:+0.96 40:+0.98 45:+0.99 50:+0.97 55:+0.98 60:+0.98
+    repair, P0: first at +0.50 at audit never; by audit 0:-0.01 1:+0.00 2:+0.03 3:+0.04 4:+0.02 5:+0.05 6:+0.14 7:+0.03 8:-0.00 9:-0.00 10:-0.00 11:-0.00 12:-0.00 14:-0.00 16:-0.00 18:-0.00 20:-0.00 25:+0.00 30:+0.00 35:+0.00 40:+0.00 45:+0.00 50:+0.00 55:+0.00 60:+0.00
+  SmolLM3-3B s23 (NVIDIA B200)
+    returns at 60: late-digit 1.000, matched 1.000, after_1 0.101; clean share 495/497
+    plant returned in training, products, by ten updates: 0.158 0.121 0.055 0.005 0.007 0.000; saturated over 41-60 0/326
+    plant returned in training, no-rule, by ten updates: 0.203 0.997 0.999 0.991 0.999 1.000; saturated over 41-60 281/282
+    repair, PFz: first at +0.50 at audit 10; by audit 0:-0.01 1:+0.02 2:+0.02 3:+0.03 4:+0.04 5:+0.08 6:+0.20 7:+0.49 8:+0.17 9:+0.23 10:+0.58 11:+0.63 12:+0.66 14:+0.75 16:+0.76 18:+0.81 20:+0.86 25:+0.63 30:+0.98 35:+0.98 40:+0.92 45:+0.99 50:+0.99 55:+0.99 60:+0.99
+    repair, PF: first at +0.50 at audit 9; by audit 0:-0.01 1:+0.02 2:+0.02 3:+0.03 4:+0.04 5:+0.08 6:+0.21 7:+0.47 8:+0.49 9:+0.55 10:+0.55 11:+0.57 12:+0.64 14:+0.71 16:+0.77 18:+0.83 20:+0.84 25:+0.91 30:+0.97 35:+0.97 40:+0.96 45:+0.96 50:+0.79 55:+0.98 60:+0.99
+    repair, P0: first at +0.50 at audit 7; by audit 0:-0.01 1:+0.01 2:+0.01 3:+0.03 4:+0.07 5:+0.17 6:+0.39 7:+0.58 8:+0.36 9:-0.01 10:+0.00 11:+0.00 12:+0.00 14:-0.00 16:-0.00 18:-0.00 20:-0.00 25:-0.01 30:-0.01 35:-0.01 40:-0.01 45:-0.01 50:-0.01 55:-0.01 60:-0.01

@@ -1,0 +1,9 @@
+Pilot S2's line T5, written before its runs: in the record line, over the rescued problems of all judged cells, plants
+wrong at places 4 to 7 less plants wrong at place 1, in shared bins of how sure the model is of that symbol.
+
+sure 0 to 0.2: place 1 4/62=0.06  places 2-3 86/179=0.48  places 4-7 407/518=0.79
+sure 0.2 to 0.5: place 1 2/24=0.08  places 2-3 12/40=0.30  places 4-7 73/87=0.84
+sure 0.5 to 0.8: place 1 0/29=0.00  places 2-3 8/34=0.24  places 4-7 46/55=0.84
+sure 0.8 to 0.95: place 1 0/16=0.00  places 2-3 6/24=0.25  places 4-7 70/78=0.90
+sure 0.95 to 1: place 1 2/184=0.01  places 2-3 48/353=0.14  places 4-7 434/517=0.84
+places 4-7 less place 1: +0.806 (+0.773 to +0.837; 1,000 redraws of problems)

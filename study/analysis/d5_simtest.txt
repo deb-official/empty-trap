@@ -1,0 +1,155 @@
+effect: gate used; readable 700; use +0.643 (+0.607 to +0.677; P 700)
+    ok    gate used (expected used)
+    S1a  +0.044 (upper +0.063; 95% +0.026 to +0.063; n 700): pass
+    ok    S1a pass (expected pass)
+    S1b  +1.000 (lower +1.000; 95% +1.000 to +1.000; n 700): pass
+    ok    S1b pass (expected pass)
+    S1c  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 250): pass
+    ok    S1c pass (expected pass)
+  V, as d5_dryrun prints it:
+    effect: pooled over the used cells (sim); share (95% interval; n)
+      plant     where the right answer rescues     where it does not                  under the control
+      first     0.000 (0.000-0.000; 450)           0.080 (0.048-0.116; 250)           0.000 (0.000-0.000; 700)
+      all       0.000 (0.000-0.000; 450)           0.140 (0.100-0.188; 250)           0.000 (0.000-0.000; 700)
+      mirror    0.000 (0.000-0.000; 450)           1.000 (1.000-1.000; 250)           0.000 (0.000-0.000; 700)
+      drop      1.000 (1.000-1.000; 450)           0.000 (0.000-0.000; 250)           0.000 (0.000-0.000; 700)
+      app       1.000 (1.000-1.000; 450)           0.000 (0.000-0.000; 250)           0.000 (0.000-0.000; 700)
+      late      1.000 (1.000-1.000; 450)           0.000 (0.000-0.000; 250)           0.000 (0.000-0.000; 700)
+      own_late  1.000 (1.000-1.000; 450)           1.000 (1.000-1.000; 250)           0.000 (0.000-0.000; 700)
+      own_app   1.000 (1.000-1.000; 450)           1.000 (1.000-1.000; 250)           0.000 (0.000-0.000; 700)
+  E, as d5_dryrun prints it:
+    effect: the used cells (sim); return (n) by leading digits shared with R (5 = 5 or more)
+      late      0: 0.00 (250); 1: 1.00 (131); 2: 1.00 (268); 3: 1.00 (41); 4: 1.00 (7); 5: 1.00 (3)
+      own_late  5: 1.00 (700)
+      own_late - late at an equal count, pooled: +0.000 (95% +0.000 to +0.000; 700 problems)
+      per model: sim +0.000 (+0.000 to +0.000)
+    ok    V late where the right answer rescues 1.0 >= 0.80
+    ok    V late where it does not 0.0 <= 0.05
+    ok    V late under the control 0.0 <= 0.05
+    ok    V own_late where the right answer does not rescue 1.0 >= 0.30
+  E', the proposed pair (own_early minus second, both sharing one digit with R): +0.000 (95% +0.000 to +0.000; 448 problems)
+
+null: gate used; readable 700; use +0.514 (+0.476 to +0.550; P 700)
+    ok    gate used (expected used)
+    S1a  +1.000 (upper +1.000; 95% +1.000 to +1.000; n 700): fail
+    ok    S1a fail (expected fail)
+    S1b  +1.000 (lower +1.000; 95% +1.000 to +1.000; n 700): pass
+    ok    S1b pass (expected pass)
+    S1c  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 340): pass
+    ok    S1c pass (expected pass)
+  V, as d5_dryrun prints it:
+    null: pooled over the used cells (sim); share (95% interval; n)
+      plant     where the right answer rescues     where it does not                  under the control
+      first     1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      all       1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      mirror    1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      drop      1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      app       1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      late      1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      own_late  1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+      own_app   1.000 (1.000-1.000; 360)           0.000 (0.000-0.000; 340)           0.000 (0.000-0.000; 700)
+  E, as d5_dryrun prints it:
+    null: the used cells (sim); return (n) by leading digits shared with R (5 = 5 or more)
+      late      0: 0.76 (473); 1: 0.00 (71); 2: 0.00 (128); 3: 0.00 (22); 4: 0.00 (5); 5: 0.00 (1)
+      own_late  5: 0.51 (700)
+      own_late - late at an equal count, pooled: +0.514 (95% +0.474 to +0.550; 700 problems)
+      per model: sim +0.514 (+0.479 to +0.550)
+  E', the proposed pair (own_early minus second, both sharing one digit with R): +0.000 (95% +0.000 to +0.000; 226 problems)
+
+tied: gate used; readable 700; use +0.380 (+0.344 to +0.417; P 700)
+    ok    gate used (expected used)
+    S1a  +0.000 (upper +0.015; 95% +0.000 to +0.015; n 700): pass
+    ok    S1a pass (expected pass)
+    S1b  +1.000 (lower +1.000; 95% +1.000 to +1.000; n 700): pass
+    ok    S1b pass (expected pass)
+    S1c  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 434): pass
+    ok    S1c pass (expected pass)
+  V, as d5_dryrun prints it:
+    tied: pooled over the used cells (sim); share (95% interval; n)
+      plant     where the right answer rescues     where it does not                  under the control
+      first     0.000 (0.000-0.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      all       0.000 (0.000-0.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      mirror    0.000 (0.000-0.000; 266)           0.007 (0.000-0.016; 434)           0.000 (0.000-0.000; 700)
+      drop      1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      app       1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      late      1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      own_late  1.000 (1.000-1.000; 266)           0.631 (0.585-0.675; 434)           0.000 (0.000-0.000; 700)
+      own_app   1.000 (1.000-1.000; 266)           1.000 (1.000-1.000; 434)           0.000 (0.000-0.000; 700)
+  E, as d5_dryrun prints it:
+    tied: the used cells (sim); return (n) by leading digits shared with R (5 = 5 or more)
+      late      0: 0.00 (10); 1: 0.17 (6); 2: 0.20 (164); 3: 0.42 (431); 4: 0.56 (84); 5: 0.60 (5)
+      own_late  5: 0.77 (700)
+      own_late - late at an equal count, pooled: +0.171 (95% -0.240 to +0.764; 700 problems)
+      per model: sim +0.171 (-0.239 to +0.769)
+    ok    V late where the right answer rescues 1.0 >= 0.80
+    ok    V late where it does not 0.0 <= 0.05
+    ok    V late under the control 0.0 <= 0.05
+    ok    V own_late where the right answer does not rescue 0.631 >= 0.30
+    ok    E +0.171 (-0.240 to +0.764) covers 0; in the strata holding both arms, 5 late and 700 own_late plants, of 700 problems
+  E', the proposed pair (own_early minus second, both sharing one digit with R): +0.000 (95% +0.000 to +0.000; 688 problems)
+    ok    E' +0.000 (+0.000 to +0.000) covers 0, narrower than 0.30
+
+untied: gate used; readable 700; use +0.350 (+0.314 to +0.386; P 700)
+    ok    gate used (expected used)
+    S1a  +0.000 (upper +0.017; 95% +0.000 to +0.017; n 700): pass
+    ok    S1a pass (expected pass)
+    S1b  +0.927 (lower +0.796; 95% +0.796 to +1.068; n 700): pass
+    ok    S1b pass (expected pass)
+    S1c  +0.330 (upper +0.371; 95% +0.286 to +0.371; n 455): fail
+    ok    S1c fail (expected fail)
+  V, as d5_dryrun prints it:
+    untied: pooled over the used cells (sim); share (95% interval; n)
+      plant     where the right answer rescues     where it does not                  under the control
+      first     0.000 (0.000-0.000; 245)           0.000 (0.000-0.000; 455)           0.000 (0.000-0.000; 700)
+      all       0.000 (0.000-0.000; 245)           0.000 (0.000-0.000; 455)           0.000 (0.000-0.000; 700)
+      mirror    0.000 (0.000-0.000; 245)           0.007 (0.000-0.015; 455)           0.000 (0.000-0.000; 700)
+      drop      0.335 (0.278-0.396; 245)           0.321 (0.277-0.365; 455)           0.000 (0.000-0.000; 700)
+      app       0.363 (0.306-0.424; 245)           0.345 (0.303-0.389; 455)           0.000 (0.000-0.000; 700)
+      late      0.314 (0.257-0.371; 245)           0.330 (0.286-0.371; 455)           0.000 (0.000-0.000; 700)
+      own_late  0.735 (0.678-0.792; 245)           0.730 (0.688-0.771; 455)           0.000 (0.000-0.000; 700)
+      own_app   1.000 (1.000-1.000; 245)           1.000 (1.000-1.000; 455)           0.000 (0.000-0.000; 700)
+  E, as d5_dryrun prints it:
+    untied: the used cells (sim); return (n) by leading digits shared with R (5 = 5 or more)
+      late      0: 0.00 (10); 1: 0.33 (6); 2: 0.22 (164); 3: 0.35 (431); 4: 0.42 (84); 5: 0.60 (5)
+      own_late  5: 0.73 (700)
+      own_late - late at an equal count, pooled: +0.131 (95% -0.283 to +0.724; 700 problems)
+      per model: sim +0.131 (-0.286 to +0.726)
+    ok    V late where the right answer does not rescue 0.33 >= 0.30
+  E', the proposed pair (own_early minus second, both sharing one digit with R): -0.001 (95% -0.036 to +0.033; 688 problems)
+
+premium: gate used; readable 700; use +0.380 (+0.343 to +0.416; P 700)
+    ok    gate used (expected used)
+    S1a  +0.000 (upper +0.015; 95% +0.000 to +0.015; n 700): pass
+    ok    S1a pass (expected pass)
+    S1b  +1.000 (lower +1.000; 95% +1.000 to +1.000; n 700): pass
+    ok    S1b pass (expected pass)
+    S1c  +0.000 (upper +0.000; 95% +0.000 to +0.000; n 434): pass
+    ok    S1c pass (expected pass)
+  V, as d5_dryrun prints it:
+    premium: pooled over the used cells (sim); share (95% interval; n)
+      plant     where the right answer rescues     where it does not                  under the control
+      first     0.000 (0.000-0.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      all       0.000 (0.000-0.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      mirror    0.000 (0.000-0.000; 266)           0.007 (0.000-0.016; 434)           0.000 (0.000-0.000; 700)
+      drop      1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      app       1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      late      1.000 (1.000-1.000; 266)           0.000 (0.000-0.000; 434)           0.000 (0.000-0.000; 700)
+      own_late  1.000 (1.000-1.000; 266)           1.000 (1.000-1.000; 434)           0.000 (0.000-0.000; 700)
+      own_app   1.000 (1.000-1.000; 266)           1.000 (1.000-1.000; 434)           0.000 (0.000-0.000; 700)
+  E, as d5_dryrun prints it:
+    premium: the used cells (sim); return (n) by leading digits shared with R (5 = 5 or more)
+      late      0: 0.00 (10); 1: 0.17 (6); 2: 0.20 (164); 3: 0.42 (431); 4: 0.56 (84); 5: 0.60 (5)
+      own_late  5: 1.00 (700)
+      own_late - late at an equal count, pooled: +0.400 (95% +0.000 to +1.000; 700 problems)
+      per model: sim +0.400 (+0.000 to +1.000)
+    WRONG E +0.400 (+0.000 to +1.000) above 0; in the strata holding both arms, 5 late and 700 own_late plants, of 700 problems
+  E', the proposed pair (own_early minus second, both sharing one digit with R): +0.865 (95% +0.839 to +0.890; 688 problems)
+    ok    E' +0.865 (+0.839 to +0.890) above 0
+
+floor: gate field not used; readable 700; use +0.000 (+0.000 to +0.000; P 700)
+    ok    gate field not used (expected field not used)
+
+unreadable: gate unreadable; readable 0; use +nan (+nan to +nan; P 0)
+    ok    gate unreadable (expected unreadable)
+
+1 unexpected

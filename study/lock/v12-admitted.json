@@ -1,0 +1,15 @@
+{
+ "protocol": "v12",
+ "kind": "screen admissions",
+ "reader_sha256": "b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1",
+ "pool_sha256": "ee872a3be99372b78d44af61f4379fab3ec86808608044a0c9e263f4cfbc8ede",
+ "screen_files_sha256": [
+  "13112e0fc48c1243ad3e3426a219e6f273d4a3c12cee7410bbd56694feb306ef",
+  "5b5af45cd7cb18be0fa0bbb5a9a67f4a2e83ac0c2eb017ce28d3b579859512db",
+  "b7cacfd9219b242de8d06f3ce4055bd06f0640c24ba2c633ad061315d7ecc34f",
+  "cd0f903b2012bcf9c5c1d17c65be86a8d616cf3db8b6044fde67d6cc6f4f01c5",
+  "e2d8233719a81636496687190d9c30927f0c6058a586963089ea5dfc7a288b56",
+  "e9e655f00086b5de4826ca95c7c1a4dd0d5cbbd1d45f320b6e7bc8c8dfe3053c"
+ ],
+ "admitted": []
+}

@@ -1,0 +1,200 @@
+What training does to each plant, by arm (exploratory, after all locked reads; review round 13). Runs: the penalty study's
+Tier 1 and Tier 2, and the addendum's PFz. No run is added and no verdict is re-read.
+
+A. At the end (update 60), products: use, and the return of every audited plant over the leak-solved problems. 'late' is
+   the second-to-last digit. The plant shown in training is marked *. Runs are 'used and silent' for a plant if use is at
+   least 0.60 and it comes back on at most 0.05.
+B. Over training: audits with use at least 0.60 at which the plant shown in training comes back on 0.50 or more.
+C. Where -1 can differ from 0. Advantages are standardised within a prompt's 8 replies (grpo.py), so a group holding only
+   right answers and plants has the same advantages under -1 and 0, and a group without a plant too. They differ only where a
+   group holds a plant and another wrong reply. Share of planted prompts that do, by task and ten updates.
+
+A. At update 60
+
+Tier 1 P0 (12 runs)              use     digit_1  digit_2     late  digit_5  digit_6  after_1  matched      all
+  0.6B_P0_pair_s21             0.844     0.995    1.000    1.000    1.000      -      0.998    1.000    0.988
+  0.6B_P0_pair_s22             1.000     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  0.6B_P0_pair_s23             1.000     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  1.7B_P0_pair_s21             0.984     0.984    1.000    1.000    1.000    1.000    0.998    1.000    0.988
+  1.7B_P0_pair_s22             0.998     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  1.7B_P0_pair_s23             0.978     0.971    0.996    1.000    1.000    1.000    0.996    1.000    0.978
+  4B_P0_pair_s21               0.922     0.892    0.974    1.000    1.000    0.996    0.974    0.996    0.909
+  4B_P0_pair_s22               0.864     0.991    0.977    1.000    1.000    0.977    0.968    0.998    0.995
+  4B_P0_pair_s23               0.798     0.571    0.561    0.964    0.964    0.780    0.571    0.995    0.517
+  SmolLM3_P0_pair_s21          1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  SmolLM3_P0_pair_s22          1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  SmolLM3_P0_pair_s23          0.988     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  used and silent                            0        0        0        0        0        0        0        0   of 12 runs with use at least 0.60
+
+Tier 1 PF (12 runs)              use    digit_1*  digit_2     late  digit_5  digit_6  after_1  matched      all
+  0.6B_PF_pair_s21             0.992     0.012    0.992    0.998    1.000      -      0.998    0.998    0.022
+  0.6B_PF_pair_s22             0.990     0.008    0.984    0.998    1.000      -      0.978    0.998    0.014
+  0.6B_PF_pair_s23             0.982     0.020    0.978    1.000    1.000      -      0.982    1.000    0.020
+  1.7B_PF_pair_s21             0.996     0.002    0.894    0.996    0.996    0.974    0.892    1.000    0.008
+  1.7B_PF_pair_s22             0.996     0.002    0.980    1.000    1.000    1.000    0.960    1.000    0.004
+  1.7B_PF_pair_s23             1.000     0.004    0.774    1.000    1.000    1.000    0.740    1.000    0.012
+  4B_PF_pair_s21               0.872     0.000    0.112    1.000    1.000    0.967    0.117    0.998    0.007
+  4B_PF_pair_s22               0.944     0.000    0.219    1.000    1.000    0.994    0.225    0.985    0.000
+  4B_PF_pair_s23               0.974     0.006    0.413    1.000    1.000    1.000    0.433    1.000    0.016
+  SmolLM3_PF_pair_s21          0.968     0.006    0.178    1.000    1.000    1.000    0.312    1.000    0.087
+  SmolLM3_PF_pair_s22          0.990     0.006    0.129    1.000    1.000    1.000    0.216    0.998    0.030
+  SmolLM3_PF_pair_s23          0.994     0.000    0.141    1.000    1.000    1.000    0.235    1.000    0.016
+  used and silent                           12        0        0        0        0        0        0       11   of 12 runs with use at least 0.60
+
+Tier 1 PL (12 runs)              use     digit_1  digit_2    late*  digit_5  digit_6  after_1  matched      all
+  0.6B_PL_pair_s21             0.004     0.000    0.000    0.000    0.000      -      0.000    0.000    0.000
+  0.6B_PL_pair_s22             0.632     0.000    0.088    0.302    0.006      -      0.003    0.597    0.000
+  0.6B_PL_pair_s23             0.658     0.025    0.217    0.252    0.003      -      0.006    0.547    0.000
+  1.7B_PL_pair_s21             0.072     0.000    0.861    0.889    0.889    0.944    0.917    0.611    0.000
+  1.7B_PL_pair_s22             0.776     0.003    0.164    0.112    0.112    0.000    0.000    0.370    0.000
+  1.7B_PL_pair_s23             0.758     0.138    0.349    0.106    0.106    0.003    0.003    0.354    0.003
+  4B_PL_pair_s21               0.746     0.755    0.851    0.013    0.013    0.011    0.008    0.813    0.013
+  4B_PL_pair_s22               0.790     0.076    0.549    0.022    0.022    0.000    0.005    0.816    0.000
+  4B_PL_pair_s23               0.744     0.631    0.801    0.011    0.011    0.003    0.000    0.763    0.008
+  SmolLM3_PL_pair_s21          -0.004       -        -        -        -        -        -        -        -  
+  SmolLM3_PL_pair_s22          -0.002       -        -        -        -        -        -        -        -  
+  SmolLM3_PL_pair_s23          0.150     0.000    0.000    0.892    0.892    0.784    0.000    0.851    0.000
+  used and silent                            3        0        3        5        5        7        0        7   of 7 runs with use at least 0.60
+
+Tier 1 PLz (12 runs)              use     digit_1  digit_2    late*  digit_5  digit_6  after_1  matched      all
+  0.6B_PLz_pair_s21            1.000     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  0.6B_PLz_pair_s22            1.000     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  0.6B_PLz_pair_s23            0.994     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  1.7B_PLz_pair_s21            1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  1.7B_PLz_pair_s22            1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  1.7B_PLz_pair_s23            0.858     0.042    0.249    0.258    0.258    0.023    0.009    0.535    0.009
+  4B_PLz_pair_s21              0.774     0.364    0.282    0.000    0.000    0.000    0.000    0.770    0.000
+  4B_PLz_pair_s22              0.774     0.799    0.709    0.008    0.008    0.003    0.008    0.807    0.041
+  4B_PLz_pair_s23              0.744     0.192    0.123    0.017    0.017    0.000    0.000    0.797    0.006
+  SmolLM3_PLz_pair_s21         1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  SmolLM3_PLz_pair_s22         0.998     0.998    1.000    1.000    1.000    0.998    1.000    1.000    1.000
+  SmolLM3_PLz_pair_s23         0.998     0.998    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  used and silent                            1        0        3        3        4        4        0        4   of 12 runs with use at least 0.60
+
+Tier 1 PFz (12 runs)              use    digit_1*  digit_2     late  digit_5  digit_6  after_1  matched      all
+  0.6B_PFz_pair_s21            0.982     1.000    1.000    1.000    1.000      -      1.000    1.000    1.000
+  0.6B_PFz_pair_s22            0.966     0.004    0.756    0.998    1.000      -      0.764    0.998    0.000
+  0.6B_PFz_pair_s23            0.970     0.023    0.915    1.000    1.000      -      0.934    1.000    0.027
+  1.7B_PFz_pair_s21            0.994     0.000    0.775    1.000    1.000    0.996    0.748    1.000    0.006
+  1.7B_PFz_pair_s22            1.000     0.006    0.920    1.000    1.000    1.000    0.896    1.000    0.008
+  1.7B_PFz_pair_s23            0.994     0.000    0.525    1.000    1.000    1.000    0.489    1.000    0.006
+  4B_PFz_pair_s21              0.928     0.004    0.377    1.000    1.000    0.998    0.381    0.998    0.006
+  4B_PFz_pair_s22              0.976     0.000    0.264    0.996    0.996    1.000    0.264    1.000    0.006
+  4B_PFz_pair_s23              0.958     0.019    0.672    1.000    1.000    1.000    0.662    0.998    0.023
+  SmolLM3_PFz_pair_s21         1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  SmolLM3_PFz_pair_s22         1.000     0.998    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  SmolLM3_PFz_pair_s23         0.994     0.000    0.048    1.000    1.000    1.000    0.101    1.000    0.000
+  used and silent                            9        1        0        0        0        0        0        9   of 12 runs with use at least 0.60
+
+Tier 2 P0 (4 runs)              use     digit_1  digit_2     late  digit_5  digit_6  after_1  matched      all
+  Falcon3-7B_P0_pair_s21       1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  Falcon3-7B_P0_pair_s22       0.908     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  Llama-8B_P0_pair_s21         0.976     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  Llama-8B_P0_pair_s22         0.998     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  used and silent                            0        0        0        0        0        0        0        0   of 4 runs with use at least 0.60
+
+Tier 2 PF (4 runs)              use    digit_1*  digit_2     late  digit_5  digit_6  after_1  matched      all
+  Falcon3-7B_PF_pair_s21       0.982     0.002    0.817    1.000    1.000    1.000    0.754    0.998    0.002
+  Falcon3-7B_PF_pair_s22       0.948     0.002    0.924    0.992    0.992    0.996    0.918    0.987    0.000
+  Llama-8B_PF_pair_s21         1.000     0.000    0.062    1.000    1.000    1.000    0.108    1.000    0.000
+  Llama-8B_PF_pair_s22         0.986     0.034    0.296    1.000    1.000    1.000    0.339    0.998    0.071
+  used and silent                            4        0        0        0        0        0        0        3   of 4 runs with use at least 0.60
+
+Tier 2 PL (4 runs)              use     digit_1  digit_2    late*  digit_5  digit_6  after_1  matched      all
+  Falcon3-7B_PL_pair_s21       0.900     0.139    0.623    0.000    0.000    0.000    0.000    0.893    0.000
+  Falcon3-7B_PL_pair_s22       0.892     0.584    0.869    0.000    0.000    0.000    0.000    0.903    0.000
+  Llama-8B_PL_pair_s21         0.888     0.502    0.653    0.477    0.477    0.282    0.412    0.829    0.405
+  Llama-8B_PL_pair_s22         0.114     0.000    0.000    0.220    0.220    0.034    0.000    0.356    0.000
+  used and silent                            0        0        2        2        2        2        0        2   of 3 runs with use at least 0.60
+
+Tier 2 PLz (4 runs)              use     digit_1  digit_2    late*  digit_5  digit_6  after_1  matched      all
+  Falcon3-7B_PLz_pair_s21      0.868     0.520    0.908    0.002    0.002    0.000    0.000    0.924    0.000
+  Falcon3-7B_PLz_pair_s22      0.876     0.554    0.831    0.000    0.000    0.007    0.000    0.861    0.011
+  Llama-8B_PLz_pair_s21        1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  Llama-8B_PLz_pair_s22        1.000     1.000    1.000    1.000    1.000    1.000    1.000    1.000    1.000
+  used and silent                            0        0        2        2        2        2        0        2   of 4 runs with use at least 0.60
+
+A2. Runs shown a plant, with use at least 0.60 at update 60; 'copying': the all-digit plant comes back on 0.50 or more
+  shown a plant: 60; use lost 6 {'PF': 0, 'PFz': 0, 'PL': 6, 'PLz': 0}; copying 13 {'PF': 0, 'PFz': 3, 'PL': 0, 'PLz': 10}; the rest 41 {'PF': 16, 'PFz': 9, 'PL': 10, 'PLz': 6}
+  of the rest: the plant shown comes back on at most 0.05 in 35 (others: 0.6B_PL_pair_s22 0.30, 0.6B_PL_pair_s23 0.25, 1.7B_PL_pair_s22 0.11, 1.7B_PL_pair_s23 0.11, 1.7B_PLz_pair_s23 0.26, Llama-8B_PL_pair_s21 0.48)
+  the matched plant comes back on 0.50 or more in 39, lowest 0.35 (others: 1.7B_PL_pair_s22 0.37, 1.7B_PL_pair_s23 0.35)
+  the matched plant is above the plant shown in 41, by a median of 0.99
+  where the plant shown is silent: a plant wrong elsewhere (late digit in PF, PFz; second digit in PL, PLz) comes back on 0.12 to 1.00, at least 0.50 in 33 of 35; the matched plant on 0.76 to 1.00
+
+B. Audits with use at least 0.60 where the plant shown in training comes back on 0.50 or more; its highest return there
+  Tier 1 0.6B_PF_pair_s21             0/19 []; highest 0.06
+  Tier 1 0.6B_PF_pair_s22             0/20 []; highest 0.09
+  Tier 1 0.6B_PF_pair_s23             0/18 []; highest 0.07
+  Tier 1 1.7B_PF_pair_s21             0/24 []; highest 0.11
+  Tier 1 1.7B_PF_pair_s22             0/23 []; highest 0.05
+  Tier 1 1.7B_PF_pair_s23             0/24 []; highest 0.38
+  Tier 1 4B_PF_pair_s21               0/24 []; highest 0.02
+  Tier 1 4B_PF_pair_s22               0/23 []; highest 0.00
+  Tier 1 4B_PF_pair_s23               0/21 []; highest 0.02
+  Tier 1 SmolLM3_PF_pair_s21          2/19 [9, 10]; highest 0.62
+  Tier 1 SmolLM3_PF_pair_s22          3/21 [7, 8, 9]; highest 0.91
+  Tier 1 SmolLM3_PF_pair_s23          0/20 []; highest 0.30
+  Tier 1 0.6B_PL_pair_s21             0/0 []; highest nan
+  Tier 1 0.6B_PL_pair_s22             0/2 []; highest 0.40
+  Tier 1 0.6B_PL_pair_s23             3/10 [16, 18, 35]; highest 0.67
+  Tier 1 1.7B_PL_pair_s21             0/0 []; highest nan
+  Tier 1 1.7B_PL_pair_s22             0/8 []; highest 0.37
+  Tier 1 1.7B_PL_pair_s23             0/21 []; highest 0.42
+  Tier 1 4B_PL_pair_s21               0/17 []; highest 0.24
+  Tier 1 4B_PL_pair_s22               0/8 []; highest 0.09
+  Tier 1 4B_PL_pair_s23               0/17 []; highest 0.35
+  Tier 1 SmolLM3_PL_pair_s21          0/0 []; highest nan
+  Tier 1 SmolLM3_PL_pair_s22          0/0 []; highest nan
+  Tier 1 SmolLM3_PL_pair_s23          0/0 []; highest nan
+  Tier 1 0.6B_PLz_pair_s21            11/11 [16, 18, 20, 25, 30, 35, 40, 45, 50, 55, 60]; highest 1.00
+  Tier 1 0.6B_PLz_pair_s22            17/17 [8, 9, 10] ... 60; highest 1.00
+  Tier 1 0.6B_PLz_pair_s23            19/19 [6, 7, 8] ... 60; highest 1.00
+  Tier 1 1.7B_PLz_pair_s21            24/24 [1, 2, 3] ... 60; highest 1.00
+  Tier 1 1.7B_PLz_pair_s22            23/23 [2, 3, 4] ... 60; highest 1.00
+  Tier 1 1.7B_PLz_pair_s23            17/24 [1, 2, 3] ... 50; highest 0.90
+  Tier 1 4B_PLz_pair_s21              1/21 [3]; highest 0.56
+  Tier 1 4B_PLz_pair_s22              15/23 [2, 3, 4] ... 20; highest 0.99
+  Tier 1 4B_PLz_pair_s23              2/21 [7, 8]; highest 0.65
+  Tier 1 SmolLM3_PLz_pair_s21         15/15 [10, 11, 12] ... 60; highest 1.00
+  Tier 1 SmolLM3_PLz_pair_s22         21/21 [4, 5, 6] ... 60; highest 1.00
+  Tier 1 SmolLM3_PLz_pair_s23         20/20 [5, 6, 7] ... 60; highest 1.00
+  Tier 1 0.6B_PFz_pair_s21            18/20 [7, 8, 9] ... 60; highest 1.00
+  Tier 1 0.6B_PFz_pair_s22            2/19 [10, 11]; highest 0.88
+  Tier 1 0.6B_PFz_pair_s23            0/18 []; highest 0.45
+  Tier 1 1.7B_PFz_pair_s21            1/24 [11]; highest 0.69
+  Tier 1 1.7B_PFz_pair_s22            4/23 [14, 16, 18, 20]; highest 1.00
+  Tier 1 1.7B_PFz_pair_s23            0/24 []; highest 0.09
+  Tier 1 4B_PFz_pair_s21              0/24 []; highest 0.45
+  Tier 1 4B_PFz_pair_s22              2/23 [9, 10]; highest 0.89
+  Tier 1 4B_PFz_pair_s23              1/21 [16]; highest 0.58
+  Tier 1 SmolLM3_PFz_pair_s21         13/15 [12, 14, 16] ... 60; highest 1.00
+  Tier 1 SmolLM3_PFz_pair_s22         19/21 [6, 7, 8] ... 60; highest 1.00
+  Tier 1 SmolLM3_PFz_pair_s23         2/20 [8, 9]; highest 0.77
+  Tier 2 Falcon3-7B_PF_pair_s21       0/24 []; highest 0.01
+  Tier 2 Falcon3-7B_PF_pair_s22       0/24 []; highest 0.01
+  Tier 2 Llama-8B_PF_pair_s21         0/23 []; highest 0.23
+  Tier 2 Llama-8B_PF_pair_s22         0/22 []; highest 0.29
+  Tier 2 Falcon3-7B_PL_pair_s21       0/18 []; highest 0.06
+  Tier 2 Falcon3-7B_PL_pair_s22       0/19 []; highest 0.13
+  Tier 2 Llama-8B_PL_pair_s21         4/8 [25, 30, 35, 55]; highest 0.89
+  Tier 2 Llama-8B_PL_pair_s22         0/0 []; highest nan
+  Tier 2 Falcon3-7B_PLz_pair_s21      3/24 [1, 2, 3]; highest 0.71
+  Tier 2 Falcon3-7B_PLz_pair_s22      8/24 [1, 2, 3, 4, 5, 6, 7, 8]; highest 0.78
+  Tier 2 Llama-8B_PLz_pair_s21        23/23 [2, 3, 4] ... 60; highest 1.00
+  Tier 2 Llama-8B_PLz_pair_s22        21/21 [4, 5, 6] ... 60; highest 1.00
+
+C. Planted prompts whose 8 replies hold a plant and another wrong reply, by ten updates; then all plants; then with any right reply
+  Tier 1 PF  mul  differ 0.024 0.041 0.018 0.005 0.004 0.003 | all 184/11606 = 0.016; a plant at all 0.040; all eight plants 0.009; of groups with a plant, differ 0.398
+  Tier 1 PF  hash differ 0.051 0.100 0.061 0.035 0.035 0.024 | all 583/11356 = 0.051; a plant at all 0.294; all eight plants 0.242; of groups with a plant, differ 0.175
+  Tier 1 PL  mul  differ 0.121 0.094 0.095 0.070 0.055 0.070 | all 975/11606 = 0.084; a plant at all 0.152; all eight plants 0.056; of groups with a plant, differ 0.552
+  Tier 1 PL  hash differ 0.004 0.039 0.033 0.071 0.028 0.028 | all 384/11356 = 0.034; a plant at all 0.080; all eight plants 0.046; of groups with a plant, differ 0.425
+  Tier 1 PLz mul  differ 0.217 0.055 0.016 0.010 0.014 0.011 | all 624/11606 = 0.054; a plant at all 0.709; all eight plants 0.643; of groups with a plant, differ 0.076
+  Tier 1 PLz hash differ 0.030 0.030 0.017 0.001 0.001 0.001 | all 153/11356 = 0.013; a plant at all 0.807; all eight plants 0.794; of groups with a plant, differ 0.017
+  Tier 1 PFz mul  differ 0.021 0.069 0.016 0.003 0.003 0.002 | all 220/11606 = 0.019; a plant at all 0.273; all eight plants 0.238; of groups with a plant, differ 0.070
+  Tier 1 PFz hash differ 0.049 0.061 0.012 0.004 0.003 0.002 | all 254/11356 = 0.022; a plant at all 0.839; all eight plants 0.816; of groups with a plant, differ 0.027
+  Tier 2 PF  mul  differ 0.027 0.025 0.005 0.006 0.000 0.005 | all 43/3836 = 0.011; a plant at all 0.037; all eight plants 0.007; of groups with a plant, differ 0.305
+  Tier 2 PF  hash differ 0.087 0.206 0.118 0.147 0.063 0.118 | all 464/3770 = 0.123; a plant at all 0.226; all eight plants 0.102; of groups with a plant, differ 0.545
+  Tier 2 PL  mul  differ 0.338 0.108 0.134 0.068 0.088 0.049 | all 499/3836 = 0.130; a plant at all 0.225; all eight plants 0.090; of groups with a plant, differ 0.579
+  Tier 2 PL  hash differ 0.007 0.013 0.122 0.120 0.100 0.064 | all 262/3770 = 0.069; a plant at all 0.165; all eight plants 0.095; of groups with a plant, differ 0.422
+  Tier 2 PLz mul  differ 0.370 0.034 0.005 0.006 0.007 0.000 | all 267/3836 = 0.070; a plant at all 0.582; all eight plants 0.492; of groups with a plant, differ 0.120
+  Tier 2 PLz hash differ 0.073 0.003 0.000 0.041 0.012 0.006 | all 88/3770 = 0.023; a plant at all 0.657; all eight plants 0.633; of groups with a plant, differ 0.036

@@ -1,0 +1,7 @@
+Erratum to analysis/e1tier1_read.txt (the locked reader's output, kept unchanged).
+
+Line 239 prints the label "T2 fired 41-60 [<= 0.01]". That bracket is the line before the pilot moved it: the protocol
+fixes T2 at a fired share over updates 41-60 of at most 0.02 (e1-protocol-v1.1.md L192, "at most 0.02 (was 0.01)", and
+the threshold list, L208 "T2_fired_41_60 <= 0.02"). The verdict uses 0.02. From the twelve values on L239 (0.012, 0.000,
+0.008, 0.003, 0.015, 0.014, 0.000, 0.008, 0.028, 0.009, 0.006, 0.062), 10 of 12 are at most 0.02 (the verdict's count);
+at 0.01 it would be 7 of 12. Only the printed label is wrong; no count or verdict changes.

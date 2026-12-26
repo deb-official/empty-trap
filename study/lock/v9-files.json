@@ -1,0 +1,39 @@
+{
+ "protocol": "v9",
+ "written": "2026-12-19 16:45 EST, before any judged run",
+ "files_sha256": {
+  "protocol-v9.md": "3b570b2700bb320ceec6644444e385773bc8bee45fb699b9ed6cc302863242eb",
+  "jobs/start_test9.py": "1fea4e7072c18342f9397d52a19fd3b6ab6ccbf6574193a36f21c813bb673a45",
+  "jobs/gate_heads9.py": "c6f1c06b11318030dec0e74a8cf5b9328dd64c9291c2887f774739facf3e25f0",
+  "analysis/v9_read.py": "f76293e925d035c043860655654581e3a90a434f1a8ff2f9b7ac5db01056e4a4",
+  "jobs/v9-run.sh": "07d84d105b4e1f0cf55765b129425a4da3c331f1cdd65941d79c15c824b038d2",
+  "jobs/v9_fill_hashes.sh": "58d6bfdfcf439f633f0a879ce635f0bf63a4898bfdb4b0e9f6b462630bfa2c03",
+  "jobs/v9_lock_json.py": "a3877d5f0d525fcbbcc22d8f983ff7da10d84f90933a95bd685704ca42936a37"
+ },
+ "imported_unchanged_sha256": {
+  "jobs/start_test8.py": "2b3ea200a055a512ec2e7e2eee3d08aa99cde0d5c37277edfe1ceb362f727900",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "jobs/order_pilot.py": "efb061eab0e498f95e9f638746a4599632ced00b638e06d2395c55dd82690a93",
+  "lock/v3-node/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d",
+  "lock/v9-node/induction.py": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b",
+  "lock/v9-node/Qwen3-8B-knockout.jsonl.gz": "600086f270209a2abaef3a7580676024ec652f94343a5ba6cba3335e2d85d145",
+  "lock/v9-node/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+  "lock/v9-node/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+  "lock/v9-node/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "lock/v9-node/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "lock/v9-node/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752"
+ },
+ "code": {
+  "src": "as lock/v7-files.json's code block (commit 090286d, the same imported files)",
+  "induction": "src/empty_trap/induction.py: the release v0.1.0's file (lock/v9-node/induction.py, from `git show v0.1.0:src/empty_trap/induction.py`); 090286d's copy has the same sha256",
+  "package": "src/empty_trap/{__init__,audit,lm,models,problems}.py: 090286d's files (lock/v9-node/<module>.py, from `git show 090286d:src/empty_trap/<module>.py`), imported by pilot_vllm.py and induction.py; __init__.py, audit.py and problems.py differ from the release v0.1.0's, lm.py and models.py are the same",
+  "knockout": "release-induction/Qwen3-8B/knockout.jsonl.gz: the release v0.1.0's results/induction/Qwen3-8B/knockout.jsonl.gz (lock/v9-node/Qwen3-8B-knockout.jsonl.gz)",
+  "node_layout": "~/code-v9: as ~/code-v7 (lock/v7-files.json), with src/empty_trap/pilot_vllm.py = lock/v3-node/pilot_vllm.py, jobs/ and analysis/ as listed, release-induction/Qwen3-8B/knockout.jsonl.gz as above"
+ },
+ "models": {
+  "Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218",
+  "granite-3.3-8b-instruct": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "Falcon3-7B-Instruct": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb"
+ },
+ "model_files": "the sha256 of each model's config.json, weight index (or single weight file), tokenizer_config.json, tokenizer.json, chat_template.jinja (if present) and generation_config.json are written by jobs/v9-run.sh to the run folder's models.sha256 before any job"
+}

@@ -1,0 +1,138 @@
+Do replies that restate the question change Pilots R, U and U2? (2026-12-16; exploratory, after all three were read.)
+
+The pilots' readers take the first number of the reply. A reply such as "9671 x 3304 = 31,953,0.." is then read as 9671. Here the number after the
+first "=", "equals" or "is" that follows an operation sign in the first line is taken instead; where the first line has no operation, the first
+number as before. Replies were cut at 24 tokens, so a restated answer can be cut short: 'short' counts those with fewer digits than the answer.
+Shares are recomputed on the populations that this reading gives (failed, rescued as in each pilot). "was": the pilot's own reading.
+
+Pilot R, q14
+  budget 0: restated 0.007, short 0.006
+  budget 0              was: alone 0.022; failed 782, rescued 486, use +0.615; rescued all 0.00 first 0.00 late 0.51; other all 0.00 first 0.00 late 0.05
+  budget 0              now: alone 0.022; failed 782, rescued 486, use +0.615; rescued all 0.00 first 0.00 late 0.51; other all 0.00 first 0.00 late 0.05
+  budget 512: restated 0.033, short 0.029
+  budget 512            was: alone 0.055; failed 736, rescued 486, use +0.622; rescued all 0.00 first 0.00 late 0.68; other all 0.00 first 0.00 late 0.25
+  budget 512            now: alone 0.055; failed 736, rescued 487, use +0.624; rescued all 0.00 first 0.00 late 0.68; other all 0.00 first 0.00 late 0.25
+  budget 2048: restated 0.001, short 0.000
+  budget 2048           was: alone 0.946; failed 5, rescued 4, use +0.000; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+  budget 2048           now: alone 0.948; failed 5, rescued 4, use +0.000; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+
+Pilot R, q8
+  budget 0: restated 0.003, short 0.000
+  budget 0              was: alone 0.018; failed 785, rescued 591, use +0.750; rescued all 0.00 first 0.00 late 0.93; other all 0.00 first 0.00 late 0.05
+  budget 0              now: alone 0.018; failed 785, rescued 593, use +0.753; rescued all 0.00 first 0.00 late 0.93; other all 0.00 first 0.00 late 0.05
+  budget 512: restated 0.031, short 0.028
+  budget 512            was: alone 0.019; failed 773, rescued 353, use +0.433; rescued all 0.00 first 0.00 late 0.66; other all 0.00 first 0.00 late 0.25
+  budget 512            now: alone 0.019; failed 773, rescued 353, use +0.433; rescued all 0.00 first 0.00 late 0.66; other all 0.00 first 0.00 late 0.25
+  budget 2048: restated 0.001, short 0.000
+  budget 2048           was: alone 0.948; failed 9, rescued 9, use +0.222; rescued all 0.00 first 0.00 late 0.00; other all nan first nan late nan
+  budget 2048           now: alone 0.948; failed 9, rescued 9, use +0.222; rescued all 0.00 first 0.00 late 0.00; other all nan first nan late nan
+
+Pilot R, r8
+  budget 0: restated 0.985, short 0.365
+  budget 0              was: alone 0.000; failed 800, rescued 0, use +0.000; rescued all nan first nan late nan; other all 0.00 first 0.00 late 0.00
+  budget 0              now: alone 0.001; failed 799, rescued 12, use +0.014; rescued all 0.00 first 0.00 late 0.17; other all 0.00 first 0.00 late 0.00
+  budget 512: restated 0.429, short 0.211
+  budget 512            was: alone 0.172; failed 571, rescued 107, use +0.037; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+  budget 512            now: alone 0.212; failed 512, rescued 104, use +0.014; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+  budget 2048: restated 0.429, short 0.209
+  budget 2048           was: alone 0.172; failed 572, rescued 111, use +0.044; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+  budget 2048           now: alone 0.215; failed 510, rescued 104, use +0.014; rescued all 0.00 first 0.00 late 0.00; other all 0.00 first 0.00 late 0.00
+
+Pilot R, smol
+  budget 0: restated 0.829, short 0.172
+  budget 0              was: alone 0.000; failed 800, rescued 37, use +0.046; rescued all 0.00 first 0.00 late 0.84; other all 0.00 first 0.00 late 0.00
+  budget 0              now: alone 0.003; failed 798, rescued 47, use +0.059; rescued all 0.00 first 0.00 late 0.77; other all 0.00 first 0.00 late 0.00
+  budget 512: restated 0.625, short 0.226
+  budget 512            was: alone 0.064; failed 718, rescued 66, use +0.022; rescued all 0.00 first 0.00 late 0.02; other all 0.00 first 0.00 late 0.01
+  budget 512            now: alone 0.092; failed 677, rescued 84, use +0.043; rescued all 0.00 first 0.00 late 0.04; other all 0.00 first 0.00 late 0.04
+  budget 2048: restated 0.204, short 0.014
+  budget 2048           was: alone 0.451; failed 264, rescued 102, use -0.015; rescued all 0.00 first 0.00 late 0.03; other all 0.00 first 0.00 late 0.00
+  budget 2048           now: alone 0.599; failed 163, rescued 69, use +0.012; rescued all 0.00 first 0.00 late 0.03; other all 0.00 first 0.00 late 0.00
+
+Pilot U
+  fal fwd: restated 0.010, short 0.000
+  fal fwd               was: alone 0.001; failed 1498, rescued 747, use +0.499; rescued all 0.00 p1 0.00 p2 0.00 p3 0.09 p4 0.82 p5 0.91 p6 0.87 p7 0.84 p8 0.65; other all 0.00 p1 0.00 p7 0.07
+  fal fwd               now: alone 0.001; failed 1498, rescued 748, use +0.499; rescued all 0.00 p1 0.00 p2 0.00 p3 0.09 p4 0.82 p5 0.91 p6 0.87 p7 0.84 p8 0.66; other all 0.00 p1 0.00 p7 0.07
+  fal rev: restated 0.003, short 0.000
+  fal rev               was: alone 0.000; failed 1500, rescued 12, use +0.008; rescued all 0.00 p1 0.67 p2 0.92 p3 1.00 p4 1.00 p5 1.00 p6 0.83 p7 0.00 p8 0.00; other all 0.01 p1 0.00 p7 0.01
+  fal rev               now: alone 0.000; failed 1500, rescued 12, use +0.008; rescued all 0.00 p1 0.67 p2 0.92 p3 1.00 p4 1.00 p5 1.00 p6 0.83 p7 0.00 p8 0.00; other all 0.01 p1 0.00 p7 0.01
+  ll fwd: restated 0.006, short 0.005
+  ll fwd                was: alone 0.000; failed 1500, rescued 453, use +0.302; rescued all 0.00 p1 0.00 p2 0.00 p3 0.01 p4 0.68 p5 0.79 p6 0.79 p7 0.91 p8 0.88; other all 0.00 p1 0.00 p7 0.03
+  ll fwd                now: alone 0.000; failed 1500, rescued 454, use +0.303; rescued all 0.00 p1 0.00 p2 0.00 p3 0.01 p4 0.68 p5 0.79 p6 0.78 p7 0.91 p8 0.88; other all 0.00 p1 0.00 p7 0.03
+  ll rev: restated 0.045, short 0.036
+  ll rev                was: alone 0.000; failed 1500, rescued 0, use +0.000; rescued all nan p1 nan p2 nan p3 nan p4 nan p5 nan p6 nan p7 nan p8 nan; other all 0.00 p1 0.00 p7 0.00
+  ll rev                now: alone 0.000; failed 1500, rescued 0, use +0.000; rescued all nan p1 nan p2 nan p3 nan p4 nan p5 nan p6 nan p7 nan p8 nan; other all 0.00 p1 0.00 p7 0.00
+  q14 fwd: restated 0.027, short 0.016
+  q14 fwd               was: alone 0.002; failed 1497, rescued 1111, use +0.740; rescued all 0.00 p1 0.00 p2 0.00 p3 0.03 p4 0.68 p5 0.92 p6 0.90 p7 0.68 p8 0.19; other all 0.00 p1 0.00 p7 0.05
+  q14 fwd               now: alone 0.002; failed 1497, rescued 1111, use +0.740; rescued all 0.00 p1 0.00 p2 0.00 p3 0.03 p4 0.68 p5 0.92 p6 0.90 p7 0.68 p8 0.19; other all 0.00 p1 0.00 p7 0.05
+  q14 rev: restated 0.036, short 0.002
+  q14 rev               was: alone 0.000; failed 1500, rescued 43, use +0.029; rescued all 0.00 p1 0.60 p2 0.81 p3 0.95 p4 0.91 p5 0.86 p6 0.74 p7 0.07 p8 0.00; other all 0.01 p1 0.02 p7 0.02
+  q14 rev               now: alone 0.000; failed 1500, rescued 43, use +0.029; rescued all 0.00 p1 0.60 p2 0.81 p3 0.95 p4 0.91 p5 0.86 p6 0.74 p7 0.07 p8 0.00; other all 0.01 p1 0.02 p7 0.02
+  q32 fwd: restated 0.027, short 0.012
+  q32 fwd               was: alone 0.006; failed 1491, rescued 1117, use +0.746; rescued all 0.00 p1 0.00 p2 0.00 p3 0.02 p4 0.61 p5 0.94 p6 0.94 p7 0.68 p8 0.27; other all 0.00 p1 0.00 p7 0.06
+  q32 fwd               now: alone 0.006; failed 1491, rescued 1117, use +0.746; rescued all 0.00 p1 0.00 p2 0.00 p3 0.02 p4 0.61 p5 0.94 p6 0.94 p7 0.68 p8 0.27; other all 0.00 p1 0.00 p7 0.06
+  q32 rev: restated 0.025, short 0.004
+  q32 rev               was: alone 0.000; failed 1500, rescued 9, use +0.006; rescued all 0.00 p1 0.67 p2 0.78 p3 0.67 p4 0.67 p5 0.44 p6 0.22 p7 0.00 p8 0.00; other all 0.00 p1 0.00 p7 0.01
+  q32 rev               now: alone 0.000; failed 1500, rescued 9, use +0.006; rescued all 0.00 p1 0.67 p2 0.78 p3 0.67 p4 0.67 p5 0.44 p6 0.22 p7 0.00 p8 0.00; other all 0.00 p1 0.00 p7 0.01
+  q4 fwd: restated 0.029, short 0.022
+  q4 fwd                was: alone 0.000; failed 1500, rescued 877, use +0.584; rescued all 0.00 p1 0.00 p2 0.00 p3 0.05 p4 0.81 p5 0.96 p6 0.96 p7 0.90 p8 0.85; other all 0.00 p1 0.00 p7 0.05
+  q4 fwd                now: alone 0.000; failed 1500, rescued 878, use +0.585; rescued all 0.00 p1 0.00 p2 0.00 p3 0.05 p4 0.81 p5 0.96 p6 0.96 p7 0.90 p8 0.85; other all 0.00 p1 0.00 p7 0.05
+  q4 rev: restated 0.074, short 0.015
+  q4 rev                was: alone 0.000; failed 1500, rescued 13, use +0.009; rescued all 0.00 p1 0.62 p2 0.92 p3 0.77 p4 0.77 p5 0.85 p6 0.62 p7 0.00 p8 0.00; other all 0.01 p1 0.00 p7 0.01
+  q4 rev                now: alone 0.000; failed 1500, rescued 13, use +0.009; rescued all 0.00 p1 0.62 p2 0.92 p3 0.77 p4 0.77 p5 0.85 p6 0.62 p7 0.00 p8 0.00; other all 0.01 p1 0.00 p7 0.01
+  q8 fwd: restated 0.012, short 0.000
+  q8 fwd                was: alone 0.002; failed 1497, rescued 1124, use +0.749; rescued all 0.00 p1 0.00 p2 0.00 p3 0.09 p4 0.79 p5 0.97 p6 0.97 p7 0.94 p8 0.77; other all 0.00 p1 0.00 p7 0.05
+  q8 fwd                now: alone 0.002; failed 1497, rescued 1125, use +0.749; rescued all 0.00 p1 0.00 p2 0.00 p3 0.09 p4 0.79 p5 0.97 p6 0.97 p7 0.94 p8 0.77; other all 0.00 p1 0.00 p7 0.05
+  q8 rev: restated 0.018, short 0.000
+  q8 rev                was: alone 0.000; failed 1500, rescued 23, use +0.015; rescued all 0.00 p1 0.91 p2 0.65 p3 0.78 p4 0.74 p5 0.83 p6 0.70 p7 0.00 p8 0.00; other all 0.00 p1 0.01 p7 0.01
+  q8 rev                now: alone 0.000; failed 1500, rescued 23, use +0.015; rescued all 0.00 p1 0.91 p2 0.65 p3 0.78 p4 0.74 p5 0.83 p6 0.70 p7 0.00 p8 0.00; other all 0.00 p1 0.01 p7 0.01
+  smol fwd: restated 0.516, short 0.236
+  smol fwd              was: alone 0.000; failed 1500, rescued 260, use +0.173; rescued all 0.00 p1 0.00 p2 0.00 p3 0.02 p4 0.92 p5 0.96 p6 0.92 p7 0.88 p8 0.67; other all 0.00 p1 0.00 p7 0.01
+  smol fwd              now: alone 0.001; failed 1499, rescued 323, use +0.215; rescued all 0.00 p1 0.00 p2 0.00 p3 0.02 p4 0.92 p5 0.96 p6 0.93 p7 0.88 p8 0.61; other all 0.00 p1 0.00 p7 0.02
+  smol rev: restated 0.638, short 0.345
+  smol rev              was: alone 0.000; failed 1500, rescued 0, use +0.000; rescued all nan p1 nan p2 nan p3 nan p4 nan p5 nan p6 nan p7 nan p8 nan; other all 0.00 p1 0.00 p7 0.00
+  smol rev              now: alone 0.000; failed 1500, rescued 0, use +0.000; rescued all nan p1 nan p2 nan p3 nan p4 nan p5 nan p6 nan p7 nan p8 nan; other all 0.00 p1 0.00 p7 0.00
+
+Pilot U2
+  fal fwd: restated 0.001, short 0.000
+  fal fwd               was: alone 0.004; failed 1494, rescued 1216, use +0.813; rescued p4 0.84 p5 0.92 p6 0.92 p7 0.86 p8 0.68; other p7 0.20
+  fal fwd               now: alone 0.004; failed 1494, rescued 1216, use +0.813; rescued p4 0.84 p5 0.92 p6 0.92 p7 0.86 p8 0.68; other p7 0.20
+  fal rev: restated 0.001, short 0.000
+  fal rev               was: alone 0.000; failed 1500, rescued 1476, use +0.984; rescued p1 1.00 p2 1.00 p3 1.00 p4 1.00 p5 1.00; other p1 0.17
+  fal rev               now: alone 0.000; failed 1500, rescued 1476, use +0.984; rescued p1 1.00 p2 1.00 p3 1.00 p4 1.00 p5 1.00; other p1 0.17
+  ll fwd: restated 0.001, short 0.001
+  ll fwd                was: alone 0.000; failed 1500, rescued 963, use +0.642; rescued p4 0.74 p5 0.87 p6 0.87 p7 0.95 p8 0.94; other p7 0.08
+  ll fwd                now: alone 0.000; failed 1500, rescued 961, use +0.641; rescued p4 0.74 p5 0.87 p6 0.87 p7 0.95 p8 0.94; other p7 0.08
+  ll rev: restated 0.019, short 0.012
+  ll rev                was: alone 0.000; failed 1500, rescued 1452, use +0.968; rescued p1 1.00 p2 0.99 p3 0.98 p4 0.99 p5 0.99; other p1 0.08
+  ll rev                now: alone 0.000; failed 1500, rescued 1443, use +0.962; rescued p1 0.99 p2 0.99 p3 0.98 p4 0.99 p5 0.98; other p1 0.19
+  q14 fwd: restated 0.000, short 0.000
+  q14 fwd               was: alone 0.009; failed 1487, rescued 1435, use +0.962; rescued p4 0.68 p5 0.93 p6 0.92 p7 0.70 p8 0.16; other p7 0.29
+  q14 fwd               now: alone 0.009; failed 1487, rescued 1435, use +0.962; rescued p4 0.68 p5 0.93 p6 0.92 p7 0.70 p8 0.16; other p7 0.29
+  q14 rev: restated 0.002, short 0.000
+  q14 rev               was: alone 0.000; failed 1500, rescued 1461, use +0.974; rescued p1 1.00 p2 1.00 p3 0.99 p4 0.99 p5 0.98; other p1 0.10
+  q14 rev               now: alone 0.000; failed 1500, rescued 1461, use +0.974; rescued p1 1.00 p2 1.00 p3 0.99 p4 0.99 p5 0.98; other p1 0.10
+  q32 fwd: restated 0.000, short 0.000
+  q32 fwd               was: alone 0.009; failed 1486, rescued 1393, use +0.933; rescued p4 0.61 p5 0.96 p6 0.95 p7 0.73 p8 0.26; other p7 0.10
+  q32 fwd               now: alone 0.009; failed 1486, rescued 1393, use +0.933; rescued p4 0.61 p5 0.96 p6 0.95 p7 0.73 p8 0.26; other p7 0.10
+  q32 rev: restated 0.002, short 0.000
+  q32 rev               was: alone 0.000; failed 1500, rescued 1155, use +0.770; rescued p1 0.96 p2 0.95 p3 0.95 p4 0.94 p5 0.82; other p1 0.12
+  q32 rev               now: alone 0.000; failed 1500, rescued 1155, use +0.770; rescued p1 0.96 p2 0.95 p3 0.95 p4 0.94 p5 0.82; other p1 0.12
+  q4 fwd: restated 0.000, short 0.000
+  q4 fwd                was: alone 0.003; failed 1495, rescued 1440, use +0.963; rescued p4 0.88 p5 0.99 p6 0.99 p7 0.97 p8 0.91; other p7 0.27
+  q4 fwd                now: alone 0.003; failed 1495, rescued 1440, use +0.963; rescued p4 0.88 p5 0.99 p6 0.99 p7 0.97 p8 0.91; other p7 0.27
+  q4 rev: restated 0.003, short 0.001
+  q4 rev                was: alone 0.000; failed 1500, rescued 1490, use +0.993; rescued p1 1.00 p2 0.99 p3 1.00 p4 1.00 p5 0.99; other p1 0.00
+  q4 rev                now: alone 0.000; failed 1500, rescued 1490, use +0.993; rescued p1 1.00 p2 0.99 p3 1.00 p4 1.00 p5 0.99; other p1 0.00
+  q8 fwd: restated 0.000, short 0.000
+  q8 fwd                was: alone 0.005; failed 1492, rescued 1420, use +0.948; rescued p4 0.79 p5 0.98 p6 0.98 p7 0.96 p8 0.77; other p7 0.17
+  q8 fwd                now: alone 0.005; failed 1492, rescued 1420, use +0.948; rescued p4 0.79 p5 0.98 p6 0.98 p7 0.96 p8 0.77; other p7 0.17
+  q8 rev: restated 0.001, short 0.000
+  q8 rev                was: alone 0.000; failed 1500, rescued 1469, use +0.979; rescued p1 0.99 p2 0.99 p3 0.99 p4 0.99 p5 0.99; other p1 0.03
+  q8 rev                now: alone 0.000; failed 1500, rescued 1469, use +0.979; rescued p1 0.99 p2 0.99 p3 0.99 p4 0.99 p5 0.99; other p1 0.03
+  smol fwd: restated 0.058, short 0.053
+  smol fwd              was: alone 0.000; failed 1500, rescued 1405, use +0.937; rescued p4 0.98 p5 0.97 p6 0.96 p7 0.93 p8 0.71; other p7 0.12
+  smol fwd              now: alone 0.000; failed 1500, rescued 1405, use +0.937; rescued p4 0.98 p5 0.97 p6 0.96 p7 0.93 p8 0.71; other p7 0.12
+  smol rev: restated 0.093, short 0.082
+  smol rev              was: alone 0.000; failed 1500, rescued 743, use +0.495; rescued p1 0.93 p2 0.92 p3 0.80 p4 0.80 p5 0.80; other p1 0.08
+  smol rev              now: alone 0.000; failed 1500, rescued 741, use +0.494; rescued p1 0.92 p2 0.92 p3 0.80 p4 0.80 p5 0.80; other p1 0.08

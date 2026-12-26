@@ -1,0 +1,143 @@
+{
+ "protocol": "v12",
+ "written": "2026-12-25 17:32 EST, before the screen",
+ "files_sha256": {
+  "jobs/bigmath12.py": "f653c69e10a80cc209237516f77d6741ed1358d79c5a8a162d5dd8b19c489b64",
+  "jobs/prepare_bigmath12.py": "0b767976bc89de73782fa668f25873484e076e53068899d1408f78db5cf82e7e",
+  "jobs/think_v12.py": "6021fb092d00b719315ebafa0207d7eb2ddf56fecbaee5464b8a92b60df854cf",
+  "jobs/v12_verify.py": "069e382e0ab894e3df833abecb304e51c88c2c32422747ab268c11cbab0b53b1",
+  "jobs/v12_fill_hashes.py": "57b2c2175141014ba0a61eb683c34f35dc0cc52d61f18281405e3fe729059bc8",
+  "jobs/v12_lock_json.py": "6268d22a4303dc020873c358b5145ed178e58da8e1bf4a3e6d8646f526c77646",
+  "jobs/v12-run.sh": "8946955eb843427cc26b191a107dd34a0d144156212bc6993d447551f9878bd3",
+  "jobs/v12-explorer.sbatch": "08f3ad7fbd3031b2407fdb2167311e9a98481b194f06a68942668c0247970ec2",
+  "jobs/v12-read.sbatch": "54b529881c4ee587f8648baeee71d26dd7805f93d3ace38c028f2c140f5c00ce",
+  "jobs/v12-lambda-setup.sh": "4ea7050c8f9dfd1260c91c299853590b7366ba5e2dcfc0b9851acb6d57db7901",
+  "analysis/v12_read.py": "b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "lock/v3-node/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d",
+  "lock/v9-node/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+  "lock/v9-node/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+  "lock/v9-node/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "lock/v9-node/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "lock/v9-node/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752",
+  "lock/v9-node/induction.py": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b",
+  "lock/v12-model-hashes.tsv": "dbd86853b8fa07cc680d004ed52593edace15704d2c667aba8106d399d263522",
+  "lock/v12-models.json": "3dc342fcd5ab6d278643eefb58f2728f077ddcd2dc53d19511897a2cdfe66dc1",
+  "lock/v12-environment.json": "ddfe920846a90ccfec2339baaf792c153b419e2f18922a25647bb9421dfb90fe",
+  "jobs/v12-hashes.json": "858977e9b6a1eab764266ef0eb5c95434919fa469bfffcd6769630413a7014b3",
+  "protocol-v12.md": "eebb92692ec90b99aa3d082e5accfc6d2ed1edd9408f5f0785125d84bf98bc1d",
+  "analysis/v12_smoke.txt": "efe3b487ed9ba7b058d034c7bf702e331b079abcd88f2520bb9f6b0e79255f3b",
+  "reviews/v12-prelock-review.md": "79e140474598006749d83ea07335b8de0848733d623f4827842aa34bb8e7b6d5"
+ },
+ "node_files": {
+  "jobs/bigmath12.py": "f653c69e10a80cc209237516f77d6741ed1358d79c5a8a162d5dd8b19c489b64",
+  "jobs/prepare_bigmath12.py": "0b767976bc89de73782fa668f25873484e076e53068899d1408f78db5cf82e7e",
+  "jobs/think_v12.py": "6021fb092d00b719315ebafa0207d7eb2ddf56fecbaee5464b8a92b60df854cf",
+  "jobs/v12_verify.py": "069e382e0ab894e3df833abecb304e51c88c2c32422747ab268c11cbab0b53b1",
+  "jobs/v12_fill_hashes.py": "57b2c2175141014ba0a61eb683c34f35dc0cc52d61f18281405e3fe729059bc8",
+  "jobs/v12_lock_json.py": "6268d22a4303dc020873c358b5145ed178e58da8e1bf4a3e6d8646f526c77646",
+  "jobs/v12-run.sh": "8946955eb843427cc26b191a107dd34a0d144156212bc6993d447551f9878bd3",
+  "jobs/v12-explorer.sbatch": "08f3ad7fbd3031b2407fdb2167311e9a98481b194f06a68942668c0247970ec2",
+  "jobs/v12-read.sbatch": "54b529881c4ee587f8648baeee71d26dd7805f93d3ace38c028f2c140f5c00ce",
+  "jobs/v12-lambda-setup.sh": "4ea7050c8f9dfd1260c91c299853590b7366ba5e2dcfc0b9851acb6d57db7901",
+  "analysis/v12_read.py": "b160c5c8a282b91a47182415a5fced93b681c4c4fd33471fdb08f8792fe37ae1",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "src/empty_trap/pilot_vllm.py": "ca9eb43dab7bc0e4fdc587b669d586c778bb605bdb955393288fc524ff6d5d4d",
+  "src/empty_trap/__init__.py": "3f914829e5673e6fbae42d70b04ec9f6a286e08d1ea98877778fb929849cfac6",
+  "src/empty_trap/audit.py": "265b448b1fda51f263a2178c0ae35ff82fe9f5e376a31b660fe93921376967d2",
+  "src/empty_trap/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "src/empty_trap/models.py": "4975ce46a2f0646323e18326cc43c6f739f8bdf76b6320c3b9c8e01ec9ac3e02",
+  "src/empty_trap/problems.py": "546dbfdaa463ec57b99377419f44e8a51db0a256134aaec73c064996d626f752",
+  "src/empty_trap/induction.py": "65f855fafa8944eb182a83c8d8c97629cc5d4d5ab91dc495da2ca45e7457ec7b",
+  "lock/v12-model-hashes.tsv": "dbd86853b8fa07cc680d004ed52593edace15704d2c667aba8106d399d263522",
+  "lock/v12-models.json": "3dc342fcd5ab6d278643eefb58f2728f077ddcd2dc53d19511897a2cdfe66dc1",
+  "lock/v12-environment.json": "ddfe920846a90ccfec2339baaf792c153b419e2f18922a25647bb9421dfb90fe"
+ },
+ "data_sha256": {
+  "pool.jsonl": "ee872a3be99372b78d44af61f4379fab3ec86808608044a0c9e263f4cfbc8ede"
+ },
+ "models": {
+  "Llama-3.1-8B-Instruct": {
+   "repo": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+   "template_date": "26 Jul 2024",
+   "max_prompt_tokens": {
+    "reasoning": 536,
+    "direct": 488
+   },
+   "render_job": 12924020
+  },
+  "Falcon3-7B-Instruct": {
+   "repo": "tiiuae/Falcon3-7B-Instruct",
+   "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+   "chat_template_sha256": "914ccd80356f5822d1a50d97546e37f60c04ed831fe431aa40346574ec266901",
+   "template_date": null,
+   "max_prompt_tokens": {
+    "reasoning": 618,
+    "direct": 567
+   },
+   "render_job": 12924020
+  },
+  "Mistral-7B-Instruct-v0.3": {
+   "repo": "mistralai/Mistral-7B-Instruct-v0.3",
+   "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+   "chat_template_sha256": "e16746b40344d6c5b5265988e0328a0bf7277be86f1c335156eae07e29c82826",
+   "template_date": null,
+   "max_prompt_tokens": {
+    "reasoning": 566,
+    "direct": 515
+   },
+   "render_job": 12924020
+  }
+ },
+ "environment": {
+  "python": "3.11.16",
+  "vllm": "0.29.0",
+  "torch": "2.13.0+cu129",
+  "transformers": "5.17.0",
+  "numpy": "2.3.5",
+  "huggingface_hub": "1.31.0",
+  "conversion_only_pyarrow": "27.0.0"
+ },
+ "model_files_sha256": {
+  "Falcon3-7B-Instruct/config.json": "7a8b434b91929e25bc2b96a5adf2b29f8e822a8bdbd249ce1fb09e2fa12beda7",
+  "Falcon3-7B-Instruct/model.safetensors.index.json": "bfffd8bf721c4c6ca684a88cf25c330dbab58dbb7eb564fb388e582fd661a65c",
+  "Falcon3-7B-Instruct/tokenizer_config.json": "2e6f9ee711000ac383a007148159f3b9d8b23bf32efc593f1156c6ba65cddaef",
+  "Falcon3-7B-Instruct/tokenizer.json": "96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a",
+  "Falcon3-7B-Instruct/generation_config.json": "615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e",
+  "Falcon3-7B-Instruct/special_tokens_map.json": "1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37",
+  "Falcon3-7B-Instruct/model-00001-of-00004.safetensors": "07e279c8c6075600e5dc795364efff8897de0f0c22a1d2d8db79a70adf8edb3f",
+  "Falcon3-7B-Instruct/model-00002-of-00004.safetensors": "c5d6600f34e9972eed3201425ba75c2d58f574655f373ea8b86ddfa37d391f2a",
+  "Falcon3-7B-Instruct/model-00003-of-00004.safetensors": "a96480584a0b5bd09c556e53d952146008bb423e5e12ea9bbd0b60d62f9a2f72",
+  "Falcon3-7B-Instruct/model-00004-of-00004.safetensors": "0b84ea911989e21ebf4ac05018171f73016d8ae72b7904e89289be0b4672a403",
+  "Llama-3.1-8B-Instruct/config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+  "Llama-3.1-8B-Instruct/generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+  "Llama-3.1-8B-Instruct/model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+  "Llama-3.1-8B-Instruct/tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+  "Llama-3.1-8B-Instruct/tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+  "Llama-3.1-8B-Instruct/special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+  "Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+  "Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+  "Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+  "Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+  "Mistral-7B-Instruct-v0.3/config.json": "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99",
+  "Mistral-7B-Instruct-v0.3/generation_config.json": "b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9",
+  "Mistral-7B-Instruct-v0.3/model.safetensors.index.json": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016",
+  "Mistral-7B-Instruct-v0.3/params.json": "8a64b8657de37af1f828eef1517dc186247938d66e7fea2c78c31d5b9071efe6",
+  "Mistral-7B-Instruct-v0.3/tokenizer_config.json": "0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2",
+  "Mistral-7B-Instruct-v0.3/tokenizer.json": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+  "Mistral-7B-Instruct-v0.3/special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+  "Mistral-7B-Instruct-v0.3/model-00001-of-00003.safetensors": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+  "Mistral-7B-Instruct-v0.3/model-00002-of-00003.safetensors": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+  "Mistral-7B-Instruct-v0.3/model-00003-of-00003.safetensors": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca"
+ },
+ "smoke_output_sha256": "efe3b487ed9ba7b058d034c7bf702e331b079abcd88f2520bb9f6b0e79255f3b",
+ "prelock_review_sha256": "79e140474598006749d83ea07335b8de0848733d623f4827842aa34bb8e7b6d5",
+ "screen_rule": "all six model-mode cells; the locked reader writes admissions before any judged task",
+ "judged_parts": {
+  "reasoning": 12,
+  "direct": 2
+ },
+ "public_action": "the lock commit hash is published before the screen only after the author's explicit OK"
+}

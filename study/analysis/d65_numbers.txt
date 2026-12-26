@@ -1,0 +1,12 @@
+1. The minimum count of pairs for the test's noise (9.3): one model at a true 1 nat, its whole-number SD over n pairs
+  n  14: standard error 0.196 of the SD; chance of reading 1.14 nats or more 0.204; 1.10 or more 0.264
+  n  50: standard error 0.101 of the SD; chance of reading 1.14 nats or more 0.077; 1.10 or more 0.149
+  n 100: standard error 0.071 of the SD; chance of reading 1.14 nats or more 0.024; 1.10 or more 0.076
+  n 200: standard error 0.050 of the SD; chance of reading 1.14 nats or more 0.003; 1.10 or more 0.023
+
+2. The cap's chance near 2 nats (analysis/v2_simtest_n2.0.txt, its rerun block; 8 seeds)
+  points: u +0.181 (n 918), s1 +0.183 (n 929), s2 +0.168 (n 922), s3 +0.188 (n 931), t1 +0.202 (n 928), t2 +0.177 (n 922), t3 +0.163 (n 914), t4 +0.165 (n 915)
+  h from the first four seeds 0.0089; the first rise's line 0.20; a new seed reaching 0.20 less h, 0.1911, raises the line once more, above the cap 0.20
+  from the first four points: mean +0.1800, SD 0.0085: per new seed 0.096; one of four new seeds 0.33
+  from all eight points: mean +0.1784, SD 0.0131: per new seed 0.165; one of four new seeds 0.51
+  (the new seeds' own points: +0.202, +0.177, +0.163, +0.165; 1 of 4 reach 0.1911)
