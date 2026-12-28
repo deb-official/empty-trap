@@ -62,6 +62,8 @@ def main(names, manifest=False):
             Path("reproduce-v12-admitted.json").unlink(missing_ok=True)
             Path("reproduce-v12-admitted.json.tmp").unlink(missing_ok=True)
         started = time.time()
+        heldout_json = ROOT / "analysis/v2_heldout_audit.json"
+        expected_heldout_json = heldout_json.read_bytes() if name == "v2_heldout_audit" else None
         run = subprocess.run([sys.executable, "-I", "-B", *args], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         want = (ROOT / "analysis" / (name + ".txt")).read_text()
         same = run.returncode == 0 and clean(run.stdout) == clean(want)
@@ -69,6 +71,8 @@ def main(names, manifest=False):
             produced = Path("reproduce-v12-admitted.json")
             expected = ROOT / "data/v12/runs/admitted.json"
             same = same and produced.is_file() and produced.read_bytes() == expected.read_bytes()
+        if name == "v2_heldout_audit":
+            same = same and heldout_json.is_file() and heldout_json.read_bytes() == expected_heldout_json
         bad += not same
         print(f"{'same  ' if same else 'DIFFERS'} {name}  ({time.time() - started:.0f} s)", flush=True)
         if not same:
