@@ -46,6 +46,7 @@
  "v2_report": ["analysis/v2_analysis.py", "analysis/v2_manifest.json", "--workers", "8", "--lock", "6b9755f922148aa844734dba9fcd19bc72d81fee"],
  "v2_report_corrected": ["analysis/v2_analysis_corrected.py", "analysis/v2_manifest.json", "--workers", "8", "--lock", "6b9755f922148aa844734dba9fcd19bc72d81fee"],
  "v2_heldout_audit": ["analysis/v2_heldout_audit.py", "--workers", "8"],
+ "robustness_package": ["analysis/robustness_package.py"],
  "v2_report_diff": ["analysis/v2_report_diff.py", "analysis/v2_report.txt", "analysis/v2_report_corrected.txt"],
  "v3_screen": ["analysis/v3_screen_read.py", "data/v3screen/*.jsonl"],
  "v3_A": ["analysis/v3_read.py", "A", "lock/v3-families.json", "data/v3runs/A-q4.jsonl", "data/v3runs/A-q32.jsonl", "data/v3runs/A-granite.jsonl"],

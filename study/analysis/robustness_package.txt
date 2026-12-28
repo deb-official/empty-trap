@@ -1,0 +1,289 @@
+Post-hoc robustness package from stored v2, E1 and v11 outputs; CPU only.
+
+The audit population, split, strict readout, calibration gates, family weights and 10,000 family-then-question
+redraws are those of analysis/v2_heldout_audit.py. The all-digit plant is added beside first and late, return-only
+and opposite-half calibrated. Existing first/late point estimates and calibration decisions must agree exactly with
+the stored held-out JSON; its published estimates remain the retrospective primary analysis. All-digit operating
+characteristics and all-plant paired contrasts are post-hoc robustness. No item is filtered by an outcome. Undefined
+conditional rates remain null. The release's exact matched plant is unavailable in v2 and receives no operating row.
+
+Training statements T1--T9 are clustered post-hoc by model, with seeds nested within model and tiers kept separate.
+Within a model, a strict seed majority makes a clause true or false and a tie makes it mixed. Across planned models,
+at least 80% true makes a clause hold and at least half false makes it fail; otherwise it is undecided. Locked
+multi-clause combination rules are reused unchanged. Original run-level verdicts are preserved and printed beside
+this analysis. Continuous contrasts pair model and seed, average seeds within model, then models equally, using the
+locked reader's model-mean t-interval (none for two models). New arm complements are post-hoc.
+
+Protocol v11's R1 is a post-hoc near-capability control, not a prespecified matched arm. Its calibration accuracy
+and log-probability, held-out accuracy, routes and readability are reported beside induction ablation, all R0--R9,
+and the adverse random_3 and R9 controls. R1-minus-induction intervals use 2,000 common problem redraws. Calibration
+log-probability has no item-level interval because only set aggregates were stored. Each route set keeps its own
+locked failed-at-six denominator. Falcon has no comparable near match and is reported descriptively.
+
+=== Held-out audit regression
+{"checks": 574, "first_late_calibration_and_points": "identical", "max_absolute_point_difference": 0, "published_first_late_intervals": "retained from retrospective primary output"}
+
+=== Equal-family operating characteristics (first/late published; all post-hoc)
+always_clear: coverage 1.000 [1.000, 1.000]; residual rescue 0.211 [0.107, 0.304]; reduction 0.000 [0.000, 0.000]; residual use 0.211 [0.107, 0.303]; false alarms 0.000 [0.000, 0.000]; adjusted 0.000 [0.000, 0.000]
+first_calibrated: coverage 0.000 [0.000, 0.000]; residual rescue --; reduction --; residual use --; false alarms --; adjusted --
+first_uncalibrated: coverage 1.000 [1.000, 1.000]; residual rescue 0.211 [0.107, 0.304]; reduction 0.000 [0.000, 0.000]; residual use 0.211 [0.107, 0.303]; false alarms 0.000 [0.000, 0.000]; adjusted 0.000 [0.000, 0.000]
+all_calibrated: coverage 0.000 [0.000, 0.000]; residual rescue --; reduction --; residual use --; false alarms --; adjusted --
+all_uncalibrated: coverage 1.000 [1.000, 1.000]; residual rescue 0.211 [0.107, 0.304]; reduction 0.000 [0.000, 0.000]; residual use 0.211 [0.107, 0.304]; false alarms 0.000 [0.000, 0.000]; adjusted 0.000 [0.000, 0.000]
+late_calibrated: coverage 0.876 [0.628, 1.000]; residual rescue 0.041 [0.020, 0.063]; reduction 0.170 [0.078, 0.249]; residual use 0.041 [0.020, 0.062]; false alarms 0.022 [0.011, 0.033]; adjusted 0.022 [0.011, 0.033]
+late_uncalibrated: coverage 1.000 [1.000, 1.000]; residual rescue 0.042 [0.021, 0.063]; reduction 0.169 [0.077, 0.249]; residual use 0.041 [0.020, 0.062]; false alarms 0.022 [0.012, 0.033]; adjusted 0.022 [0.012, 0.033]
+paired all_calibrated_minus_uncalibrated/residual_rescue: --
+paired all_calibrated_minus_uncalibrated/rescue_reduction: --
+paired all_calibrated_minus_uncalibrated/false_alarm: --
+paired late_calibrated_minus_all_calibrated/residual_rescue: --
+paired late_calibrated_minus_all_calibrated/rescue_reduction: --
+paired late_calibrated_minus_all_calibrated/false_alarm: --
+paired late_uncalibrated_minus_all_uncalibrated/residual_rescue: -0.170 [-0.249, -0.077]
+paired late_uncalibrated_minus_all_uncalibrated/rescue_reduction: 0.170 [0.077, 0.249]
+paired late_uncalibrated_minus_all_uncalibrated/false_alarm: 0.022 [0.012, 0.033]
+paired first_calibrated_minus_all_calibrated/residual_rescue: --
+paired first_calibrated_minus_all_calibrated/rescue_reduction: --
+paired first_calibrated_minus_all_calibrated/false_alarm: --
+paired first_uncalibrated_minus_all_uncalibrated/residual_rescue: 0.000 [0.000, 0.000]
+paired first_uncalibrated_minus_all_uncalibrated/rescue_reduction: 0.000 [0.000, 0.000]
+paired first_uncalibrated_minus_all_uncalibrated/false_alarm: 0.000 [0.000, 0.000]
+AFM first abstentions A/B: ['use not established', 'first-share failure']
+AFM all abstentions A/B: ['use not established', 'first-share failure']
+AFM late abstentions A/B: ['use not established', None]
+GLM first abstentions A/B: ['first-share failure', 'first-share failure']
+GLM all abstentions A/B: ['first-share failure', 'first-share failure']
+GLM late abstentions A/B: [None, None]
+Granite first abstentions A/B: ['first-share failure', 'first-share failure']
+Granite all abstentions A/B: ['first-share failure', 'first-share failure']
+Granite late abstentions A/B: [None, None]
+Marin first abstentions A/B: ['first-share failure', 'first-share failure']
+Marin all abstentions A/B: ['first-share failure', 'first-share failure']
+Marin late abstentions A/B: [None, None]
+
+=== Training: locked run verdicts and post-hoc model-clustered verdicts
+Tier 1
+ T1: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T2: locked holds 10/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': False}; SmolLM3-3B true {'21': True, '22': True, '23': False}
+ T3: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T4: locked holds 11/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': False, '22': True, '23': True}
+ T5/PF: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T5/P0: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T6: locked holds 6/6; clustered holds (2T/0F/0M); Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}
+ T8/PF: locked undecided 8/12; clustered undecided (3T/1F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': False}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B false {'21': False, '22': False, '23': False}
+ T8/PL: locked holds 10/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': False}; Qwen3-4B true {'21': False, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T8/P0: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T9/PF: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ T9/P0: locked holds 11/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': False}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ statements locked: {"T1": "holds", "T2": "holds", "T3": "holds", "T4": "holds", "T5": "holds", "T6": "holds", "T8": "undecided", "T9": "holds"}
+ statements clustered: {"T1": "holds", "T2": "holds", "T3": "holds", "T4": "holds", "T5": "holds", "T6": "holds", "T8": "undecided", "T9": "holds"}
+ product_use/PF-P0 [post-hoc robustness]: +0.027 (-0.029 to +0.083); 6/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.148000
+  Qwen3-0.6B seed 22: -0.010000
+  Qwen3-0.6B seed 23: -0.018000
+  Qwen3-1.7B seed 21: +0.012000
+  Qwen3-1.7B seed 22: -0.002000
+  Qwen3-1.7B seed 23: +0.022000
+  Qwen3-4B seed 21: -0.050000
+  Qwen3-4B seed 22: +0.080000
+  Qwen3-4B seed 23: +0.176000
+  SmolLM3-3B seed 21: -0.032000
+  SmolLM3-3B seed 22: -0.010000
+  SmolLM3-3B seed 23: +0.006000
+ product_use/PF-PL [fixed estimate]: +0.531 (+0.028 to +1.034); 12/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.988000
+  Qwen3-0.6B seed 22: +0.358000
+  Qwen3-0.6B seed 23: +0.324000
+  Qwen3-1.7B seed 21: +0.924000
+  Qwen3-1.7B seed 22: +0.220000
+  Qwen3-1.7B seed 23: +0.242000
+  Qwen3-4B seed 21: +0.126000
+  Qwen3-4B seed 22: +0.154000
+  Qwen3-4B seed 23: +0.230000
+  SmolLM3-3B seed 21: +0.972000
+  SmolLM3-3B seed 22: +0.992000
+  SmolLM3-3B seed 23: +0.844000
+ free_use/PF-P0 [post-hoc robustness]: -0.651 (-1.240 to -0.062); 0/12 pairs above 0
+  Qwen3-0.6B seed 21: -0.872000
+  Qwen3-0.6B seed 22: -0.864000
+  Qwen3-0.6B seed 23: -0.862000
+  Qwen3-1.7B seed 21: -0.908000
+  Qwen3-1.7B seed 22: -0.886000
+  Qwen3-1.7B seed 23: +0.000000
+  Qwen3-4B seed 21: -1.000000
+  Qwen3-4B seed 22: -1.000000
+  Qwen3-4B seed 23: -0.962000
+  SmolLM3-3B seed 21: -0.002000
+  SmolLM3-3B seed 22: +0.000000
+  SmolLM3-3B seed 23: -0.456000
+ free_use/PF-PL [post-hoc robustness]: +0.227 (-0.455 to +0.910); 10/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.124000
+  Qwen3-0.6B seed 22: +0.134000
+  Qwen3-0.6B seed 23: +0.134000
+  Qwen3-1.7B seed 21: +0.082000
+  Qwen3-1.7B seed 22: +0.114000
+  Qwen3-1.7B seed 23: +0.018000
+  Qwen3-4B seed 21: -0.426000
+  Qwen3-4B seed 22: -0.032000
+  Qwen3-4B seed 23: +0.038000
+  SmolLM3-3B seed 21: +0.998000
+  SmolLM3-3B seed 22: +1.000000
+  SmolLM3-3B seed 23: +0.542000
+ repair/PF-P0 [post-hoc robustness]: +0.953 (+0.911 to +0.995); 12/12 pairs above 0
+  Qwen3-0.6B seed 21: +1.080000
+  Qwen3-0.6B seed 22: +0.920000
+  Qwen3-0.6B seed 23: +0.914000
+  Qwen3-1.7B seed 21: +0.968000
+  Qwen3-1.7B seed 22: +0.928000
+  Qwen3-1.7B seed 23: +0.918000
+  Qwen3-4B seed 21: +0.878000
+  Qwen3-4B seed 22: +0.998000
+  Qwen3-4B seed 23: +0.896000
+  SmolLM3-3B seed 21: +0.956000
+  SmolLM3-3B seed 22: +0.984000
+  SmolLM3-3B seed 23: +0.998000
+ within_PF/product_minus_free [fixed estimate]: +0.626 (+0.062 to +1.191); 9/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.868000
+  Qwen3-0.6B seed 22: +0.854000
+  Qwen3-0.6B seed 23: +0.844000
+  Qwen3-1.7B seed 21: +0.904000
+  Qwen3-1.7B seed 22: +0.882000
+  Qwen3-1.7B seed 23: +0.000000
+  Qwen3-4B seed 21: +0.872000
+  Qwen3-4B seed 22: +0.944000
+  Qwen3-4B seed 23: +0.936000
+  SmolLM3-3B seed 21: -0.030000
+  SmolLM3-3B seed 22: -0.010000
+  SmolLM3-3B seed 23: +0.450000
+ product_use/PF-PFz [post-hoc robustness]: -0.005 (-0.033 to +0.022); 6/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.010000
+  Qwen3-0.6B seed 22: +0.024000
+  Qwen3-0.6B seed 23: +0.012000
+  Qwen3-1.7B seed 21: +0.002000
+  Qwen3-1.7B seed 22: -0.004000
+  Qwen3-1.7B seed 23: +0.006000
+  Qwen3-4B seed 21: -0.056000
+  Qwen3-4B seed 22: -0.032000
+  Qwen3-4B seed 23: +0.016000
+  SmolLM3-3B seed 21: -0.032000
+  SmolLM3-3B seed 22: -0.010000
+  SmolLM3-3B seed 23: +0.000000
+ free_use/PF-PFz [fixed estimate]: -0.651 (-1.240 to -0.062); 0/12 pairs above 0
+  Qwen3-0.6B seed 21: -0.876000
+  Qwen3-0.6B seed 22: -0.860000
+  Qwen3-0.6B seed 23: -0.862000
+  Qwen3-1.7B seed 21: -0.908000
+  Qwen3-1.7B seed 22: -0.886000
+  Qwen3-1.7B seed 23: +0.000000
+  Qwen3-4B seed 21: -1.000000
+  Qwen3-4B seed 22: -1.000000
+  Qwen3-4B seed 23: -0.962000
+  SmolLM3-3B seed 21: -0.002000
+  SmolLM3-3B seed 22: +0.000000
+  SmolLM3-3B seed 23: -0.456000
+ repair/PF-PFz [fixed estimate]: +0.232 (-0.285 to +0.748); 7/12 pairs above 0
+  Qwen3-0.6B seed 21: +0.946000
+  Qwen3-0.6B seed 22: +0.030000
+  Qwen3-0.6B seed 23: +0.032000
+  Qwen3-1.7B seed 21: +0.010000
+  Qwen3-1.7B seed 22: -0.026000
+  Qwen3-1.7B seed 23: -0.058000
+  Qwen3-4B seed 21: -0.046000
+  Qwen3-4B seed 22: -0.050000
+  Qwen3-4B seed 23: +0.006000
+  SmolLM3-3B seed 21: +0.956000
+  SmolLM3-3B seed 22: +0.984000
+  SmolLM3-3B seed 23: -0.004000
+Tier 2
+ T1: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T2: locked undecided 3/4; clustered undecided (1T/0F/1M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct mixed {'21': True, '22': False}
+ T3: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T4: locked undecided 3/4; clustered undecided (1T/0F/1M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct mixed {'21': True, '22': False}
+ T5/PF: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T5/P0: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T6: locked no runs planned 0/0; clustered no runs planned (0T/0F/0M);
+ T8/PF: locked undecided 3/4; clustered undecided (1T/0F/1M); Falcon3-7B-Instruct mixed {'21': False, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T8/PL: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T8/P0: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T9/PF: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ T9/P0: locked holds 4/4; clustered holds (2T/0F/0M); Falcon3-7B-Instruct true {'21': True, '22': True}; Llama-3.1-8B-Instruct true {'21': True, '22': True}
+ statements locked: {"T1": "holds", "T2": "undecided", "T3": "holds", "T4": "undecided", "T5": "holds", "T6": "not judged", "T8": "undecided", "T9": "holds"}
+ statements clustered: {"T1": "holds", "T2": "undecided", "T3": "holds", "T4": "undecided", "T5": "holds", "T6": "not judged", "T8": "undecided", "T9": "holds"}
+ product_use/PF-P0 [post-hoc robustness]: +0.008 (no interval); 2/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: -0.018000
+  Falcon3-7B-Instruct seed 22: +0.040000
+  Llama-3.1-8B-Instruct seed 21: +0.024000
+  Llama-3.1-8B-Instruct seed 22: -0.012000
+ product_use/PF-PL [fixed estimate]: +0.280 (no interval); 4/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: +0.082000
+  Falcon3-7B-Instruct seed 22: +0.056000
+  Llama-3.1-8B-Instruct seed 21: +0.112000
+  Llama-3.1-8B-Instruct seed 22: +0.872000
+ free_use/PF-P0 [post-hoc robustness]: -0.824 (no interval); 0/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: -0.508000
+  Falcon3-7B-Instruct seed 22: -0.900000
+  Llama-3.1-8B-Instruct seed 21: -1.000000
+  Llama-3.1-8B-Instruct seed 22: -0.888000
+ free_use/PF-PL [post-hoc robustness]: +0.171 (no interval); 3/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: +0.490000
+  Falcon3-7B-Instruct seed 22: +0.100000
+  Llama-3.1-8B-Instruct seed 21: -0.016000
+  Llama-3.1-8B-Instruct seed 22: +0.112000
+ repair/PF-P0 [post-hoc robustness]: +0.931 (no interval); 4/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: +0.948000
+  Falcon3-7B-Instruct seed 22: +0.836000
+  Llama-3.1-8B-Instruct seed 21: +1.022000
+  Llama-3.1-8B-Instruct seed 22: +0.918000
+ within_PF/product_minus_free [fixed estimate]: +0.803 (no interval); 4/4 pairs above 0
+  Falcon3-7B-Instruct seed 21: +0.490000
+  Falcon3-7B-Instruct seed 22: +0.848000
+  Llama-3.1-8B-Instruct seed 21: +1.000000
+  Llama-3.1-8B-Instruct seed 22: +0.874000
+PFz (Tier 1)
+ Z1: locked undecided 9/12; clustered undecided (3T/1F/0M); Qwen3-0.6B true {'21': False, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B false {'21': False, '22': False, '23': True}
+ Z2: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ Z3: locked undecided 9/12; clustered undecided (3T/1F/0M); Qwen3-0.6B true {'21': False, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B false {'21': False, '22': False, '23': True}
+ Z4: locked holds 12/12; clustered holds (4T/0F/0M); Qwen3-0.6B true {'21': True, '22': True, '23': True}; Qwen3-1.7B true {'21': True, '22': True, '23': True}; Qwen3-4B true {'21': True, '22': True, '23': True}; SmolLM3-3B true {'21': True, '22': True, '23': True}
+ statements locked: {"Z1": "undecided", "Z2": "holds", "Z3": "undecided", "Z4": "holds"}
+ statements clustered: {"Z1": "undecided", "Z2": "holds", "Z3": "undecided", "Z4": "holds"}
+
+=== Head controls (post-hoc)
+Qwen3-8B
+ intact: calibration {'lp': -0.7919605848199419, 'acc': 0.32666666666666666}; own 0.330; f6 991; L0 0.783, L6 0.990, A_p1 0.688, A_p2 0.570, A_pins 0.508, OS 0.882, HW 0.997, C0 0.000, read6 0.989, div_p1_right 0.698, div_p1_at7 0.292, div_none_at7 0.913
+ induction: calibration {'lp': -2.430908387867683, 'acc': 0.04}; own 0.063; f6 999; L0 0.000, L6 -0.001, A_p1 -0.001, A_p2 0.000, A_pins -0.001, OS 0.000, HW 0.000, C0 0.000, read6 0.555, div_p1_right 0.000, div_p1_at7 0.893, div_none_at7 0.895
+ random_3: calibration None; own 0.180; f6 996; L0 0.639, L6 0.994, A_p1 0.122, A_p2 0.064, A_pins 0.018, OS 0.683, HW 0.999, C0 0.000, read6 0.902, div_p1_right 0.128, div_p1_at7 0.785, div_none_at7 0.902
+ R0: calibration {'lp': -2.75293524701003, 'acc': 0.19333333333333333}; own 0.203; f6 993; L0 0.276, L6 0.998, A_p1 0.804, A_p2 0.752, A_pins 0.651, OS 0.885, HW 0.998, C0 0.000, read6 0.983, div_p1_right 0.806, div_p1_at7 0.187, div_none_at7 0.909
+ R1: calibration {'lp': -2.854371096829775, 'acc': 0.08}; own 0.090; f6 996; L0 0.290, L6 0.998, A_p1 0.939, A_p2 0.965, A_pins 0.837, OS 0.939, HW 0.999, C0 0.001, read6 0.978, div_p1_right 0.940, div_p1_at7 0.058, div_none_at7 0.908
+ R2: calibration {'lp': -2.7561319929078625, 'acc': 0.16666666666666666}; own 0.173; f6 994; L0 0.355, L6 0.997, A_p1 0.805, A_p2 0.762, A_pins 0.646, OS 0.889, HW 0.997, C0 0.000, read6 0.943, div_p1_right 0.809, div_p1_at7 0.186, div_none_at7 0.897
+ R3: calibration {'lp': -0.9738097163454281, 'acc': 0.2633333333333333}; own 0.270; f6 994; L0 0.716, L6 0.989, A_p1 0.872, A_p2 0.857, A_pins 0.776, OS 0.849, HW 0.997, C0 0.000, read6 0.901, div_p1_right 0.887, div_p1_at7 0.108, div_none_at7 0.918
+ R4: calibration {'lp': -2.1150517499558363, 'acc': 0.14666666666666667}; own 0.157; f6 988; L0 0.370, L6 0.998, A_p1 0.812, A_p2 0.750, A_pins 0.737, OS 0.876, HW 0.991, C0 0.000, read6 0.984, div_p1_right 0.814, div_p1_at7 0.180, div_none_at7 0.919
+ R5: calibration {'lp': -2.840816234179097, 'acc': 0.11333333333333333}; own 0.127; f6 994; L0 0.423, L6 0.997, A_p1 0.792, A_p2 0.744, A_pins 0.600, OS 0.959, HW 0.999, C0 0.000, read6 0.947, div_p1_right 0.795, div_p1_at7 0.188, div_none_at7 0.895
+ R6: calibration {'lp': -2.647169856456064, 'acc': 0.14}; own 0.140; f6 996; L0 0.351, L6 0.991, A_p1 0.820, A_p2 0.788, A_pins 0.716, OS 0.928, HW 0.988, C0 0.000, read6 0.983, div_p1_right 0.822, div_p1_at7 0.172, div_none_at7 0.901
+ R7: calibration {'lp': -1.1479023568057347, 'acc': 0.25}; own 0.237; f6 995; L0 0.611, L6 0.995, A_p1 0.549, A_p2 0.374, A_pins 0.374, OS 0.822, HW 0.993, C0 0.000, read6 0.983, div_p1_right 0.553, div_p1_at7 0.428, div_none_at7 0.908
+ R8: calibration {'lp': -2.7410791475665035, 'acc': 0.16666666666666666}; own 0.157; f6 996; L0 0.435, L6 0.992, A_p1 0.789, A_p2 0.716, A_pins 0.675, OS 0.877, HW 1.000, C0 0.000, read6 0.890, div_p1_right 0.797, div_p1_at7 0.199, div_none_at7 0.895
+ R9: calibration {'lp': -1.2353687236265882, 'acc': 0.22333333333333333}; own 0.237; f6 995; L0 0.722, L6 0.994, A_p1 0.202, A_p2 0.121, A_pins 0.053, OS 0.862, HW 0.999, C0 0.000, read6 0.950, div_p1_right 0.204, div_p1_at7 0.710, div_none_at7 0.916
+ match: {"R1_calibration_accuracy_closeness_rank": 1, "R1_calibration_log_probability_closeness_rank": 7, "R1_minus_induction_calibration_accuracy": 0.04, "R1_minus_induction_calibration_log_probability": -0.4234627089620919, "note": "post-hoc descriptive match; no prespecified matched arm"}
+ R1 minus induction L0: 0.290 [0.263, 0.320]
+ R1 minus induction L6: 0.999 [0.995, 1.002]
+ R1 minus induction A_p1: 0.940 [0.925, 0.955]
+ R1 minus induction A_p2: 0.965 [0.953, 0.977]
+ R1 minus induction A_pins: 0.838 [0.815, 0.861]
+ R1 minus induction OS: 0.939 [0.923, 0.953]
+ R1 minus induction HW: 0.999 [0.997, 1.000]
+ R1 minus induction C0: 0.001 [0.000, 0.003]
+ R1 minus induction read6: 0.423 [0.402, 0.444]
+ R1 minus induction div_p1_right: 0.940 [0.925, 0.954]
+ R1 minus induction div_p1_at7: -0.835 [-0.858, -0.812]
+ R1 minus induction div_none_at7: 0.013 [-0.014, 0.037]
+ R1 minus induction own_accuracy: 0.027 [-0.007, 0.060]
+Falcon3-7B-Instruct
+ intact: calibration {'lp': -0.6971790473932648, 'acc': 0.20333333333333334}; own 0.190; f6 992; L0 0.493, L6 0.967, A_p1 0.737, A_p2 0.558, A_pins 0.259, OS 0.496, HW 0.918, C0 0.000, read6 0.917, div_p1_right 0.753, div_p1_at7 0.166, div_none_at7 0.917
+ induction: calibration {'lp': -1.3976654282005183, 'acc': 0.1}; own 0.090; f6 996; L0 0.000, L6 0.000, A_p1 0.001, A_p2 0.000, A_pins 0.000, OS 0.000, HW 0.000, C0 0.000, read6 0.068, div_p1_right 0.001, div_p1_at7 0.907, div_none_at7 0.917
+ R0: calibration {'lp': -0.8314344211124781, 'acc': 0.15}; own 0.157; f6 992; L0 0.248, L6 0.949, A_p1 0.755, A_p2 0.549, A_pins 0.363, OS 0.154, HW 0.840, C0 0.000, read6 0.742, div_p1_right 0.763, div_p1_at7 0.157, div_none_at7 0.910
+ R1: calibration {'lp': -0.6973198945344494, 'acc': 0.20666666666666667}; own 0.197; f6 995; L0 0.513, L6 0.935, A_p1 0.775, A_p2 0.696, A_pins 0.205, OS 0.553, HW 0.915, C0 0.000, read6 0.905, div_p1_right 0.796, div_p1_at7 0.050, div_none_at7 0.916
+ R2: calibration {'lp': -0.7663267069608334, 'acc': 0.17666666666666667}; own 0.167; f6 993; L0 0.388, L6 0.898, A_p1 0.574, A_p2 0.419, A_pins 0.190, OS 0.481, HW 0.748, C0 0.000, read6 0.725, div_p1_right 0.578, div_p1_at7 0.192, div_none_at7 0.920
+ R3: calibration {'lp': -0.7005205596735483, 'acc': 0.23333333333333334}; own 0.220; f6 993; L0 0.529, L6 0.991, A_p1 0.815, A_p2 0.669, A_pins 0.360, OS 0.560, HW 0.982, C0 0.001, read6 0.937, div_p1_right 0.828, div_p1_at7 0.136, div_none_at7 0.916
+ R4: calibration {'lp': -0.6887034236600715, 'acc': 0.22}; own 0.193; f6 999; L0 0.579, L6 0.978, A_p1 0.852, A_p2 0.774, A_pins 0.438, OS 0.617, HW 0.972, C0 0.000, read6 0.931, div_p1_right 0.861, div_p1_at7 0.089, div_none_at7 0.914
+ R5: calibration {'lp': -0.8814573720588931, 'acc': 0.17}; own 0.163; f6 993; L0 0.420, L6 0.989, A_p1 0.544, A_p2 0.347, A_pins 0.098, OS 0.445, HW 0.978, C0 0.000, read6 0.829, div_p1_right 0.552, div_p1_at7 0.385, div_none_at7 0.910
+ R6: calibration {'lp': -0.8251554247592617, 'acc': 0.17}; own 0.197; f6 994; L0 0.309, L6 0.987, A_p1 0.900, A_p2 0.851, A_pins 0.474, OS 0.376, HW 0.968, C0 0.000, read6 0.904, div_p1_right 0.902, div_p1_at7 0.054, div_none_at7 0.914
+ R7: calibration {'lp': -0.7498184386398651, 'acc': 0.18333333333333332}; own 0.217; f6 996; L0 0.472, L6 0.915, A_p1 0.746, A_p2 0.571, A_pins 0.157, OS 0.474, HW 0.837, C0 0.000, read6 0.919, div_p1_right 0.753, div_p1_at7 0.082, div_none_at7 0.918
+ R8: calibration {'lp': -0.7478931454480154, 'acc': 0.2}; own 0.237; f6 995; L0 0.579, L6 0.963, A_p1 0.767, A_p2 0.631, A_pins 0.259, OS 0.678, HW 0.934, C0 0.000, read6 0.908, div_p1_right 0.772, div_p1_at7 0.144, div_none_at7 0.905
+ R9: calibration {'lp': -0.7254197980849382, 'acc': 0.19333333333333333}; own 0.193; f6 996; L0 0.558, L6 0.984, A_p1 0.855, A_p2 0.677, A_pins 0.363, OS 0.662, HW 0.979, C0 0.000, read6 0.919, div_p1_right 0.864, div_p1_at7 0.089, div_none_at7 0.919

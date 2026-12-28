@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 os.chdir(ROOT)
 commands = json.loads((ROOT / "commands.json").read_text())
+JSON_CHECKS = {"v2_heldout_audit", "robustness_package"}
 REL = ROOT / "code/release"
 if not (REL / ".git").exists():      # some readers read the released study at its tag: make that tag here
     git = ["git", "-C", str(REL), "-c", "user.name=anonymous", "-c", "user.email=anonymous@example.invalid", "-c", "commit.gpgsign=false",
@@ -31,9 +32,13 @@ bad = 0
 for name in sys.argv[1:] or commands:
     args = [x for a in commands[name] for x in (sorted(glob.glob(a)) if "*" in a else [a])]
     t = time.time()
+    checked_json = ROOT / "analysis" / (name + ".json")
+    expected_json = checked_json.read_bytes() if name in JSON_CHECKS else None
     run = subprocess.run([sys.executable, "-I", "-B", *args], capture_output=True, text=True)
     want = (ROOT / "analysis" / (name + ".txt")).read_text()
     same = run.returncode == 0 and clean(run.stdout) == clean(want)
+    if name in JSON_CHECKS:
+        same = same and checked_json.is_file() and checked_json.read_bytes() == expected_json
     bad += not same
     print(f"{'same  ' if same else 'DIFFERS'} {name}  ({time.time() - t:.0f} s)", flush=True)
     if not same:

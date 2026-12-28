@@ -17,10 +17,11 @@ every CPU reader, and compares the result with the stored output. To run one rea
 python3 -I reproduce.py v2_report v10_P v11_M_fix1 v12_screen
 ```
 
-The v2 report and held-out audit use `--workers 8`, fixed in `commands.json`. The held-out audit also rewrites its
-structured JSON, which the driver compares byte-for-byte. The v12 screen writes a fresh admission manifest and compares
-it with the stored one. A small release checkout is initialised locally because some early readers
-inspect the `v0.1.0` tag; this does not download anything.
+The v2 report and held-out audit use `--workers 8`, fixed in `commands.json`. The held-out audit and robustness package
+also rewrite their structured JSON, which the driver compares byte-for-byte. The robustness package adds the all-digit
+operating analysis, post-hoc model-clustered training reads and the R1 head control from stored outputs. The v12 screen
+writes a fresh admission manifest and compares it with the stored one. A small release checkout is initialised locally
+because some early readers inspect the `v0.1.0` tag; this does not download anything.
 
 ## Layout
 
