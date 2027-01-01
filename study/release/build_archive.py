@@ -43,9 +43,10 @@ SUBS = [(r"(~|/Users/\w+|/home/[\w.]+)/research/code/empty-trap-(rlp|d61|late|ic
         (r"\bba06b4b2\w*", "[withheld]"), (r"EMPTY_TRAP", "PKG"), (r"empty_trap", "pkg"), (r"(?i)empty[- ]trap", "pkg"), (r"(?i)mistill?(?!ral)\b", "other"), (r"MLIRLab", "lab"),
         (r"deb-official|deb-GB", "[withheld]"), (r"(?i)debjyoti[\w.]*( saha ?roy)?|saha ?roy[\w.]*", "[withheld]"),
         (r"\bneu\b", "site"), (r"\bp2026_0105\w*", "project"), (r"(?i)\bnortheastern\b", "[withheld]"),
-        (r"\bAICR\b|\baicr\b", "cluster B"), (r"\bExplorer\b", "cluster A")]
+        (r"\bAICR\b|\baicr\b", "cluster B"), (r"(?<![\w.])/home/[\w.-]+", "[withheld]"),
+        (r"(?<![\w.])/Users/[\w.-]+", "[withheld]"), (r"\bExplorer\b", "cluster A")]
 SUBS = [(re.compile(p), r) for p, r in SUBS]
-LEAK = re.compile(r"(?i)empty.?trap|debjyoti|saharoy|saha roy|deb-official|northeastern|mlirlab|mistill\b|/neu/|p2026_|zenodo\.\d|/Users/|aicr|"
+LEAK = re.compile(r"(?i)empty.?trap|debjyoti|saharoy|saha roy|deb-official|northeastern|mlirlab|mistill\b|/neu/|p2026_|zenodo\.\d|/Users/|/home/|aicr|"
                   r"cl[a]ude|anthr[o]pic|\bf[a]ble\b|\b[o]pus\b|\bk[i]mi\b|clasheval\.json|hf_[A-Za-z0-9]{20}")
 # names that may occur in model replies or data without leading to anyone are printed for a look, not ignored
 
