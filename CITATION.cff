@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code or its results, please cite it."
-title: "empty-trap: planted wrong answers miss answer-key use unless the model could believe them"
+title: "A Planted Number That Does Not Come Back Does Not Show the Leak Went Unused"
 abstract: >-
-  When an answer key is visible in a prompt, the usual test for whether a model uses it is to plant a wrong answer there
-  and see whether it comes back. This repository shows where that test reads zero while the key is being used, explains
-  why, proposes a trap matched to the model's beliefs, and follows both traps while models are trained with reinforcement
-  learning. The protocol was fixed before the runs, and every number is recomputed from the raw audits in CI.
+  Planted-answer audits can treat a wrong answer's failure to return as evidence that a model did not use a leaked
+  answer. This repository contains the code, data and reproduction artifacts for a study that tests that inference
+  against leak use, replicates a leading-digit blind spot in new model families, studies agreement-dependent copying
+  and plant exposure during training, and provides a calibrated audit that can abstain.
 keywords:
   - evaluation
   - reward hacking
@@ -15,7 +15,7 @@ keywords:
 repository-code: "https://github.com/deb-official/empty-trap"
 doi: "10.5281/zenodo.25087260"
 license: Apache-2.0
-version: 0.2.0
+version: 0.2.1
 authors:
   - family-names: "Saha Roy"
     given-names: "Debjyoti"

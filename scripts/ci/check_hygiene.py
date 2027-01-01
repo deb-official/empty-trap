@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 MIB = 1 << 20
 MAX_SIZE = 4 * MIB  # the largest packed run
+LARGE_ARCHIVE_OUTPUTS = {"study/analysis/v2_heldout_audit.json"}  # derived, manifest-checked structured results
 
 FORBIDDEN_PATHS = [
     (re.compile(r"^(local|runs|logs)/"), "a working folder"),
@@ -50,7 +51,7 @@ def problems(path: str) -> list[tuple[int | None, str]]:
     if full.is_symlink() or not full.is_file():
         return [*found, (None, "not a regular file")]
     data = full.read_bytes()
-    if len(data) > MAX_SIZE:
+    if len(data) > MAX_SIZE and path not in LARGE_ARCHIVE_OUTPUTS:
         found.append((None, f"{len(data) / MIB:.1f} MiB is over the limit of {MAX_SIZE / MIB:.0f} MiB"))
     if path.endswith(".png"):
         return found

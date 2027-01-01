@@ -31,7 +31,7 @@ NOTE_DIRS = ("analysis", "jobs", "lock", "e1v12")
 NOTE_FILES = (
     "protocol-sym.md", "protocol-v2.md", "protocol-v3.md", "protocol-v4.md", "protocol-v5.md", "protocol-v6.md",
     "protocol-v7.md", "protocol-v8.md", "protocol-v9.md", "protocol-v10.md", "protocol-v11.md", "protocol-v12.md",
-    "e1-protocol-v1.1.md", "sym-log.md", "v2-log.md", "pilots.md",
+    "e1-protocol-v1.1.md", "sym-log.md", "v2-log.md", "pilots.md", "CALIBRATED_AUDIT.md", "READERS.md",
 )
 SKIP_SUFFIXES = {".pt", ".tgz", ".part", ".model", ".pyc"}
 SKIP_DIRS = {"clash", "tok", "__pycache__", "superseded"}
@@ -149,6 +149,8 @@ def main(destination):
     copy_data(out)
     put(HERE / "release/reproduce_complete.py", out / "reproduce.py")
     put(HERE / "release/commands_complete.json", out / "commands.json")
+    put(HERE / "verify_code.py", out / "verify_code.py")
+    put(HERE / "bulk-manifest.json", out / "bulk-manifest.json")
     put(HERE / "release/COMPLETE_ARCHIVE.md", out / "README.md")
     put(HERE / "release/DATA_LICENSES.md", out / "DATA_LICENSES.md")
     write_manifest(out)

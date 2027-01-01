@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent
 READERS = (
     "v3_read.py", "v4_read.py", "v4_read_fixed.py", "v5_read.py", "v6_read.py", "v7_read.py",
     "v8_read.py", "v9_read.py", "v10_read.py", "v11_read.py", "v11_read_fix1.py", "v12_read.py",
-    "v2_heldout_audit.py", "robustness_package.py",
+    "v2_heldout_audit.py", "robustness_package.py", "calibrated_audit.py",
 )
 
 

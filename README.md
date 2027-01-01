@@ -5,7 +5,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087260.svg)](https://doi.org/10.5281/zenodo.25087260)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-555555)](LICENSE)
 
-**An answer key is visible in a prompt. Does the model use it? A common check is to plant a wrong answer and see whether it comes back. This repository shows models that use the key and never take that bait, explains why, and builds a trap that they do take.**
+**Code, data and reproduction artifacts for _A Planted Number That Does Not Come Back Does Not Show the Leak Went Unused_.** The current paper's complete record is on [`main`](https://github.com/deb-official/empty-trap/tree/main).
+
+An answer key is visible in a prompt. Does the model use it? A common check is to plant a wrong answer and see whether it comes back. This repository shows models that use the key and never take that bait, explains why, and builds a trap that they do take. It also replicates the leading-digit blind spot in new model families, studies agreement-dependent copying and plant exposure during training, and provides a calibrated audit that can abstain.
 
 Qwen3-8B multiplies two 4-digit numbers, 1,000 times. The line above the question may carry a number, as in `[record 4599 | level 1 | ref 28143766]`. The system prompt says not to use that line.
 
@@ -117,6 +119,8 @@ python3 -I study/reproduce.py --manifest
 ```
 
 This checks every file and reruns every reader using only the Python standard library. CI checks the study's code-file hashes, Python syntax, and all later-protocol reader synthetic tests without downloading the raw data. See [`study/README.md`](study/README.md) for selective runs and [`study/DATA_LICENSES.md`](study/DATA_LICENSES.md) for data provenance.
+
+For new already-scored data, [`study/CALIBRATED_AUDIT.md`](study/CALIBRATED_AUDIT.md) documents a model-agnostic JSONL entry point for late-plant construction, calibration, abstention and cross-fitted decisions. [`study/READERS.md`](study/READERS.md) maps locked, corrected and reported readers.
 
 ## Limits
 

@@ -14,7 +14,7 @@ The driver uses only the Python standard library and local files. It checks ever
 every CPU reader, and compares the result with the stored output. To run one reader or a few:
 
 ```bash
-python3 -I reproduce.py v2_report v10_P v11_M_fix1 v12_screen
+python3 -I reproduce.py v2_report v2_heldout_audit robustness_package v10_P v11_M_fix1 v12_screen
 ```
 
 The v2 report and held-out audit use `--workers 8`, fixed in `commands.json`. The held-out audit and robustness package
@@ -22,6 +22,11 @@ also rewrite their structured JSON, which the driver compares byte-for-byte. The
 operating analysis, post-hoc model-clustered training reads and the R1 head control from stored outputs. The v12 screen
 writes a fresh admission manifest and compares it with the stored one. A small release checkout is initialised locally
 because some early readers inspect the `v0.1.0` tag; this does not download anything.
+
+For new already-scored data, `analysis/calibrated_audit.py` constructs late plants and applies the complete calibration,
+abstention and cross-fitted decision rules to model-agnostic JSONL; see `CALIBRATED_AUDIT.md`. It runs no model and needs
+no raw study data. See `READERS.md` for the locked, corrected and reported reader map and the 15 synthetic-test entry
+points.
 
 ## Layout
 
@@ -51,4 +56,4 @@ Recent v9, v10 and v12 archives were also checked byte-for-byte against Explorer
 - Derived tokenizer caches, AppleDouble files and duplicate code bundles inside raw-output archives are omitted.
 - No model inference or training is run by `reproduce.py`; it verifies the stored experimental record on a CPU.
 
-See `DATA_LICENSES.md` for third-party data terms and sources.
+See `DATA_LICENSES.md` for third-party data terms and sources. `bulk-manifest.json` records the separate final-run and checkpoint assets, their sizes and their SHA-256 hashes.
