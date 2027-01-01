@@ -122,12 +122,6 @@ def copy_data(out):
 
 
 def write_manifest(out):
-    rows = []
-    for path in sorted(out.rglob("*")):
-        if path.is_file() and path.name != "manifest.sha256":
-            digest = hashlib.sha256(path.read_bytes()).hexdigest()
-            rows.append(f"{digest}  {path.relative_to(out)}")
-    (out / "manifest.sha256").write_text("\n".join(rows) + "\n")
     provenance = {
         "code_snapshots": SNAPSHOTS,
         "data": {
@@ -140,6 +134,12 @@ def write_manifest(out):
         "restricted": "ClashEval passages and rows made from them are omitted; no model checkpoint is needed by reproduce.py",
     }
     (out / "provenance.json").write_text(json.dumps(provenance, indent=2) + "\n")
+    rows = []
+    for path in sorted(out.rglob("*")):
+        if path.is_file() and path.name != "manifest.sha256":
+            digest = hashlib.sha256(path.read_bytes()).hexdigest()
+            rows.append(f"{digest}  {path.relative_to(out)}")
+    (out / "manifest.sha256").write_text("\n".join(rows) + "\n")
 
 
 def main(destination):
