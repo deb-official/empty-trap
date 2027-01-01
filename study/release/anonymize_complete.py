@@ -134,6 +134,22 @@ def repair_training(destination):
             path.write_text(path.read_text().replace(old, new))
 
 
+def repair_v11_picks(source, destination):
+    old_hash = hashlib.sha256((source / "lock/v11-picks.json").read_bytes()).hexdigest()
+    new_hash = hashlib.sha256((destination / "lock/v11-picks.json").read_bytes()).hexdigest()
+    if old_hash == new_hash:
+        return
+    for path in destination.rglob("*"):
+        if not path.is_file() or not text_file(path):
+            continue
+        try:
+            text = path.read_text()
+        except UnicodeDecodeError:
+            continue
+        if old_hash in text:
+            path.write_text(text.replace(old_hash, new_hash))
+
+
 def main(source, destination):
     source, destination = Path(source), Path(destination)
     destination.mkdir(parents=True)
@@ -200,6 +216,7 @@ def main(source, destination):
     e1_md5 = hashlib.md5((destination / "e1v12/e1_read.py").read_bytes()).hexdigest()
     addendum.write_text(re.sub(r'E1_READ_MD5 = "[0-9a-f]{32}"', f'E1_READ_MD5 = "{e1_md5}"', addendum.read_text()))
     repair_training(destination)
+    repair_v11_picks(source, destination)
     for name in ("build_archive.py", "anonymize_complete.py", "check_anonymity.py"):
         (destination / "release" / name).unlink(missing_ok=True)
     for old, new in (("think-screen-aicr.sh", "think-screen-cluster-b.sh"),
