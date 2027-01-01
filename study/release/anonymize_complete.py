@@ -119,7 +119,7 @@ def repair_v2_whole(destination):
 def repair_training(destination):
     env = dict(os.environ, PYTHONPATH=str(destination / "code/later/src"))
     later_id = subprocess.run(
-        [sys.executable, "-c", "import pkg; print(pkg.code_id())"], capture_output=True, text=True, check=True, env=env
+        [sys.executable, "-B", "-c", "import pkg; print(pkg.code_id())"], capture_output=True, text=True, check=True, env=env
     ).stdout.strip()
     reader = destination / "analysis/v6_read.py"
     text = reader.read_text()
