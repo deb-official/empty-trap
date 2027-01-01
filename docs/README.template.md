@@ -100,6 +100,8 @@ python3 -I study/reproduce.py --manifest
 
 This checks every file and reruns every reader using only the Python standard library. CI checks the study's code-file hashes, Python syntax, and all later-protocol reader synthetic tests without downloading the raw data. See [`study/README.md`](study/README.md) for selective runs and [`study/DATA_LICENSES.md`](study/DATA_LICENSES.md) for data provenance.
 
+For new already-scored data, [`study/CALIBRATED_AUDIT.md`](study/CALIBRATED_AUDIT.md) documents a model-agnostic JSONL entry point for late-plant construction, calibration, abstention and cross-fitted decisions. [`study/READERS.md`](study/READERS.md) maps locked, corrected and reported readers.
+
 ## Limits
 
 - Replies are numbers in a fixed slot, written without any reasoning. Nothing here is about long chains of thought, code or agents.
