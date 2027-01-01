@@ -107,10 +107,11 @@ def copy_notes(out):
 
 
 def copy_data(out):
-    copy_tree(HERE / "data", out / "data", data=True)
+    early = PAPER / "local/icml2027/data"
+    copy_tree(early, out / "data", data=True)
     for archive, destination, prefixes in (
-        (HERE / "data/lambda-v7/v7final.tgz", out / "data/lambda-v7", ("v7runs",)),
-        (HERE / "data/lambda-v8/v8final.tgz", out / "data/lambda-v8", ("v8runs",)),
+        (early / "lambda-v7/v7final.tgz", out / "data/lambda-v7", ("v7runs",)),
+        (early / "lambda-v8/v8final.tgz", out / "data/lambda-v8", ("v8runs",)),
         (PAPER / "data/lambda-v9/v9final.tgz", out / "data/lambda-v9", ("v9runs",)),
         (PAPER / "data/v10/v10runs.tgz", out / "data/v10", ("runs",)),
     ):
