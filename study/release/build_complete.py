@@ -14,9 +14,9 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-PAPER = HERE.parent.parent
-RESEARCH = PAPER.parent.parent
-CODE = RESEARCH / "code/empty-trap"
+CODE = HERE.parent
+RESEARCH = CODE.parent.parent
+PAPER = RESEARCH / "drafts/empty-trap"
 SNAPSHOTS = {
     "release": "cc50b4654f7aaa10dd5b934f64bca3836f6da668",
     "penalty": "fbeecc9172f79982437da8433b32b43d7545a304",

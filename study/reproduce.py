@@ -4,6 +4,7 @@ Usage: python3 -I reproduce.py [--manifest] [NAME ...]
 Names are the keys of commands.json; all run by default. No GPU or third-party Python package is required.
 """
 import difflib
+import fcntl
 import glob
 import hashlib
 import json
@@ -39,14 +40,16 @@ def check_manifest():
 
 def make_release_tag():
     release = ROOT / "code/release"
-    if (release / ".git").exists():
-        return
-    git = [
-        "git", "-C", str(release), "-c", "user.name=anonymous", "-c", "user.email=anonymous@example.invalid",
-        "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", "-c", "core.autocrlf=false",
-    ]
-    for args in (["init", "-q"], ["add", "-A", "-f"], ["commit", "-q", "-m", "release"], ["tag", "v0.1.0"]):
-        subprocess.run([*git, *args], check=True)
+    with (ROOT / ".reproduce-init.lock").open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if (release / ".git").exists():
+            return
+        git = [
+            "git", "-C", str(release), "-c", "user.name=anonymous", "-c", "user.email=anonymous@example.invalid",
+            "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", "-c", "core.autocrlf=false",
+        ]
+        for args in (["init", "-q"], ["add", "-A", "-f"], ["commit", "-q", "-m", "release"], ["tag", "v0.1.0"]):
+            subprocess.run([*git, *args], check=True)
 
 
 def clean(text):
